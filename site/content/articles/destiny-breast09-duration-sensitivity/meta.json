@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-03",
+  "publish_at": "2027-01-03T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "DESTINY-Breast09の無増悪生存期間から8サイクル中止の効果は分かるか",
+      "summary": "治療停止という仮定が無増悪生存期間の解釈に与える影響を計算する。"
+    },
+    "en": {
+      "title": "Can DESTINY-Breast09 tell us what happens if treatment stops after eight cycles?",
+      "summary": "A sensitivity analysis separates a stopping assumption from the observed progression-free survival comparison."
+    }
+  },
+  "reviewed": {
+    "en": "25b6df568eaf12e660c83e6ae5acbd4a5951b44592de4a94c9bd21ca5201e2b8"
+  }
+}

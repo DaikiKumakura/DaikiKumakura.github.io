@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-03",
+  "publish_at": "2027-01-03T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "A2A受容体の構造を活性状態で見分けるには",
+      "summary": "A2A受容体の実験構造を比較し、共通骨格と細胞内側の状態差を分けて評価する。"
+    },
+    "en": {
+      "title": "How to distinguish structural states of the A2A receptor",
+      "summary": "Experimental A2A structures illustrate how core agreement and local state differences can coexist."
+    }
+  },
+  "reviewed": {
+    "en": "9b399e424ec79714b655026955d6d09f83b4f5b2884c05d944888b9c65fe50f7"
+  }
+}

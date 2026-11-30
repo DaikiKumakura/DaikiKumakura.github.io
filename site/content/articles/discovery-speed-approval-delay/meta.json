@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-03",
+  "publish_at": "2027-01-03T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "候補探索を1年短くすると承認は何年早まるか",
+      "summary": "開発工程を分け、探索期間の短縮が承認までの時間に与える影響を考える。"
+    },
+    "en": {
+      "title": "How much sooner can approval come if discovery takes one year less?",
+      "summary": "A stage-based calculation illustrates the lead time that discovery acceleration can save."
+    }
+  },
+  "reviewed": {
+    "en": "a46c44bd4812b230bdfe81f07cf9ac0a18e499d0546d9c54d8aab799454c9317"
+  }
+}
