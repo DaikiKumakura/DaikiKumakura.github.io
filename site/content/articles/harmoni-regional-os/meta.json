@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-02",
+  "publish_at": "2027-01-02T18:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "HARMONiの地域別生存結果から効果の違いをどこまで絞れるか",
+      "summary": "HARMONiの共通カットで地域間の全生存期間のハザード比を比較し、追跡延長後の推定精度を照合する。"
+    },
+    "en": {
+      "title": "How much can HARMONi tell us about regional differences in survival?",
+      "summary": "A common-cutoff comparison of regional survival hazard ratios and the precision gained with longer follow-up in HARMONi."
+    }
+  },
+  "reviewed": {
+    "en": "f85321b50310a0d4db5f8aadb9a3b579fece93a0fd22606f5da7071b87740581"
+  }
+}

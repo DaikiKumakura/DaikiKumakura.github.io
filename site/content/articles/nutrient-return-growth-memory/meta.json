@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-02",
+  "publish_at": "2027-01-02T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "同じ栄養濃度に戻した後の増殖から履歴依存を見分ける",
+      "summary": "同じ栄養濃度に戻した後の観測窓で、増殖の履歴依存を見分けられる条件を計算する。"
+    },
+    "en": {
+      "title": "Detecting growth history after a return to the same nutrient concentration",
+      "summary": "A relaxation model shows how observation timing changes the detectable difference in growth after a nutrient switch."
+    }
+  },
+  "reviewed": {
+    "en": "2cebacf8cbe2b4df3e1e5764349ec2c81ad393499f2a20247e2b193385278064"
+  }
+}

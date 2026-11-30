@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-02",
+  "publish_at": "2027-01-02T09:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "構造信頼度で選んだタンパク質は何個がテルビウムを結合したか",
+      "summary": "実験に回した全候補と測定可能な候補をそれぞれ分母にして、テルビウム結合の確認率を比較する。"
+    },
+    "en": {
+      "title": "How many proteins selected by structure confidence bound terbium?",
+      "summary": "Compare terbium-binding yield per screened design and per assay-ready design."
+    }
+  },
+  "reviewed": {
+    "en": "0c245ecbea82536ecf37ecbc77bc01e8ca308d1444b1534dc08ad8644b813a41"
+  }
+}
