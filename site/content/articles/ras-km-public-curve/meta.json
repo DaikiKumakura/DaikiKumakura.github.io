@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-01",
+  "publish_at": "2027-01-01T09:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "ダラキソンラシブの生存曲線から12か月の平均生存差を読む",
+      "summary": "公開された第3相試験の全生存曲線を積分し、12か月以内の平均生存時間の群間差を計算する。"
+    },
+    "en": {
+      "title": "Reading the 12-month mean survival difference from the daraxonrasib curves",
+      "summary": "Integration of the Phase 3 survival curves estimates the difference in time alive during the first 12 months."
+    }
+  },
+  "reviewed": {
+    "en": "cb15ffb923cadf981d6f47d13336e7642e93f1edb9a61263894c7b144cfefe26"
+  }
+}

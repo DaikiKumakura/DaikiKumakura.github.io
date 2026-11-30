@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-01",
+  "publish_at": "2027-01-01T13:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "ダラキソンラシブのDUSP6測定は腫瘍応答予測に何を加えるか",
+      "summary": "公開前臨床データを用いて、血中濃度と腫瘍内濃度によるDUSP6の予測誤差を別試験で比較する。"
+    },
+    "en": {
+      "title": "What could DUSP6 measurement add to tumor response prediction for daraxonrasib?",
+      "summary": "Public preclinical data compare blood and tumor concentrations as predictors of DUSP6 in a held-out study."
+    }
+  },
+  "reviewed": {
+    "en": "c92954a0d2adf3984f8977ea5d21db8f42981768f82454f1447d4cbf9241cc67"
+  }
+}

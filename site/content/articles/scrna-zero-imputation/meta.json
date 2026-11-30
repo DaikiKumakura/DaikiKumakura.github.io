@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-01",
+  "publish_at": "2027-01-01T18:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "単一細胞RNAのゼロ補完は処置効果を保つか",
+      "summary": "8人のドナー由来の単球を使い、少ないカウントでゼロ補完が処置差に及ぼす影響を調べる。"
+    },
+    "en": {
+      "title": "Does filling single-cell RNA zeros preserve treatment effects?",
+      "summary": "Paired monocytes from eight donors show how one zero-filling rule changes treatment contrasts after count thinning."
+    }
+  },
+  "reviewed": {
+    "en": "16fc8d741cb477d78dba7599b9394a04f2a6a6334e3312a17f83a74a91baf8ee"
+  }
+}
