@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-07",
+  "publish_at": "2027-01-07T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "二成分型タウ分解薬の前駆体の重なりは配分と時間差でどう変わるか",
+      "summary": "二成分型分解薬の共存を評価するために必要な情報を整理する。"
+    },
+    "en": {
+      "title": "How allocation and timing affect overlap for a two-component tau degrader",
+      "summary": "Determine what observations would constrain the co-occurrence of two precursor exposures."
+    }
+  },
+  "reviewed": {
+    "en": "832f30e05953e22f7620c753bbf66e28f122ee657c76108e679f03353ce0356a"
+  }
+}

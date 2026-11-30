@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-07",
+  "publish_at": "2027-01-07T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "微生物の増殖相がなくなる初期基質量の条件",
+      "summary": "増殖曲線で相の一部が見えなくなる条件をモデルで調べる。"
+    },
+    "en": {
+      "title": "An initial-substrate condition that removes a growth-phase boundary",
+      "summary": "A model-based check of when a stage of microbial growth ceases to appear."
+    }
+  },
+  "reviewed": {
+    "en": "b127155e68b460155687b4e5b756e4aa86e027bbd9f1be5ba003abccd553d137"
+  }
+}

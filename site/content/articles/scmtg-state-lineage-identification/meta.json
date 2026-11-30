@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-07",
+  "publish_at": "2027-01-07T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "細胞状態の分布が合っても系譜は一つに決まるか",
+      "summary": "細胞状態の分布と系譜の対応が別の評価であることを示す。"
+    },
+    "en": {
+      "title": "Does matching cell-state distributions determine the lineage?",
+      "summary": "Separate agreement in cell-state distributions from agreement in lineage links."
+    }
+  },
+  "reviewed": {
+    "en": "c30e41f39a0d9082bcc1a3eaf00f45fdf12332ac19f7be7c3b38c829aeb1a495"
+  }
+}
