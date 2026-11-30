@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-05",
+  "publish_at": "2027-01-05T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Claudeの合成経路12案で検証されたのは何か",
+      "summary": "合成経路の候補出力と検証の各段階の分母を照合する。"
+    },
+    "en": {
+      "title": "What was verified in twelve Claude synthesis proposals?",
+      "summary": "An audit separates proposed routes and the stages of their validation."
+    }
+  },
+  "reviewed": {
+    "en": "97cfc4fe61f7eaf4a77fc18b2b5fa71ae5ade224db65cff8d73e16073e531bb2"
+  }
+}

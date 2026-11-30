@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-05",
+  "publish_at": "2027-01-05T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "線維芽細胞のRNAが増えるだけでIFN応答スコアは上がるか",
+      "summary": "細胞組成と刺激が発現スコアに与える影響を区別する。"
+    },
+    "en": {
+      "title": "Can a larger fibroblast RNA share raise an interferon response score?",
+      "summary": "Distinguish composition and stimulation in an expression score."
+    }
+  },
+  "reviewed": {
+    "en": "494b428029433dd39992a69fe1cec1b2a78cc3ea340d4e061e0c29024ebe7a7c"
+  }
+}

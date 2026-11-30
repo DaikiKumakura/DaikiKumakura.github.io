@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-05",
+  "publish_at": "2027-01-05T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "バッチ培養の代謝物濃度はいつ一度だけピークを持つか",
+      "summary": "生成速度の低下と比例除去のモデルで、代謝物のピーク回数を求める。"
+    },
+    "en": {
+      "title": "When does a batch-culture metabolite reach a single peak?",
+      "summary": "A model with declining production and proportional removal bounds the number of metabolite peaks."
+    }
+  },
+  "reviewed": {
+    "en": "cde266709adb2c18e39dadd268c4bee6c9eb32c01b9ea7dfcd209c1076449239"
+  }
+}
