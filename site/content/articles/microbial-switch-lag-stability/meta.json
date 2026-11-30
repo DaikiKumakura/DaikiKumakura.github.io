@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-06",
+  "publish_at": "2027-01-06T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "機能切替の応答時間は平衡の安定性をどう変えるか",
+      "summary": "機能切替の応答が遅れると線形モデルの平衡点が不安定になる条件を求める。"
+    },
+    "en": {
+      "title": "How does a finite switching response change equilibrium stability?",
+      "summary": "A linear feedback model shows how switch timing can change equilibrium stability."
+    }
+  },
+  "reviewed": {
+    "en": "326b5551f0e6d10f28ac94b19ed6ab18b7dc1e79995b06746a5993c5719d9c70"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-06",
+  "publish_at": "2027-01-06T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "SIK2の選択性を濃度域で考える",
+      "summary": "同じ測定系の阻害値から選択性を満たすモデル上の濃度域を比較する。"
+    },
+    "en": {
+      "title": "A concentration-based view of SIK2 selectivity",
+      "summary": "Assay-based potency values illustrate concentration windows under a simple inhibition model."
+    }
+  },
+  "reviewed": {
+    "en": "68a61138431df2ff7d594bd79a6fea353bf8ce2cb92cf22d270dea57eed22581"
+  }
+}

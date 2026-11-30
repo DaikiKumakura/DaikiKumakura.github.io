@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-06",
+  "publish_at": "2027-01-06T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "EGFR変異肺がんのDato-DXd単剤成績はTROP2の膜比でどう違うか",
+      "summary": "EGFR変異肺がんにおけるTROP2指標の公開成績を照合する。"
+    },
+    "en": {
+      "title": "How do Dato-DXd monotherapy outcomes vary by TROP2 ratio in EGFR-mutated lung cancer?",
+      "summary": "An audit of reported TROP2 marker outcomes in EGFR-mutated lung cancer."
+    }
+  },
+  "reviewed": {
+    "en": "33e468b7f88f5e307fc644d1cafd499cc229490cdf9573f926fbadf34d2327b3"
+  }
+}
