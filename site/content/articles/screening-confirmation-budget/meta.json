@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2026-12-30",
+  "publish_at": "2026-12-30T18:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "活性化合物が1%のとき確認実験100件で候補をすべて測れるか",
+      "summary": "1万化合物から179件を選ぶ仮想例で、上位100件に残る活性化合物の範囲と、実験枠から許容できる偽陽性率を計算する。",
+      "seo_title": "確認実験100件に収まる偽陽性率",
+      "seo_description": "1万化合物から179件を選ぶ仮想例で、上位100件に残る活性化合物の範囲と、実験枠から許容できる偽陽性率を計算する。"
+    },
+    "en": {
+      "title": "When 1% of compounds are active, can 100 assays cover the shortlist?",
+      "summary": "A hypothetical screen selects 179 of 10,000 compounds. How many actives can the top 100 contain, and what false-positive rate fits the assay budget?",
+      "seo_title": "What false-positive rate fits 100 follow-up assays?",
+      "seo_description": "A hypothetical screen selects 179 of 10,000 compounds. How many actives can the top 100 contain, and what false-positive rate fits the assay budget?"
+    }
+  },
+  "reviewed": {
+    "en": "9a030b29e95b0708b0030065b53f694ad1af82fb5b3726e010b181ad39eb8bdf"
+  }
+}
