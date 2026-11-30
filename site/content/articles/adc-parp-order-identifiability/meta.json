@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-08",
+  "publish_at": "2027-01-08T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "ADCとPARP1阻害薬の併用結果から投与順序を決められるか",
+      "summary": "単剤と併用の結果だけで投与順序の差を評価できるかを考える。"
+    },
+    "en": {
+      "title": "Can an ADC–PARP1 combination result identify the better treatment order?",
+      "summary": "A worked example shows what four comparison arms can establish about treatment order."
+    }
+  },
+  "reviewed": {
+    "en": "8628c8bb252a8bc8dfaed54b97b8235d966f7aa2fd0ab4bcf9a4db08cea4594c"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-08",
+  "publish_at": "2027-01-08T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Type IIキナーゼ阻害薬を見分けるとき全体正解率は何を隠すか",
+      "summary": "クラス別の候補数から、全体正解率とType IIの選別性能を区別する。"
+    },
+    "en": {
+      "title": "What overall accuracy hides in a kinase inhibitor binding-mode benchmark",
+      "summary": "Published class counts show what overall accuracy hides in a kinase binding-mode benchmark."
+    }
+  },
+  "reviewed": {
+    "en": "6d9944a58b5fa33bb24e696f196768e6125f1d1a62b907688602443a94586502"
+  }
+}

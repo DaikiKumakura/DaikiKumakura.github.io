@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-08",
+  "publish_at": "2027-01-08T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "小細胞肺がんの組織でT細胞の多さは腫瘍への近さを表すか",
+      "summary": "T細胞割合を固定して位置を変え、腫瘍近傍の割合を比較する。"
+    },
+    "en": {
+      "title": "Does T-cell abundance determine proximity to tumor cells in small-cell lung cancer?",
+      "summary": "An example holds the T-cell fraction fixed while varying proximity to tumor cells."
+    }
+  },
+  "reviewed": {
+    "en": "0df2f5e1125cb9f6d7883cb1bc9c11bd13fead371e3c1e630ae43738e34fbd6a"
+  }
+}
