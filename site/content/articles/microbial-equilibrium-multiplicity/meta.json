@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-04",
+  "publish_at": "2027-01-04T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "微生物の増殖モデルに正の平衡点が三つ現れる条件",
+      "summary": "代謝物を含む増殖モデルの平衡条件を整理し、正の平衡点が三つになる条件を求める。"
+    },
+    "en": {
+      "title": "When can a microbial growth model have three positive equilibria?",
+      "summary": "A reduced equilibrium equation identifies when a growth model admits three positive roots."
+    }
+  },
+  "reviewed": {
+    "en": "60e94b7a71c20173bcb2fe34d6a068f4e3937ab626f338906c6a56f52a16774a"
+  }
+}

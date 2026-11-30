@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-04",
+  "publish_at": "2027-01-04T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "TROP2膜比の陽性群と陰性群でDato-DXdの治療差はどれだけ違うか",
+      "summary": "TROP2指標別に公表された治療効果の違いを評価する。"
+    },
+    "en": {
+      "title": "How much does the Dato-DXd treatment contrast differ by TROP2 membrane ratio?",
+      "summary": "Compare reported treatment effects across TROP2 biomarker strata."
+    }
+  },
+  "reviewed": {
+    "en": "ac542d9feb23f39fb04b34d5f1e8160dc0bb74248c6e761e6c6ead77bae29f33"
+  }
+}
