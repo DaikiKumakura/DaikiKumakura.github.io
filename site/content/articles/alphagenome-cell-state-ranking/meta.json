@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-13",
+  "publish_at": "2027-01-13T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "AlphaGenome 2は病態関連の細胞状態を順位付けできるか",
+      "summary": "変異の検出率と、同一座位で細胞状態を順位付けする性能の違いを数値例で確かめる。"
+    },
+    "en": {
+      "title": "Can AlphaGenome 2 rank disease-relevant cell states?",
+      "summary": "A numerical example separates variant detection from ranking cell states at the same locus."
+    }
+  },
+  "reviewed": {
+    "en": "ee3ee2eb4a2e6af01bc7ed843d1df14458ecbcd7616e165cd8c7f4ba872fbc38"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-14",
+  "publish_at": "2027-01-14T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "DLL3 T細胞エンゲージャーとADCは同じ細胞を残すのか",
+      "summary": "DLL3 T細胞エンゲージャーとADCの単剤生存率から、共通する残存集団の大きさにどこまで境界を置けるかを考える。"
+    },
+    "en": {
+      "title": "Do a DLL3 T-cell engager and an ADC leave the same cells behind?",
+      "summary": "Single-agent survival fractions bound the overlap between populations surviving a DLL3 T-cell engager and an ADC."
+    }
+  },
+  "reviewed": {
+    "en": "c5f263b79581412723d85af9905d9ada99bfe04002fdf15d05057edead05e84a"
+  }
+}

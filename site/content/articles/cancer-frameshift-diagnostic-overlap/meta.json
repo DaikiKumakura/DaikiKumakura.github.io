@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-13",
+  "publish_at": "2027-01-13T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "リボソームの読み違いでがん細胞を見分けられるか",
+      "summary": "フレームシフト測定の群平均差から診断性能を判断できるか、模擬データで検討する。"
+    },
+    "en": {
+      "title": "Can ribosomal frameshifting distinguish cancer cells?",
+      "summary": "Simulated measurements show what a difference in mean frameshifting can tell us about diagnostic performance."
+    }
+  },
+  "reviewed": {
+    "en": "29218933e69211500cf74a3957d9244e3726e71e71f7019f0560f07b5784526c"
+  }
+}
