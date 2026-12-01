@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-20",
+  "publish_at": "2027-01-20T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "新しい測定はいつ状態遷移の識別に役立つか",
+      "summary": "観測を増やすことと測定の種類を変えることの違いを合成例で示す。"
+    },
+    "en": {
+      "title": "When does a new measurement identify a state transition?",
+      "summary": "A synthetic model distinguishes more observations from different kinds of measurement."
+    }
+  },
+  "reviewed": {
+    "en": "a0cfae392cff0aa6579b667b4ae5de95c4b9902ac8ac7cbe4c522778cc5d8790"
+  }
+}

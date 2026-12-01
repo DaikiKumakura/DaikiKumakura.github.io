@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-19",
+  "publish_at": "2027-01-19T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "証明地図の辺と生物学の根拠をどう読むか",
+      "summary": "Leanの証明地図を手がかりに意味の近さと主張の依存関係を区別する。"
+    },
+    "en": {
+      "title": "How to read edges in a proof map and evidence in biology",
+      "summary": "Distinguish semantic similarity from proof dependency and empirical evidence."
+    }
+  },
+  "reviewed": {
+    "en": "ed8536c5d11bf42236282f4f09184c4546798ed71200d255cd7cb32422196a57"
+  }
+}
