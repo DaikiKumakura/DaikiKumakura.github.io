@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-09",
+  "publish_at": "2027-01-09T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "増殖と除去を切り替える時点は評価の重みでどう変わるか",
+      "summary": "増殖と除去を一度切り替える仮想モデルで、評価の重みによる切替時点の違いを示す。"
+    },
+    "en": {
+      "title": "How does the objective weight affect when to switch from growth to clearance?",
+      "summary": "A one-switch model shows how the objective changes the choice between growth and clearance."
+    }
+  },
+  "reviewed": {
+    "en": "837bede2d7aca07271d700cf5d514963b7f22f3b37219ba7f445beaa0de8cf1f"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-09",
+  "publish_at": "2027-01-09T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "TNKS1の状態でTNKS2阻害に対するオルガノイドの感受性はどう変わるか",
+      "summary": "同一背景のオルガノイドで報告された阻害濃度を比較し、TNKS1の状態による差を調べる。"
+    },
+    "en": {
+      "title": "How does TNKS1 status change organoid sensitivity to TNKS2 inhibition?",
+      "summary": "Organoid concentration ratios illustrate how TNKS1 status relates to TNKS2 inhibition."
+    }
+  },
+  "reviewed": {
+    "en": "1e072b4d41936cc7460d7a20c3d33f58aacdecb5a614143698df9ba7401e193c"
+  }
+}
