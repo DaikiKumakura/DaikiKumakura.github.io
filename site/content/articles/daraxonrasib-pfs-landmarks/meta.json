@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-12",
+  "publish_at": "2027-01-12T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "PFS中央値から12か月時点の無増悪割合はどこまで読めるか",
+      "summary": "公表されたPFSの時点別推定値を中央値から作る指数曲線と比べる。"
+    },
+    "en": {
+      "title": "How much does median PFS tell us about the 12-month progression-free proportion?",
+      "summary": "Reported progression-free survival landmarks are compared with a curve based on the median."
+    }
+  },
+  "reviewed": {
+    "en": "9c0861c9b0609c1e18fc2cae0196f673b5abc7c6c292a693c9aef79942c63d86"
+  }
+}

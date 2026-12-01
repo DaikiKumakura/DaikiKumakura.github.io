@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-11",
+  "publish_at": "2027-01-11T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "がん種の中で順位が合っても細胞状態の判定閾値は移せるか",
+      "summary": "がん種内の順位と、がん種間で同じ閾値を使うときの性能を仮想例で区別する。"
+    },
+    "en": {
+      "title": "Can a cell-state score threshold transfer across cancers when within-cancer rankings agree?",
+      "summary": "A worked example separates ranking within cancers from using one threshold across cancers."
+    }
+  },
+  "reviewed": {
+    "en": "0d81a2f9e3c9558005a6110f877fc5dfaac09d17dda5489fed771016f8689a4a"
+  }
+}
