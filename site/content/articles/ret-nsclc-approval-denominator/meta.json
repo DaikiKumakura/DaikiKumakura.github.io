@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-11",
+  "publish_at": "2027-01-11T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "RET融合陽性肺がんの開発成績を数えるとき分母に何を入れるか",
+      "summary": "同じ候補集合を異なる締切で追い、適応別の承認件数を比較する。"
+    },
+    "en": {
+      "title": "What belongs in the denominator for RET-fusion lung cancer drug development?",
+      "summary": "A three-drug example shows how the cutoff changes an indication-specific approval count."
+    }
+  },
+  "reviewed": {
+    "en": "cf688121dca00fc5f0db51dddd54aeadbcb8fcc7f4a8afb12e4afa1a4bea80fe"
+  }
+}

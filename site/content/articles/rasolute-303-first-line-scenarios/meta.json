@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-11",
+  "publish_at": "2027-01-11T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "RASolute 303の一次治療3群をどう読むか",
+      "summary": "一次治療試験の無増悪生存期間を考える際に、公開情報から設定できる範囲を検討する。"
+    },
+    "en": {
+      "title": "How to read the three first-line arms of RASolute 303",
+      "summary": "A scenario analysis separates public inputs from assumptions for a first-line trial."
+    }
+  },
+  "reviewed": {
+    "en": "3c1c185406747ceaa56e0c8da6e9d2ffa57a77f6b5f5143f22b8be6742ec9c77"
+  }
+}
