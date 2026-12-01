@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-15",
+  "publish_at": "2027-01-15T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "スイッチの読み取り閾値が動くとき状態の切替も動いたか",
+      "summary": "読み取り信号の倍率だけで、同じ状態応答から異なる閾値が得られる例を計算する。"
+    },
+    "en": {
+      "title": "Does a shift in the readout threshold establish a shift in state switching?",
+      "summary": "A change in signal gain can produce different observed thresholds for the same underlying response."
+    }
+  },
+  "reviewed": {
+    "en": "a63fe0565ac014d33e7dfe28b9aed9b52ef176ee8a22481cc612d4fb9f2afd06"
+  }
+}

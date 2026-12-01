@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-15",
+  "publish_at": "2027-01-15T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "「AIでがんが治る」という10年予測は採点できるか",
+      "summary": "がんに関するAIの10年予測を、対象集団や転帰を明示したときに採点できる条件を調べる。"
+    },
+    "en": {
+      "title": "Can we score a ten-year forecast that AI will cure cancer?",
+      "summary": "What would make a ten-year forecast about AI and cancer specific enough to score?"
+    }
+  },
+  "reviewed": {
+    "en": "50b479c9b56e2500c47287d29bc8371346cacd2d7620d44d652e30f6d3a51993"
+  }
+}
