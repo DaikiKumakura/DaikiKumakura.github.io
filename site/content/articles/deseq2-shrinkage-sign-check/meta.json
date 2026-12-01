@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-17",
+  "publish_at": "2027-01-17T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "DESeq2で縮小前後の符号がずれる条件を調べる",
+      "summary": "DESeq2で外れ値置換と縮小推定の入力が異なる場合の符号を検算する。"
+    },
+    "en": {
+      "title": "When fold-change signs can differ after DESeq2 shrinkage",
+      "summary": "Check effect directions when outlier replacement and shrinkage use different inputs in DESeq2."
+    }
+  },
+  "reviewed": {
+    "en": "71a84b483d7ebab8f03a9fc5fd3b789c101e8929afa0b55b18f4aef529a91f8d"
+  }
+}

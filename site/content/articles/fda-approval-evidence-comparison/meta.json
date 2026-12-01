@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-17",
+  "publish_at": "2027-01-17T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "FDA承認の根拠を試験設計と評価項目から読む",
+      "summary": "二つのFDA承認について、審査に用いた集団とエンドポイントを照合する。"
+    },
+    "en": {
+      "title": "Read the trial design and endpoint behind an FDA approval",
+      "summary": "Compare the populations and endpoints supporting two FDA approvals."
+    }
+  },
+  "reviewed": {
+    "en": "8e4ca567dbba2f7e0a5b44f1afa3db4515516cf3852de4035d143a1f51841d0d"
+  }
+}
