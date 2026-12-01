@@ -1,0 +1,39 @@
+{
+  "source_language": "en",
+  "category": "note",
+  "date": "2027-01-13",
+  "publish_at": "2027-01-13T09:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "en": {
+      "title": "How far should an adult posterior be discounted before it is used as the prior for sparse paediatric pharmacokinetic data? A simulation with known truth",
+      "summary": "In 4,000 simulated Bayesian fits of sparse paediatric PK data, the adult posterior used as the prior cut the error of typical clearance about five-fold with 12 children when allometry was right but biased it by 20% to 94% when the truth departed by 30% or more; widening the prior traded gain for bias in step with the prior's share of the information, and priorsense flagged conflicts only for a moderately informative prior.",
+      "key_findings": [
+        "With 12 or 36 children of 10 to 40 kg, one oral dose and three samples each, a weakly informative default prior already estimated typical clearance with a median error between −4.0% and −0.4% and 88% to 95% coverage of the 90% credible interval in every scenario.",
+        "The adult posterior used as the prior (log-scale SD 0.05) reduced the RMSE of log typical clearance from 0.108 to 0.022 with 12 children and from 0.050 to 0.022 with 36 when the allometric prediction was right, but biased the estimate by 20% to 94% with 0% coverage whenever the true clearance departed by 30% or more.",
+        "Discounting to an SD of 0.25 gave an RMSE of 0.091 against 0.108 without a departure and a bias of +15.0% and −10.0% at two-fold departures with 12 children (+4.7% and −3.6% with 36); an SD of 0.5 was close to the default prior. A normal–normal approximation based on the prior's share of the information reproduced these biases to within about 3 percentage points.",
+        "The priorsense power-scaling check flagged the SD 0.05 prior as influential in 92% to 100% of fits whether or not it was right; for the SD 0.25 prior it flagged a prior–likelihood conflict in 0% to 9% of fits without a departure and 82% to 97% at two-fold departures, but less often for moderate ones (24% to 79%)."
+      ],
+      "seo_title": "Discounting an adult prior for sparse paediatric PK",
+      "seo_description": "A simulation of how much an adult posterior used as the prior improves or biases typical clearance in sparse paediatric PK, and whether priorsense detects the conflict."
+    },
+    "ja": {
+      "title": "成人の事後分布はどこまで割り引けば小児のスパースな薬物動態データの事前分布に使えるか 真値の分かるシミュレーション",
+      "summary": "スパースな小児PKデータの4,000回のベイズ推定のシミュレーションで、成人の事後分布をそのまま事前分布にすると、アロメトリーが正しいとき典型的クリアランスの誤差は12人で約5分の1になったが、真値が30%以上ずれると20〜94%偏った。事前分布を広げると改善と偏りは事前分布が担う情報の割合に応じて一緒に小さくなり、priorsenseが衝突を捉えたのは中程度に情報のある事前分布の場合だけだった。",
+      "key_findings": [
+        "体重10〜40 kgの小児12人または36人、1回の経口投与と1人3点の採血の設計では、弱情報のデフォルト事前分布だけで、すべてのシナリオで典型的クリアランスの誤差の中央値は−4.0%から−0.4%、90%信用区間の被覆率は88〜95%だった。",
+        "成人の事後分布をそのまま事前分布（対数尺度のSD 0.05）にすると、アロメトリー予測が正しいとき典型的クリアランスの対数のRMSEは12人で0.108から0.022へ、36人で0.050から0.022へ下がったが、真のクリアランスが30%以上ずれると推定は20〜94%偏り、被覆率は0%だった。",
+        "SD 0.25まで割り引くと、12人でずれがないときのRMSEは0.091（デフォルトは0.108）で、2倍のずれでの偏りは+15.0%と−10.0%だった（36人では+4.7%と−3.6%）。SD 0.5はデフォルト事前分布に近かった。事前分布が担う情報の割合に基づく正規–正規近似は、これらの偏りを約3パーセントポイント以内で再現した。",
+        "priorsenseのべき乗スケーリングによる確認は、SD 0.05の事前分布を、正しいかどうかにかかわらず92〜100%の当てはめで影響が大きいと判定した。SD 0.25の事前分布では、事前分布と尤度の衝突の判定は、ずれがないとき0〜9%、2倍のずれで82〜97%の当てはめに付いたが、中程度のずれでは少なかった（24〜79%）。"
+      ],
+      "seo_title": "小児PKで成人の事前分布をどこまで割り引くか",
+      "seo_description": "成人の事後分布を事前分布にしたとき、スパースな小児PKで典型的クリアランスの推定がどれだけ改善しどれだけ偏るか、priorsenseで衝突に気づけるかをシミュレーションで調べる。"
+    }
+  },
+  "reviewed": {
+    "ja": "a35fca77a146dc8bb77ee95baf983d7b78e3b9ea3f552cbc0548407288a3219f"
+  }
+}
