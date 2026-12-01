@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-20",
+  "publish_at": "2027-01-20T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Lp(a)の遺伝学的関連は介入試験のどの問いに答えるか",
+      "summary": "Lp(a)の遺伝学的関連と無作為化試験が答える問いを照合する。"
+    },
+    "en": {
+      "title": "Which trial question does the genetic evidence on Lp(a) answer?",
+      "summary": "Compare the questions addressed by genetic association and a randomized outcomes trial for Lp(a)."
+    }
+  },
+  "reviewed": {
+    "en": "41da6b655d97eace50da3105300f72e3c142e24cfe4f67b295daf61f610ee5b0"
+  }
+}

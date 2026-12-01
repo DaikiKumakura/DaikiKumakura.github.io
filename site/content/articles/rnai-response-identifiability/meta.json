@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-20",
+  "publish_at": "2027-01-20T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "RNAiの発現変化から直接効果を見分けられるか",
+      "summary": "発現の総変化だけから直接効果と下流の寄与を分けられるかを検討する。"
+    },
+    "en": {
+      "title": "Can RNAi expression changes identify a direct effect?",
+      "summary": "An illustrative calculation examines whether aggregate expression changes identify direct effects."
+    }
+  },
+  "reviewed": {
+    "en": "a1483b75bac46ff31b0e2031ed1a45e9cd727d32087694c35f5c3534abac514f"
+  }
+}
