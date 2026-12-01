@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-14",
+  "publish_at": "2027-01-14T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "追跡時点の編集割合から最初の編集割合は分かるか",
+      "summary": "追跡時点の編集割合に細胞数の変化が混ざると、初期の割合が一意に決まらない理由を計算する。"
+    },
+    "en": {
+      "title": "Can the edited fraction at follow-up identify the initial edited fraction?",
+      "summary": "A simple calculation shows why a follow-up editing fraction can correspond to different initial fractions."
+    }
+  },
+  "reviewed": {
+    "en": "4413659bd99791e4909da774ca0cde459ac10a5fab0ab9e095a7d01e11233024"
+  }
+}

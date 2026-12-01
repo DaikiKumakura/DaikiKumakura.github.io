@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-14",
+  "publish_at": "2027-01-14T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "T細胞数が同じときαβとγδの比率で予測は変わるか",
+      "summary": "T細胞分画の混合比を変えたとき、集計応答からどこまで分画別の寄与を推定できるかを計算する。"
+    },
+    "en": {
+      "title": "Can the αβ-to-γδ ratio change a prediction at the same T-cell count?",
+      "summary": "A mixture calculation shows when aggregate responses can identify contributions of different T cell populations."
+    }
+  },
+  "reviewed": {
+    "en": "b372807a2bd5b2315c7b2cd3a36e2ef628d8686daa2a3f0568f52c4a6eb48890"
+  }
+}
