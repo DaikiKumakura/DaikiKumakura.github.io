@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-09",
+  "publish_at": "2027-01-09T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "NK細胞の総殺傷から一細胞あたりの効果は分かるか",
+      "summary": "観察窓内の細胞数と一細胞あたりの殺傷の効果を区別する。"
+    },
+    "en": {
+      "title": "Can total killing identify the effect per NK cell?",
+      "summary": "A worked example separates NK-cell abundance from killing per cell."
+    }
+  },
+  "reviewed": {
+    "en": "96da0a4c291d87ab92f1e4a5a3bbae518f8d334fc98cc5079be6b144523cb47a"
+  }
+}

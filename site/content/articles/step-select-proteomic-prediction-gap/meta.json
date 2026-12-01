@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-10",
+  "publish_at": "2027-01-10T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "治療後の血中タンパク質の変化から心血管イベントは予測できるか",
+      "summary": "血中タンパク質の治療後変化と心血管イベント予測を結ぶために必要な情報を検討する。"
+    },
+    "en": {
+      "title": "Can a treatment-induced protein change predict cardiovascular events?",
+      "summary": "Published trial counts illustrate what is needed to connect a treatment-related protein change to cardiovascular prediction."
+    }
+  },
+  "reviewed": {
+    "en": "d1e5c807228c024da0fd20b18f662ac79f8f679ffab46288923d13ebd813717b"
+  }
+}
