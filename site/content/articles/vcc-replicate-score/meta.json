@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-18",
+  "publish_at": "2027-01-18T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Virtual Cell Challengeの0.4399は何を表すか",
+      "summary": "Virtual Cell Challengeで平均応答と実験反復を基準にした尺度を読み解く。"
+    },
+    "en": {
+      "title": "What does a Virtual Cell Challenge score of 0.4399 measure?",
+      "summary": "Interpret the Virtual Cell Challenge scale anchored to a mean-response baseline and an experimental replicate."
+    }
+  },
+  "reviewed": {
+    "en": "21e8a7664cf28255c1c46dd1d0909676c759d2f2fc5b74ab54709e19d48a35f7"
+  }
+}
