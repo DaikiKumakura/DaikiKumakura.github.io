@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-16",
+  "publish_at": "2027-01-16T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "合成データで成立する主張は実データにどこまで届くか",
+      "summary": "合成データでの検証結果が、新しいデータにどこまで一般化するかを数値例で考える。"
+    },
+    "en": {
+      "title": "How far do claims from synthetic data extend to real data?",
+      "summary": "A numerical example shows where validation on synthetic data stops generalizing."
+    }
+  },
+  "reviewed": {
+    "en": "cd865ac3362c848fcb534e21df5c2798c584a8737f212bd5a660b233174a5bc6"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-16",
+  "publish_at": "2027-01-16T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Rust移植で実行記録からどこまで挙動を確認できるか",
+      "summary": "小さなコマンドを題材に、移植で実行記録が検証できる範囲を確かめる。"
+    },
+    "en": {
+      "title": "What can recorded behavior verify during a Rust port?",
+      "summary": "A small command-line example shows what recorded behavior can verify during a port."
+    }
+  },
+  "reviewed": {
+    "en": "1f26f3dbb179b3f64f87338a80e59e063cd5249155bfb31837a22cdd8b68a1ba"
+  }
+}
