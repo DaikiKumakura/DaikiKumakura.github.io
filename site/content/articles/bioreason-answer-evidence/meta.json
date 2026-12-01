@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-19",
+  "publish_at": "2027-01-19T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "BioReasonの正答率と説明の根拠を別々に測る",
+      "summary": "BioReasonの正答率と説明の根拠を区別して評価する。"
+    },
+    "en": {
+      "title": "BioReason answer accuracy and evidential support measure different things",
+      "summary": "Separate answer accuracy from evidence quality in evaluating BioReason."
+    }
+  },
+  "reviewed": {
+    "en": "63308f7b642af77fd126f367718a9a0a79e0c495544a7443aca8e8d8702be41c"
+  }
+}

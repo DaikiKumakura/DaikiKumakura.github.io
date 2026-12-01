@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-19",
+  "publish_at": "2027-01-19T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Diranersenの延長試験で何を比較したか",
+      "summary": "延長試験で誰を何と比べるかによって差が変わる理由を検討する。"
+    },
+    "en": {
+      "title": "What did the diranersen extension trial compare?",
+      "summary": "Examine how inclusion and comparison groups affect contrasts in an extension study."
+    }
+  },
+  "reviewed": {
+    "en": "f6c6aa8f61e91d609b6a83707abcffe5e412297979c03713eab38117885e46a4"
+  }
+}
