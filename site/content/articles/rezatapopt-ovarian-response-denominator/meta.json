@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-16",
+  "publish_at": "2027-01-16T09:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Rezatapoptの48%はどの集団の奏効率か",
+      "summary": "Rezatapoptの卵巣がんコホートで報告された奏効率と奏効期間の対象を確認する。"
+    },
+    "en": {
+      "title": "Who was included in the 48% response rate for rezatapopt?",
+      "summary": "Which patients contribute to the reported response rate and duration of response for rezatapopt?"
+    }
+  },
+  "reviewed": {
+    "en": "2641faa6fadfe354a14923013ca1f95dda672c280edab85cb07e4907215d63f5"
+  }
+}

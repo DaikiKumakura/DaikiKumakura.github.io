@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-15",
+  "publish_at": "2027-01-15T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "BBOTの初期試験で24%と56%は何を数えたか",
+      "summary": "BBOTの初期試験で報告された奏効と病勢制御を、分母と判定条件から読み解く。"
+    },
+    "en": {
+      "title": "What did BBOT count in its 24% and 56% phase 1 results?",
+      "summary": "A denominator audit of response and disease control in two early BBOT cohorts."
+    }
+  },
+  "reviewed": {
+    "en": "7ae9c13e4cea3a6fcdab1324d3450b079b9943070226e6a07fe068f157f3e714"
+  }
+}
