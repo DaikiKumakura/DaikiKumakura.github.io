@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-10",
+  "publish_at": "2027-01-10T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "EGFR変異パネルで全種類に結合した候補数から何が分かるか",
+      "summary": "EGFR変異パネルで全対象に結合した件数から、個々の変異のカバー範囲をどこまで絞れるかを計算する。"
+    },
+    "en": {
+      "title": "What does the complete-coverage count tell us about an EGFR variant panel?",
+      "summary": "Aggregate pan-panel binding counts bound mean target coverage in an EGFR variant screen."
+    }
+  },
+  "reviewed": {
+    "en": "7d9edd3a35007a21014f9657a0669bdc757317ace2dd99034a9f0928f881f9ce"
+  }
+}

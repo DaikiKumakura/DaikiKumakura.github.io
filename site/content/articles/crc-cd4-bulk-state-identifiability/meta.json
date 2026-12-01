@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-10",
+  "publish_at": "2027-01-10T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "大腸がんのバルクRNAからCD4 T細胞の分化は分かるか",
+      "summary": "バルクRNAの混合モデルで、CD4由来RNAの割合と分化状態の割合の影響を区別する。"
+    },
+    "en": {
+      "title": "Can colorectal tumor bulk RNA identify CD4 T-cell differentiation?",
+      "summary": "A mixture counterexample separates changes in CD4 RNA abundance from within-lineage composition."
+    }
+  },
+  "reviewed": {
+    "en": "c946b75dd583730fda1543c6af04062b4f9c68a7836461add11ef38706271a73"
+  }
+}
