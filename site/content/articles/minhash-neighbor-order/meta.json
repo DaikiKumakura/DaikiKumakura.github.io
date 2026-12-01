@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-18",
+  "publish_at": "2027-01-18T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "MinHashで近い順序はどこまで保てるか",
+      "summary": "共有順列を使うMinHashで候補の順位が逆転する確率と同率の確率を計算する。"
+    },
+    "en": {
+      "title": "How well does MinHash preserve neighbor order?",
+      "summary": "Calculate ranking reversals and ties when MinHash candidates share permutations."
+    }
+  },
+  "reviewed": {
+    "en": "d67f955e612e1c58d659676df4447fa21e10ce1a714371918af2fd06e7b4563f"
+  }
+}

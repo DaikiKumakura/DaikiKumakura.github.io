@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-18",
+  "publish_at": "2027-01-18T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "共発現グラフを使うと経路のスコアは何を区別できるか",
+      "summary": "各列の分布が同じ合成データで、平均と相関が何を区別できるかを比較する。"
+    },
+    "en": {
+      "title": "What can a co-expression graph distinguish in pathway scoring?",
+      "summary": "Synthetic datasets with the same marginal distributions show what means and correlations can distinguish."
+    }
+  },
+  "reviewed": {
+    "en": "3d741e860811ea5c908ef8c913ef98108abcccc873dbce02560c70b46d7ca279"
+  }
+}
