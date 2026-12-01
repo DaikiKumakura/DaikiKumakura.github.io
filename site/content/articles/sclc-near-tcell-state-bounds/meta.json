@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-12",
+  "publish_at": "2027-01-12T18:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "腫瘍近傍にいるT細胞の状態構成は標本全体からどこまで分かるか",
+      "summary": "近傍にいる細胞の状態割合が集計値だけでどこまで決まるかを求める。"
+    },
+    "en": {
+      "title": "How much does the whole sample tell us about T-cell states near a tumor?",
+      "summary": "Aggregate counts give bounds on state enrichment near tumor cells."
+    }
+  },
+  "reviewed": {
+    "en": "23e1e872ff5769af3056bebb8aa66ddd787421511b0f0fd57ba4089d150f6892"
+  }
+}

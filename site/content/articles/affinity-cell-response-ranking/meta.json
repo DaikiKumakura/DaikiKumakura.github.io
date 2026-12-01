@@ -1,0 +1,23 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-12",
+  "publish_at": "2027-01-12T13:00:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "結合親和性の順位から細胞応答の順位は決まるか",
+      "summary": "結合親和性と細胞内遊離濃度が標的占有の順位にどう影響するかを計算する。"
+    },
+    "en": {
+      "title": "Does an affinity ranking determine cellular response rank?",
+      "summary": "A worked example shows how intracellular exposure can reverse an affinity-based occupancy ranking."
+    }
+  },
+  "reviewed": {
+    "en": "88ae6d3e614a43dc12b6ba348a406a53c5b22f5a039219c6387b9f1e0779ad54"
+  }
+}
