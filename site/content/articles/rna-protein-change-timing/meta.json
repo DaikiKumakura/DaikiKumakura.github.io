@@ -1,0 +1,25 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "単一細胞のRNAからタンパク質の変化時刻はどこまで分かるか",
+      "summary": "RNAの履歴と直前のタンパク質測定を比較し、変化時刻を絞るにはいつ測ればよいかを合成例で確かめた。",
+      "seo_title": "RNAからタンパク質の変化時刻は分かるか"
+    },
+    "en": {
+      "title": "How much can single-cell RNA tell us about when protein levels change?",
+      "summary": "A bulk time course compares RNA-based protein predictions with the last protein value. A simulation tests when one extra measurement is most informative.",
+      "seo_title": "RNA and the timing of protein changes"
+    }
+  },
+  "date": "2027-01-21",
+  "publish_at": "2027-01-21T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "f265fc162e1502057c74758d2358c3aeaefa98a1b12a45703279b1c5f1e3b4c8"
+  }
+}
