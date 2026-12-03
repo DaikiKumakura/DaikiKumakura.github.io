@@ -1,0 +1,25 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "date": "2027-01-21",
+  "publish_at": "2027-01-21T13:00:00+09:00",
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "血中濃度だけで点滴終了後の脳波応答を予測できるか",
+      "summary": "レミフェンタニルの公開測定値から、点滴後の脳波に対する直接反応と効果部位モデルの予測を被験者単位で比較する。",
+      "seo_title": "点滴終了後の脳波応答と効果部位モデル"
+    },
+    "en": {
+      "title": "Can blood concentration predict EEG response after an infusion ends?",
+      "summary": "Public remifentanil measurements compare direct and effect-site models for post-infusion EEG in held-out participants.",
+      "seo_title": "Predicting EEG after remifentanil infusion"
+    }
+  },
+  "reviewed": {
+    "en": "f9c5bcbb7c7000eb7608f8ef39c1c865eb5f5fb93be3301b2b64a3fecd003bb7"
+  }
+}

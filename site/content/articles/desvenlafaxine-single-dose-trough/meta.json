@@ -1,0 +1,25 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "date": "2027-01-22",
+  "publish_at": "2027-01-22T09:00:00+09:00",
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "単回投与試験で徐放製剤の定常トラフをどこまで絞れるか",
+      "summary": "単回投与でAUCと最高濃度が一致する条件を作り、吸収の続く時間と後半の測定が定常トラフに与える影響を計算する。",
+      "seo_title": "徐放製剤の単回測定と定常トラフ"
+    },
+    "en": {
+      "title": "How tightly can a single-dose study constrain steady-state troughs?",
+      "summary": "A linear model shows how prolonged absorption and late measurements change the set of steady-state troughs compatible with single-dose metrics.",
+      "seo_title": "Single-dose metrics and steady-state troughs"
+    }
+  },
+  "reviewed": {
+    "en": "dc8710e92c05644ccbee81ed382d81e5aa11997fef46013ccc9f9a19263d38c8"
+  }
+}

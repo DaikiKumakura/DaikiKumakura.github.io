@@ -1,0 +1,25 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "date": "2027-01-21",
+  "publish_at": "2027-01-21T18:00:00+09:00",
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "ネラチニブの段階増量で忍容性と治療継続はどう変わって見えるか",
+      "summary": "CONTROL試験の集計から重度下痢・中止・治療継続を読み比べ、背景差に対する観察結果の感度を評価する。",
+      "seo_title": "ネラチニブ段階増量と治療継続"
+    },
+    "en": {
+      "title": "Diarrhea and treatment completion during neratinib dose escalation",
+      "summary": "Published CONTROL data show how diarrhea, discontinuation, and completion differ and how much cohort imbalance could erase an observed contrast.",
+      "seo_title": "Neratinib escalation and treatment completion"
+    }
+  },
+  "reviewed": {
+    "en": "cdb841aae96efb8b12ee79574357e4c3bfbe1ee1622feaa8e37a2e394a787712"
+  }
+}
