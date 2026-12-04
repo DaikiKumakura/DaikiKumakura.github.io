@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "生存曲線が同じでも患者集団は同じとは限らない：KM曲線から決まる量と決まらない量",
+      "summary": "集団の Kaplan–Meier 曲線から患者の異質性と用量反応がどこまで決まるかを、ガンマ frailty の仮想計算、公開個票の結腸がん術後補助療法試験（survival::colon）、IPDfromKM による個票復元、Emax モデルのプロファイル尤度で調べた。",
+      "seo_description": "同じ集団生存曲線を生む別の患者モデル、調整してもほぼ変わらない HR、共変量を戻せない個票復元、1〜2 用量群での ED50 の識別を計算で示す。",
+      "seo_title": "KM曲線から患者の違いと用量反応はどこまで決まるか"
+    },
+    "en": {
+      "title": "The same survival curve does not imply the same patient population: what a Kaplan–Meier curve does and does not determine",
+      "summary": "How much of patient heterogeneity and dose response a population Kaplan–Meier curve determines, examined with gamma-frailty simulations, a public individual-level colon cancer adjuvant trial (survival::colon), IPDfromKM reconstruction and Emax profile likelihoods.",
+      "seo_description": "Different patient models with one population survival curve, an HR barely changed by adjustment, reconstruction that cannot recover covariates, and ED50 identifiability with one or two dose arms.",
+      "seo_title": "What a Kaplan–Meier curve determines"
+    }
+  },
+  "date": "2027-01-22",
+  "publish_at": "2027-01-22T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "acead04c1dd481492755a2b6a2741130d89d38cff1e661fce80d89f5e5192bd9"
+  }
+}
