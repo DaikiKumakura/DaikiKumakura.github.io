@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "CRSの発現中央値から観察時間後の割合はどこまで分かるか",
+      "summary": "CRS発現時刻の中央値と範囲をそろえた仮想標本と公開試験の分母を比較する。"
+    },
+    "en": {
+      "title": "What does median CRS onset tell us about events after the observation window?",
+      "summary": "Two synthetic onset samples show which features of CRS timing are identified by a median and range."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-26",
+  "math": false,
+  "publish_at": "2027-01-26T09:00:00+09:00",
+  "reviewed": {
+    "en": "ccaf99819b9a47ac60e2b58bd385801230f1fcd945ce50c2738bdbe26fea071c"
+  }
+}
