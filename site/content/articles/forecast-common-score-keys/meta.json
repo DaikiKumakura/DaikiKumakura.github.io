@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "同じ地点と日時で比べると溶存酸素予報の順位は変わるか",
+      "summary": "公開された溶存酸素予報の3モデルを、共通の地点・起点・対象日時にそろえて評価する。"
+    },
+    "en": {
+      "title": "Does matching forecast sites and dates change the ranking for dissolved oxygen?",
+      "summary": "Three dissolved-oxygen forecasts are compared on the same sites, forecast origins, and target timestamps."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-28",
+  "math": false,
+  "publish_at": "2027-01-28T09:00:00+09:00",
+  "reviewed": {
+    "en": "6b18970c2b9ce737f1fa878f9ac9e560c8bf44ab0dd531f12c65ebfdad3973f2"
+  }
+}

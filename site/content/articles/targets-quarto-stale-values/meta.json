@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "解析を再計算してもQuarto原稿に古い数値が残る理由",
+      "summary": "同じCSVを変更し、targetsの再計算とQuartoのHTML出力を別々に検証する。"
+    },
+    "en": {
+      "title": "Why can a Quarto report keep an old number after the analysis is rerun?",
+      "summary": "A minimal experiment tracks a CSV change through targets and Quarto to locate stale outputs."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-27",
+  "math": false,
+  "publish_at": "2027-01-27T18:00:00+09:00",
+  "reviewed": {
+    "en": "eabcf7c5a31aad67576663c7d03cf1ec1bf07cb8d57b5c3c9099d405946168ba"
+  }
+}
