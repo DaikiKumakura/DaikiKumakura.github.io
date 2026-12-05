@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "ビムセルチニブを週2回に分けるとピークとトラフはどう変わるか",
+      "summary": "ビムセルチニブの公表半減期を用い、週総量を固定した条件で濃度変動を比較する。"
+    },
+    "en": {
+      "title": "How does twice-weekly vimseltinib change the peak and trough?",
+      "summary": "A one-compartment model compares weekly peak and trough concentrations across dosing intervals."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-29",
+  "math": false,
+  "publish_at": "2027-01-29T09:00:00+09:00",
+  "reviewed": {
+    "en": "49e58011a4389c1902e20fcd56663bd0f308512bb3c2569b09b60b3bc944d4c6"
+  }
+}
