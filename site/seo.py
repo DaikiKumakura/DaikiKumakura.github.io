@@ -8,8 +8,8 @@ DESCRIPTIONS = {
  'home': 'Daiki Kumakura (熊倉大騎), mathematical biologist and bioinformatics researcher. PK/PD and dosing analyses of public data, research software and publications.',
  'profile': 'Profile of Daiki Kumakura: mathematical modeling and statistical inference, with public-data analyses of population PK, PK/PD, exposure–response and dosing.',
  'writing': 'Analysis tutorials, technical notes, blog posts and working papers by Daiki Kumakura. Each article is available in its original language.',
- 'software': 'Research software by Daiki Kumakura: pkident for PK/PD, bulkdeconv for cell-type deconvolution, rsemflow and rsemverse for RNA-seq, and retiaudit.',
- 'publication': 'Research publications by Daiki Kumakura: mathematical models, biological dynamics, antibiotic response, compositional time series and bioinformatics.',
+ 'software': 'Research software by Daiki Kumakura for Bayesian population PK, PK/PD identifiability, RNA-seq analysis and deconvolution. Documentation and citations.',
+ 'publication': 'Papers, preprints and doctoral thesis by Daiki Kumakura on population genetics, microbial dynamics and ecological time series, with DOI and code links.',
  'activity': 'Conference presentations, teaching, event organization, outreach and media activities by Daiki Kumakura, grouped by year and category.'}
 
 HOME_TITLE='Daiki Kumakura / 熊倉大騎 — PK/PD and Mathematical Biology'  # 58 cells: not cut in search results
@@ -104,10 +104,23 @@ def enrich(page, name, site, site_url, article=None, og_image=None, topics=None,
   schema={'@context':'https://schema.org','@type':'WebPage','url':canonical,'name':headline,'description':description,'inLanguage':[lang,'ja'],'isPartOf':{'@id':site_url+'#website'}}
  elif key=='publication':
   works=[{'@type':'ListItem','position':i+1,'item':{'@type':'Thesis' if p['kind']=='thesis' else 'ScholarlyArticle','name':p.get('title_translation',p['title']),'url':'https://doi.org/'+p['doi'],'identifier':{'@type':'PropertyValue','propertyID':'DOI','value':p['doi']},'datePublished':str(p['year']),'isPartOf':{'@type':'Periodical' if p['kind']!='thesis' else 'CreativeWork','name':p['venue']},'author':[{'@type':'Person','name':a['name']} for a in p['author_list']]}} for i,p in enumerate(sorted(site['publications'],key=lambda p:p['year'],reverse=True))]
-  schema={'@context':'https://schema.org','@type':'CollectionPage','url':canonical,'name':'Publication | '+site['name'],'mainEntity':{'@type':'ItemList','itemListElement':works}}
+  for entry, publication in zip(works, sorted(site['publications'], key=lambda p:p['year'], reverse=True)):
+   item=entry['item']
+   item['@id']=canonical+'#'+publication['id']
+   item['sameAs']=item['url']
+   item['url']=item['@id']
+   if publication.get('title_translation'):item['alternateName']=publication['title']
+   if publication.get('summary'):item['description']=publication['summary']
+   for author, record in zip(item['author'], publication['author_list']):
+    if record.get('self'):author['@id']=person['@id']
+  schema={'@context':'https://schema.org','@type':'CollectionPage','url':canonical,'name':title,'about':person,'mainEntity':{'@type':'ItemList','itemListElement':works}}
  elif key in ('software','software-ja'):
   text=(lambda s:s['ja']['description']) if lang=='ja' else (lambda s:s['description'])
   works=[{'@type':'ListItem','position':i+1,'item':{'@type':'SoftwareSourceCode','name':s['id'],'description':text(s),'codeRepository':s['url'],'programmingLanguage':s['tech'],'author':{'@id':site_url+'#person'}}} for i,s in enumerate(site['software'])]
+  for entry, sw in zip(works, site['software']):
+   if sw.get('slug'):
+    url=site_url+f"software/{sw['slug']}.html"
+    entry['item'].update({'@id':url+'#software','url':url})
   schema={'@context':'https://schema.org','@type':'CollectionPage','url':canonical,'name':title,'inLanguage':lang,'about':person,'mainEntity':{'@type':'ItemList','itemListElement':works}}
   hreflangs=dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"',page))
   if {'ja','en'}<=set(hreflangs):metadata.append('<link rel="alternate" hreflang="x-default" href="'+html.escape(hreflangs['en'],quote=True)+'">')
@@ -143,9 +156,12 @@ def enrich(page, name, site, site_url, article=None, og_image=None, topics=None,
    schema['inLanguage']=lang
    hreflangs=dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"',page))
    if {'ja','en'}<=set(hreflangs):metadata.append('<link rel="alternate" hreflang="x-default" href="'+html.escape(hreflangs['en'],quote=True)+'">')
- if schema:metadata.append('<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')+'</script>')
+ if schema:
+  if schema['@type']=='CollectionPage':
+   schema.update(description=description,inLanguage=lang,isPartOf={'@id':site_url+'#website'})
+  metadata.append('<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')+'</script>')
  if name.startswith('writing/') and name.endswith('.html'):
-  crumbs={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':site_url},{'@type':'ListItem','position':2,'name':'Writing','item':site_url+'writing.html'},{'@type':'ListItem','position':3,'name':headline,'item':canonical}]}
+  crumbs={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':site_url},{'@type':'ListItem','position':2,'name':'記事一覧' if lang=='ja' else 'Writing','item':site_url+('writing-ja.html' if lang=='ja' else 'writing.html')},{'@type':'ListItem','position':3,'name':headline,'item':canonical}]}
   metadata.append('<script type="application/ld+json">'+json.dumps(crumbs,ensure_ascii=False).replace('<','\\u003c')+'</script>')
  if name.startswith('topics/'):
   crumbs={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':site_url},{'@type':'ListItem','position':2,'name':'Writing','item':site_url+'writing.html'},{'@type':'ListItem','position':3,'name':headline,'item':canonical}]}

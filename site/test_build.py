@@ -211,7 +211,7 @@ class BuildTests(unittest.TestCase):
   page=self.text('writing/japanese-note.html')
   _,m=self.meta('japanese-note')
   self.assertIn('<p class="lead">'+m['locales']['ja']['summary']+'</p>',page)
-  self.assertNotIn('関連する解析',page);self.assertIn('href="../writing.html"',page)
+  self.assertNotIn('関連する解析',page);self.assertIn('href="../writing-ja.html"',page)
   self.assertIn('"BreadcrumbList"',page)
   data=json.loads(re.search(r'application/ld\+json">(.*?)</script>',page)[1]);self.assertEqual(data['@type'],'Article')
   llms=self.text('llms.txt')
@@ -308,8 +308,14 @@ class BuildTests(unittest.TestCase):
    self.assertNotIn(build.SITE_URL+path+'<',self.text('sitemap.xml'))
 
  def test_software_pages(self):
-  build.build(self.root)
+  self.publish_fixtures()
   site=build.read_json(self.root/'content/site.json')
+  site['software'][0]['related_articles']=['japanese-note']
+  (self.root/'content/site.json').write_text(json.dumps(site),encoding='utf-8')
+  build.build(self.root)
+  article=self.text('writing/japanese-note.html')
+  self.assertIn(f'href="../software/{site["software"][0]["slug"]}.html" hreflang="en"',article)
+  self.assertIn('href="../writing-ja.html"',article)
   for sw in site['software']:
    url='software/'+sw['slug']+'.html'
    page=self.text(url)

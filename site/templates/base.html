@@ -21,7 +21,7 @@
   {% endif %}
 </head>
 <body>
-<a class="skip" href="#main">{{ ui.skip }}</a>
+<a class="skip" href="#main">{{ '本文へ' if lang == 'ja' else ui.skip }}</a>
 <div class="shell">
 {% if not preview and site.get('analytics_measurement_id') %}
 <section id="analytics-notice" class="analytics-notice" aria-label="{% if lang == 'ja' %}アクセス解析の設定{% else %}Analytics preferences{% endif %}" hidden>
@@ -34,7 +34,13 @@
   <div class="top"><a class="brand" href="{{ root or './' }}">{{ site.name }}</a>
 
   </div>
-  <nav aria-label="{{ ui.navigation }}" class="navigation">{% for key,label in ui.nav.items() %}<a href="{{ (root or './') if key == 'home' else root ~ key ~ '.html' }}" {% if active == key %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</nav>
+  {% set nav_ja = {'home': 'ホーム', 'profile': 'プロフィール', 'writing': '記事', 'software': 'ソフトウェア', 'publication': '論文', 'activity': '活動', 'reference': 'ツール・用語集'} %}
+  <nav aria-label="{{ 'サイト内メニュー' if lang == 'ja' else ui.navigation }}" class="navigation">
+  {% for key,label in ui.nav.items() %}
+  {% set page = key ~ ('-ja' if lang == 'ja' and key in ('writing', 'software') else '') ~ '.html' %}
+  <a href="{{ (root or './') if key == 'home' else root ~ page }}" {% if active == key %}aria-current="page"{% endif %}>{{ nav_ja.get(key, label) if lang == 'ja' else label }}</a>
+  {% endfor %}
+  </nav>
 </header>
 <main id="main" tabindex="-1">
 {% block content %}{% endblock %}

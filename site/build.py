@@ -19,7 +19,7 @@ LEGACY_REDIRECTS = {'japanese.html':'index.html', 'publication_jpn.html':'public
 LEGACY_REDIRECTS.update({f'{language}/{old}.html':new for language in ('ja','en') for old,new in LEGACY_PAGES.items()})
 LEGACY_REDIRECTS['writing/warfarin-pkpd-en.html'] = 'writing/warfarin-pkpd.html'
 # Documentation sites published under this domain by other repositories (pkgdown) with their own sitemaps.
-EXTRA_SITEMAPS = ('rsemflow/sitemap.xml', 'pkident/sitemap.xml', 'retiaudit/sitemap.xml', 'rsemverse/sitemap.xml', 'bulkdeconv/sitemap.xml')
+EXTRA_SITEMAPS = ('rsemflow/sitemap.xml', 'pkident/sitemap.xml', 'retiaudit/sitemap.xml', 'rsemverse/sitemap.xml', 'bulkdeconv/sitemap.xml', 'bayespk/sitemap.xml', 'geneticPoS/sitemap.xml')
 # Reference pages (tools, glossary terms, catalogs): one folder per page in content/reference,
 # written in both languages. English is the default file name, Japanese ends in -ja.
 REFERENCE_KINDS = {'policy': 'about', 'tool': 'tools', 'term': 'glossary', 'catalog': 'catalog'}
@@ -49,8 +49,8 @@ REFERENCE_TOPICS = (
 WRITING_ALTERNATIVES = {'en': 'writing.html', 'ja': 'writing-ja.html'}
 WRITING_TITLE_JA = '記事一覧'
 WRITING_DESCRIPTION_JA = '熊倉大騎による、公開データの解析、技術メモ、チュートリアルの一覧（日本語）。母集団PK、PK/PD、用量選択、腫瘍動態などを扱う。各記事に英語版へのリンクがある。'
-WRITING_LEAD = {'en': 'This is the English list. Each article is also available in Japanese; the link under each entry opens the other language.',
-                'ja': 'これは日本語の一覧です。各記事の下のリンクから、英語版を開けます。'}
+WRITING_LEAD = {'en': 'Browse tutorials, technical notes, essays and working papers. Links to translations appear where available.',
+                'ja': 'チュートリアル、技術メモ、ブログ、未査読の論文を掲載しています。翻訳がある記事には別言語版へのリンクを表示します。'}
 # The Software list exists once per language, like the Writing index. The pages of single tools are English.
 SOFTWARE_ALTERNATIVES = {'en': 'software.html', 'ja': 'software-ja.html'}
 SOFTWARE_TITLE_JA = 'ソフトウェア'
@@ -352,7 +352,7 @@ def build(project=BASE, preview=False, strict_translations=False):
         if asset.is_file():
             outputs['assets/' + asset.relative_to(project / 'assets').as_posix()] = asset.read_bytes()
     from seo import enrich
-    ui=dict(UI['en'],nav=NAV)
+    ui=dict(UI['en'],nav={**NAV, 'reference':'Tools & glossary'})
     listings=[]
     for a in entries:
         m=a['meta']; language=m['source_language']
@@ -459,6 +459,11 @@ def build(project=BASE, preview=False, strict_translations=False):
     output('writing-ja.html',page,'ja')
     page=env.get_template('page.html').render(site=site,lang='ja',ui=ui,preview=preview,active='software',root='',title=SOFTWARE_TITLE_JA,description=SOFTWARE_DESCRIPTION_JA,math=False,articles=[],recent=[],working_papers=[],alternatives=SOFTWARE_ALTERNATIVES,lead='')
     output('software-ja.html',page,'ja')
+    software_by_article = {}
+    for sw in site['software']:
+        if sw.get('slug'):
+            for slug in sw.get('related_articles', []):
+                software_by_article.setdefault(slug, []).append(sw)
     for a in entries:
         m=a['meta']; original=m['source_language']
         # The 1200x630 social card sits beside the article, not in shared/, so it is
@@ -470,7 +475,7 @@ def build(project=BASE, preview=False, strict_translations=False):
         for language in m['locales']:
             body,toc=render_body(a,language)
             body=add_image_attributes(body,a)
-            page=env.get_template('article.html').render(site=site,lang=language,ui=ui,preview=preview,active='writing',root='../',alternatives=alternatives,title=m['locales'][language]['title'],description=m['locales'][language]['summary'],math=m.get('math',False),author=m.get('author',site['name']),date=m['date'],category=m['category'],version=m.get('version',''),draft=m['draft'],stale=a['stale'][language],body=body,toc=toc,has_abstract=bool(re.search(r'<h2[^>]*>(?:要旨|Abstract)</h2>',body)),key_findings=m['locales'][language].get('key_findings',[]),english=m.get('english') if language!='en' and 'en' not in m['locales'] else None,cite=cite_text(m,m['locales'][language]['title'],alternatives[language]),terms=glossary_terms(a['slug'],language),related=related_articles(a['slug'],language))
+            page=env.get_template('article.html').render(site=site,lang=language,ui=ui,preview=preview,active='writing',root='../',alternatives=alternatives,title=m['locales'][language]['title'],description=m['locales'][language]['summary'],math=m.get('math',False),author=m.get('author',site['name']),date=m['date'],category=m['category'],version=m.get('version',''),draft=m['draft'],stale=a['stale'][language],body=body,toc=toc,has_abstract=bool(re.search(r'<h2[^>]*>(?:要旨|Abstract)</h2>',body)),key_findings=m['locales'][language].get('key_findings',[]),english=m.get('english') if language!='en' and 'en' not in m['locales'] else None,cite=cite_text(m,m['locales'][language]['title'],alternatives[language]),terms=glossary_terms(a['slug'],language),related=related_articles(a['slug'],language),related_software=software_by_article.get(a['slug'], []))
             output('writing/'+alternatives[language],page,language,m,og_card,terms=glossary_terms(a['slug'],language))
         for asset in (a['folder']/'shared').rglob('*'):
             if asset.is_file():outputs[f"writing/shared/{a['slug']}/{asset.relative_to(a['folder']/'shared').as_posix()}"]=asset.read_bytes()
@@ -494,7 +499,7 @@ def build(project=BASE, preview=False, strict_translations=False):
         for language in ('en','ja'):
             loc=m['locales'][language]
             body,toc=render_body(dict(folder=e['folder'],meta=m),language)
-            page=env.get_template('reference.html').render(site=site,lang=language,ui=ui,preview=preview,active='writing',root='../',alternatives=alternatives,title=loc['title'],description=loc['summary'],math=m.get('math',False),body=body,faq=loc.get('faq',[]),related=reference_links(m.get('related_articles',[]),language),kind=REFERENCE_HEADINGS[e['kind']],updated=m['updated'])
+            page=env.get_template('reference.html').render(site=site,lang=language,ui=ui,preview=preview,active='reference',root='../',alternatives=alternatives,title=loc['title'],description=loc['summary'],math=m.get('math',False),body=body,faq=loc.get('faq',[]),related=reference_links(m.get('related_articles',[]),language),kind=REFERENCE_HEADINGS[e['kind']],updated=m['updated'])
             output(reference_file(e,language),page,language,m)
     groups=[dict(heading=REFERENCE_HEADINGS[kind],items=[dict(en=e['meta']['locales']['en'],ja=e['meta']['locales']['ja'],en_href=reference_file(e,'en'),ja_href=reference_file(e,'ja')) for e in reference if e['kind']==kind]) for kind in REFERENCE_KINDS]
     groups=[g for g in groups if g['items']]
@@ -509,7 +514,7 @@ def build(project=BASE, preview=False, strict_translations=False):
         glossary['topics'].append(dict(id='other', en='Other terms', ja='その他の用語',
                                        items=[item for slug, item in terms.items() if slug not in assigned]))
         glossary['topics'] = [topic for topic in glossary['topics'] if topic['items']]
-    output('reference.html',env.get_template('reference-index.html').render(site=site,lang='en',ui=ui,preview=preview,active='writing',root='',alternatives={},title='Tools and reference',description='Interactive tools, a glossary of pharmacometrics terms and catalogs that accompany the analyses by Daiki Kumakura, in Japanese and English.',math=False,groups=groups,selected_analyses=selected_analyses))
+    output('reference.html',env.get_template('reference-index.html').render(site=site,lang='en',ui=ui,preview=preview,active='reference',root='',alternatives={},title='Tools and reference',description='Interactive tools, a glossary of pharmacometrics terms and catalogs that accompany the analyses by Daiki Kumakura, in Japanese and English.',math=False,groups=groups,selected_analyses=selected_analyses))
     output('privacy.html',env.get_template('privacy.html').render(site=site,lang='en',ui=ui,preview=preview,active='',root='',alternatives={},title='Privacy and analytics',description='Optional Google Analytics, cookies and privacy choices on the Daiki Kumakura website.',math=False))
     canonical_pages=['index.html','privacy.html']+[key+'.html' for key in NAV if key!='home']+['writing-ja.html','software-ja.html']+[name for name in outputs if name.startswith(('writing/','topics/','software/','about/','tools/','glossary/','catalog/','reference.html')) and name.endswith('.html')]
     if not preview:
@@ -597,6 +602,16 @@ def llms_full_txt(site, entries, reference):
             lines += ['### Questions and answers', '']
             for item in faq:
                 lines += [f"**{item['q']}**", '', item['a'], '']
+    lines += ['# Research software', '']
+    for sw in site['software']:
+        url = SITE_URL + f"software/{sw['slug']}.html" if sw.get('slug') else sw['url']
+        lines += [f"## {sw['id']}", '', f'URL: {url}', f"Repository: {sw['url']}",
+                  f"Status: {sw['status']}", '', sw['description'], '', sw['note'], '']
+        lines += [f"- [{link['label']}]({link['url']})" for link in sw.get('links', [])]
+        if sw.get('doi'):
+            lines.append(f"- [Archived software citation](https://doi.org/{sw['doi']})")
+        lines.append('')
+    lines += ['# Publications', '', *publication_index(site), '']
     lines += ['# Articles', '']
     for a in entries:
         m = a['meta']; loc = m['locales'].get('en') or m.get('english') or m['locales'][m['source_language']]
@@ -606,6 +621,16 @@ def llms_full_txt(site, entries, reference):
         if findings:
             lines += ['Key findings:', ''] + ['- ' + f for f in findings] + ['']
     return ('\n'.join(lines) + '\n').encode('utf-8')
+
+def publication_index(site):
+    return [
+        f"- [{p.get('title_translation', p['title'])}]({SITE_URL}publication.html#{p['id']}): "
+        f"{', '.join(a['name'] for a in p['author_list'])} ({p['year']}). "
+        f"{p['venue']} ({p['kind']}). DOI: https://doi.org/{p['doi']}"
+        + (f" — {p['summary']}" if p.get('summary') else '')
+        for p in sorted(site['publications'], key=lambda p: p['year'], reverse=True)
+    ]
+
 
 def llms_txt(site, entries, reference=()):
     """Plain-text site guide (llmstxt.org format) for language models and agents.
@@ -634,7 +659,8 @@ def llms_txt(site, entries, reference=()):
         for e in reference:
             en = e['meta']['locales']['en']
             lines.append(f"- [{en['title']}]({SITE_URL}{reference_file(e, 'en')}) ({REFERENCE_LABELS[e['kind']]}; Japanese: {SITE_URL}{reference_file(e, 'ja')}): {en['summary']}")
-    lines += ['', '## Full text', '', f'- [llms-full.txt]({SITE_URL}llms-full.txt): the English text of every reference page with its questions and answers, and the summary and key findings of every article.']
+    lines += ['', '## Publications', '', *publication_index(site)]
+    lines += ['', '## Full text', '', f'- [llms-full.txt]({SITE_URL}llms-full.txt): research software, publication records, English reference pages, and article summaries and key findings.']
     lines += ['', '## Writing', '']
     for a in entries:
         m = a['meta']; loc = m['locales'][m['source_language']]; english = m.get('english')

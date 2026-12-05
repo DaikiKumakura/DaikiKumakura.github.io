@@ -1,5 +1,5 @@
 {% extends 'base.html' %}
-{% macro paper(p) %}<article class="record" id="{{ p.id }}"><p class="meta">{{ p.year }}</p><h3><a href="https://doi.org/{{ p.doi }}">{{ p.title_translation if p.title_translation is defined else p.title }}</a></h3><p>{% for a in p.author_list %}{% if a.self %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif %}{{ ', ' if not loop.last }}{% endfor %}</p><p class="meta">{{ p.venue }}{% if p.online_date is defined %} · {{ ui.online }}: {{ p.online_date }}{% endif %}</p>{% for link in p.links %}<a class="meta" href="{{ link.url }}">{{ link.label }}</a>{{ ' · ' if not loop.last }}{% endfor %}</article>{% endmacro %}
+{% macro paper(p) %}<article class="record" id="{{ p.id }}"><p class="meta">{{ p.year }}</p><h3><a href="https://doi.org/{{ p.doi }}">{{ p.title_translation if p.title_translation is defined else p.title }}</a></h3><p>{% for a in p.author_list %}{% if a.self %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif %}{{ ', ' if not loop.last }}{% endfor %}</p>{% if p.get("summary") %}<p>{{ p.summary }}</p>{% endif %}<p class="meta">{{ p.venue }}{% if p.online_date is defined %} · {{ ui.online }}: {{ p.online_date }}{% endif %}</p>{% for link in p.links %}<a class="meta" href="{{ link.url }}">{{ link.label }}</a>{{ ' · ' if not loop.last }}{% endfor %}</article>{% endmacro %}
 {% from 'software-links.html' import software_links %}
 {% macro software(s) %}
 <article class="record" id="software-{{ s.id }}">
@@ -16,6 +16,14 @@
 {% if active == 'home' %}
 <div class="home-intro"><div><p class="meta" lang="ja">{{ site.alternate_name }}</p><p>{{ site.profile }}</p><p>I study biological dynamics using mathematical models and data analysis, with an interest in pharmacometrics and systems biology.</p></div></div>
 {{ profile_links(site) }}
+<section aria-labelledby="explore-research">
+<h2 id="explore-research">Research and resources</h2>
+<ul>
+<li><a href="software.html">Research software</a> for Bayesian population pharmacokinetics, PK/PD identifiability and RNA-seq analysis, with documentation and citation links.</li>
+<li><a href="publication.html">Papers and preprints</a> on population genetics, microbial dynamics and ecological time series, with DOI links.</li>
+<li><a href="reference.html">Interactive tools and pharmacometrics glossary</a> in English and Japanese.</li>
+</ul>
+</section>
 {% if recent %}<section class="home-recent" aria-labelledby="recent-writing"><h2 id="recent-writing">Recent writing</h2>{% for a in recent %}<article class="record"><p class="meta">{{ ui.categories[a.category] }} · {{ a.date }} · {{ a.available }}</p><h3 class="record-title"><a href="{{ a.href }}" lang="{{ a.lang }}">{{ a.title }}</a></h3><p lang="{{ a.lang }}">{{ a.summary }}</p></article>{% endfor %}<p><a href="writing.html">All writing</a> · <a href="reference.html">Tools and glossary</a></p></section>{% endif %}
 {% elif active == 'profile' %}
 <p class="meta">{{ site.name }} · {{ site.alternate_name }}</p><p>{{ site.profile }}</p>{{ profile_links(site) }}<h2>{{ ui.expertise }}</h2><p>{{ site.expertise }}</p>
