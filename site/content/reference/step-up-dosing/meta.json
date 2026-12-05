@@ -1,11 +1,14 @@
 {
   "kind": "term",
-  "updated": "2026-10-22",
+  "updated": "2026-12-05",
   "math": false,
   "related_articles": [
     "mosunetuzumab-public-pk",
     "tcell-engager-regimen-design",
-    "tarlatamab-summary-pk"
+    "tarlatamab-summary-pk",
+    "stepup-design-reading",
+    "obrixtamig-step-up-crs",
+    "elranatamab-stepup"
   ],
   "locales": {
     "en": {
@@ -14,6 +17,10 @@
       "seo_title": "Step-up dosing of bispecific antibodies: what it means",
       "seo_description": "What step-up dosing of T-cell engaging bispecific antibodies means, the mosunetuzumab schedule as an example, and what PK alone can and cannot say about CRS.",
       "faq": [
+        {
+          "q": "How does step-up dosing reduce CRS risk?",
+          "a": "A smaller first dose lowers the first concentration peak of the bispecific antibody, and the risk of cytokine release syndrome is highest around the first doses. Raising the dose in steps lets the target dose be reached after that period. PK alone cannot say how much CRS a given schedule will cause, because CRS also depends on target-cell burden and T-cell activation."
+        },
         {
           "q": "Why is step-up dosing used for T-cell engagers?",
           "a": "A high first dose can cause strong cytokine release. Starting low and stepping up lowers the first concentration peak, which is intended to reduce the severity of cytokine release syndrome."
@@ -30,6 +37,10 @@
       "seo_title": "二重特異性抗体のステップアップ投与とは",
       "seo_description": "T細胞誘導二重特異性抗体のステップアップ投与の意味を、mosunetuzumabの投与スケジュールを例に説明し、PKだけでCRSについて言えること・言えないことを示す。",
       "faq": [
+        {
+          "q": "ステップアップ投与はどのようにCRSのリスクを下げるのか",
+          "a": "少量から始めると、二重特異性抗体の最初の濃度のピークが低くなる。サイトカイン放出症候群のリスクは最初の数回の投与の前後で最も高く、段階的に増やすことで、その時期を過ぎてから目標用量に達する。ただし、CRSは標的細胞の量やT細胞の活性化にも依存するため、ある投与計画でどれだけCRSが起こるかはPKだけでは決まらない。"
+        },
         {
           "q": "T細胞誘導抗体で、なぜステップアップ投与をするのですか。",
           "a": "最初に多く投与すると、強いサイトカイン放出が起こりうるためです。少量から段階的に増やすと、最初の濃度ピークが下がり、サイトカイン放出症候群の重さを抑えることを狙えます。"

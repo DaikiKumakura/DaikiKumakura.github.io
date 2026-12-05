@@ -74,6 +74,8 @@ class BuildTests(unittest.TestCase):
    self.assertIn('http-equiv="refresh" content="0;url='+build.SITE_URL+new+'"',page)
    self.assertIn('rel="canonical" href="'+build.SITE_URL+new+'"',page)
    self.assertNotIn('noindex',page)
+  self.assertIn('<title>Writing | ',self.text('gallery.html'));self.assertIn('<meta name="description"',self.text('gallery.html'))
+  self.assertNotIn('Page moved:',self.text('home.html'))
   self.assertEqual(build.LEGACY_REDIRECTS['ja/about.html'],'profile.html')
   self.assertFalse((self.root/'dist/article/article_00.html').exists())
   self.assertNotIn('article/article_00.html',self.text('writing.html'))

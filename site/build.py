@@ -454,7 +454,7 @@ def build(project=BASE, preview=False, strict_translations=False):
     for key,title in NAV.items():
         page=env.get_template('page.html').render(site=site,lang='en',ui=ui,preview=preview,active=key,root='',title=site['name'] if key=='home' else title,description=site['profile'],math=False,articles=listings_en if key in ('home','writing') else listings,recent=listings_en[:RECENT_ON_HOME],selected_analyses=selected_analyses,working_papers=[a for a in listings if a['category']=='paper'],alternatives=WRITING_ALTERNATIVES if key=='writing' else SOFTWARE_ALTERNATIVES if key=='software' else {},lead=WRITING_LEAD['en'] if key=='writing' else '')
         output('index.html' if key=='home' else key+'.html',page)
-    outputs['home.html']=env.get_template('redirect.html').render(target=SITE_URL,source='home.html').encode('utf-8')
+    outputs['home.html']=env.get_template('redirect.html').render(target=SITE_URL,source='home.html',title='',description='').encode('utf-8')
     page=env.get_template('page.html').render(site=site,lang='ja',ui=ui,preview=preview,active='writing',root='',title=WRITING_TITLE_JA,description=WRITING_DESCRIPTION_JA,math=False,articles=listings_ja,recent=[],working_papers=[],alternatives=WRITING_ALTERNATIVES,lead=WRITING_LEAD['ja'])
     output('writing-ja.html',page,'ja')
     page=env.get_template('page.html').render(site=site,lang='ja',ui=ui,preview=preview,active='software',root='',title=SOFTWARE_TITLE_JA,description=SOFTWARE_DESCRIPTION_JA,math=False,articles=[],recent=[],working_papers=[],alternatives=SOFTWARE_ALTERNATIVES,lead='')
@@ -523,7 +523,8 @@ def build(project=BASE, preview=False, strict_translations=False):
         redirects.update({f'topics/cluster-{number}.html':'writing.html' for number in range(1,11) if f'topics/cluster-{number}.html' not in outputs})
         for old,new in redirects.items():
             if old in outputs:raise ValueError('Redirect would replace a page: '+old)
-            outputs[old]=env.get_template('redirect.html').render(target=SITE_URL+new,source=old).encode('utf-8')
+            outputs[old]=redirect_page(env,outputs,new,old)
+        outputs['home.html']=redirect_page(env,outputs,'','home.html')
     outputs['404.html']=env.get_template('not-found.html').render().encode('utf-8')
     # lastmod only where the date is known: articles (publication or update
     # date) and the pages that list them (newest article). Other pages carry
@@ -584,6 +585,18 @@ def build(project=BASE, preview=False, strict_translations=False):
         target.write_bytes(data)
     manifest.write_text(json.dumps(sorted(outputs), indent=2), encoding='utf-8')
     return dict(files=len(outputs), articles=len(entries), warnings=warnings, seo_warnings=seo_warnings(entries, site['name'])+reference_warnings(reference))
+
+
+def redirect_page(env, outputs, new, source):
+    """A moved URL. Search engines that ignore meta refresh (Brave) may still list
+    it, so it carries the title and description of the page it points to."""
+    page = outputs.get(new.split('#')[0] or 'index.html', b'').decode('utf-8', 'replace')
+    title = re.search(r'<title>(.*?)</title>', page, re.S)
+    description = re.search(r'<meta name="description" content="([^"]*)"', page)
+    return env.get_template('redirect.html').render(
+        target=SITE_URL + new, source=source,
+        title=html.unescape(title[1]) if title else '',
+        description=html.unescape(description[1]) if description else '').encode('utf-8')
 
 def llms_full_txt(site, entries, reference):
     """Full text of the answer pages for language models (llmstxt.org "llms-full"): the English text of every
