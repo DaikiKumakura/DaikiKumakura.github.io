@@ -1,20 +1,36 @@
 {
   "kind": "term",
-  "updated": "2026-10-28",
+  "updated": "2026-12-06",
   "math": false,
   "related_articles": [
-    "tcell-engager-regimen-design",
+    "stepup-design-reading",
+    "elranatamab-stepup",
     "mosunetuzumab-public-pk",
+    "obrixtamig-step-up-crs",
+    "pasritamig-dose-fractionation",
+    "tcell-engager-regimen-design",
     "tarlatamab-summary-pk",
+    "mrna-tce-repeat-pk",
+    "tce-pet-lesion-retention",
+    "tce-affinity-cytokine-window",
+    "tce-antigen-effector-prediction",
+    "tce-exhaustion-dose-ceiling",
+    "tce-soluble-msln",
+    "tce-early-late-prediction",
+    "crs-onset-observation-window",
     "tcell-engager-decision-framework"
   ],
   "locales": {
     "en": {
       "title": "T-cell engaging bispecific antibodies (T-cell engagers)",
-      "summary": "A T-cell engager is a bispecific antibody that binds a tumor-surface antigen on one arm and CD3 on T cells on the other, bringing T cells to the tumor cell. Examples are mosunetuzumab (CD20) and tarlatamab (DLL3).",
-      "seo_title": "T-cell engagers (bispecific antibodies): how they work",
-      "seo_description": "What T-cell engaging bispecific antibodies are, examples (mosunetuzumab, tarlatamab) and their dosing issues: CRS and step-up dosing.",
+      "summary": "A T-cell engager is a bispecific antibody that binds a tumor-surface antigen on one arm and CD3 on T cells on the other, bringing T cells to the tumor cell. This page compares the step-up schedules of the nine CD3 bispecifics approved in the US and links the site's analyses of their dosing.",
+      "seo_title": "T-cell engagers and approved step-up schedules",
+      "seo_description": "How T-cell engaging bispecific antibodies work, and the step-up schedules of nine US-approved CD3 bispecifics compared from their labels, with CRS analyses.",
       "faq": [
+        {
+          "q": "How do the step-up schedules of approved T-cell engagers differ?",
+          "a": "In the US labels, the first dose is about 3-fold (blinatumomab) to 300-fold (epcoritamab) below the full dose, given in one to three steps over the first one to three weeks. The labels also differ in whether hospitalization is required after the step-up doses."
+        },
         {
           "q": "How does a T-cell engager differ from CAR-T therapy?",
           "a": "A T-cell engager is an off-the-shelf antibody that redirects the patient’s own T cells; CAR-T therapy uses T cells that are collected, engineered and given back."
@@ -27,10 +43,14 @@
     },
     "ja": {
       "title": "T細胞誘導二重特異性抗体（T-cell engager）とは",
-      "summary": "T細胞誘導二重特異性抗体は、片方の腕で腫瘍表面の抗原、もう片方の腕でT細胞のCD3に結合し、T細胞を腫瘍細胞へ引き寄せる抗体である。例は、mosunetuzumab（CD20）とtarlatamab（DLL3）。",
-      "seo_title": "T細胞誘導二重特異性抗体とは：仕組みと投与の課題",
-      "seo_description": "T細胞誘導二重特異性抗体の仕組み、mosunetuzumab（CD20×CD3）とtarlatamab（DLL3×CD3）などの例、CRSとステップアップ投与という投与の課題を説明する。",
+      "summary": "T細胞誘導二重特異性抗体は、片方の腕で腫瘍表面の抗原、もう片方の腕でT細胞のCD3に結合し、T細胞を腫瘍細胞へ引き寄せる抗体である。このページでは、米国で承認された9剤のステップアップ投与を比べ、投与設計に関するこのサイトの解析をまとめる。",
+      "seo_title": "T細胞誘導二重特異性抗体と承認薬のステップアップ投与",
+      "seo_description": "T細胞誘導二重特異性抗体の仕組みと、米国で承認された9剤のステップアップ投与を添付文書から一覧で比べる。CRSと投与設計の解析記事への案内つき。",
       "faq": [
+        {
+          "q": "承認されたT細胞誘導抗体のステップアップ投与はどう違うのか",
+          "a": "米国添付文書では、初回用量は目標用量の約3分の1（blinatumomab）から300分の1（epcoritamab）で、最初の1〜3週間に1〜3段階で増やす。ステップアップ投与の後に入院を求めるかどうかも薬剤ごとに異なる。"
+        },
         {
           "q": "T細胞誘導抗体は、CAR-T療法とどう違いますか。",
           "a": "T細胞誘導抗体は既製の抗体で、患者自身のT細胞を誘導します。CAR-T療法は、採取したT細胞を改変して戻します。"
