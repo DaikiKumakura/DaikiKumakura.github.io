@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "en": {
+      "summary": "Public stroke trial records distinguish changes in precision from differences between conditional and marginal effects.",
+      "title": "Why can adjustment change an effect estimate in a randomized trial?"
+    },
+    "ja": {
+      "summary": "公開脳卒中試験の個票で、共変量調整による精度と条件付き・周辺効果の違いを比較する。",
+      "title": "無作為化試験でも調整すると効果の見え方が変わるのはなぜか"
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-23",
+  "math": false,
+  "publish_at": "2027-01-23T13:00:00+09:00",
+  "reviewed": {
+    "en": "72d28b68c3cbfa18c8a9fbd26e0b36b6b0a7575f9903e5e3d9793a08dcb8c6c6"
+  }
+}
