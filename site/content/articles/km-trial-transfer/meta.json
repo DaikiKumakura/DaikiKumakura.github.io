@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "en": {
+      "summary": "Trial-held-out validation shows the difference between fitting reconstructed survival curves and transferring their coefficients.",
+      "title": "Fitting published survival curves and predicting unseen trials"
+    },
+    "ja": {
+      "summary": "公開生存曲線への当てはまりと、未見試験への係数移植の誤差を比較する。",
+      "title": "公開された生存曲線への適合と未見試験の予測"
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-24",
+  "math": false,
+  "publish_at": "2027-01-24T09:00:00+09:00",
+  "reviewed": {
+    "en": "65bf2451055fdbff7900c704304a225cd129e0bc0624e89e136be8ff4b6f7267"
+  }
+}
