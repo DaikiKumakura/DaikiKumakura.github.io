@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "en": {
+      "summary": "Synthetic trials hold the switch proportion fixed and vary how many nonswitchers are available within prognosis strata.",
+      "title": "How well can survival without treatment switching be estimated?"
+    },
+    "ja": {
+      "summary": "同じ切替割合を仮定した合成試験で、予後層に未切替例が残ることと推定精度の関係を調べる。",
+      "title": "治療切替が多い試験で切り替えなかった場合の生存はどこまで推定できるか"
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-22",
+  "math": true,
+  "publish_at": "2027-01-22T18:00:00+09:00",
+  "reviewed": {
+    "en": "c46c22216582c708c84b8d5240f0b5ea631f8a56429206df76f49887af45ac5a"
+  }
+}

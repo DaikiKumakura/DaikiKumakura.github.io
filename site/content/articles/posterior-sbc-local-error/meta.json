@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "en": {
+      "summary": "A synthetic binomial experiment compares prior and observation-conditional simulation-based Bayesian calibration.",
+      "title": "What can Bayesian calibration near observed data reveal?"
+    },
+    "ja": {
+      "summary": "単群試験を模したブラウザ非依存の合成例で事前校正と観測後の校正を比較する。",
+      "title": "ベイズ計算は観測データの近くで検算すると何が見えるか"
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-23",
+  "math": true,
+  "publish_at": "2027-01-23T09:00:00+09:00",
+  "reviewed": {
+    "en": "36a9f8780ea6a351ab12897240b46e28b370151e8034c17155d547fc1cc960a8"
+  }
+}
