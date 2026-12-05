@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "同じ用量内の濃度差は用量選択の根拠になるか：新規診断骨髄腫のリンボセルタマブ200 mgを抄録の数値で検討する",
+      "summary": "新規診断骨髄腫でリンボセルタマブ200 mgを支持するとしたASH 2026抄録の曝露反応解析について、同じ用量内の奏効例と非奏効例の遊離体濃度の差と、用量間の奏効率の差が何を支えるかを、抄録の数値と仮想例のシミュレーションで調べた。",
+      "seo_description": "同じ用量内の濃度差（8〜17倍）は用量差（3.5倍）より大きく、腫瘍量による交絡と区別できない。奏効率は18/21対14/20で、差の95%信頼区間は−9.8〜39.5ポイントだった。",
+      "seo_title": "リンボセルタマブの曝露反応と用量選択"
+    },
+    "en": {
+      "title": "Do within-dose concentration differences support dose selection? Linvoseltamab 200 mg in newly diagnosed myeloma, checked against the abstract's numbers",
+      "summary": "What the within-dose difference in free concentration between responders and nonresponders, and the between-dose difference in response rate, support in an ASH 2026 abstract that backed linvoseltamab 200 mg in newly diagnosed myeloma, examined with the abstract's numbers and an illustrative simulation.",
+      "seo_description": "Within-dose concentration differences (8–17-fold) exceed the dose difference (3.5-fold) and cannot be separated from confounding by tumour burden. Response rates were 18/21 vs 14/20, with a 95% CI for the difference of −9.8 to 39.5 points.",
+      "seo_title": "Linvoseltamab exposure-response and dose choice"
+    }
+  },
+  "date": "2027-01-27",
+  "publish_at": "2027-01-27T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "cd4f1ecdddfc1e85f34cac26d432f9032637a3205a45ac8cbeb7e903ed8c3f97"
+  }
+}

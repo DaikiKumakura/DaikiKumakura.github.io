@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "E:T比の選び方でT細胞誘導抗体のMABELは約10倍動く：三分子複合体の平衡モデルによる計算",
+      "summary": "CD3二重特異性抗体の初回投与量の根拠となるMABELが、試験管内試験のエフェクター・標的細胞比（E:T比）と読み出しの選び方でどれだけ動くかを、三分子複合体の平衡モデルと162通りの感度分析で計算した。",
+      "seo_description": "殺細胞のEC20はE:T比にほぼ反比例し、10:1から1:1で中央値10.1倍（半対数漸増で約2コホート）動いた。T細胞あたりで決まる活性化のEC20はE:T比にほとんど依存しなかった。",
+      "seo_title": "E:T比でMABELはどれだけ動くか"
+    },
+    "en": {
+      "title": "The choice of E:T ratio moves the MABEL of a T-cell engager about 10-fold: an equilibrium ternary-complex calculation",
+      "summary": "How much the MABEL behind the first-in-human dose of a CD3 bispecific antibody moves with the effector:target (E:T) ratio and the readout of the in vitro assay, calculated with an equilibrium ternary-complex model and a 162-combination sensitivity analysis.",
+      "seo_description": "The cytotoxicity EC20 was nearly inversely proportional to the E:T ratio, moving a median 10.1-fold from 10:1 to 1:1 (about two half-log cohorts). The activation EC20, set per T cell, hardly depended on the E:T ratio.",
+      "seo_title": "How much the E:T ratio moves MABEL"
+    }
+  },
+  "date": "2027-01-26",
+  "publish_at": "2027-01-26T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "0fb84dd45fc1e1b80884520db6b858f66acdf1845a632c97cba1063e66e0a1af"
+  }
+}

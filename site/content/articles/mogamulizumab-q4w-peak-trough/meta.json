@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "モガムリズマブ2 mg/kgの4週ごと投与で山と谷が広がる幅は半減期17日だけでは決まらない",
+      "summary": "モガムリズマブを1 mg/kgの2週ごとから2 mg/kgの4週ごとに替えたときの定常状態のCmax +46.7%・Cmin −34.7%（ASH 2026抄録）を、添付文書のPKの値から1・2コンパートメントモデルで再現できるかを調べた。",
+      "seo_description": "半減期17日の1コンパートメントモデルは±27.8%しか与えない。二つの百分率は分布相を持つ2コンパートメントモデル（V1 4.2 L、V2 1.5 L）でほぼ同時に再現できた。",
+      "seo_title": "モガムリズマブ4週ごと投与の山と谷を検算"
+    },
+    "en": {
+      "title": "Peaks and troughs of mogamulizumab 2 mg/kg every 4 weeks are not set by the 17-day half-life alone",
+      "summary": "Whether the steady-state Cmax +46.7% and Cmin −34.7% reported for switching mogamulizumab from 1 mg/kg every 2 weeks to 2 mg/kg every 4 weeks (ASH 2026 abstract) can be reproduced from label PK values with one- and two-compartment models.",
+      "seo_description": "A one-compartment model with a 17-day half-life gives only ±27.8%. A two-compartment model with a distribution phase (V1 4.2 L, V2 1.5 L) reproduced both percentages almost simultaneously.",
+      "seo_title": "Mogamulizumab every 4 weeks: peaks and troughs"
+    }
+  },
+  "date": "2027-01-27",
+  "publish_at": "2027-01-27T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "3ba98e82c4fb6efac34cf5368d59c49eb12d92d41e4e34dbb786e2077b3dd9b9"
+  }
+}

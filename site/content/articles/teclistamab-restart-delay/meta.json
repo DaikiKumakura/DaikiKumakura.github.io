@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "テクリスタマブの休薬後の再漸増基準は濃度で説明できるか：週1回と2週ごとの境界日数を公開PKで比べる",
+      "summary": "テクリスタマブの休薬後に漸増をやり直す日数（週1回の後は28日・56日、2週ごとの後は63日・112日）が、血清濃度が漸増投与のトラフ濃度へ戻る日数で説明できるかを、添付文書と論文要旨の数値から組んだ2コンパートメントモデルで調べた。",
+      "seo_description": "公開値から組んだPKモデルでは、2週ごとの境界は濃度の基準と合い、週1回の28日・56日は濃度だけで見ると保守的だった。休薬中のクリアランスの仮定で日数は半減する。",
+      "seo_title": "テクリスタマブ休薬後の再漸増日数を濃度で検証"
+    },
+    "en": {
+      "title": "Can concentration explain teclistamab's restart rules after a dose delay? Comparing the weekly and every-2-weeks cutoffs with a public-data PK model",
+      "summary": "Whether the days after which teclistamab step-up dosing must restart (28 and 56 days after weekly dosing, 63 and 112 days after dosing every 2 weeks) match the time for serum concentration to return to the step-up troughs, examined with a two-compartment model built from label and abstract values.",
+      "seo_description": "In a PK model built from public values, the every-2-weeks cutoffs match a concentration criterion, while the weekly 28 and 56 days are conservative by concentration alone. Clearance during a delay can halve the times.",
+      "seo_title": "Teclistamab restart cutoffs checked by concentration"
+    }
+  },
+  "date": "2027-01-25",
+  "publish_at": "2027-01-25T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "44f67f5181e570515aff78b4c284cd55f6c3dc46c4311ecfab05eb2e0db9edbe"
+  }
+}
