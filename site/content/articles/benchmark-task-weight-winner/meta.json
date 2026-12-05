@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "タスクの重みを変えても首位が入れ替わらない条件",
+      "summary": "14モデルの公開予測を再採点し、7タスクの重みの変更で首位が交代し得るかを調べる。"
+    },
+    "en": {
+      "title": "When can a leaderboard winner withstand any change in task weights?",
+      "summary": "Rescoring 14 public model submissions shows whether reweighting seven tasks can change the winner."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-24",
+  "math": false,
+  "publish_at": "2027-01-24T18:00:00+09:00",
+  "reviewed": {
+    "en": "e5c967ace82750f08ef5117c4be31aa052e3fc800ddf95edb678bf18ca664db1"
+  }
+}

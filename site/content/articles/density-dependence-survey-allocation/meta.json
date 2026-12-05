@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "同じ48回の調査を年数と年内反復にどう配分するか",
+      "summary": "48回の調査を年数と年内反復に配分し、Gompertz状態空間モデルで翌年への変動の推定を比較する。"
+    },
+    "en": {
+      "title": "How should 48 surveys be divided between years and within-year repeats?",
+      "summary": "A Gompertz state-space simulation compares more years with more within-year repeats for a fixed survey budget."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-25",
+  "math": false,
+  "publish_at": "2027-01-25T13:00:00+09:00",
+  "reviewed": {
+    "en": "f06b8ba82de17ea25c89b028b729a4b86cc864c7f7a8a464f993b58039cba77a"
+  }
+}
