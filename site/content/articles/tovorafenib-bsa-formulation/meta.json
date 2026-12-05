@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "トボラフェニブで同じ体表面積でも剤形ごとの用量が違う理由",
+      "summary": "トボラフェニブの剤形別用量表を突き合わせ、成人単回投与での用量補正済み曝露比と比べる。"
+    },
+    "en": {
+      "title": "Why do tovorafenib dose tables differ by formulation at the same body surface area?",
+      "summary": "A comparison of tovorafenib formulation dose bands separates dose steps from dose-normalized exposure."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-28",
+  "math": false,
+  "publish_at": "2027-01-28T13:00:00+09:00",
+  "reviewed": {
+    "en": "4d569200971d3be340ba754c8d59c6ea1adda5b69c302eef35cb7619a56c1717"
+  }
+}
