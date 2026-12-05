@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "40人の拡大コホートで用量間の奏効差はどこまで見えるか",
+      "summary": "FDA草案の40人の文脈を確認し、二群の奏効者数で用量を選ぶ際の正選択確率を計算する。"
+    },
+    "en": {
+      "title": "How much can a 40-patient expansion cohort tell us about dose selection?",
+      "summary": "An exact binomial calculation quantifies dose selection by response counts in small expansion cohorts."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-25",
+  "math": false,
+  "publish_at": "2027-01-25T09:00:00+09:00",
+  "reviewed": {
+    "en": "486b71ab9de91a1fbedcbdd6c9d2e817573a6b7de41eea6988786fcd363e8fc4"
+  }
+}

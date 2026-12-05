@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "半減期98日の抗体の26週後の濃度を単純モデルで考える",
+      "summary": "公表された89日と98日の半減期から、26週レジメンの濃度比と蓄積を単純モデルで見積もる。"
+    },
+    "en": {
+      "title": "Estimating 26-week concentration ratios for an antibody with a 98-day half-life",
+      "summary": "An exponential model estimates trough and accumulation ratios for the 26-week GB-0895 regimen."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-23",
+  "math": true,
+  "publish_at": "2027-01-23T18:00:00+09:00",
+  "reviewed": {
+    "en": "b524b4a8f772f0e273178150c3544ca619b5aa3d1b2af924f56574ebda39a8a4"
+  }
+}
