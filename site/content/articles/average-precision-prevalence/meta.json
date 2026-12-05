@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "同じスコアでも陽性率が変わると平均適合率はどう動くか",
+      "summary": "公開データでスコア分布を固定し、陽性率を変えたときの平均適合率とAUROCを比較する。"
+    },
+    "en": {
+      "title": "How does average precision change when the same score is used at a different prevalence?",
+      "summary": "A public diagnostic dataset shows how prevalence changes average precision when score distributions are held fixed."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-24",
+  "math": false,
+  "publish_at": "2027-01-24T13:00:00+09:00",
+  "reviewed": {
+    "en": "89b78bfbccba648a0a63ea915e70661f6dd6ea19ed21e8510a00d31f57a6d859"
+  }
+}
