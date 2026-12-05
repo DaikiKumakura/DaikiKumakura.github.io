@@ -14,7 +14,7 @@
       "title": "Fixed (flat) dosing versus weight-based dosing",
       "summary": "Fixed dosing gives every patient the same dose; weight-based dosing scales it by body weight (mg/kg). For antibodies the difference matters mainly at the ends of the weight distribution.",
       "seo_title": "Flat dose vs weight-based dosing: is there a weight cutoff?",
-      "seo_description": "Compare flat dosing, mg/kg dosing and drug-specific weight bands. See what pembrolizumab and nivolumab exposure simulations can tell us about body weight.",
+      "seo_description": "Flat dose meaning and the weight question: any cutoff is drug-specific. Simulations flag about 150 kg for pembrolizumab 200 mg and 100 kg for nivolumab 240 mg.",
       "faq": [
         {
           "q": "Is there a weight threshold for flat dosing?",
