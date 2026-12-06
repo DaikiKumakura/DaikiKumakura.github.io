@@ -25,6 +25,6 @@
     "summary": "A one-marker, known-condition diagnostic on public 4i data compares mean-based predictions and a quantile map. Distributional agreement is separated from lineage identification, biological replication and resistance. No CellOT or CMonge model was trained."
   },
   "reviewed": {
-    "en": "776aa5d29527e9dc580f394bd328c5f9fb9d88d12589198952108a8ee71b33d6"
+    "en": "004d842547572808c925d22ac3244df0cca53a547a747eb07d8b154b3fab6144"
   }
 }

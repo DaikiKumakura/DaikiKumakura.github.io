@@ -25,7 +25,7 @@
     "summary": "Mosunetuzumab PK recalculated from the published paper and its supplement. A paired analysis of 2,000 virtual patients examines the effects of dose and interval and how far exposure can be translated to CD20 occupancy and CRS. Figures, Python code and CSV files included."
   },
   "reviewed": {
-    "en": "6011b4a5133545337e9743da416a2f1444020547c3b5dfee42ea3fadce158eac"
+    "en": "8e2e8d4694eed50c4ced554d3bd84734ad4b2000e1f023c068498cd317c82bca"
   },
   "updated": "2026-10-28"
 }

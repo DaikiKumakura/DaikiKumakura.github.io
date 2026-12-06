@@ -25,7 +25,7 @@
     "summary": "An independent aggregation of released predictions for eight MF-PCBA targets examines affinity-head adaptation, top-100 hit recovery, rescoring budgets and a nearest-active comparison. No model inference, retraining or prospective experiments were performed; scaffold annotations are author supplied."
   },
   "reviewed": {
-    "en": "affe642d50ef8a17cf14ec3f8595264a0c589534e0d03bdf0d7b4d62564b9339"
+    "en": "e0376cc91f5810a909434c96a04b858cde77ae42461d92027b80c516f541208e"
   },
   "updated": "2026-10-28"
 }

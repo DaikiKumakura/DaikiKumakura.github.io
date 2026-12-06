@@ -26,6 +26,6 @@
     "summary": "A Japanese technical note that uses public TDC data to check where plain baselines land on the fixed test set, how splits and test sets move them, what a few training drugs or a no-training rule reach, and how volume of distribution and clearance enter half-life. Enchant itself is not tested."
   },
   "reviewed": {
-    "en": "b6b4cac019bea0afa0d3e0962a835182a50aa3e019450443749a48188f0dd501"
+    "en": "b2582fe2b67561f7baa3b82d1a47bd785c9fc39a19bf6b69408fc08039847aaa"
   }
 }

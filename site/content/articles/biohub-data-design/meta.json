@@ -25,6 +25,6 @@
     "summary": "Four designs allocate the same 28,800 cells across combinations, donors and cells per arm. Exact bias-variance calculations distinguish sampling precision from missing-combination assumptions and expose preparation overhead at equal cell counts."
   },
   "reviewed": {
-    "en": "5519f2392722ec08e06b3c25599c70e3c5c064c5d0d5c19a6d4100e01434dfa0"
+    "en": "261f19c5b29164fa5bd02b87fb56f94b1c299321a27bdf0d1b8d2b21192f53dc"
   }
 }

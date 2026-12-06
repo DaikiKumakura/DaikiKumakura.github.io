@@ -25,7 +25,7 @@
     "summary": "Between-subject variability simulated from a published population PK model, with efficacy exposure–response, period-specific CRS and maintenance exposure examined separately. Matching average exposure does not preserve peaks and troughs, and the analysis shows the limits of deciding from public information."
   },
   "reviewed": {
-    "en": "730ca209e3d285f5fea7bd2314008bfc1e12fc9bbdf56d947f33bac82657f8f3"
+    "en": "74b834e2ed24618a6b594b5782019b7144ad5d28665052fcce5471dc02906b6f"
   },
   "updated": "2026-10-27"
 }

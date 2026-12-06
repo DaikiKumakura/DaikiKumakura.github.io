@@ -25,7 +25,7 @@
     "summary": "A descriptive audit of published MAP scores for 16 held-out drugs and four knowledge-pretraining stages, distinguishing unprofiled compounds from unseen structural or mechanistic groups. No model training or inference was performed."
   },
   "reviewed": {
-    "en": "c089ceac67bdad77c4f499b813fbb4da03cc75f7b4f48fa5e5888187481963a2"
+    "en": "ba70ac18eb1dbee9cc772812eca74c4c57a432c37134215885f2dd2c26538456"
   },
   "updated": "2026-10-28"
 }

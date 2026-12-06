@@ -25,6 +25,6 @@
     "summary": "A semi-synthetic experiment on public measurements from two healthy bone-marrow donors contrasts crossed and confounded artificial batches. Fixed CytoVI runs separate coarse cell-label readability from within-type reference contrasts; this is not a disease-preservation validation."
   },
   "reviewed": {
-    "en": "464b609f20c2dd8ef31c6effacc0c93ae4c94226ec159f78b0474849fd0fe085"
+    "en": "e21766fa2616ec951cb22dcef1f9155d0abc85bf8526c40918b7d9dfd152c223"
   }
 }
