@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "機械学習で分けた CLL の高ベネフィット群の HR 0.27 はどこまで確かか",
+      "summary": "ASH 2026 抄録 4353 は ELEVATE-TN の 343 例を機械学習で分け、オビヌツズマブ上乗せの HR を高ベネフィット群 0.27、低ベネフィット群 0.999 と報告した。信頼区間から計算した交互作用は 高ベネフィット群と低ベネフィット群の HR の比 0.27（0.11〜0.69）、p = 0.0064。境界を同じデータで探すと、効果の修飾がなくても同程度の差が帰無シミュレーションで 28.3% 出る。抄録は境界の式を公表しているが、どの集団で最適化したかを書いていない。",
+      "seo_description": "CLLの機械学習部分集団でHR 0.27対1.0の差を検証。信頼区間から交互作用p = 0.0064を計算し、境界を同じデータで探すと帰無条件でも同程度の差が出ることをシミュレーションで示す。",
+      "seo_title": "機械学習の部分集団とHR 0.27"
+    },
+    "en": {
+      "title": "How firm is HR 0.27 in a machine-learned CLL high-benefit group?",
+      "summary": "ASH 2026 abstract 4353 split 343 ELEVATE-TN patients by machine learning and reported an obinutuzumab add-on HR of 0.27 in the high-benefit group and 0.999 in the low-benefit group. From the confidence intervals the ratio of the high-benefit to low-benefit HR is 0.27 (0.11–0.69), interaction p = 0.0064. Searching the boundary on the same data yields a difference this large in 28.3% of null simulations. The abstract publishes the boundary equation but not the cohort on which it was optimized.",
+      "seo_description": "Testing HR 0.27 versus 1.0 in machine-learned CLL subgroups: interaction p = 0.0064 from printed CIs, and a null simulation showing how boundary search on the same data inflates the difference.",
+      "seo_title": "Machine-learned subgroups and HR 0.27"
+    }
+  },
+  "date": "2027-02-05",
+  "publish_at": "2027-02-05T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "e844966a9d6955f7752f99b5e476d6aa68dd048b6fc6a2edab5773da31402f47"
+  }
+}

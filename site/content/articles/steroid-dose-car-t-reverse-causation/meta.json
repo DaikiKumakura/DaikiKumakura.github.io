@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "CAR-T 後のステロイド高用量群の非再発死亡 56% は量の効果か",
+      "summary": "ASH 2026 の BCMA CAR-T 417 例の抄録で、輸注後 30 日に 200 mg 超のステロイドを使った 16 例の非再発死亡は 56% だった。抄録の数値を検算すると、人数と割合、死因の合計、ハザード比の p 値に印刷どおりでは合わない箇所がある。毒性がステロイド量と死亡の両方を決める仮想集団では、ステロイドの効果がゼロでも高用量群の非再発死亡は 57.4% になり、粗い毒性の指標で調整してもオッズ比 4.37 が残った。",
+      "seo_description": "BCMA CAR-T 後のステロイド高用量群の非再発死亡 56% を検算し、毒性が量と死亡を決める仮想集団で適応による交絡と調整の限界を示した。",
+      "seo_title": "ステロイド量と死亡の逆因果"
+    },
+    "en": {
+      "title": "Is 56% non-relapse mortality after high-dose steroids following CAR-T an effect of dose?",
+      "summary": "In an ASH 2026 abstract of 417 patients given BCMA CAR-T, the 16 who received more than 200 mg of steroids within 30 days had 56% non-relapse mortality. Checking the abstract shows counts, percentages, death totals and the hazard ratio p-value that do not reconcile as printed. In a hypothetical population where toxicity drives both steroid dose and death, high-dose non-relapse mortality reached 57.4% with zero steroid effect, and an odds ratio of 4.37 remained after coarse toxicity adjustment.",
+      "seo_description": "Checking 56% non-relapse mortality after high-dose steroids post BCMA CAR-T, and simulating how toxicity-driven dosing creates confounding by indication.",
+      "seo_title": "Steroid dose, toxicity and reverse causation"
+    }
+  },
+  "date": "2027-02-05",
+  "publish_at": "2027-02-05T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "010a487dc63ed1a41c8ec1bb4ec7b5fccafbb72da200385134b42a02debe60a4"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "LLM の感度と特異度から ICD 符号の陽性的中率 31% は導けるか",
+      "summary": "ASH 2026 の真性多血症・本態性血小板血症の LLM 症例同定（ICD 符号付き 38,250 人）で、感度 96.5%・特異度 85.4%・件数と ICD 符号の陽性的中率 31% の整合を検算した。感度と特異度を確認 500 人と未確認 500 人の検証標本のまま計算したと読めば PPV は 31.1% で一致し、全体に重み付けしたと読むと 24.8% で合わない。",
+      "seo_description": "PV・ET の LLM 症例同定の感度 96.5% と特異度 85.4% から ICD 符号の陽性的中率を層別抽出の読み方ごとに再計算した。標本のままの読み方で 31.1% となり抄録の 31% と整合した。",
+      "seo_title": "LLM 症例同定と ICD 符号の陽性的中率"
+    },
+    "en": {
+      "title": "Do an LLM's sensitivity and specificity imply a 31% PPV for ICD codes?",
+      "summary": "For LLM-based case ascertainment of polycythemia vera and essential thrombocythemia among 38,250 ICD-flagged patients at ASH 2026, the consistency of sensitivity 96.5%, specificity 85.4%, counts and an ICD-code PPV of 31% is checked. Computed directly in the 500 confirmed plus 500 unconfirmed validation sample, they give a PPV of 31.1%; read as cohort-weighted, 24.8%.",
+      "seo_description": "Recomputing the ICD-code PPV for PV/ET from an LLM's 96.5% sensitivity and 85.4% specificity under two readings of a stratified validation sample: 31.1% sample-level versus 24.8% weighted.",
+      "seo_title": "LLM case ascertainment and ICD-code PPV"
+    }
+  },
+  "date": "2027-02-04",
+  "publish_at": "2027-02-04T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "a7a1c2bed61fa7aea3fdd336dd12ec58b5bbc73a6500fb5769217a981fbb8d2c"
+  }
+}

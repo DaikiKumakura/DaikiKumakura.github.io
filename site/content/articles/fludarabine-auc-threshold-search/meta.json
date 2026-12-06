@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "フルダラビン曝露の閾値 18 mg·h/L は探索の多重性を補正すると残るか",
+      "summary": "ASH 2026 の抄録は、PopPK で予測したフルダラビン cAUC 18 mg·h/L 未満で全生存が良いと報告した（P = 0.02）。抄録の数値から素朴な検定を再現し、閾値探索を含む帰無分布をシミュレーションすると、P = 0.02 に対する補正 p 値の目安は 0.15〜0.23（近似式では 0.19〜0.27）になった。",
+      "seo_description": "ASH 2026 抄録のフルダラビン cAUC 18 mg·h/L 閾値を検証。1 年全生存の素朴な比較は p = 0.096、閾値探索を含む帰無シミュレーションでは P = 0.02 の補正 p 値の目安が 0.15〜0.23 だった。",
+      "seo_title": "フルダラビン曝露閾値と探索の多重性"
+    },
+    "en": {
+      "title": "Does a fludarabine exposure threshold of 18 mg·h/L survive correction for threshold search?",
+      "summary": "An ASH 2026 abstract reported better overall survival below a PopPK-predicted fludarabine cAUC of 18 mg·h/L (P = 0.02). Reproducing the naive test from the abstract and simulating the null distribution including the threshold search gives a rough corrected p value of 0.15–0.23 for P = 0.02 (0.19–0.27 by an approximation formula).",
+      "seo_description": "Checking the fludarabine cAUC 18 mg·h/L threshold in an ASH 2026 abstract: naive 1-year survival p = 0.096; with the threshold search simulated under the null, a rough corrected p value for P = 0.02 is 0.15–0.23.",
+      "seo_title": "Fludarabine exposure threshold and search multiplicity"
+    }
+  },
+  "date": "2027-02-04",
+  "publish_at": "2027-02-04T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "f06204b1a0ca0e6c9d8e832eec58eae0682bea769d5e264c40a5920934f496a8"
+  }
+}

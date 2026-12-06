@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "TAILOR の uMRD 65%対44%は欠測の扱いでどこまで動くか",
+      "summary": "イブルチニブの反応的減量と予防的減量を比べた TAILOR 試験の uMRD 率の差を、抄録の数値から欠測の扱いを変えて再計算した。評価可能例では p = 0.019、欠測を非達成とすると p = 0.084 になり、有意性は欠測例の中で uMRD が 2 例多いかどうかで決まる。",
+      "seo_description": "TAILOR 試験のイブルチニブ減量方針別 uMRD 率の差を、評価可能例・欠測を非達成・多重代入・ティッピングポイント分析で再計算し、欠測約3割で結論がどう変わるかを示す。",
+      "seo_title": "TAILOR の uMRD と欠測の扱い"
+    },
+    "en": {
+      "title": "How far the TAILOR uMRD gap of 65% vs 44% moves with missing MRD",
+      "summary": "The uMRD difference between reactive and proactive ibrutinib dose reduction in TAILOR was recalculated from the abstract under different handling of missing results. Evaluable-only gives p = 0.019, missing as non-response gives p = 0.084, and significance hinges on two uMRD among the missing.",
+      "seo_description": "Recalculating TAILOR's uMRD difference by ibrutinib dose-reduction strategy with evaluable-only, missing-as-failure, multiple imputation and tipping-point analyses of about 30% missing MRD.",
+      "seo_title": "TAILOR uMRD and missing MRD"
+    }
+  },
+  "date": "2027-02-04",
+  "publish_at": "2027-02-04T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "e7df71b1fd4b318fc22098bf8efd57c85ccc232847eb86a9df36928bb3322834"
+  }
+}
