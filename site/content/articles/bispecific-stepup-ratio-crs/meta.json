@@ -1,0 +1,31 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-29",
+  "publish_at": "2027-01-29T13:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "CD3二重特異性抗体のステップアップ比と段数はCRS発現率と関係するか：米国承認9剤の添付文書を並べる",
+      "summary": "米国で承認されたCD3二重特異性抗体9剤について、初回量とフル用量の比、段数、フル用量までの日数、予防投与と、添付文書に記載されたCRSの発現率を一つの表にまとめ、薬剤間の比較で言えることと言えないことを整理する。",
+      "seo_title": "二重特異性抗体のCRS発現率比較とステップアップ投与",
+      "seo_description": "米国承認のCD3二重特異性抗体9剤のCRS発現率（全グレード、グレード3以上）と、ステップアップの比・段数・予防投与を添付文書から比較。薬剤間比較の限界も整理。"
+    },
+    "en": {
+      "title": "Do step-up ratio and number of steps relate to CRS incidence? The nine US-approved CD3 bispecifics side by side",
+      "summary": "For the nine CD3 bispecific antibodies approved in the US, this note tabulates the full-to-first dose ratio, number of steps, days to full dose, prophylaxis and the CRS incidence in each US label, and sets out what a cross-drug comparison can and cannot show.",
+      "seo_title": "Bispecific CRS rates compared: step-up dosing and CRS",
+      "seo_description": "CRS rates (any grade, grade 3+) for nine US-approved CD3 bispecifics from US labels, against step-up ratio, steps and prophylaxis, and the limits."
+    }
+  },
+  "english": {
+    "title": "Do step-up ratio and number of steps relate to CRS incidence? The nine US-approved CD3 bispecifics side by side",
+    "summary": "For the nine CD3 bispecific antibodies approved in the US, this note tabulates the full-to-first dose ratio, number of steps, days to full dose, prophylaxis and the CRS incidence in each US label, and sets out what a cross-drug comparison can and cannot show."
+  },
+  "reviewed": {
+    "en": "0c71ac63564e940ad4b7e78d46012ac8e7abac265198f7f2b5ea2749eea81301"
+  }
+}

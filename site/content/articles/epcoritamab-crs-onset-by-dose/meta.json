@@ -1,0 +1,31 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-29",
+  "publish_at": "2027-01-29T18:00:00+09:00",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "エプコリタマブのCRSはどの投与の後に、いつ起きるか：米国添付文書の用量別データを読む",
+      "summary": "米国添付文書（2026年6月改訂）の用量別CRS発現率と発現までの時間を、LBCL、FL単剤3段階、FL併用（R2）に分けて整理する。最初のフル用量48 mgの後が最多で、発現の中央値は21〜61時間だった。",
+      "seo_title": "エプコリタマブのCRS：用量別の発現率と時期",
+      "seo_description": "米国添付文書の用量別CRS発現率と発現までの時間を、LBCL、FL単剤、FL併用に分けて整理。最初の48 mgの後が最多。"
+    },
+    "en": {
+      "title": "Epcoritamab CRS onset by dose: after which dose, and how soon? Reading the US label",
+      "summary": "The June 2026 US label reports CRS rates after each Cycle 1 dose and time to onset for LBCL, FL monotherapy and FL with R2. CRS peaks after the first 48 mg full dose, with median onset of 21 to 61 hours.",
+      "seo_title": "Epcoritamab CRS onset by dose: rates and timing",
+      "seo_description": "US label data on epcoritamab CRS by dose: rates after 0.16, 0.8, 3 and 48 mg, and median time to onset in LBCL and FL."
+    }
+  },
+  "english": {
+    "title": "Epcoritamab CRS onset by dose: after which dose, and how soon? Reading the US label",
+    "summary": "The June 2026 US label reports CRS rates after each Cycle 1 dose and time to onset for LBCL, FL monotherapy and FL with R2. CRS peaks after the first 48 mg full dose, with median onset of 21 to 61 hours."
+  },
+  "reviewed": {
+    "en": "0765cedb87dcae090b74985cac41469127806b5abd52557f2967794a237e89bc"
+  }
+}
