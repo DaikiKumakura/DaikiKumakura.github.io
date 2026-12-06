@@ -311,6 +311,26 @@ def reference_warnings(entries):
                 notes.append(f'Description is cut in search results ({len(description)} characters): {where}')
     return notes
 
+REFERENCE_ANCHOR = re.compile(r'<(span|a) id="ref-\d+"></\1>')
+APA_DATE = re.compile(r'\((?:\d{4}[a-z]?(?:, [A-Z][a-z]+(?: \d{1,2}(?:[–-]\d{1,2})?)?)?|n\.d\.)\)')
+
+def apa_warnings(article):
+    """Reference-list entries should follow APA 7 (author, then the date in parentheses)."""
+    notes = []
+    for lang in article['meta']['locales']:
+        path = article['folder'] / f'{lang}.md'
+        if not path.is_file():
+            continue
+        lines = path.read_text(encoding='utf-8').splitlines()
+        for i, line in enumerate(lines):
+            m = REFERENCE_ANCHOR.search(line)
+            if not m:
+                continue
+            text = line[m.end():].strip() or (lines[i + 1] if i + 1 < len(lines) else '')
+            if text and not APA_DATE.search(text):
+                notes.append(f"Reference is not in APA 7 style (no date in parentheses): {article['slug']}/{lang} ref {re.search(r'ref-(\d+)', m[0])[1]}")
+    return notes
+
 def seo_warnings(entries, site_name):
     """Advisory checks of search-result text; they never fail a build.
 
@@ -328,6 +348,7 @@ def seo_warnings(entries, site_name):
                 notes.append(f'Description is cut in search results ({len(description)} characters): {where}')
             elif len(description) < (40 if lang == 'ja' else 70):
                 notes.append(f'Description is very short ({len(description)} characters): {where}')
+        notes.extend(apa_warnings(a))
         if not (a['folder'] / 'og.png').is_file():
             notes.append(f"No social card (og.png); the first figure, or the site card if there is none, is used: {a['slug']}")
     return notes

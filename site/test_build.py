@@ -241,6 +241,14 @@ class BuildTests(unittest.TestCase):
   m['locales']['en']['seo_title']='Short question';mp.write_text(json.dumps(m),encoding='utf-8')
   self.assertNotIn('Title is cut in search results (',' '.join(w for w in build.build(self.root)['seo_warnings'] if 'logistic-example/en' in w))
   self.assertEqual(build.display_width('PK'),2);self.assertEqual(build.display_width('用量'),4)
+ def test_reference_list_must_follow_apa(self):
+  mp,m=self.meta('logistic-example');m['draft']=False;mp.write_text(json.dumps(m),encoding='utf-8')
+  body=mp.parent/'en.md';text=body.read_text(encoding='utf-8')
+  body.write_text(text+'\n\n## References\n\n1. <span id="ref-1"></span>Smith J, Doe A. A title. J Pharm. 2020;1:1-2.\n',encoding='utf-8')
+  joined=' '.join(build.build(self.root)['seo_warnings'])
+  self.assertIn('Reference is not in APA 7 style',joined);self.assertIn('logistic-example/en ref 1',joined)
+  body.write_text(text+'\n\n## References\n\n1. <span id="ref-1"></span>Smith, J., & Doe, A. (2020). A title. *Journal of Pharmacy*, *1*, 1–2.\n',encoding='utf-8')
+  self.assertNotIn('Reference is not in APA 7 style',' '.join(build.build(self.root)['seo_warnings']))
  def test_search_text_does_not_unreview_a_translation(self):
   mp,m=self.meta('logistic-example')
   before=build.fingerprint(mp.parent,m)
