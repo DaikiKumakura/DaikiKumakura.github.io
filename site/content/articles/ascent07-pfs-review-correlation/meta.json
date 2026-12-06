@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "中央判定と治験医師判定でPFSのハザード比が違うとき",
+      "summary": "ASCENT-07の二つの判定によるPFS推定値を、推定誤差の相関を変えて比較する。"
+    },
+    "en": {
+      "title": "When central and investigator review give different PFS hazard ratios",
+      "summary": "A sensitivity analysis examines the uncertainty in the difference between ASCENT-07 PFS hazard ratios."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-30",
+  "math": false,
+  "publish_at": "2027-01-30T09:00:00+09:00",
+  "reviewed": {
+    "en": "b9b8e127c04975215f34fb166061255a4dc3eb2e44e3fca02990cc26105b18c4"
+  }
+}

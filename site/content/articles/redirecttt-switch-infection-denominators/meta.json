@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "4週ごとに切り替えた後の感染割合をどう比較するか",
+      "summary": "切替前後の感染集計を、同じ切替群にそろえた場合の算術上の範囲を求める。"
+    },
+    "en": {
+      "title": "How should we compare infections after a switch to four-weekly dosing?",
+      "summary": "Published patient counts bound the descriptive infection contrast among RedirecTT-1 switchers."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-29",
+  "math": false,
+  "publish_at": "2027-01-29T13:00:00+09:00",
+  "reviewed": {
+    "en": "38e308e7293e995ba73a4875f4cb955d068c1c0bd6db1da19de1f17ce0d42c07"
+  }
+}
