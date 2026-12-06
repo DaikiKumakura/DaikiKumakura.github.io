@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "非再発死亡の7割が感染症という数字は何を分母にしているか",
+      "summary": "二重特異性抗体の非再発死亡の公表集計を、感染死とCOVID-19の分母別に読み直す。"
+    },
+    "en": {
+      "title": "What is the denominator when infections account for seven in ten non-relapse deaths?",
+      "summary": "A denominator audit separates reported infection deaths, COVID-19 deaths, and pooled non-relapse mortality."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-02-03",
+  "math": false,
+  "publish_at": "2027-02-03T09:00:00+09:00",
+  "reviewed": {
+    "en": "6428dd635063172fe2bbf285a0a3ea9ea9b4921e0d669e67c6afff4549686160"
+  }
+}

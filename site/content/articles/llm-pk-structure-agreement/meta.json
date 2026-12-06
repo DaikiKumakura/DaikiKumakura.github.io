@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "LLMが選んだ薬物動態モデルの一致率は何を測っているか",
+      "summary": "LLMによる薬物動態モデル探索を、合成構造の回復と実データの文献一致に分けて読む。"
+    },
+    "en": {
+      "title": "What does agreement measure when an LLM selects a pharmacokinetic model?",
+      "summary": "Two pharmacokinetic model-search benchmarks illustrate the difference between structure recovery and literature agreement."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-02-01",
+  "math": false,
+  "publish_at": "2027-02-01T18:00:00+09:00",
+  "reviewed": {
+    "en": "4df991f24581888ac31240c9b3bd36bded8aabf6e516deb9ac2962dc9a721a05"
+  }
+}
