@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "分子最適化ベンチマークで検索基準との差は何問から生じたか",
+      "summary": "公開ベンチマークの23課題から、集計スコアの差がどこで生じたかを検証する。"
+    },
+    "en": {
+      "title": "Which tasks account for the gap over a retrieval baseline in molecular optimization?",
+      "summary": "A task-level audit of the score gap in a published 23-task benchmark."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-02-02",
+  "math": false,
+  "publish_at": "2027-02-02T13:00:00+09:00",
+  "reviewed": {
+    "en": "01deb72266ef7c3416c2296ab1f7eaa44492e7cf4c6dd0417f65b405ef714f51"
+  }
+}
