@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "トシリズマブの固定用量と体重換算は CAR-T 後の濃度をどこまで変えるか",
+      "summary": "ASH 2026 抄録 2401 は、CAR-T 後の CRS に体重換算でトシリズマブを使った群で受容体飽和が 50 日を超え、好中球減少が多かったと報告した。公開母集団 PK モデルで計算すると、用量の決め方だけでは閾値を超える期間は数日しか変わらず、観察は消失の遅さを示唆する。",
+      "seo_description": "CAR-T 後のトシリズマブ 600 mg 固定と 8 mg/kg を公開母集団 PK モデルで比較し、ASH 2026 抄録の「50 日超」の観察と好中球減少の関連をどこまで説明できるか検討した。",
+      "seo_title": "トシリズマブ固定用量と体重換算の PK"
+    },
+    "en": {
+      "title": "How much do fixed and weight-based tocilizumab doses change concentrations after CAR-T?",
+      "summary": "ASH 2026 abstract 2401 reported that weight-based tocilizumab for CRS after CAR-T kept receptor saturation beyond 50 days and was associated with more neutropenia. A published population PK model shows the dosing rule alone shifts time above the threshold by only days; the observation points to slow elimination.",
+      "seo_description": "Fixed 600 mg vs 8 mg/kg tocilizumab after CAR-T, simulated with a published population PK model and compared with an ASH 2026 abstract's 50-day saturation and neutropenia findings.",
+      "seo_title": "Tocilizumab fixed vs weight-based PK after CAR-T"
+    }
+  },
+  "date": "2027-02-05",
+  "publish_at": "2027-02-05T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "eeb5783d5244fe42db37540959fe6c35c473f400621be7a9bed0ac1383e265f7"
+  }
+}

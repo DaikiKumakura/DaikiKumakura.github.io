@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "予防的トシリズマブで CRS が減る比較は薬剤構成で説明できるか",
+      "summary": "ASH 2026 抄録 970 の整数から二重特異性抗体 4 剤の 2×2 表を再構成し、CRS の差 −22.2 ポイントを Mantel–Haenszel 統合、直接標準化、構成と薬剤内の差への分解、E 値で調べた。薬剤構成で説明できるのは −3.0 ポイントで、その大半は非投与 2 例のリンボセルタマブに依存する。",
+      "seo_description": "予防的トシリズマブで CRS が 53.7% から 31.5% に減る比較を薬剤別に再構成。薬剤構成の寄与は −3.0 ポイントにとどまり、統合リスク比は 0.61、E 値は 2.6 だった。",
+      "seo_title": "予防的トシリズマブと薬剤構成の交絡"
+    },
+    "en": {
+      "title": "Does the drug mix explain lower CRS with prophylactic tocilizumab?",
+      "summary": "Drug-specific 2×2 tables for four bispecific antibodies were reconstructed from the integers in ASH 2026 abstract 970. Mantel–Haenszel pooling, direct standardization, a composition/within-drug split and E-values show that the drug mix accounts for −3.0 of the −22.2-point CRS difference, mostly through two untreated linvoseltamab patients.",
+      "seo_description": "Reconstructing drug-specific tables from an ASH 2026 abstract: drug mix explains −3.0 of a −22.2-point CRS difference with prophylactic tocilizumab; pooled risk ratio 0.61, E-value 2.6.",
+      "seo_title": "Prophylactic tocilizumab, CRS and drug mix"
+    }
+  },
+  "date": "2027-02-06",
+  "publish_at": "2027-02-06T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "f05960588b0d0b13219d5e38aa0cbef929189094604f49ab99431197f63645d7"
+  }
+}

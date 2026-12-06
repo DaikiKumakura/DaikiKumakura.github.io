@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "骨髄腫専門医とLLMの盲検比較で専門医が選ばれたのは書き手を見抜いた票か",
+      "summary": "ASH 2026抄録4612の信頼区間とp値を再現し、書き手の推測による層別から盲検下の専門医の選好の上下限（51.1〜52.8%から65.8%）と、相談ごとのまとまりによる設計効果（約1.4）を求めた。",
+      "seo_description": "ASH 2026抄録4612の専門医対GPT-5.2の盲検比較で、評価者の81.6%は人間と思った回答を選んだ。盲検下の選好の上下限と設計効果を抄録の数値から求めた。",
+      "seo_title": "LLM対骨髄腫専門医の盲検選好を部分識別する"
+    },
+    "en": {
+      "title": "Was the myeloma specialist preferred over the LLM only when reviewers recognised the author?",
+      "summary": "Reproducing the intervals in ASH 2026 Abstract 4612, this article bounds the specialist preference under maintained blinding (51.1–52.8% to 65.8%) from the stratification by authorship guess and estimates a design effect of about 1.4 from clustering.",
+      "seo_description": "In ASH 2026 Abstract 4612, reviewers chose the answer they believed human in 81.6% of votes. Bounds on the blinded specialist preference and the clustering design effect.",
+      "seo_title": "Bounding a blinded LLM vs specialist preference"
+    }
+  },
+  "date": "2027-02-06",
+  "publish_at": "2027-02-06T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "baf5ac357d7fa027e8d29b924ef2cda0926be5eea36db75387568e654e68526c"
+  }
+}

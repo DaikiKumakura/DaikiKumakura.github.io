@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "ベネトクラクス低用量で寛解率が高いという後ろ向きの差を抄録の数値で検算する",
+      "summary": "ASH 2026 抄録 3354 は、200 mg 以下のベネトクラクスで 400 mg より寛解率が高かったと報告した。印刷された p 値は分母 80 と 67、補正なしのカイ二乗検定で再現でき、2 サイクル目の差は検定の選び方で 5% をまたぐ。ECOG 0〜2 の部分集団の年齢の偏りを全体に当てはめ、高齢で寛解率が上がらないと仮定すれば、年齢は低用量に不利な向きで差を説明せず、寛解後の減量などの逆因果のような別の経路が必要になる。",
+      "seo_description": "ASH 2026 抄録 3354 の低用量ベネトクラクスの寛解率の差を、分母と p 値の検算、E 値、年齢の偏りの計算、逆因果の大きさから検討した。",
+      "seo_title": "ベネトクラクス低用量と寛解率の検算"
+    },
+    "en": {
+      "title": "Checking a retrospective finding of higher remission with low-dose venetoclax from the abstract's numbers",
+      "summary": "ASH 2026 abstract 3354 reported higher remission rates with venetoclax 200 mg or less than with 400 mg. The printed p values are reproduced with denominators of 80 and 67 and an uncorrected chi-square test, and the cycle-2 differences cross 5% depending on the test. Applying the ECOG 0–2 age imbalance to the whole cohort and assuming remission is not higher in older patients, age works against the low dose, and another route such as dose reduction after remission is needed to explain the difference.",
+      "seo_description": "Denominators, p values, E-values, age imbalance and reverse causation behind the higher remission rate with low-dose venetoclax in ASH 2026 abstract 3354.",
+      "seo_title": "Low-dose venetoclax and remission: a check"
+    }
+  },
+  "date": "2027-02-07",
+  "publish_at": "2027-02-07T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "062ca6de1da5daa68be593ce379cfe9f1995c28dd13262b2f242cd9613d3d35f"
+  }
+}

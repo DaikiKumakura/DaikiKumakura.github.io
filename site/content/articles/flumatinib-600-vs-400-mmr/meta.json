@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "フルマチニブ 600 mg と 400 mg の差 4 ポイントは何を否定したか",
+      "summary": "第 4 相無作為化試験（103 例対 106 例）の 12 か月 MMR の差 3.9 ポイントの 95% 信頼区間は −8.6〜16.2 ポイントだった。否定できた 400 mg の不利は約 16 ポイントまでで、許容幅 10 ポイントの非劣性には 1 群 337〜904 例が要る。安全性と実臨床の報告も検討した。",
+      "seo_description": "ASH 2026 のフルマチニブ用量比較試験を再計算。MMR の差 3.9 ポイントの信頼区間、否定できる差の大きさ、用量の選択に必要な例数、安全性の差を示す。",
+      "seo_title": "フルマチニブ 600 mg 対 400 mg の MMR 差"
+    },
+    "en": {
+      "title": "Flumatinib 600 mg vs 400 mg: what a 4-point difference ruled out",
+      "summary": "In a phase 4 randomized trial (103 vs 106 patients), the 3.9-point difference in 12-month MMR had a 95% CI of −8.6 to 16.2 points. Only a disadvantage of 400 mg of about 16 points was ruled out; non-inferiority at a 10-point margin needs 337 to 904 patients per arm. Safety and a real-world report are also examined.",
+      "seo_description": "A re-analysis of the ASH 2026 flumatinib dose trial: the CI of a 3.9-point MMR difference, the margin it rules out, the sample size a dose choice needs, and safety differences.",
+      "seo_title": "Flumatinib 600 vs 400 mg MMR difference"
+    }
+  },
+  "date": "2027-02-06",
+  "publish_at": "2027-02-06T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "5f5f29ddc73dd18bb46e3d3e24886f5443362d735f0f1492765b4315d36a4e07"
+  }
+}
