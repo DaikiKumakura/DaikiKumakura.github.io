@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "Brier スコア 0.220 は有病率だけの予測とどれだけ違うか",
+      "summary": "ASH 2026 の骨髄腫早期再発モデルの外部検証で報告された Brier スコア 0.220 を、有病率だけで予測した基準 0.2205 と比べた。Brier スキルスコアは 0.002 で、有病率だけの予測と区別できない。補助例として、AML 早期死亡 22 例で報告された AUROC 0.709 と AUPRC 0.436 の両立性を計算した。",
+      "seo_description": "骨髄腫早期再発モデルの外部検証の Brier スコア 0.220 を有病率だけの予測 0.2205 と比較し、Brier スキルスコア、AUPRC の基準値、件数による不確かさを計算した。",
+      "seo_title": "Brier スコアと無技能の基準"
+    },
+    "en": {
+      "title": "How far is a Brier score of 0.220 from a prevalence-only prediction?",
+      "summary": "The Brier score of 0.220 from external validation of a myeloma early-relapse model at ASH 2026 is compared with the 0.2205 reference from predicting prevalence alone. The Brier skill score is 0.002, indistinguishable from no skill. As a second case, the compatibility of AUROC 0.709 and AUPRC 0.436 from 22 early deaths in AML is computed.",
+      "seo_description": "An external Brier score of 0.220 for a myeloma relapse model versus the 0.2205 prevalence-only reference: Brier skill score, AUPRC baselines and count-based uncertainty.",
+      "seo_title": "Brier score and the no-skill reference"
+    }
+  },
+  "date": "2027-01-27",
+  "publish_at": "2027-01-27T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "59f702171f586a769b33791670b5dac9eae4a146a29bce4efa08ede76dc9f5b3"
+  }
+}

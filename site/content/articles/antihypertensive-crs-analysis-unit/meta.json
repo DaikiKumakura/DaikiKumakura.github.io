@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "漸増投与を独立に数えた p = 0.039 は患者単位でどこまで動くか",
+      "summary": "ASH 2026 抄録 6177 の降圧薬と CRS の比較（30/78 対 10/48 回、p = 0.039）を、患者内相関による設計効果とベータ二項シミュレーションで検討した。副次評価項目のこの比較は、ICC 0 なら p = 0.039 のままだが、ICC 0.1〜0.5 で 0.056〜0.13、投与回数が偏れば 0.24 になる。",
+      "seo_description": "降圧薬服用患者の CRS 30/78 対 10/48（p = 0.039）を患者内相関で補正すると、ICC 0.1〜0.5 なら p 値は 0.056〜0.13 になる。設計効果とシミュレーションで分析単位を検討した。",
+      "seo_title": "投与単位の p 値と患者内相関"
+    },
+    "en": {
+      "title": "Counting step-up doses as independent: how far does p = 0.039 move at the patient level?",
+      "summary": "The CRS comparison in ASH 2026 abstract 6177 (30/78 vs 10/48 doses, p = 0.039) (a secondary outcome) re-examined with design effects and beta-binomial simulation. At ICC 0 it stays at 0.039; for ICC 0.1 to 0.5 the p-value becomes 0.056 to 0.13, and up to 0.24 if doses per patient are skewed.",
+      "seo_description": "CRS in patients on antihypertensives (30/78 vs 10/48 doses, p = 0.039) rechecked for within-patient correlation: p rises to 0.056-0.13 for ICC 0.1-0.5. Design effect and simulation.",
+      "seo_title": "Dose-level p-values and within-patient correlation"
+    }
+  },
+  "date": "2027-01-28",
+  "publish_at": "2027-01-28T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "71974667f97c1a9caceda1d71129740b7683b34fe099c43735b48b5757cedb1c"
+  }
+}

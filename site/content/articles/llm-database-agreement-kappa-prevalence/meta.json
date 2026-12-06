@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "一致率97.2%なのにκ0.63になるLLMの形質細胞白血病抽出を2×2表から読み直す",
+      "summary": "ASH 2026の抄録4333で、LLMとデータベースの形質細胞白血病の一致率97.2%、有病率3.7%、κ0.63に整合する2×2表は一つだけだった。有病率が説明するのは一致率の高さでκの低さではなく、不一致例だけの裁定は両者共通の誤りを測れない。",
+      "seo_description": "ASH 2026抄録4333のLLM抽出で一致率97.2%なのにκ0.63になる理由を2×2表の再構成・有病率・PABAKで検討し、不一致例だけを裁定する設計の偏りを示す。",
+      "seo_title": "一致率97.2%でκ0.63になる理由"
+    },
+    "en": {
+      "title": "97.2% agreement, kappa 0.63: rereading an LLM's plasma cell leukemia extraction through its 2×2 table",
+      "summary": "For ASH 2026 abstract 4333, only one 2×2 table fits LLM-database agreement of 97.2%, prevalence 3.7% and kappa 0.63 for plasma cell leukemia. Low prevalence explains the high agreement, not the low kappa, and adjudicating only discordant cases cannot see shared errors.",
+      "seo_description": "Why does 97.2% LLM-database agreement give kappa 0.63 in ASH 2026 abstract 4333? A 2x2 table reconstruction, prevalence analysis, PABAK, and the bias of adjudicating only discordant cases.",
+      "seo_title": "Why 97.2% agreement gives kappa 0.63"
+    }
+  },
+  "date": "2027-01-28",
+  "publish_at": "2027-01-28T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "198d5eb4b2d02b1a9f4e559c2802f4f7192376c7217967f095cbb30ec0635d0f"
+  }
+}

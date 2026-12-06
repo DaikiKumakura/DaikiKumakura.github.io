@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "GMMG-HD8の非劣性 p = .012 から非劣性マージンを逆算する",
+      "summary": "ASH 2026抄録4010はイサツキシマブ皮下投与の非劣性を p = .012 と報告したがマージンを書いていない。印刷された信頼区間を再現する人数の組を網羅し、Wald・Farrington–Manning・Newcombeの各検定で逆算すると、片側・差の尺度なら約10ポイント（9.90〜10.09）、比なら約0.88、両側なら約11ポイントに相当し、マージンの確定には統計解析計画が要る。",
+      "seo_description": "GMMG-HD8抄録の割合・Clopper–Pearson信頼区間・p = .012 から、記載のない非劣性マージンを検定法ごとに逆算した。片側・差の尺度なら約10ポイント、比なら約0.88、両側なら約11ポイントで、確定はできない。",
+      "seo_title": "GMMG-HD8の非劣性マージンを逆算"
+    },
+    "en": {
+      "title": "Back-calculating the noninferiority margin from p = .012 in GMMG-HD8",
+      "summary": "ASH 2026 abstract 4010 reports noninferiority of subcutaneous isatuximab with p = .012 but no margin. Searching the arm sizes that reproduce the printed intervals and inverting Wald, Farrington–Manning and Newcombe tests gives about 10 points (9.90–10.09) if one-sided on the difference scale, about 0.88 as a ratio and about 11 points if two-sided; the margin itself remains unconfirmed.",
+      "seo_description": "From the GMMG-HD8 abstract's rates, Clopper–Pearson intervals and p = .012, the unstated noninferiority margin back-calculates to about 10 points if one-sided on the difference scale (0.88 as a ratio, 11 points if two-sided).",
+      "seo_title": "GMMG-HD8 noninferiority margin, back-calculated"
+    }
+  },
+  "date": "2027-01-28",
+  "publish_at": "2027-01-28T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "ee9a56a4e4ea8924b99df2bb2afd43887340cde1f76770a6773f8ea0a56b41ef"
+  }
+}

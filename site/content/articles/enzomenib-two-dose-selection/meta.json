@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "エンゾメニブ 200 mg と 300 mg の差は偶然と区別できるか",
+      "summary": "ASH 2026 抄録 5152 の 26 例と 30 例で、CR/CRh 率 35% 対 43% と QTc 延長 1 例対 4 例の差を正確な信頼区間で調べ、有効性と QTc 延長を重み付けした基準で選ぶ用量が入れ替わる点を計算した。",
+      "seo_description": "エンゾメニブ 200 mg と 300 mg の CR/CRh 率と QTc 延長の差は信頼区間が 0 を含む。重み 0.92 で選ぶ用量が入れ替わる。抄録に無作為化の記載はない。",
+      "seo_title": "エンゾメニブ 2 用量比較の再解析"
+    },
+    "en": {
+      "title": "Can enzomenib's 200 mg vs 300 mg differences be told apart from chance?",
+      "summary": "Using ASH 2026 abstract 5152 (26 vs 30 patients), I computed exact intervals for CR/CRh 35% vs 43% and QTc prolongation 1 vs 4, and the weight at which a composite criterion switches dose.",
+      "seo_description": "Enzomenib 200 vs 300 mg: CR/CRh and QTc differences have 95% CIs spanning 0; a weighted criterion switches dose at 0.92. Randomization is not stated.",
+      "seo_title": "Enzomenib two-dose comparison reanalyzed"
+    }
+  },
+  "date": "2027-01-29",
+  "publish_at": "2027-01-29T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "4dd39006421ec0df8e9ea7afc245645f31a410b711c06533e9cda46dda946e27"
+  }
+}
