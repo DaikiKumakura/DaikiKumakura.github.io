@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "同じ休薬週でも併用する2剤の濃度の下がり方は異なる",
+      "summary": "アブトメチニブとデファクチニブの最終投与時刻と半減期から、休薬週の濃度減衰を比較する。"
+    },
+    "en": {
+      "title": "A shared rest week gives two drugs different concentration trajectories",
+      "summary": "A timing calculation compares parent-drug concentration decay during the shared rest week."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-31",
+  "math": false,
+  "publish_at": "2027-01-31T18:00:00+09:00",
+  "reviewed": {
+    "en": "e3e8123d7fe033546f381f0678a2f135dc7066728ab6b626a8d2a9746c898044"
+  }
+}

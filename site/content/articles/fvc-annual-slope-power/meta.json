@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "12週のFVC差から52週の年間傾きの検出力はどこまで分かるか",
+      "summary": "12週のFVC差を年間傾きと区別し、52週試験の検出力を仮定別に計算する。"
+    },
+    "en": {
+      "title": "What can a 12-week FVC difference tell us about power for a 52-week slope?",
+      "summary": "An illustrative power analysis separates a week-12 FVC difference from a 52-week slope effect."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-02-02",
+  "math": false,
+  "publish_at": "2027-02-02T09:00:00+09:00",
+  "reviewed": {
+    "en": "6e698fee9b10bdce3c37782dd275f3bd058184f0210a675758e315493bf34ad6"
+  }
+}
