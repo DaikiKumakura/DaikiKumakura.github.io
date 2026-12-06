@@ -96,6 +96,6 @@ k_La(C^*-C)=q(C)
 
 ## 参照
 
-1. <span id="ref-1"></span>Quint Y. [The Day After AI Drug Discovery](https://www.ark-biotech.com/insights/the-day-after-ai-drug-discovery) [Internet]. Ark Biotech; 2026 Oct 21 [cited 2026 Oct 30].
-2. <span id="ref-2"></span>Psichogios DC, Ungar LH. A hybrid neural network-first principles approach to process modeling. AIChE Journal. 1992;38(10):1499–1511. [doi:10.1002/aic.690381003](https://doi.org/10.1002/aic.690381003). Public abstract consulted.
-3. <span id="ref-3"></span>Rackauckas C, Ma Y, Martensen J, Warner C, Zubov K, Supekar R, et al. Universal Differential Equations for Scientific Machine Learning [Preprint]. arXiv; 2020. Version 4, revised 2021 Nov 2. [doi:10.48550/arXiv.2001.04385](https://doi.org/10.48550/arXiv.2001.04385). Public abstract consulted.
+1. <span id="ref-1"></span>Quint, Y. (2026, October 21). *The day after AI drug discovery*. Ark Biotech. [https://www.ark-biotech.com/insights/the-day-after-ai-drug-discovery](https://www.ark-biotech.com/insights/the-day-after-ai-drug-discovery) [Cited 2026 Oct 30.]
+2. <span id="ref-2"></span>Psichogios, D. C., & Ungar, L. H. (1992). A hybrid neural network‐first principles approach to process modeling. *AIChE Journal*, *38*(10), 1499–1511. [https://doi.org/10.1002/aic.690381003](https://doi.org/10.1002/aic.690381003) Public abstract consulted.
+3. <span id="ref-3"></span>Rackauckas, C., Ma, Y., Martensen, J., Warner, C., Zubov, K., Supekar, R., Skinner, D., Ramadhan, A., & Edelman, A. (2020). Universal differential equations for scientific machine learning. [https://doi.org/10.48550/arXiv.2001.04385](https://doi.org/10.48550/arXiv.2001.04385) Public abstract consulted.

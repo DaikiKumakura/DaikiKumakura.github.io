@@ -14,4 +14,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/sclc-tcell-abunda
 
 ## References
 
-1. <a id="ref-1"></a> Zhang Z, Wu D, Chen R, Zhai M, Yang F, Wang J, et al. Single-cell spatial transcriptomics reveals tumor microenvironment heterogeneity in primary and lymph node-metastatic small cell lung cancer. Cell Rep Med. 2026;102713. [Original source](https://pmc.ncbi.nlm.nih.gov/articles/PMC13130650/).
+1. <a id="ref-1"></a> Zhang, Z., Wu, D., Chen, R., Zhai, M., Yang, F., Wang, J., et al. (2026). Single-cell spatial transcriptomics reveals tumor microenvironment heterogeneity in primary and lymph node-metastatic small cell lung cancer. *Cell Reports Medicine*, 102713. [https://pmc.ncbi.nlm.nih.gov/articles/PMC13130650/](https://pmc.ncbi.nlm.nih.gov/articles/PMC13130650/)

@@ -27,6 +27,6 @@ Extract the ZIP and run `python analysis.py` with the Python standard library.
 
 ## References
 
-<span id="ref-1"></span>1. BridgeBio Oncology Therapeutics. Early clinical activity for BBO-11818 and BBO-10203. Form 8-K, Exhibit 99.1, November 30, 2026. [SEC filing](https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm)
+<span id="ref-1"></span>1. BridgeBio Oncology Therapeutics. (2026, November 30). *Early clinical activity for BBO-11818 and BBO-10203* (Form 8-K, Exhibit 99.1). U.S. Securities and Exchange Commission. [https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm](https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/d135292dex991.htm)
 
-<span id="ref-2"></span>2. BridgeBio Oncology Therapeutics. Corporate presentation, November 2026. Form 8-K, Exhibit 99.2. [BBO-11818, slide 14](https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/g135292ex99_2p14g1.jpg), [BBO-10203, slide 19](https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/g135292ex99_2p19g1.jpg)
+<span id="ref-2"></span>2. BridgeBio Oncology Therapeutics. (2026, November). *Corporate presentation, November 2026* (Form 8-K, Exhibit 99.2). U.S. Securities and Exchange Commission. [https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/g135292ex99_2p14g1.jpg](https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/g135292ex99_2p14g1.jpg) [BBO-11818, slide 14; BBO-10203, slide 19: [https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/g135292ex99_2p19g1.jpg](https://www.sec.gov/Archives/edgar/data/1869105/000119312526482019/g135292ex99_2p19g1.jpg).]

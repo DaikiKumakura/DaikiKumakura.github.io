@@ -26,5 +26,5 @@ Within-year repeats can also help estimate measurement error from real data ([2]
 
 ## References
 
-1. <a id="ref-1"></a>Dennis B, Ponciano JM, Lele SR, Taper ML, Staples DF. Estimating density dependence, process noise, and observation error. *Ecological Monographs*. 2006;76(3):323–341. [Article](https://doi.org/10.1890/0012-9615%282006%2976%5B323%3AEDDPNA%5D2.0.CO%3B2).
-2. <a id="ref-2"></a>Dennis B, Ponciano JM, Taper ML. Replicated sampling increases efficiency in monitoring biological populations. Ecology. 2010;91(2):610–620. [Article](https://doi.org/10.1890/08-1095.1).
+1. <a id="ref-1"></a>Dennis, B., Ponciano, J. M., Lele, S. R., Taper, M. L., & Staples, D. F. (2006). ESTIMATING DENSITY DEPENDENCE, PROCESS NOISE, AND OBSERVATION ERROR. *Ecological Monographs*, *76*(3), 323–341. [https://doi.org/10.1890/0012-9615%282006%2976%5B323%3AEDDPNA%5D2.0.CO%3B2](https://doi.org/10.1890/0012-9615%282006%2976%5B323%3AEDDPNA%5D2.0.CO%3B2)
+2. <a id="ref-2"></a>Dennis, B., Ponciano, J. M., & Taper, M. L. (2010). Replicated sampling increases efficiency in monitoring biological populations. *Ecology*, *91*(2), 610–620. [https://doi.org/10.1890/08-1095.1](https://doi.org/10.1890/08-1095.1)

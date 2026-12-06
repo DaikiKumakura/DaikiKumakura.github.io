@@ -22,4 +22,4 @@ $u=Yk_c C/X$、$L=Yk_c e$ と置き、商を微分すると $u'=aS(L-u)-bu-u^2$�
 
 ## 参照
 
-1. <a id="ref-1"></a> [Monod J. The growth of bacterial cultures. Annu Rev Microbiol. 1949;3:371–394.](https://doi.org/10.1146/annurev.mi.03.100149.002103)
+1. <a id="ref-1"></a> Monod, J. (1949). THE GROWTH OF BACTERIAL CULTURES. *Annual Review of Microbiology*, *3*(1), 371–394. [https://doi.org/10.1146/annurev.mi.03.100149.002103](https://doi.org/10.1146/annurev.mi.03.100149.002103)

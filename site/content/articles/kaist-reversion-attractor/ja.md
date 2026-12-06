@@ -126,10 +126,10 @@ HT29では、増殖プログラムの低下が、ノックダウンの2つ目の
 
 ## 参照 {#_5}
 
-1. <span id="ref-1"></span>Gong JR, Lee CK, Kim HM, Kim J, Jeon J, Park S, et al. Control of Cellular Differentiation Trajectories for Cancer Reversion. Advanced Science. 2025;12(3):2402132. [doi:10.1002/advs.202402132](https://doi.org/10.1002/advs.202402132).
-2. <span id="ref-2"></span>Shin D, Gong JR, Jeong SD, Cho Y, Kim HP, Kim TY, et al. Attractor Landscape Analysis Reveals a Reversion Switch in the Transition of Colorectal Tumorigenesis. Advanced Science. 2025;12(8):2412503. [doi:10.1002/advs.202412503](https://doi.org/10.1002/advs.202412503).
-3. <span id="ref-3"></span>National Center for Biotechnology Information. GSE327208 [RNA-seq dataset]. Gene Expression Omnibus. [Accession](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE327208).
-4. <span id="ref-4"></span>Correction to “Control of Cellular Differentiation Trajectories for Cancer Reversion”. Advanced Science. 2026;13(36):e75708. [doi:10.1002/advs.75708](https://doi.org/10.1002/advs.75708).
-5. <span id="ref-5"></span>Enrichr, Tabula Sapiens, PanglaoDB and MSigDB. Cell-type and Hallmark gene-set resources [Gene sets]. Versions and retrieved-file SHA-256 hashes recorded in the analysis distribution. [Enrichr libraries](https://maayanlab.cloud/Enrichr/#libraries); [MSigDB Hallmark](https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp#H).
+1. <span id="ref-1"></span>Gong, J., Lee, C., Kim, H., Kim, J., Jeon, J., Park, S., & Cho, K. (2024). Control of cellular differentiation trajectories for cancer reversion. *Advanced Science*, *12*(3), Article 2402132. [https://doi.org/10.1002/advs.202402132](https://doi.org/10.1002/advs.202402132)
+2. <span id="ref-2"></span>Shin, D., Gong, J., Jeong, S. D., Cho, Y., Kim, H., Kim, T., & Cho, K. (2025). Attractor landscape analysis reveals a reversion switch in the transition of colorectal tumorigenesis. *Advanced Science*, *12*(8), Article 2412503. [https://doi.org/10.1002/advs.202412503](https://doi.org/10.1002/advs.202412503)
+3. <span id="ref-3"></span>National Center for Biotechnology Information. (n.d.). *GSE327208* [RNA-seq data set]. Gene Expression Omnibus. [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE327208](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE327208)
+4. <span id="ref-4"></span>(2026). Correction to “control of cellular differentiation trajectories for cancer reversion”. *Advanced Science*, *13*(36), Article e75708. [https://doi.org/10.1002/advs.75708](https://doi.org/10.1002/advs.75708)
+5. <span id="ref-5"></span>Enrichr, Tabula Sapiens, PanglaoDB, & MSigDB. (n.d.). *Cell-type and Hallmark gene-set resources* [Data set; gene sets]. [https://maayanlab.cloud/Enrichr/#libraries](https://maayanlab.cloud/Enrichr/#libraries) [Versions and retrieved-file SHA-256 hashes recorded in the analysis distribution. MSigDB Hallmark: [https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp#H](https://www.gsea-msigdb.org/gsea/msigdb/human/collections.jsp#H).]
 
 <span id="_4"></span>

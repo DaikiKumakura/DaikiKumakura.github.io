@@ -102,7 +102,7 @@ EC_{50}(S)=EC_{50}(0)\left(1+\frac{S}{K_{\mathrm{app}}}\right)
 
 ## 参照
 
-1. <span id="ref-1"></span>Snell D, Gunde T, Warmuth S, et al. An engineered T-cell engager with selectivity for high mesothelin-expressing cells and activity in the presence of soluble mesothelin. *OncoImmunology*. 2023;12:2233401. [doi:10.1080/2162402X.2023.2233401](https://doi.org/10.1080/2162402X.2023.2233401). Original source: CC BY-NC 4.0. Changes: experimental mean-marker digitization, model fitting, withheld-condition prediction, reading sensitivity and new figures.
+1. <span id="ref-1"></span>Snell, D., Gunde, T., Warmuth, S., Chatterjee, B., Brock, M., Hess, C., Johansson, M., Simonin, A., Spiga, F. M., Weinert, C., Kirk, N., Bassler, N., Campos Carrascosa, L., Flückiger, N., Heiz, R., Wagen, S., Giezendanner, N., Alberti, A., Yaman, Y., . . . Urech, D. (2023). An engineered T-cell engager with selectivity for high mesothelin-expressing cells and activity in the presence of soluble mesothelin. *OncoImmunology*, *12*(1), Article 2233401. [https://doi.org/10.1080/2162402X.2023.2233401](https://doi.org/10.1080/2162402X.2023.2233401) Original source: CC BY-NC 4.0. Changes: experimental mean-marker digitization, model fitting, withheld-condition prediction, reading sensitivity and new figures.
 
 ## Cite this article
 

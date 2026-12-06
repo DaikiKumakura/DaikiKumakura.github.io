@@ -25,5 +25,5 @@
 
 ## 参照
 
-1. <a id="ref-1"></a> [Normalized membrane ratio of TROP2 as a predictor of clinical outcomes with datopotamab deruxtecan in non-small-cell lung cancer](https://doi.org/10.1038/s41591-026-04716-9). Nature Medicine (2026), Fig. 4.
-2. <a id="ref-2"></a> AstraZeneca. TROPION-Lung01 exploratory biomarker analysis. 2024. [WCLC analysis table](https://www.astrazeneca.se/media/pressmeddelanden/svenska_pressmeddelanden/2024/novel-computational-pathology-based-trop2-biomarker-for-datopota.html).
+1. <a id="ref-1"></a> Garassino, M. C., Ahn, M.-J., Schick, M., Kapil, A., Paz-Ares, L., Lisberg, A., Johnson, M. L., Pérol, M., Shimizu, T., Heist, R., Spira, A., Okamoto, I., Girard, N., Cornelissen, R., Pons-Tostivint, E., Hong, M. H., Zwirtes, R., Chiaverelli, R., Rebelatto, M., . . . Sands, J. (2026). Normalized membrane ratio of TROP2 as a predictor of clinical outcomes with datopotamab deruxtecan in non-small-cell lung cancer. *Nature Medicine*. [https://doi.org/10.1038/s41591-026-04716-9](https://doi.org/10.1038/s41591-026-04716-9) Nature Medicine (2026), Fig. 4.
+2. <a id="ref-2"></a> AstraZeneca. (2024). *TROPION-Lung01 exploratory biomarker analysis*. [https://www.astrazeneca.se/media/pressmeddelanden/svenska_pressmeddelanden/2024/novel-computational-pathology-based-trop2-biomarker-for-datopota.html](https://www.astrazeneca.se/media/pressmeddelanden/svenska_pressmeddelanden/2024/novel-computational-pathology-based-trop2-biomarker-for-datopota.html) [WCLC analysis table.]

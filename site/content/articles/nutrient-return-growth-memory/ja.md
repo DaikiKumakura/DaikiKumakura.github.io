@@ -32,4 +32,4 @@ $$
 
 ## 参照
 
-1. <a id="ref-1"></a> Nguyen J, Fernandez V, Pontrelli S, Sauer U, Ackermann M, Stocker R. A distinct growth physiology enhances bacterial growth under rapid nutrient fluctuations. Nat Commun. 2021;12:3662. [DOI](https://doi.org/10.1038/s41467-021-23439-8) · [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8209047/).
+1. <a id="ref-1"></a> Nguyen, J., Fernandez, V., Pontrelli, S., Sauer, U., Ackermann, M., & Stocker, R. (2021). A distinct growth physiology enhances bacterial growth under rapid nutrient fluctuations. *Nature Communications*, *12*(1), Article 3662. [https://doi.org/10.1038/s41467-021-23439-8](https://doi.org/10.1038/s41467-021-23439-8) · [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8209047/).

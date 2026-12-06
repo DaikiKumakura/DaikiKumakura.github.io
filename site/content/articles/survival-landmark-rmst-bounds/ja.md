@@ -24,5 +24,5 @@ DeLLphi-304の延長追跡では、tarlatamab群と化学療法群の全生存�
 
 ## 参照
 
-1. <a id="ref-1"></a> Rudin CM, Ahn MJ, Schuler M, Blackhall FH, Mountzios G, Yoshida T, et al. Extended follow-up of tarlatamab in patients with small-cell lung cancer after platinum-based chemotherapy in the randomized phase III DeLLphi-304 study. Ann Oncol. 2026. [doi:10.1016/j.annonc.2026.10.095](https://doi.org/10.1016/j.annonc.2026.10.095).
-2. <a id="ref-2"></a> Zhao L, Claggett B, Tian L, Uno H, Pfeffer MA, Solomon SD, et al. On the restricted mean survival time curve in survival analysis. Biometrics. 2016;72(1):215–221. [doi:10.1111/biom.12384](https://doi.org/10.1111/biom.12384).
+1. <a id="ref-1"></a> Rudin, C., Ahn, M.-J., Schuler, M., Blackhall, F., Mountzios, G., Yoshida, T., Sun, L., Cho, B., Lugini, A., Arulananda, S., Punekar, S., Rocha, P., Paz-Ares, L., Mazières, J., Gümüş, M., Demirci, U., Huang, S., Abidi, B., Patil, U., & Zhu, B. (2026). Extended follow-up of tarlatamab in patients with small-cell lung cancer after platinum-based chemotherapy in the randomized phase III DeLLphi-304 study. *Annals of Oncology*, *37*(12), 1669–1675. [https://doi.org/10.1016/j.annonc.2026.10.095](https://doi.org/10.1016/j.annonc.2026.10.095)
+2. <a id="ref-2"></a> Zhao, L., Claggett, B., Tian, L., Uno, H., Pfeffer, M. A., Solomon, S. D., Trippa, L., & Wei, L. J. (2015). On the restricted mean survival time curve in survival analysis. *Biometrics*, *72*(1), 215–221. [https://doi.org/10.1111/biom.12384](https://doi.org/10.1111/biom.12384)

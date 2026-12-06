@@ -50,6 +50,6 @@ The artificial example and its conditional probabilities are recorded under `lin
 
 ## References
 
-1. <a id="ref-1"></a> Gowri G, Fishman N, Colgan WN, Wang M, Kijima Y, Kumar SA, et al. Learning developmental dynamics from lineage context [Preprint]. arXiv; 2026. Version 1, submitted 2026 Oct 29. [https://doi.org/10.48550/arXiv.2610.40447](https://doi.org/10.48550/arXiv.2610.40447).
+1. <a id="ref-1"></a> Gowri, G., Fishman, N., Colgan, W. N., Wang, M., Kijima, Y., Kumar, S. A., Zimin, A., Koblan, L. W., Zitnik, M., Smith, Z. D., Bates, S., Rigollet, P., & Weissman, J. S. (2026). Learning developmental dynamics from lineage context. [https://doi.org/10.48550/arXiv.2610.40447](https://doi.org/10.48550/arXiv.2610.40447)
 
-2. <a id="ref-2"></a> Lineage inpainting authors. Lineage inpainting: notes [Internet]. 2026 [cited 2026 Nov 8]. [Author's technical notes](https://lineageinpainting.info/notes/).
+2. <a id="ref-2"></a> Lineage inpainting authors. (2026). *Lineage inpainting: Notes*. [https://lineageinpainting.info/notes/](https://lineageinpainting.info/notes/) [Author's technical notes; cited 2026 Nov 8.]

@@ -85,10 +85,10 @@ $$
 ## 参照 {#references}
 
 <span id="ref-1"></span>
-1. Anand N [@navvye]. Announcement of Atomwell and its extraction evaluation [description of X thread]. 2026 Oct 19 [cited 2026 Nov 01]. [Post](https://x.com/navvye/status/2112219726474564019).
+1. Anand, N. [@navvye]. (2026, October 19). *Announcement of Atomwell and its extraction evaluation* [Post; X thread]. X. [https://x.com/navvye/status/2112219726474564019](https://x.com/navvye/status/2112219726474564019) [Cited 2026 Nov 01.]
 
 <span id="ref-2"></span>
-2. Anand N, Goel R. The Bitter Lesson for Biology [Internet]. Bindwell; 2026 Oct 18 [cited 2026 Nov 01]. [Technical blog](https://bindwell.com/posts/the-bitter-lesson-for-biology).
+2. Anand, N., & Goel, R. (2026, October 18). *The bitter lesson for biology* [Technical blog]. Bindwell. [https://bindwell.com/posts/the-bitter-lesson-for-biology](https://bindwell.com/posts/the-bitter-lesson-for-biology) [Cited 2026 Nov 01.]
 
 <span id="ref-3"></span>
-3. Schilling-Wilhelmi M, Ríos-García M, Shabih S, Gil MV, Miret S, Koch CT, et al. From text to insight: large language models for chemical data extraction. Chem Soc Rev. 2025;54:1125–1150. [doi:10.1039/D4CS00913D](https://doi.org/10.1039/D4CS00913D).
+3. Schilling-Wilhelmi, M., Ríos-García, M., Shabih, S., Gil, M. V., Miret, S., Koch, C. T., Márquez, J. A., & Jablonka, K. M. (2025). From text to insight: Large language models for chemical data extraction. *Chemical Society Reviews*, *54*(3), 1125–1150. [https://doi.org/10.1039/D4CS00913D](https://doi.org/10.1039/D4CS00913D)

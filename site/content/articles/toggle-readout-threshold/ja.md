@@ -16,4 +16,4 @@ Yeungらは、遺伝子の配置と向きが合成遺伝子回路の発現に関
 
 ## 参照
 
-1. <a id="ref-1"></a> Yeung E, Dy AJ, Martin KB, Ng AH, Del Vecchio D, Beck JL, et al. Biophysical constraints arising from compositional context in synthetic gene networks. Cell Syst. 2017;5(1):11–24.e12. [DOI](https://doi.org/10.1016/j.cels.2017.06.001).
+1. <a id="ref-1"></a> Yeung, E., Dy, A. J., Martin, K. B., Ng, A. H., Del Vecchio, D., Beck, J. L., Collins, J. J., & Murray, R. M. (2017). Biophysical constraints arising from compositional context in synthetic gene networks. *Cell Systems*, *5*(1), 11–24.e12. [https://doi.org/10.1016/j.cels.2017.06.001](https://doi.org/10.1016/j.cels.2017.06.001)

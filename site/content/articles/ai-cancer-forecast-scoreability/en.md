@@ -22,13 +22,13 @@ If a probability of 0.70 were registered for this illustrative event, the Brier 
 ## References
 
 <a id="ref-1"></a>
-1. Amodei D. [Machines of Loving Grace](https://darioamodei.com/essay/machines-of-loving-grace). October 2024, §§ Basic assumptions and framework, Biology and health.
+1. Amodei, D. (2024, October). *Machines of loving grace*. [https://darioamodei.com/essay/machines-of-loving-grace](https://darioamodei.com/essay/machines-of-loving-grace) [§§ Basic assumptions and framework, Biology and health.]
 
 <a id="ref-2"></a>
-2. Amodei D. [We Must Pace the Frontier](https://wemustpacethefrontier.com/). September 2026, introduction.
+2. Amodei, D. (2026, September). *We must pace the frontier*. [https://wemustpacethefrontier.com/](https://wemustpacethefrontier.com/) [Introduction.]
 
 <a id="ref-3"></a>
-3. National Cancer Institute. [Cancer Prognosis](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis).
+3. National Cancer Institute. (n.d.). *Cancer prognosis*. [https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)
 
 <a id="ref-4"></a>
-4. SEER Surveillance Research Program. [Measures of Cancer Survival](https://surveillance.cancer.gov/survival/measures.html).
+4. SEER Surveillance Research Program. (n.d.). *Measures of cancer survival*. [https://surveillance.cancer.gov/survival/measures.html](https://surveillance.cancer.gov/survival/measures.html)

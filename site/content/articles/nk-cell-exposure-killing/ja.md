@@ -12,4 +12,4 @@ Fioreらは、[Fig. 3](https://www.nature.com/articles/s41392-026-02827-w#Fig3)�
 
 ## 参照
 
-1. <a id="ref-1"></a> Fiore PF, Forcelloni S, Moretta L, Assenza MR, Orecchia P, Bilotta MT, et al. Multifunctional-engineered NK cells overcome tumor immunosuppression by combining PD-L1 and HLA-E targeting and endogenous IL15 production. Signal Transduct Target Ther. 2026;11:269. [DOI](https://doi.org/10.1038/s41392-026-02827-w).
+1. <a id="ref-1"></a> Fiore, P. F., Forcelloni, S., Moretta, L., Assenza, M. R., Orecchia, P., Bilotta, M. T., Machwirth, M., Shpati, T., Sanvi, L. W., Haas, D., Vitozzi, S., Giansanti, M., Nazio, F., Tumino, N., Caruana, I., & Vacca, P. (2026). Multifunctional-engineered NK cells overcome tumor immunosuppression by combining PD-L1 and HLA-E targeting and endogenous IL15 production. *Signal Transduction and Targeted Therapy*, *11*(1), Article 269. [https://doi.org/10.1038/s41392-026-02827-w](https://doi.org/10.1038/s41392-026-02827-w)

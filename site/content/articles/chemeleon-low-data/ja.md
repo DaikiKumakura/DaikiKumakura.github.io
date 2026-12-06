@@ -114,16 +114,16 @@ CheMeleonには、公開Chempropからの大きな改善と、公開RFからの�
 ## 参照
 
 <a id="ref-1"></a>
-1. Chandler DL. How to predict the behavior of molecules from scant data [Internet]. MIT News; 2026 Nov 6 [cited 2026 Nov 11]. [Article](https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106).
+1. Chandler, D. L. (2026, November 6). *How to predict the behavior of molecules from scant data*. MIT News. [https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106](https://news.mit.edu/2026/how-to-predict-molecule-behavior-with-scant-data-1106) [Cited 2026 Nov 11.]
 
 <a id="ref-2"></a>
-2. Burns JW, Zalte AS, Abreu CRA, Sieg J, Feldmann C, Mathea M, et al. Deep Learning Foundation Models for Low-Data Regimes from Classical Molecular Descriptors. Journal of Chemical Information and Modeling. 2026;66(17):10692–10701. [doi:10.1021/acs.jcim.6c01546](https://doi.org/10.1021/acs.jcim.6c01546).
+2. Burns, J. W., Zalte, A. S., Abreu, C. R. A., Sieg, J., Feldmann, C., Mathea, M., & Green, W. H. (2026). Deep learning foundation models for low-data regimes from classical molecular descriptors. *Journal of Chemical Information and Modeling*, *66*(17), 10692–10701. [https://doi.org/10.1021/acs.jcim.6c01546](https://doi.org/10.1021/acs.jcim.6c01546)
 
 <a id="ref-3"></a>
-3. Burns JW, Zalte AS, Abreu CRA, Sieg J, Feldmann C, Mathea M, et al. Deep Learning Foundation Models from Classical Molecular Descriptors [Preprint]. arXiv; 2026. Version 2, February 9, 2026. [arXiv:2506.15792v2](https://arxiv.org/html/2506.15792v2).
+3. Burns, J. W., Zalte, A. S., Abreu, C. R. A., Sieg, J., Feldmann, C., Mathea, M., et al. (2026, February 9). *Deep learning foundation models from classical molecular descriptors* (arXiv:2506.15792v2; Version 2) [Preprint]. arXiv. [https://arxiv.org/html/2506.15792v2](https://arxiv.org/html/2506.15792v2)
 
 <a id="ref-4"></a>
-4. CheMeleon contributors. CheMeleon [Software and benchmark results]. GitHub. Snapshot b5e5bd88a7070c3f278e7e65e85b792617bf125c [cited 2026 Nov 11]. [Repository](https://github.com/JacksonBurns/chemeleon/tree/b5e5bd88a7070c3f278e7e65e85b792617bf125c).
+4. CheMeleon contributors. (n.d.). *CheMeleon* [Computer software and benchmark results]. GitHub. [https://github.com/JacksonBurns/chemeleon/tree/b5e5bd88a7070c3f278e7e65e85b792617bf125c](https://github.com/JacksonBurns/chemeleon/tree/b5e5bd88a7070c3f278e7e65e85b792617bf125c) [Snapshot b5e5bd88a7070c3f278e7e65e85b792617bf125c; cited 2026 Nov 11.]
 
 <a id="ref-5"></a>
-5. MoleculeACE contributors. MoleculeACE benchmark data [Dataset]. GitHub. Snapshot 7e6de0bd2968c56589c580f2a397f01c531ede26 [cited 2026 Nov 11]. [Benchmark tables](https://github.com/molML/MoleculeACE/tree/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data).
+5. MoleculeACE contributors. (n.d.). *MoleculeACE benchmark data* [Data set]. GitHub. [https://github.com/molML/MoleculeACE/tree/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data](https://github.com/molML/MoleculeACE/tree/7e6de0bd2968c56589c580f2a397f01c531ede26/MoleculeACE/Data/benchmark_data) [Benchmark tables; snapshot 7e6de0bd2968c56589c580f2a397f01c531ede26; cited 2026 Nov 11.]

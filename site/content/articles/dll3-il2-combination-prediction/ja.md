@@ -100,7 +100,7 @@ B16では開始時と併用後の体積がゼロ目盛に近く、1ピクセル�
 
 ## 参照
 
-1. <span id="ref-1"></span>Obenaus M, Poupault CL, McGinnis CS, Prange C, Jiang H, Su LL, et al. T cell engagers control solid tumors through clonal replacement and IL2-driven effector differentiation of CD8 T cells [Preprint]. bioRxiv; 2026. Version 2, posted 2026 Jan 27. [Version 2](https://www.biorxiv.org/content/10.64898/2025.12.04.692214v2). [doi:10.64898/2025.12.04.692214](https://doi.org/10.64898/2025.12.04.692214).
+1. <span id="ref-1"></span>Obenaus, M., Poupault, C. L., McGinnis, C. S., Prange, C., Jiang, H., Su, L. L., Chen, X., Miao, Z., Muldoon, J. J., Yao, W., Waghray, D., Sun, Q., Eyquem, J., Hernández-López, R. A., Satpathy, A. T., Sage, J., & Garcia, K. C. (2025, December 6). *T cell engagers control solid tumors through clonal replacement and IL2-driven effector differentiation of CD8 T cells* [Preprint]. openRxiv. [https://doi.org/10.64898/2025.12.04.692214v2](https://doi.org/10.64898/2025.12.04.692214v2) [doi:10.64898/2025.12.04.692214](https://doi.org/10.64898/2025.12.04.692214).
 
 
 <span id="cite-this-article"></span>

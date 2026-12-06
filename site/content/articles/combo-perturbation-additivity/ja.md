@@ -175,10 +175,10 @@ Fが0.2を超えた27組を、Fの大きい順に挙げる。
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Roohani Y, Huang K, Leskovec J. Predicting transcriptional outcomes of novel multigene perturbations with GEARS. Nature Biotechnology. 2024;42(6):927-935. [doi:10.1038/s41587-023-01905-6](https://doi.org/10.1038/s41587-023-01905-6).
-2. <span id="ref-2"></span>Ahlmann-Eltze C, Huber W, Anders S. Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. Nature Methods. 2025;22(8):1657-1661. [doi:10.1038/s41592-025-02772-6](https://doi.org/10.1038/s41592-025-02772-6).
-3. <span id="ref-3"></span>Norman TM, Horlbeck MA, Replogle JM, Ge AY, Xu A, Jost M, et al. Exploring genetic interaction manifolds constructed from rich single-cell phenotypes. Science. 2019;365(6455):786-793. [doi:10.1126/science.aax4438](https://doi.org/10.1126/science.aax4438).
-4. <span id="ref-4"></span>Peidli S, Green TD, Shen C, Gross T, Min J, Garda S, et al. scPerturb: harmonized single-cell perturbation data. Nature Methods. 2024;21(3):531-540. [doi:10.1038/s41592-023-02144-y](https://doi.org/10.1038/s41592-023-02144-y). Data: [Zenodo](https://doi.org/10.5281/zenodo.7041849), CC BY 4.0.
+1. <span id="ref-1"></span>Roohani, Y., Huang, K., & Leskovec, J. (2023). Predicting transcriptional outcomes of novel multigene perturbations with GEARS. *Nature Biotechnology*, *42*(6), 927–935. [https://doi.org/10.1038/s41587-023-01905-6](https://doi.org/10.1038/s41587-023-01905-6)
+2. <span id="ref-2"></span>Ahlmann-Eltze, C., Huber, W., & Anders, S. (2025). Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. *Nature Methods*, *22*(8), 1657–1661. [https://doi.org/10.1038/s41592-025-02772-6](https://doi.org/10.1038/s41592-025-02772-6)
+3. <span id="ref-3"></span>Norman, T. M., Horlbeck, M. A., Replogle, J. M., Ge, A. Y., Xu, A., Jost, M., Gilbert, L. A., & Weissman, J. S. (2019). Exploring genetic interaction manifolds constructed from rich single-cell phenotypes. *Science*, *365*(6455), 786–793. [https://doi.org/10.1126/science.aax4438](https://doi.org/10.1126/science.aax4438)
+4. <span id="ref-4"></span>Peidli, S., Green, T. D., Shen, C., Gross, T., Min, J., Garda, S., Yuan, B., Schumacher, L. J., Taylor-King, J. P., Marks, D. S., Luna, A., Blüthgen, N., & Sander, C. (2024). scPerturb: Harmonized single-cell perturbation data. *Nature Methods*, *21*(3), 531–540. [https://doi.org/10.1038/s41592-023-02144-y](https://doi.org/10.1038/s41592-023-02144-y) Data: [Zenodo](https://doi.org/10.5281/zenodo.7041849), CC BY 4.0.
 
 <span id="1"></span>
 <span id="2"></span>

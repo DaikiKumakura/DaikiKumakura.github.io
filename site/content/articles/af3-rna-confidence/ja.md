@@ -63,6 +63,6 @@ AlphaFold 3のRNA予測を読むとき、タンパク質の形が正しいこと
 
 ## 参照
 
-1. <a id="ref-1"></a> Tennie IK, Uhl M, Franke JKH, Backofen R, Runge F. AlphaFold 3 Prediction Accuracy and Reliability across RNA Structures and Protein-RNA Interfaces [Preprint]. bioRxiv; 2026. Version 1, posted 2026 Nov 4. [https://doi.org/10.64898/2026.11.02.763690](https://doi.org/10.64898/2026.11.02.763690).
+1. <a id="ref-1"></a> Tennie, I. K., Uhl, M., Franke, J. K., Backofen, R., & Runge, F. (2026, November 4). *AlphaFold 3 prediction accuracy and reliability across RNA structures and protein–RNA interfaces* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.11.02.763690](https://doi.org/10.64898/2026.11.02.763690)
 
-2. <a id="ref-2"></a> Tennie IK, Uhl M, Franke JKH, Backofen R, Runge F. RNA-Protein-3D-Structure-Evaluation [Software and data documentation]. 2026. Paper-associated tag v1.0.1 [cited 2026 Nov 8]. [Repository](https://github.com/automl/RNA-Protein-3D-Structure-Evaluation).
+2. <a id="ref-2"></a> Tennie, I. K., Uhl, M., Franke, J. K. H., Backofen, R., & Runge, F. (2026). *RNA-Protein-3D-Structure-Evaluation* (Version 1.0.1) [Computer software and data documentation]. GitHub. [https://github.com/automl/RNA-Protein-3D-Structure-Evaluation](https://github.com/automl/RNA-Protein-3D-Structure-Evaluation) [Paper-associated tag v1.0.1; cited 2026 Nov 8.]

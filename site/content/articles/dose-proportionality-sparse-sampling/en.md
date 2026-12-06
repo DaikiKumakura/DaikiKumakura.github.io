@@ -128,7 +128,7 @@ No subject-level data were used. The companion contains the simulation (`simulat
 
 ## References {#article-references}
 
-1. <span id="ref-1"></span>Smith BP, Vandenhende FR, DeSante KA, Farid NA, Welch PA, Callaghan JT, et al. Confidence interval criteria for assessment of dose proportionality. Pharm Res. 2000;17(10):1278–1283. [doi:10.1023/A:1026451721686](https://doi.org/10.1023/A:1026451721686)
-2. <span id="ref-2"></span>Hummel J, McKendrick S, Brindley C, French R. Exploratory assessment of dose proportionality: review of current approaches and proposal for a practical criterion. Pharm Stat. 2009;8(1):38–49. [doi:10.1002/pst.326](https://doi.org/10.1002/pst.326)
-3. <span id="ref-3"></span>Schnell S, Mendoza C. Closed form solution for time-dependent enzyme kinetics. J Theor Biol. 1997;187(2):207–212. [doi:10.1006/jtbi.1997.0425](https://doi.org/10.1006/jtbi.1997.0425)
-4. <span id="ref-4"></span>R Core Team. R: A language and environment for statistical computing [Software]. 2026. Version 4.5.3. [R Project](https://www.r-project.org/)
+1. <span id="ref-1"></span>Smith, B. P., Vandenhende, F. R., DeSante, K. A., Farid, N. A., Welch, P. A., Callaghan, J. T., & Forgue, S. T. (2000). Confidence interval criteria for assessment of dose proportionality. *Pharmaceutical Research*, *17*(10), 1278–1283. [https://doi.org/10.1023/A:1026451721686](https://doi.org/10.1023/A:1026451721686)
+2. <span id="ref-2"></span>Hummel, J., McKendrick, S., Brindley, C., & French, R. (2008). Exploratory assessment of dose proportionality: Review of current approaches and proposal for a practical criterion. *Pharmaceutical Statistics*, *8*(1), 38–49. [https://doi.org/10.1002/pst.326](https://doi.org/10.1002/pst.326)
+3. <span id="ref-3"></span>Schnell, S., & Mendoza, C. (1997). Closed form solution for time-dependent enzyme kinetics. *Journal of Theoretical Biology*, *187*(2), 207–212. [https://doi.org/10.1006/jtbi.1997.0425](https://doi.org/10.1006/jtbi.1997.0425)
+4. <span id="ref-4"></span>R Core Team. (2026). *R: A language and environment for statistical computing* (Version 4.5.3) [Computer software]. [https://www.r-project.org/](https://www.r-project.org/)

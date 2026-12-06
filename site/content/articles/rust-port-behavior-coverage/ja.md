@@ -21,4 +21,4 @@
 
 ## 参照
 
-1. <a id="ref-1"></a> Yaman E. Rust Anything: How it works. GitHub. Accessed 2026-12-01. [Project README](https://github.com/erkamyaman/rust-anything/blob/63d9199d0571f87016c71a14c0ed9003193594fe/README.md#how-it-works).
+1. <a id="ref-1"></a> Yaman, E. (n.d.). *Rust Anything: How it works* [Software documentation]. GitHub. [https://github.com/erkamyaman/rust-anything/blob/63d9199d0571f87016c71a14c0ed9003193594fe/README.md#how-it-works](https://github.com/erkamyaman/rust-anything/blob/63d9199d0571f87016c71a14c0ed9003193594fe/README.md#how-it-works) [Project README; accessed 2026-12-01.]

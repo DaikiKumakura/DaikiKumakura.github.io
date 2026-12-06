@@ -144,10 +144,10 @@
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Carvalho CM, Polson NG, Scott JG. The horseshoe estimator for sparse signals. Biometrika. 2010;97(2):465–480. [doi:10.1093/biomet/asq017](https://doi.org/10.1093/biomet/asq017)
-2. <span id="ref-2"></span>Makalic E, Schmidt DF. A simple sampler for the horseshoe estimator. IEEE Signal Process Lett. 2016;23(1):179–182. [doi:10.1109/LSP.2015.2503725](https://doi.org/10.1109/LSP.2015.2503725)
-3. <span id="ref-3"></span>Venables WN, Ripley BD. Modern applied statistics with S. 4th ed. New York: Springer; 2002. [doi:10.1007/978-0-387-21706-2](https://doi.org/10.1007/978-0-387-21706-2)
-4. <span id="ref-4"></span>Albert JH, Chib S. Bayesian analysis of binary and polychotomous response data. J Am Stat Assoc. 1993;88(422):669–679. [doi:10.1080/01621459.1993.10476321](https://doi.org/10.1080/01621459.1993.10476321)
-5. <span id="ref-5"></span>Friedman J, Hastie T, Tibshirani R. Regularization paths for generalized linear models via coordinate descent. J Stat Softw. 2010;33(1):1–22. [doi:10.18637/jss.v033.i01](https://doi.org/10.18637/jss.v033.i01)
-6. <span id="ref-6"></span>Firth D. Bias reduction of maximum likelihood estimates. Biometrika. 1993;80(1):27–38. [doi:10.1093/biomet/80.1.27](https://doi.org/10.1093/biomet/80.1.27)
-7. <span id="ref-7"></span>R Core Team. R: A language and environment for statistical computing [Software]. 2026. Version 4.5.3. [R Project](https://www.r-project.org/)
+1. <span id="ref-1"></span>Carvalho, C. M., Polson, N. G., & Scott, J. G. (2010). The horseshoe estimator for sparse signals. *Biometrika*, *97*(2), 465–480. [https://doi.org/10.1093/biomet/asq017](https://doi.org/10.1093/biomet/asq017)
+2. <span id="ref-2"></span>Makalic, E., & Schmidt, D. F. (2016). A simple sampler for the horseshoe estimator. *IEEE Signal Processing Letters*, *23*(1), 179–182. [https://doi.org/10.1109/LSP.2015.2503725](https://doi.org/10.1109/LSP.2015.2503725)
+3. <span id="ref-3"></span>Venables, W. N., & Ripley, B. D. (2002). *Modern applied statistics with S*. Springer New York. [https://doi.org/10.1007/978-0-387-21706-2](https://doi.org/10.1007/978-0-387-21706-2)
+4. <span id="ref-4"></span>Albert, J. H., & Chib, S. (1993). Bayesian analysis of binary and polychotomous response data. *Journal of the American Statistical Association*, *88*(422), 669–679. [https://doi.org/10.1080/01621459.1993.10476321](https://doi.org/10.1080/01621459.1993.10476321)
+5. <span id="ref-5"></span>Friedman, J., Hastie, T., & Tibshirani, R. (2010). Regularization paths for generalized linear models via coordinate descent. *Journal of Statistical Software*, *33*(1). [https://doi.org/10.18637/jss.v033.i01](https://doi.org/10.18637/jss.v033.i01)
+6. <span id="ref-6"></span>FIRTH, D. (1993). Bias reduction of maximum likelihood estimates. *Biometrika*, *80*(1), 27–38. [https://doi.org/10.1093/biomet/80.1.27](https://doi.org/10.1093/biomet/80.1.27)
+7. <span id="ref-7"></span>R Core Team. (2026). *R: A language and environment for statistical computing* (Version 4.5.3) [Computer software]. [https://www.r-project.org/](https://www.r-project.org/)

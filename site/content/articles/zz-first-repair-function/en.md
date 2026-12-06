@@ -108,7 +108,7 @@ Sources were checked on 18 October 2026. The released expression matrix is the Z
 ## References {#references}
 
 <span id="ref-1"></span>
-1. Zacchi F, Castro E, Imbach K, Rodriguez-Vida A, Simonetti S, Mellado B, et al. Talazoparib plus enzalutamide in high-volume metastatic hormone-naive prostate cancer: a randomized phase 2 trial. Nature Medicine. Published online 14 October 2026. [doi:10.1038/s41591-026-04671-5](https://doi.org/10.1038/s41591-026-04671-5).
+1. Zacchi, F., Castro, E., Imbach, K., Rodriguez-Vida, A., Simonetti, S., Mellado, B., Mir Arnau, G., Aguilar, D., Castellano, D., Climent, M. A., Ramos, M. J., Borque-Fernando, A., Guerrero, J. A., Gonzalez-Alonso, P., Perez-Escuredo, J., Izquierdo, V., Saez, M. I., Domenech, H., Arce-Gallego, S., . . . Mateo, J. (2026). Talazoparib plus enzalutamide in high-volume metastatic hormone-naive prostate cancer: A randomized phase 2 trial. *Nature Medicine*, *32*(11), 4079–4090. [https://doi.org/10.1038/s41591-026-04671-5](https://doi.org/10.1038/s41591-026-04671-5)
 
 <span id="ref-2"></span>
-2. Zacchi F, Imbach K, Aguilar D, Mir Arnau G, Mateo J. Talazoparib plus enzalutamide in high-volume metastatic hormone-naïve prostate cancer (ZZ-FIRST): a randomized phase 2 clinical trial. Zenodo. 2026. Dataset; record 21218835. [doi:10.5281/zenodo.21218835](https://doi.org/10.5281/zenodo.21218835).
+2. Zacchi, F., Imbach, K., Aguilar, D., Mir Arnau, G., & Mateo, J. (2026). *Talazoparib plus enzalutamide in high-volume metastatic hormone-naïve prostate cancer (ZZ-FIRST): A randomized phase 2 clinical trial* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.21218835](https://doi.org/10.5281/zenodo.21218835)

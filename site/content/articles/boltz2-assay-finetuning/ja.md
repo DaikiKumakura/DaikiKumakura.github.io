@@ -130,6 +130,6 @@ H_{100}(M) \leq \min\{100, A(M)\}
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Furui K, Ohue M. Adapting Boltz-2 with limited experimental activity data improves early enrichment in virtual screening. arXiv [Preprint]. 2026 Sep 21;2609.24302v1. [Version examined](https://arxiv.org/abs/2609.24302v1).
-2. <span id="ref-2"></span>Furui K, Ohue M. BoltzFT: code, per-compound predictions, evaluation splits and reference summaries [Software and dataset]. Commit a31c79a8420c1156a876f007dbdc52107cd0e957. MIT License. [Fixed repository version](https://github.com/ohuelab/BoltzFT/tree/a31c79a8420c1156a876f007dbdc52107cd0e957).
-3. <span id="ref-3"></span>Boltz developers. Boltz-2 prediction and output documentation [Internet; cited 2026 Oct 28]. [公式文書](https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md#output).
+1. <span id="ref-1"></span>Furui, K., & Ohue, M. (2026, September 21). *Adapting Boltz-2 with limited experimental activity data improves early enrichment in virtual screening* (arXiv:2609.24302v1) [Preprint]. arXiv. [https://arxiv.org/abs/2609.24302v1](https://arxiv.org/abs/2609.24302v1) [Version examined.]
+2. <span id="ref-2"></span>Furui, K., & Ohue, M. (n.d.). *BoltzFT: Code, per-compound predictions, evaluation splits and reference summaries* [Computer software and data set]. GitHub. [https://github.com/ohuelab/BoltzFT/tree/a31c79a8420c1156a876f007dbdc52107cd0e957](https://github.com/ohuelab/BoltzFT/tree/a31c79a8420c1156a876f007dbdc52107cd0e957) [Commit a31c79a8420c1156a876f007dbdc52107cd0e957; MIT License.]
+3. <span id="ref-3"></span>Boltz developers. (n.d.). *Boltz-2 prediction and output documentation* [Software documentation]. GitHub. [https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md#output](https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md#output) [公式文書; cited 2026 Oct 28.]

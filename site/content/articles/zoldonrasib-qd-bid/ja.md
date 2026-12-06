@@ -176,10 +176,10 @@ CL_{*,i}=CL_*\exp(\eta_i),\qquad\eta_i\sim N(0,\sigma^2).
 ## 参照 {#references}
 
 <span id="ref-1"></span>
-1. Riess J, Haura EB, Yaeger R, Johnson M, Luo J, Parikh AR, et al. Abstract CT021: preliminary safety and clinical activity of zoldonrasib (RMC-9805), an oral, RAS(ON) G12D-selective, tri-complex inhibitor in patients with previously treated KRAS G12D non-small cell lung cancer (NSCLC). Cancer Research. 2026;86(8 Supplement):CT021. [doi:10.1158/1538-7445.AM2026-CT021](https://doi.org/10.1158/1538-7445.AM2026-CT021).
+1. Riess, J., Haura, E. B., Yaeger, R., Johnson, M., Luo, J., Parikh, A. R., Orr, D., Punekar, S. R., Papadopoulos, K., Strickler, J. H., Powderly, J., Wang, J. S., LoRusso, P., Spira, A., Filippou-Frye, M., Patel, H., Lally, S., Yang, M., Hong, D. S., & Arbour, K. C. (2026). Abstract CT021: Preliminary safety and clinical activity of zoldonrasib (RMC-9805), an oral, RAS(ON) G12D-selective, tri-complex inhibitor in patients with previously treated KRAS G12D non-small cell lung cancer (NSCLC). *Cancer Research*, *86*(8_Supplement), CT021–CT021. [https://doi.org/10.1158/1538-7445.AM2026-CT021](https://doi.org/10.1158/1538-7445.AM2026-CT021)
 
 <span id="ref-2"></span>
-2. Arbour KC, Tanvetyanon T, Yaeger R, Parikh AR, Oberstein P, Papadopoulos KP, et al. Preliminary safety and antitumor activity of zoldonrasib (RMC-9805), an oral, RAS(ON) G12D-selective, tri-complex inhibitor in patients with KRAS G12D non-small cell lung cancer (NSCLC) from a phase 1 study in advanced solid tumors. AACR Annual Meeting 2025 presentation. Page 8; data cutoff 2 December 2024. [Presentation](https://www.revmed.com/wp-content/uploads/2025/04/AACR-2025-Zoldon-Corporate-Rev.pdf).
+2. Arbour, K. C., Tanvetyanon, T., Yaeger, R., Parikh, A. R., Oberstein, P., Papadopoulos, K. P., et al. (2025). *Preliminary safety and antitumor activity of zoldonrasib (RMC-9805), an oral, RAS(ON) G12D-selective, tri-complex inhibitor in patients with KRAS G12D non-small cell lung cancer (NSCLC) from a phase 1 study in advanced solid tumors* [Conference presentation]. AACR Annual Meeting 2025. [https://www.revmed.com/wp-content/uploads/2025/04/AACR-2025-Zoldon-Corporate-Rev.pdf](https://www.revmed.com/wp-content/uploads/2025/04/AACR-2025-Zoldon-Corporate-Rev.pdf) [Page 8; data cutoff 2 December 2024.]
 
 <span id="ref-3"></span>
-3. ClinicalTrials.gov. Study of RMC-9805 in participants with KRAS G12D-mutant solid tumors. NCT06040541. [Trial record](https://clinicaltrials.gov/study/NCT06040541).
+3. ClinicalTrials.gov. (n.d.). *Study of RMC-9805 in participants with KRAS G12D-mutant solid tumors* (NCT06040541). [https://clinicaltrials.gov/study/NCT06040541](https://clinicaltrials.gov/study/NCT06040541)

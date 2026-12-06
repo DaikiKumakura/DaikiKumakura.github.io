@@ -115,7 +115,7 @@ The [companion files](shared/mrna-tce-repeat-pk/mrna-tce-repeat-pk-analysis.zip)
 
 ## References
 
-1. <span id="ref-1"></span>Huang Y, Liu S, Zhang X, Zhang B, Shi F, Zhang J, et al. Organ-specific delivery of an mRNA-encoded bispecific T cell engager targeting glypican-3 in hepatocellular carcinoma. Nat Commun. 2025;16(1):11111. [doi:10.1038/s41467-025-66087-y](https://doi.org/10.1038/s41467-025-66087-y).
+1. <span id="ref-1"></span>Huang, Y., Liu, S., Zhang, X., Zhang, B., Shi, F., Zhang, J., Shao, S., Han, H., Ma, X., Xie, J., Zhang, J., Yu, H., Zhao, Y., Jin, J., Xu, D., Liu, L., Wang, J., Tan, Y., Xu, K., . . . Xu, W. (2025). Organ-specific delivery of an mRNA-encoded bispecific T cell engager targeting glypican-3 in hepatocellular carcinoma. *Nature Communications*, *16*(1), Article 11111. [https://doi.org/10.1038/s41467-025-66087-y](https://doi.org/10.1038/s41467-025-66087-y)
 
 
 <span id="reproduction"></span>

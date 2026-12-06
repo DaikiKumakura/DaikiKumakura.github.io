@@ -93,6 +93,6 @@ MATH-500の正答率は、基準が7.9%（95%区間は6.1〜9.9%、本記事の�
 
 ## 参照
 
-<span id="ref-1"></span>1. Takehi R, Teoh J, Zhang A, Khattab O. Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights [Internet]. rikiyat.github.io. 2026 Nov 2 [cited 2026 Nov 4]. Available from: https://rikiyat.github.io/blog/weight-space-programming/. Blog post, not peer reviewed. Full text read.
+<span id="ref-1"></span>1. Takehi, R., Teoh, J., Zhang, A., & Khattab, O. (2026, November 2). *Sparks of weight-space programming: LLMs can natively read & write neural network weights*. rikiyat.github.io. [https://rikiyat.github.io/blog/weight-space-programming/](https://rikiyat.github.io/blog/weight-space-programming/) [Cited 2026 Nov 4. Blog post, not peer reviewed. Full text read.]
 
-<span id="ref-2"></span>2. Takehi R. lm_understand-logs: logs of the Weight-Space Programming experiments [Dataset]. GitHub. 2026 [cited 2026 Nov 4]. Available from: https://github.com/RikiyaT/lm_understand-logs. Data under CC BY 4.0. Experiment 8 README, results table (eval/RESULTS_excerpt.md) and MATH-500 per-problem scores read; the repository state at the cited date, no release tag.
+<span id="ref-2"></span>2. Takehi, R. (2026). *lm_understand-logs: Logs of the weight-space programming experiments* [Data set]. GitHub. [https://github.com/RikiyaT/lm_understand-logs](https://github.com/RikiyaT/lm_understand-logs) [Cited 2026 Nov 4. Data under CC BY 4.0. Experiment 8 README, results table (eval/RESULTS_excerpt.md) and MATH-500 per-problem scores read; the repository state at the cited date, no release tag.]

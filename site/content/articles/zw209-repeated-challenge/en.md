@@ -96,8 +96,8 @@ Likewise, exact calibration on two measurements is not evidence of forecasting a
 
 ## References
 
-1. <span id="ref-1"></span>Zymeworks. Zymeworks Enters into an Exclusive Global License and Collaboration Agreement with Roche for ZW209, a Trispecific T cell Engager Targeting DLL3. October 23, 2026. [Development announcement](https://ir.zymeworks.com/news-releases/news-release-details/zymeworks-enters-exclusive-global-license-and-collaboration/).
-2. <span id="ref-2"></span>Lau D, Repenning P, Canals Hernaez D, et al. ZW209, a DLL3 targeted trispecific T cell engager with integrated CD28 co-stimulation, demonstrates safety and potent preclinical efficacy in models of small cell lung cancer. AACR Annual Meeting 2025. Abstract 7318, Figure 2. [Public poster](https://www.zymeworks.com/wp-content/uploads/2025/04/ZYME-AACR-2025-ZW209_final.pdf). New analyses and figures were generated from displayed marker coordinates; the source poster is not redistributed.
+1. <span id="ref-1"></span>Zymeworks. (2026, October 23). *Zymeworks enters into an exclusive global license and collaboration agreement with Roche for ZW209, a trispecific T cell engager targeting DLL3* [Press release]. [https://ir.zymeworks.com/news-releases/news-release-details/zymeworks-enters-exclusive-global-license-and-collaboration/](https://ir.zymeworks.com/news-releases/news-release-details/zymeworks-enters-exclusive-global-license-and-collaboration/)
+2. <span id="ref-2"></span>Lau, D., Repenning, P., Canals Hernaez, D., et al. (2025). *ZW209, a DLL3 targeted trispecific T cell engager with integrated CD28 co-stimulation, demonstrates safety and potent preclinical efficacy in models of small cell lung cancer* [Poster presentation, Abstract 7318]. AACR Annual Meeting 2025. [https://www.zymeworks.com/wp-content/uploads/2025/04/ZYME-AACR-2025-ZW209_final.pdf](https://www.zymeworks.com/wp-content/uploads/2025/04/ZYME-AACR-2025-ZW209_final.pdf) [Figure 2. New analyses and figures were generated from displayed marker coordinates; the source poster is not redistributed.]
 
 ## Cite this article
 

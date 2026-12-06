@@ -21,4 +21,4 @@ The [reproducibility ZIP](shared/nectin4-primary-metastasis-bounds/companion.zip
 
 ## References
 
-1. <a id="ref-1"></a> [Klümper N, Ralser DJ, Ellinger J, Roghmann F, Albrecht J, Below E, et al. Membranous NECTIN-4 expression frequently decreases during metastatic spread of urothelial carcinoma and is associated with enfortumab vedotin resistance. Clin Cancer Res. 2023;29(8):1496–1505.](https://doi.org/10.1158/1078-0432.CCR-22-1764)
+1. <a id="ref-1"></a> Klümper, N., Ralser, D. J., Ellinger, J., Roghmann, F., Albrecht, J., Below, E., Alajati, A., Sikic, D., Breyer, J., Bolenz, C., Zengerling, F., Erben, P., Schwamborn, K., Wirtz, R. M., Horn, T., Nagy, D., Toma, M., Kristiansen, G., Büttner, T., . . . Eckstein, M. (2022). Membranous NECTIN-4 expression frequently decreases during metastatic spread of urothelial carcinoma and Is associated with enfortumab vedotin resistance. *Clinical Cancer Research*, *29*(8), 1496–1505. [https://doi.org/10.1158/1078-0432.CCR-22-1764](https://doi.org/10.1158/1078-0432.CCR-22-1764)

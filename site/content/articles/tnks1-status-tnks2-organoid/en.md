@@ -12,4 +12,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/tnks1-status-tnks
 
 ## References
 
-1. <a id="ref-1"></a> Zimmerman J, Malone BF, Chu K, Finkin-Groner E, Sun S, Liang R, et al. A selective TNKS2 inhibitor for tumor-restricted WNT suppression. Nat Chem Biol. 2026. [DOI](https://doi.org/10.1038/s41589-026-02358-z).
+1. <a id="ref-1"></a> Zimmerman, J., Malone, B. F., Chu, K., Finkin-Groner, E., Sun, S., Liang, R., Bahadur, S., Foronda, M., Schatoff, E. M., Granowsky, E., Madorsky, F., Goswami, S., Katti, A., Leach, B., Alcorn, H., Tammela, T., Hopkins, B., Fukase, Y., Khan, T., . . . Dow, L. E. (2026). A selective TNKS2 inhibitor for tumor-restricted WNT suppression. *Nature Chemical Biology*. [https://doi.org/10.1038/s41589-026-02358-z](https://doi.org/10.1038/s41589-026-02358-z)

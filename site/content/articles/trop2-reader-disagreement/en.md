@@ -75,6 +75,6 @@ The [enumeration code](shared/trop2-reader-disagreement/analysis.py), [CSV of 32
 
 ## References
 
-1. <span id="ref-1"></span>Colombo R [@raffcolo]. Target expression should be considered with ADC half-life and stability [X post; editorial description]. 2026 Oct 31 [cited 2026 Nov 1]. [Original post](https://x.com/raffcolo/status/2116207047066956046).
-2. <span id="ref-2"></span>He M, Rimm DL. The right drug, the wrong assay: TROP2-ADC assessment in breast cancer. J Natl Cancer Inst. 2026 Oct 27:djag275. [doi:10.1093/jnci/djag275](https://doi.org/10.1093/jnci/djag275).
-3. <span id="ref-3"></span>He M, Chan NNN, Liu M, Robbins CJ, Bates K, Benanto J, et al. Quantitative Assays for TROP2 Measurement in Breast Cancer and Comparison to H-Score. Appl Immunohistochem Mol Morphol. 2026;34(3):143–154. [doi:10.1097/PAI.0000000000001311](https://doi.org/10.1097/PAI.0000000000001311).
+1. <span id="ref-1"></span>Colombo, R. [@raffcolo]. (2026, October 31). *Target expression should be considered with ADC half-life and stability* [Post; editorial description]. X. [https://x.com/raffcolo/status/2116207047066956046](https://x.com/raffcolo/status/2116207047066956046) [Cited 2026 Nov 1.]
+2. <span id="ref-2"></span>He, M., & Rimm, D. L. (2026). The right drug, the wrong assay: TROP2-ADC assessment in breast cancer. *JNCI: Journal of the National Cancer Institute*, Article djag275. [https://doi.org/10.1093/jnci/djag275](https://doi.org/10.1093/jnci/djag275)
+3. <span id="ref-3"></span>He, M., Chan, N. N., Liu, M., Robbins, C. J., Bates, K., Benanto, J., Colón-Cartagena, L., Kahila, M., Zhan, H., Krishnamurti, U., Moutafi, M., Yaghoobi, V., Liebler, D. C., Fulton, R., & Rimm, D. L. (2026). Quantitative assays for TROP2 measurement in breast cancer and comparison to H-score. *Applied Immunohistochemistry & Molecular Morphology*, *34*(3), 143–154. [https://doi.org/10.1097/PAI.0000000000001311](https://doi.org/10.1097/PAI.0000000000001311)

@@ -124,7 +124,7 @@ This is an exploratory post hoc audit. It does not estimate the entire ART famil
 
 ## References {#article-references}
 
-1. <span id="ref-1"></span>Anthropic. Claude discovers a novel enzyme system with CRISPR-like repeats [Internet; developer announcement]. 2026 Sep 23. [Announcement](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system).
-2. <span id="ref-2"></span>Yoon PH, Athukoralage JS, Ameisen E, Kauderer-Abrams E, Perry NT, Durrant MG. Autonomous AI agents discover reverse transcriptases with tandem repeat arrays. bioRxiv [Preprint]. 2026 Oct 11; version 1. [Version examined](https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1).
-3. <span id="ref-3"></span>National Center for Biotechnology Information. Staphylococcus phage MarsHill, complete genome [Sequence record]. GenBank accession MW248466.1. [Versioned record](https://www.ncbi.nlm.nih.gov/nuccore/MW248466.1).
-4. <span id="ref-4"></span>National Center for Biotechnology Information. Staphylococcus phage SA1, complete genome [Sequence record]. GenBank accession MW218148.1. [Versioned record](https://www.ncbi.nlm.nih.gov/nuccore/MW218148.1).
+1. <span id="ref-1"></span>Anthropic. (2026, September 23). *Claude discovers a novel enzyme system with CRISPR-like repeats* [Developer announcement]. [https://www.anthropic.com/research/claude-discovers-novel-enzyme-system](https://www.anthropic.com/research/claude-discovers-novel-enzyme-system)
+2. <span id="ref-2"></span>Yoon, P. H., Athukoralage, J. S., Ameisen, E., Kauderer-Abrams, E., Perry, N. T., & Durrant, M. G. (2026, October 11). *Autonomous AI agents discover reverse transcriptases with tandem repeat arrays* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.05.755809v1](https://doi.org/10.64898/2026.10.05.755809v1)
+3. <span id="ref-3"></span>National Center for Biotechnology Information. (n.d.). *Staphylococcus phage MarsHill, complete genome* (GenBank accession MW248466.1) [Data set; sequence record]. [https://www.ncbi.nlm.nih.gov/nuccore/MW248466.1](https://www.ncbi.nlm.nih.gov/nuccore/MW248466.1)
+4. <span id="ref-4"></span>National Center for Biotechnology Information. (n.d.). *Staphylococcus phage SA1, complete genome* (GenBank accession MW218148.1) [Data set; sequence record]. [https://www.ncbi.nlm.nih.gov/nuccore/MW218148.1](https://www.ncbi.nlm.nih.gov/nuccore/MW218148.1)

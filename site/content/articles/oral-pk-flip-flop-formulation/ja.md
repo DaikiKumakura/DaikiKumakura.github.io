@@ -28,4 +28,4 @@ $a$ と $k$ を入れ替え、同時に $v$ を $vk/a$ にすると、係数と�
 
 ## 参照
 
-1. <a id="ref-1"></a> Kuan IHS, Wright DFB, Duffull SB. The influence of flip-flop in population pharmacokinetic analyses. CPT Pharmacometrics Syst Pharmacol. 2023;12(3):285–287. [doi:10.1002/psp4.12909](https://doi.org/10.1002/psp4.12909).
+1. <a id="ref-1"></a> Kuan, I. H. S., Wright, D. F. B., & Duffull, S. B. (2023). The influence of flip‐flop in population pharmacokinetic analyses. *CPT: Pharmacometrics & Systems Pharmacology*, *12*(3), 285–287. [https://doi.org/10.1002/psp4.12909](https://doi.org/10.1002/psp4.12909)

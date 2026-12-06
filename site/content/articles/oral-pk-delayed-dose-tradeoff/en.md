@@ -27,5 +27,5 @@ The inputs are public prescribing-information summaries. [The reproducibility ZI
 
 ## References
 
-1. <a id="ref-1"></a> US Food and Drug Administration. Rasonque (daraxonrasib) prescribing information. 2026. Sections 2.2 and 12.3. [Drugs@FDA](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf).
-2. <a id="ref-2"></a> Clark ED, Lawley SD. Should patients skip late doses of medication? A pharmacokinetic perspective. J Pharmacokinet Pharmacodyn. 2022;49(4):429–444. [doi:10.1007/s10928-022-09812-0](https://doi.org/10.1007/s10928-022-09812-0).
+1. <a id="ref-1"></a> US Food and Drug Administration. (2026). *Rasonque (daraxonrasib) prescribing information* [Package insert]. Drugs@FDA. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf) [Sections 2.2 and 12.3.]
+2. <a id="ref-2"></a> Clark, E. D., & Lawley, S. D. (2022). Should patients skip late doses of medication? A pharmacokinetic perspective. *Journal of Pharmacokinetics and Pharmacodynamics*, *49*(4), 429–444. [https://doi.org/10.1007/s10928-022-09812-0](https://doi.org/10.1007/s10928-022-09812-0)

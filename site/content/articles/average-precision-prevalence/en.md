@@ -24,5 +24,5 @@ One reason AP remains relatively high at low prevalence is that 97 of the 212 ma
 
 ## References
 
-1. <a id="ref-1"></a>McDermott MB, Zhang H, Hansen LH, Angelotti G, Gallifant J. A Closer Look at AUROC and AUPRC under Class Imbalance. *Advances in Neural Information Processing Systems*. 2024;37. [Conference paper](https://doi.org/10.52202/079017-1400).
-2. <a id="ref-2"></a>Wolberg W, Mangasarian O, Street N, Street W. Breast Cancer Wisconsin (Diagnostic) [dataset]. UCI Machine Learning Repository. 1993. [Data record](https://doi.org/10.24432/C5DW2B).
+1. <a id="ref-1"></a>McDermott, M., Zhang, H., Hansen, L., Angelotti, G., & Gallifant, J. (2024). A closer look at AUROC and AUPRC under class imbalance. In *Advances in Neural Information Processing Systems 37* (pp. 44102–44163). Neural Information Processing Systems Foundation, Inc. (NeurIPS). [https://doi.org/10.52202/079017-1400](https://doi.org/10.52202/079017-1400)
+2. <a id="ref-2"></a>William Wolberg, O. M. (1993). *Breast cancer wisconsin (diagnostic)* [Data set]. UCI Machine Learning Repository. [https://doi.org/10.24432/C5DW2B](https://doi.org/10.24432/C5DW2B)

@@ -42,4 +42,4 @@ This announcement alone has not been used to quantify the time saved by AI, the 
 
 ## References
 
-<span id="ref-1"></span>1. Anthropic. Early progress on accelerating drug development with Claude [Internet]. Anthropic; 2026 Oct 27 [cited 2026 Nov 3]. Available from: [https://www.anthropic.com/research/early-progress-drug-development](https://www.anthropic.com/research/early-progress-drug-development).
+<span id="ref-1"></span>1. Anthropic. (2026, October 27). *Early progress on accelerating drug development with Claude*. [https://www.anthropic.com/research/early-progress-drug-development](https://www.anthropic.com/research/early-progress-drug-development) [Cited 2026 Nov 3.]

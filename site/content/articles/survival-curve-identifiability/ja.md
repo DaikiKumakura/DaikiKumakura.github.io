@@ -122,24 +122,24 @@ IPDfromKM で復元した個票は、両群とも患者数とイベント数が�
 
 ## 参照
 
-<a id="ref-1"></a>1. Kaplan EL, Meier P. Nonparametric estimation from incomplete observations. J Am Stat Assoc. 1958;53(282):457–481. [https://doi.org/10.1080/01621459.1958.10501452](https://doi.org/10.1080/01621459.1958.10501452).
+<a id="ref-1"></a>1. Kaplan, E. L., & Meier, P. (1958). Nonparametric estimation from incomplete observations. *Journal of the American Statistical Association*, *53*(282), 457–481. [https://doi.org/10.1080/01621459.1958.10501452](https://doi.org/10.1080/01621459.1958.10501452)
 
-<a id="ref-2"></a>2. Guyot P, Ades AE, Ouwens MJ, Welton NJ. Enhanced secondary analysis of survival data: reconstructing the data from published Kaplan-Meier survival curves. BMC Med Res Methodol. 2012;12:9. [https://doi.org/10.1186/1471-2288-12-9](https://doi.org/10.1186/1471-2288-12-9).
+<a id="ref-2"></a>2. Guyot, P., Ades, A., Ouwens, M. J., & Welton, N. J. (2012). Enhanced secondary analysis of survival data: Reconstructing the data from published Kaplan-Meier survival curves. *BMC Medical Research Methodology*, *12*(1), Article 9. [https://doi.org/10.1186/1471-2288-12-9](https://doi.org/10.1186/1471-2288-12-9)
 
-<a id="ref-3"></a>3. Liu N, Zhou Y, Lee JJ. IPDfromKM: reconstruct individual patient data from published Kaplan-Meier survival curves. BMC Med Res Methodol. 2021;21:111. [https://doi.org/10.1186/s12874-021-01308-8](https://doi.org/10.1186/s12874-021-01308-8).
+<a id="ref-3"></a>3. Liu, N., Zhou, Y., & Lee, J. J. (2021). IPDfromKM: Reconstruct individual patient data from published Kaplan-Meier survival curves. *BMC Medical Research Methodology*, *21*(1), Article 111. [https://doi.org/10.1186/s12874-021-01308-8](https://doi.org/10.1186/s12874-021-01308-8)
 
-<a id="ref-4"></a>4. Aalen OO, Cook RJ, Røysland K. Does Cox analysis of a randomized survival study yield a causal treatment effect? Lifetime Data Anal. 2015;21(4):579–593. [https://doi.org/10.1007/s10985-015-9335-y](https://doi.org/10.1007/s10985-015-9335-y).
+<a id="ref-4"></a>4. Aalen, O. O., Cook, R. J., & Røysland, K. (2015). Does Cox analysis of a randomized survival study yield a causal treatment effect? *Lifetime Data Analysis*, *21*(4), 579–593. [https://doi.org/10.1007/s10985-015-9335-y](https://doi.org/10.1007/s10985-015-9335-y)
 
-<a id="ref-5"></a>5. Hernán MA. The hazards of hazard ratios. Epidemiology. 2010;21(1):13–15. [https://doi.org/10.1097/EDE.0b013e3181c1ea43](https://doi.org/10.1097/EDE.0b013e3181c1ea43).
+<a id="ref-5"></a>5. Hernán, M. A. (2010). The hazards of hazard ratios. *Epidemiology*, *21*(1), 13–15. [https://doi.org/10.1097/EDE.0b013e3181c1ea43](https://doi.org/10.1097/EDE.0b013e3181c1ea43)
 
-<a id="ref-6"></a>6. Therneau T. A package for survival analysis in R [Software]. 2026. Version 3.8-6. [https://CRAN.R-project.org/package=survival](https://CRAN.R-project.org/package=survival).
+<a id="ref-6"></a>6. Therneau, T. (2026). *A package for survival analysis in R* (Version 3.8-6) [Computer software]. CRAN. [https://CRAN.R-project.org/package=survival](https://CRAN.R-project.org/package=survival)
 
-<a id="ref-7"></a>7. Laurie JA, Moertel CG, Fleming TR, Wieand HS, Leigh JE, Rubin J, et al. Surgical adjuvant therapy of large-bowel carcinoma: an evaluation of levamisole and the combination of levamisole and fluorouracil. J Clin Oncol. 1989;7(10):1447–1456. [https://doi.org/10.1200/JCO.1989.7.10.1447](https://doi.org/10.1200/JCO.1989.7.10.1447).
+<a id="ref-7"></a>7. Laurie, J. A., Moertel, C. G., Fleming, T. R., Wieand, H. S., Leigh, J. E., Rubin, J., McCormack, G. W., Gerstner, J. B., Krook, J. E., & Malliard, J. (1989). Surgical adjuvant therapy of large-bowel carcinoma: An evaluation of levamisole and the combination of levamisole and fluorouracil. The north central cancer treatment group and the mayo clinic. *Journal of Clinical Oncology*, *7*(10), 1447–1456. [https://doi.org/10.1200/JCO.1989.7.10.1447](https://doi.org/10.1200/JCO.1989.7.10.1447)
 
-<a id="ref-8"></a>8. Moertel CG, Fleming TR, Macdonald JS, Haller DG, Laurie JA, Goodman PJ, et al. Levamisole and fluorouracil for adjuvant therapy of resected colon carcinoma. N Engl J Med. 1990;322(6):352–358. [https://doi.org/10.1056/NEJM199002083220602](https://doi.org/10.1056/NEJM199002083220602).
+<a id="ref-8"></a>8. Moertel, C. G., Fleming, T. R., Macdonald, J. S., Haller, D. G., Laurie, J. A., Goodman, P. J., Ungerleider, J. S., Emerson, W. A., Tormey, D. C., Glick, J. H., Veeder, M. H., & Mailliard, J. A. (1990). Levamisole and fluorouracil for adjuvant therapy of resected colon carcinoma. *New England Journal of Medicine*, *322*(6), 352–358. [https://doi.org/10.1056/NEJM199002083220602](https://doi.org/10.1056/NEJM199002083220602)
 
-<a id="ref-9"></a>9. Moertel CG, Fleming TR, Macdonald JS, Haller DG, Laurie JA, Tangen CM, et al. Fluorouracil plus levamisole as effective adjuvant therapy after resection of stage III colon carcinoma: a final report. Ann Intern Med. 1995;122(5):321–326. [https://doi.org/10.7326/0003-4819-122-5-199503010-00001](https://doi.org/10.7326/0003-4819-122-5-199503010-00001).
+<a id="ref-9"></a>9. Moertel, C. G., Fleming, T. R., Macdonald, J. S., Haller, D. G., Laurie, J. A., Tangen, C. M., Ungerleider, J. S., Emerson, W. A., Tormey, D. C., Glick, J. H., Veeder, M. H., & Mailliard, J. A. (1995). Fluorouracil plus levamisole as effective adjuvant therapy after resection of stage III colon carcinoma: A final report. *Annals of Internal Medicine*, *122*(5), 321–326. [https://doi.org/10.7326/0003-4819-122-5-199503010-00001](https://doi.org/10.7326/0003-4819-122-5-199503010-00001)
 
-<a id="ref-10"></a>10. Gail MH, Wieand S, Piantadosi S. Biased estimates of treatment effect in randomized experiments with nonlinear regressions and omitted covariates. Biometrika. 1984;71(3):431–444. [https://doi.org/10.1093/biomet/71.3.431](https://doi.org/10.1093/biomet/71.3.431).
+<a id="ref-10"></a>10. GAIL, M. H., WIEAND, S., & PIANTADOSI, S. (1984). Biased estimates of treatment effect in randomized experiments with nonlinear regressions and omitted covariates. *Biometrika*, *71*(3), 431–444. [https://doi.org/10.1093/biomet/71.3.431](https://doi.org/10.1093/biomet/71.3.431)
 
-<a id="ref-11"></a>11. Bretz F, Pinheiro JC, Branson M. Combining multiple comparisons and modeling techniques in dose-response studies. Biometrics. 2005;61(3):738–748. [https://doi.org/10.1111/j.1541-0420.2005.00344.x](https://doi.org/10.1111/j.1541-0420.2005.00344.x).
+<a id="ref-11"></a>11. Bretz, F., Pinheiro, J. C., & Branson, M. (2005). Combining multiple comparisons and modeling techniques in Dose‐Response studies. *Biometrics*, *61*(3), 738–748. [https://doi.org/10.1111/j.1541-0420.2005.00344.x](https://doi.org/10.1111/j.1541-0420.2005.00344.x)

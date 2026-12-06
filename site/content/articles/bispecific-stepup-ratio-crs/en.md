@@ -68,37 +68,37 @@ All values, with source URLs and section numbers, are recorded in the [source re
 ## References {#references}
 
 <span id="ref-1"></span>
-1. BLINCYTO (blinatumomab) US Prescribing Information. DailyMed setid 38b482a8-960b-4591-9857-5031ecb830aa. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38b482a8-960b-4591-9857-5031ecb830aa](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38b482a8-960b-4591-9857-5031ecb830aa).
+1. *BLINCYTO (blinatumomab)* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38b482a8-960b-4591-9857-5031ecb830aa](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38b482a8-960b-4591-9857-5031ecb830aa) [US Prescribing Information; DailyMed setid 38b482a8-960b-4591-9857-5031ecb830aa.]
 
 <span id="ref-2"></span>
-2. LUNSUMIO (mosunetuzumab-axgb) injection, for intravenous use. US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ef0cf38-101c-4681-98fe-c05dc9ead443](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ef0cf38-101c-4681-98fe-c05dc9ead443).
+2. *LUNSUMIO (mosunetuzumab-axgb) injection, for intravenous use* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ef0cf38-101c-4681-98fe-c05dc9ead443](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ef0cf38-101c-4681-98fe-c05dc9ead443) [US Prescribing Information.]
 
 <span id="ref-3"></span>
-3. LUNSUMIO VELO (mosunetuzumab) injection, for subcutaneous use. US Prescribing Information, revised 6/2026. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a2b6dc2-48bd-4da7-a611-bc6bae2893c8](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a2b6dc2-48bd-4da7-a611-bc6bae2893c8).
+3. *LUNSUMIO VELO (mosunetuzumab) injection, for subcutaneous use* [Package insert]. (2026, June). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a2b6dc2-48bd-4da7-a611-bc6bae2893c8](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a2b6dc2-48bd-4da7-a611-bc6bae2893c8) [US Prescribing Information.]
 
 <span id="ref-4"></span>
-4. COLUMVI (glofitamab-gxbm) US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3516e753-f064-4d30-9bd5-e3f2e143f75d](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3516e753-f064-4d30-9bd5-e3f2e143f75d).
+4. *COLUMVI (glofitamab-gxbm)* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3516e753-f064-4d30-9bd5-e3f2e143f75d](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3516e753-f064-4d30-9bd5-e3f2e143f75d) [US Prescribing Information.]
 
 <span id="ref-5"></span>
-5. EPKINLY (epcoritamab-bysp) US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a).
+5. *EPKINLY (epcoritamab-bysp)* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a) [US Prescribing Information.]
 
 <span id="ref-6"></span>
-6. TECVAYLI (teclistamab-cqyv) US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54e0f974-ccee-44ea-9254-40e9883cee1e](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54e0f974-ccee-44ea-9254-40e9883cee1e).
+6. *TECVAYLI (teclistamab-cqyv) US prescribing information* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54e0f974-ccee-44ea-9254-40e9883cee1e](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54e0f974-ccee-44ea-9254-40e9883cee1e)
 
 <span id="ref-7"></span>
-7. ELREXFIO (elranatamab-bcmm) US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6fea598-ff58-4a20-b5e8-8a51f37d8beb](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6fea598-ff58-4a20-b5e8-8a51f37d8beb).
+7. *ELREXFIO (elranatamab-bcmm)* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6fea598-ff58-4a20-b5e8-8a51f37d8beb](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6fea598-ff58-4a20-b5e8-8a51f37d8beb) [US Prescribing Information.]
 
 <span id="ref-8"></span>
-8. LYNOZYFIC (linvoseltamab-gcpt) US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9fd0739-1b3f-4b8b-824a-1f0a902384d3](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9fd0739-1b3f-4b8b-824a-1f0a902384d3).
+8. *LYNOZYFIC (linvoseltamab-gcpt)* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9fd0739-1b3f-4b8b-824a-1f0a902384d3](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9fd0739-1b3f-4b8b-824a-1f0a902384d3) [US Prescribing Information.]
 
 <span id="ref-9"></span>
-9. TALVEY (talquetamab-tgvs) US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9001355e-003d-4d4e-b4ce-337e0fd14952](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9001355e-003d-4d4e-b4ce-337e0fd14952).
+9. *TALVEY (talquetamab-tgvs) US prescribing information* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9001355e-003d-4d4e-b4ce-337e0fd14952](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9001355e-003d-4d4e-b4ce-337e0fd14952)
 
 <span id="ref-10"></span>
-10. IMDELLTRA (tarlatamab-dlle) US Prescribing Information. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782).
+10. *IMDELLTRA (tarlatamab-dlle)* [Package insert]. (n.d.). DailyMed. [https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782) [US Prescribing Information.]
 
 <span id="ref-11"></span>
-11. Lee DW, Santomasso BD, Locke FL, et al. ASTCT consensus grading for cytokine release syndrome and neurologic toxicity associated with immune effector cells. Biology of Blood and Marrow Transplantation. 2019;25:625–638. [doi:10.1016/j.bbmt.2018.12.758](https://doi.org/10.1016/j.bbmt.2018.12.758).
+11. Lee, D. W., Santomasso, B. D., Locke, F. L., Ghobadi, A., Turtle, C. J., Brudno, J. N., Maus, M. V., Park, J. H., Mead, E., Pavletic, S., Go, W. Y., Eldjerou, L., Gardner, R. A., Frey, N., Curran, K. J., Peggs, K., Pasquini, M., DiPersio, J. F., van den Brink, M. R., . . . Neelapu, S. S. (2019). ASTCT consensus grading for cytokine release syndrome and neurologic toxicity associated with immune effector cells. *Biology of Blood and Marrow Transplantation*, *25*(4), 625–638. [https://doi.org/10.1016/j.bbmt.2018.12.758](https://doi.org/10.1016/j.bbmt.2018.12.758)
 
 <span id="ref-12"></span>
-12. Sinnollareddy M, Sanghavi K, Gibiansky L, Li T, Putnins M, Mohamed MEF, et al. Exposure–response analyses to inform the optimal epcoritamab monotherapy dosing regimen in relapsed or refractory follicular lymphoma. Clinical Pharmacokinetics. 2026;65:1415–1428. [doi:10.1007/s40262-026-01661-1](https://doi.org/10.1007/s40262-026-01661-1).
+12. Sinnollareddy, M., Sanghavi, K., Gibiansky, L., Li, T., Putnins, M., Mohamed, M.-E. F., Patah, P., Favaro, E., Gupta, M., Parikh, A., & Xu, S. (2026). Exposure–response analyses to inform the optimal epcoritamab monotherapy dosing regimen in relapsed or refractory follicular lymphoma. *Clinical Pharmacokinetics*, *65*(9), 1415–1428. [https://doi.org/10.1007/s40262-026-01661-1](https://doi.org/10.1007/s40262-026-01661-1)

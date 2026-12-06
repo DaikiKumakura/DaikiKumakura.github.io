@@ -70,16 +70,16 @@ Fine-grained staging is useful. But locating a cell in disease and identifying w
 ## References
 
 <span id="ref-1"></span>
-1. Flagship Pioneering. Flagship Pioneering Forms Etcelera to Move Drug Discovery from Probability to Prediction [Internet]. 2026 Oct 29 [cited 2026 Oct 30]. Available from: [Official announcement](https://www.flagshippioneering.com/news/press-release/flagship-pioneering-forms-etcelera-to-move-drug-discovery-from-probability-to-prediction).
+1. Flagship Pioneering. (2026, October 29). *Flagship Pioneering forms Etcelera to move drug discovery from probability to prediction* [Press release]. [https://www.flagshippioneering.com/news/press-release/flagship-pioneering-forms-etcelera-to-move-drug-discovery-from-probability-to-prediction](https://www.flagshippioneering.com/news/press-release/flagship-pioneering-forms-etcelera-to-move-drug-discovery-from-probability-to-prediction) [Cited 2026 Oct 30.]
 
 <span id="ref-2"></span>
-2. Etiome. Flagship Pioneering Unveils Etiome to Pioneer Preemptive Healthcare [Internet]. 2025 Apr 24 [cited 2026 Oct 30]. Available from: [Official announcement](https://www.etiome.bio/news/flagship-pioneering-unveils-etiome-to-pioneer-preemptive-healthcare).
+2. Etiome. (2025, April 24). *Flagship Pioneering unveils Etiome to pioneer preemptive healthcare* [Press release]. [https://www.etiome.bio/news/flagship-pioneering-unveils-etiome-to-pioneer-preemptive-healthcare](https://www.etiome.bio/news/flagship-pioneering-unveils-etiome-to-pioneer-preemptive-healthcare) [Cited 2026 Oct 30.]
 
 <span id="ref-3"></span>
-3. DeMeo B, Nesbitt C, Miller SA, Burkhardt DB, Lipchina I, Fu D, et al. Active learning framework leveraging transcriptomics identifies modulators of disease phenotypes. Science. 2025;390(6776):eadi8577. [doi:10.1126/science.adi8577](https://doi.org/10.1126/science.adi8577). [Author-hosted first-release manuscript](https://shaleklab.com/wp-content/uploads/2025/10/science.adi8577.pdf).
+3. DeMeo, B., Nesbitt, C., Miller, S. A., Burkhardt, D. B., Lipchina, I., Fu, D., Holderrieth, P., Kim, D., Kolchenko, S., Szalata, A., Gupta, I., Kerr, C., Pfefer, T., Rojas-Rodriguez, R., Kuppassani, S., Kruidenier, L., Doshi, P. B., Zamanighomi, M., Collins, J. J., . . . Cortes, M. (2025). Active learning framework leveraging transcriptomics identifies modulators of disease phenotypes. *Science*, *390*(6776), Article eadi8577. [https://doi.org/10.1126/science.adi8577](https://doi.org/10.1126/science.adi8577) [Author-hosted first-release manuscript](https://shaleklab.com/wp-content/uploads/2025/10/science.adi8577.pdf).
 
 <span id="ref-4"></span>
-4. Kisseleva T, Cong M, Paik Y, Scholten D, Jiang C, Benner C, et al. Myofibroblasts revert to an inactive phenotype during regression of liver fibrosis. Proc Natl Acad Sci U S A. 2012;109(24):9448–9453. [doi:10.1073/pnas.1201840109](https://doi.org/10.1073/pnas.1201840109). [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3386114/).
+4. Kisseleva, T., Cong, M., Paik, Y., Scholten, D., Jiang, C., Benner, C., Iwaisako, K., Moore-Morris, T., Scott, B., Tsukamoto, H., Evans, S. M., Dillmann, W., Glass, C. K., & Brenner, D. A. (2012). Myofibroblasts revert to an inactive phenotype during regression of liver fibrosis. *Proceedings of the National Academy of Sciences*, *109*(24), 9448–9453. [https://doi.org/10.1073/pnas.1201840109](https://doi.org/10.1073/pnas.1201840109) [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3386114/).
 
 <span id="ref-5"></span>
-5. Hernán MA, Sauer BC, Hernández-Díaz S, Platt R, Shrier I. Specifying a target trial prevents immortal time bias and other self-inflicted injuries in observational analyses. J Clin Epidemiol. 2016;79:70–75. [doi:10.1016/j.jclinepi.2016.04.014](https://doi.org/10.1016/j.jclinepi.2016.04.014). [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5124536/).
+5. Hernán, M. A., Sauer, B. C., Hernández-Díaz, S., Platt, R., & Shrier, I. (2016). Specifying a target trial prevents immortal time bias and other self-inflicted injuries in observational analyses. *Journal of Clinical Epidemiology*, *79*, 70–75. [https://doi.org/10.1016/j.jclinepi.2016.04.014](https://doi.org/10.1016/j.jclinepi.2016.04.014) [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5124536/).

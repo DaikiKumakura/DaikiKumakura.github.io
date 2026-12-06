@@ -62,7 +62,7 @@ The [source record](shared/stepup-design-reading/sources.md) documents reading s
 ## References {#references}
 
 <span id="ref-1"></span>
-1. Hibma JE, Irby D, Liu A, Elmeliegy M, King LE, Gifondorwa D, et al. Elranatamab population pharmacokinetics and exposure–response for cytokine release syndrome in patients with relapsed or refractory multiple myeloma. Clinical Pharmacokinetics. 2026;65:1173–1192. [doi:10.1007/s40262-026-01663-z](https://doi.org/10.1007/s40262-026-01663-z).
+1. Hibma, J. E., Irby, D., Liu, A., Elmeliegy, M., King, L. E., Gifondorwa, D., Jiang, S., Poels, K. E., Soltantabar, P., Lon, H.-K., Shtylla, B., Wang, D., Williams, J. H., & Nicholas, T. (2026). Elranatamab population pharmacokinetics and exposure–response for cytokine release syndrome in patients with relapsed or refractory multiple myeloma. *Clinical Pharmacokinetics*, *65*(8), 1173–1192. [https://doi.org/10.1007/s40262-026-01663-z](https://doi.org/10.1007/s40262-026-01663-z)
 
 <span id="ref-2"></span>
-2. Sinnollareddy M, Sanghavi K, Gibiansky L, Li T, Putnins M, Mohamed MEF, et al. Exposure–response analyses to inform the optimal epcoritamab monotherapy dosing regimen in relapsed or refractory follicular lymphoma. Clinical Pharmacokinetics. 2026;65:1415–1428. [doi:10.1007/s40262-026-01661-1](https://doi.org/10.1007/s40262-026-01661-1).
+2. Sinnollareddy, M., Sanghavi, K., Gibiansky, L., Li, T., Putnins, M., Mohamed, M.-E. F., Patah, P., Favaro, E., Gupta, M., Parikh, A., & Xu, S. (2026). Exposure–response analyses to inform the optimal epcoritamab monotherapy dosing regimen in relapsed or refractory follicular lymphoma. *Clinical Pharmacokinetics*, *65*(9), 1415–1428. [https://doi.org/10.1007/s40262-026-01661-1](https://doi.org/10.1007/s40262-026-01661-1)

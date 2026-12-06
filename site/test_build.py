@@ -267,7 +267,7 @@ class BuildTests(unittest.TestCase):
   self.assertNotIn('## Topics',self.text('llms.txt'))
   article=self.text('writing/japanese-note.html')
   self.assertNotIn('Detected topic',article);self.assertNotIn('../topics/',article)
-  self.assertIn('Kumakura, D. (2026). ',article)
+  self.assertRegex(article,r'Kumakura, D\. \(2026, [A-Z][a-z]+ \d+\)\. <i>')
  def test_legacy_topic_path_is_validated(self):
   p=self.root/'content/site.json';site=build.read_json(p)
   site['legacy_topic_paths']=['../Bad Slug']

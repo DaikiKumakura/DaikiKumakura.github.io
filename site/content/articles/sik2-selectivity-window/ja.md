@@ -25,4 +25,4 @@ NTX-147の上限はSIK3が、NTX-856ではSIK1が決める。Hill係数を0.8と
 
 ## 参照
 
-1. <a id="ref-1"></a> Zhang Y, Collis L, Kumar S, et al. Selective SIK2 inhibition suppresses intestinal inflammation and promotes mucosal healing in models of colitis. ECCO 2026, P0115. [Poster, Table 1](https://www.nimbustx.com/wp-content/uploads/Zhang_SIK2-Pharmacology_ECCO-2026_Final.pdf#page=1).
+1. <a id="ref-1"></a> Zhang, Y., Collis, L., Kumar, S., et al. (2026). *Selective SIK2 inhibition suppresses intestinal inflammation and promotes mucosal healing in models of colitis* [Poster P0115]. ECCO 2026. [https://www.nimbustx.com/wp-content/uploads/Zhang_SIK2-Pharmacology_ECCO-2026_Final.pdf#page=1](https://www.nimbustx.com/wp-content/uploads/Zhang_SIK2-Pharmacology_ECCO-2026_Final.pdf#page=1) [Poster, Table 1.]

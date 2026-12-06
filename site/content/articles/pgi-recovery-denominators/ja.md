@@ -71,6 +71,6 @@ PGIの「回収率82.1%」は、34のGWASで、直接比較できる所見の回
 
 ## 参照
 
-<span id="ref-1"></span>1. Qiao L, Gu S, Yang Y, Han Y, Li X, Wan X, et al. Scaling genetic discovery through automated post-GWAS interpretation [Preprint, version 1]. bioRxiv. 2026 Oct 27 [cited 2026 Nov 3]. [doi:10.64898/2026.10.23.761278](https://doi.org/10.64898/2026.10.23.761278). Not peer reviewed. Full text read.
+<span id="ref-1"></span>1. Qiao, L., Gu, S., Yang, Y., Han, Y., Li, X., Wan, X., Zhang, X., Zhang, Q., Hu, T., Zhang, Y., Chen, F., He, J., Wang, J., Tang, Z., Ye, P., Wang, L., Long, E., Wang, X., Bai, L., & Yu, F. (2026, October 27). *Scaling genetic discovery through automated post-GWAS interpretation* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.23.761278](https://doi.org/10.64898/2026.10.23.761278) Not peer reviewed. Full text read.
 
-<span id="ref-2"></span>2. Yu F [@fulong_yu]. GWAS signals accumulate. Biological insight should too. Introducing PGI [X post]. X. 2026 Nov 3 [cited 2026 Nov 3]. Available from: https://x.com/fulong_yu/status/2117465653003403717
+<span id="ref-2"></span>2. Yu, F. [@fulong_yu]. (2026, November 3). *GWAS signals accumulate. Biological insight should too. Introducing PGI* [Post]. X. [https://x.com/fulong_yu/status/2117465653003403717](https://x.com/fulong_yu/status/2117465653003403717) [Cited 2026 Nov 3.]

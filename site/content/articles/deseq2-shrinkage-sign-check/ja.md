@@ -17,5 +17,5 @@ Issueの例に沿って、乱数シード7で2,000遺伝子、8対8試料の合�
 
 ## 参照
 
-1. <a id="ref-1"></a> The Love Lab. DESeq2 Issue #136. 2026. [Issue and maintainer decision](https://github.com/thelovelab/DESeq2/issues/136).
-2. <a id="ref-2"></a> Love MI, et al. Analyzing RNA-seq data with DESeq2. Bioconductor package vignette. [Outlier handling](https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#count-outlier-detection).
+1. <a id="ref-1"></a> The Love Lab. (2026). *DESeq2 issue #136*. GitHub. [https://github.com/thelovelab/DESeq2/issues/136](https://github.com/thelovelab/DESeq2/issues/136) [Issue and maintainer decision.]
+2. <a id="ref-2"></a> Love, M. I., et al. (n.d.). *Analyzing RNA-seq data with DESeq2* [Bioconductor package vignette]. Bioconductor. [https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#count-outlier-detection](https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#count-outlier-detection) [Outlier handling.]

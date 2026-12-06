@@ -34,6 +34,6 @@ The CSV is available from the [official data page](https://monolixsuite.slp-soft
 
 ## References
 
-<span id="ref-1"></span>1. Minto CF, Schnider TW, Egan TD, Youngs E, Lemmens HJ, Gambus PL, et al. Influence of age and gender on the pharmacokinetics and pharmacodynamics of remifentanil. I. Model development. Anesthesiology. 1997;86(1):10–23. [doi:10.1097/00000542-199701000-00004](https://doi.org/10.1097/00000542-199701000-00004)
+<span id="ref-1"></span>1. Minto, C. F., Schnider, T. W., Egan, T. D., Youngs, E., Lemmens, H. J. M., Gambus, P. L., Billard, V., Hoke, J. F., Moore, K. H. P., Hermann, D. J., Muir, K. T., Mandema, J. W., & Shafer, S. L. (1997). Influence of age and gender on the pharmacokinetics and pharmacodynamics of remifentanil: I. Model development. *Anesthesiology*, *86*(1), 10–23. [https://doi.org/10.1097/00000542-199701000-00004](https://doi.org/10.1097/00000542-199701000-00004)
 
-<span id="ref-2"></span>2. Simulations Plus. Remifentanil data set. MonolixSuite 2024R1 Documentation. [Data documentation and download](https://monolixsuite.slp-software.com/monolix/2024R1/remifentanil-data-set)
+<span id="ref-2"></span>2. Simulations Plus. (n.d.). *Remifentanil data set* [Data set]. MonolixSuite 2024R1 Documentation. [https://monolixsuite.slp-software.com/monolix/2024R1/remifentanil-data-set](https://monolixsuite.slp-software.com/monolix/2024R1/remifentanil-data-set) [Data documentation and download.]

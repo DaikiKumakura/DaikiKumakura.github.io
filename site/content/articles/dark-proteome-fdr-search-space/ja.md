@@ -83,12 +83,12 @@ PSMのレベルで、ターゲット・デコイ競合を模擬した。パラ�
 
 ## 参照
 
-<span id="ref-1"></span>1. Eisenstein M. Startups mine 'dark proteome' for new drug targets. Nat Biotechnol. 2026;44:1419–1422. Published 2026 Sep 10 [cited 2026 Nov 3]. [doi:10.1038/s41587-026-03306-x](https://doi.org/10.1038/s41587-026-03306-x). Bibliographic details and summary read; full text not read.
+<span id="ref-1"></span>1. Eisenstein, M. (2026). Startups mine ‘dark proteome’ for new drug targets. *Nature Biotechnology*, *44*(9), 1419–1422. [https://doi.org/10.1038/s41587-026-03306-x](https://doi.org/10.1038/s41587-026-03306-x) Bibliographic details and summary read; full text not read.
 
-<span id="ref-2"></span>2. Elias JE, Gygi SP. Target-decoy search strategy for increased confidence in large-scale protein identifications by mass spectrometry. Nat Methods. 2007;4(3):207–214. [doi:10.1038/nmeth1019](https://doi.org/10.1038/nmeth1019)
+<span id="ref-2"></span>2. Elias, J. E., & Gygi, S. P. (2007). Target-decoy search strategy for increased confidence in large-scale protein identifications by mass spectrometry. *Nature Methods*, *4*(3), 207–214. [https://doi.org/10.1038/nmeth1019](https://doi.org/10.1038/nmeth1019)
 
-<span id="ref-3"></span>3. Ruiz Cuevas MV, Hardy MP, Hollý J, Bonneil É, Durette C, Courcelles M, et al. Most non-canonical proteins uniquely populate the proteome or immunopeptidome. Cell Rep. 2021;34(10):108815. [doi:10.1016/j.celrep.2021.108815](https://doi.org/10.1016/j.celrep.2021.108815)
+<span id="ref-3"></span>3. Ruiz Cuevas, M. V., Hardy, M.-P., Hollý, J., Bonneil, É., Durette, C., Courcelles, M., Lanoix, J., Côté, C., Staudt, L. M., Lemieux, S., Thibault, P., Perreault, C., & Yewdell, J. W. (2021). Most non-canonical proteins uniquely populate the proteome or immunopeptidome. *Cell Reports*, *34*(10), Article 108815. [https://doi.org/10.1016/j.celrep.2021.108815](https://doi.org/10.1016/j.celrep.2021.108815)
 
-<span id="ref-4"></span>4. Othoum G, Maher CA. CrypticProteinDB: an integrated database of proteome and immunopeptidome derived non-canonical cancer proteins. NAR Cancer. 2023;5(2):zcad024. [doi:10.1093/narcan/zcad024](https://doi.org/10.1093/narcan/zcad024)
+<span id="ref-4"></span>4. Othoum, G., & Maher, C. A. (2023). CrypticProteinDB: An integrated database of proteome and immunopeptidome derived non-canonical cancer proteins. *NAR Cancer*, *5*(2), Article zcad024. [https://doi.org/10.1093/narcan/zcad024](https://doi.org/10.1093/narcan/zcad024)
 
-<span id="ref-5"></span>5. Choi S, Paek E. pXg: comprehensive identification of noncanonical MHC-I-associated peptides from de novo peptide sequencing using RNA-Seq reads. Mol Cell Proteomics. 2024;23(4):100743. [doi:10.1016/j.mcpro.2024.100743](https://doi.org/10.1016/j.mcpro.2024.100743)
+<span id="ref-5"></span>5. Choi, S., & Paek, E. (2024). pXg: Comprehensive identification of noncanonical MHC-I–associated peptides from de novo peptide sequencing using RNA-seq reads. *Molecular & Cellular Proteomics*, *23*(4), Article 100743. [https://doi.org/10.1016/j.mcpro.2024.100743](https://doi.org/10.1016/j.mcpro.2024.100743)

@@ -16,4 +16,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/tme-state-score-t
 
 ## References
 
-1. <a id="ref-1"></a> Januszyk M, Lu JM, Korah M, Jing SL, Xie PY, Fallah M, et al. Conservation of the tumour microenvironment across organs and species. Nature. 2026. [DOI](https://doi.org/10.1038/s41586-026-11270-4) · [Fig. 2](https://www.nature.com/articles/s41586-026-11270-4/figures/2).
+1. <a id="ref-1"></a> Januszyk, M., Lu, J. M., Korah, M., Jing, S. L., Xie, P. Y., Fallah, M., Pham, B., Guo, J. L., Berry, C. E., Wang, H. H., Talbott, H. E., Nee, K., Le, T., Garcia, C. A., Gonçalves, A., Nosrati, F., Bauer-Rowe, K. E., Guo, C., Agolia, J. P., . . . Longaker, M. T. (2026). Conservation of the tumour microenvironment across organs and species. *Nature*. [https://doi.org/10.1038/s41586-026-11270-4](https://doi.org/10.1038/s41586-026-11270-4) · [Fig. 2](https://www.nature.com/articles/s41586-026-11270-4/figures/2).

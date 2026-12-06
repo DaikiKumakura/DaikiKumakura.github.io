@@ -23,4 +23,4 @@
 
 ## 参照
 
-1. <a id="ref-1"></a> [MacMahon S, Peto R, Cutler J, Collins R, Sorlie P, Neaton J, et al. Blood pressure, stroke, and coronary heart disease. Part 1, Prolonged differences in blood pressure: prospective observational studies corrected for the regression dilution bias. Lancet. 1990;335(8692):765–774.](https://doi.org/10.1016/0140-6736(90)90878-9)
+1. <a id="ref-1"></a> MACMAHON, S. (1990). Blood pressure, stroke, and coronary heart disease \*1Part 1, prolonged differences in blood pressure: Prospective observational studies corrected for the regression dilution bias. *The Lancet*, *335*(8692), 765–774. [https://doi.org/10.1016/0140-6736(90)90878-9](https://doi.org/10.1016/0140-6736%2890%2990878-9)

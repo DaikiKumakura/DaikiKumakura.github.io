@@ -58,12 +58,12 @@ WGSの処理はアラインメントだけで終わらない。ソート、重�
 
 ## 参照
 
-1. <a id="ref-1"></a> Comparison of bwa-mem, minibwa, bwa-mem3 and Parabricks [Reddit post; editorial description]. r/bioinformatics [cited 2026 Nov 8, JST; exact posting timestamp not independently verified]. [Discussion](https://www.reddit.com/r/bioinformatics/comments/1xqcr6u/i_compared_bwamem_minibwa_bwamem3_and_parabricks/).
+1. <a id="ref-1"></a> *Comparison of bwa-mem, minibwa, bwa-mem3 and Parabricks* [Post; editorial description]. (n.d.). Reddit, r/bioinformatics. [https://www.reddit.com/r/bioinformatics/comments/1xqcr6u/i_compared_bwamem_minibwa_bwamem3_and_parabricks/](https://www.reddit.com/r/bioinformatics/comments/1xqcr6u/i_compared_bwamem_minibwa_bwamem3_and_parabricks/) [Cited 2026 Nov 8, JST; exact posting timestamp not independently verified.]
 
-2. <a id="ref-2"></a> bio-pype. bwas_comparison [Workflow documentation]. Codeberg; 2026. Commit ba6c6203fc91643d9018f2432bfab12173ca5174 [cited 2026 Nov 8]. [Versioned workflow](https://codeberg.org/bio-pype/test_workflows/src/commit/ba6c6203fc91643d9018f2432bfab12173ca5174/bwas_comparison).
+2. <a id="ref-2"></a> bio-pype. (2026). *bwas_comparison* [Workflow documentation]. Codeberg. [https://codeberg.org/bio-pype/test_workflows/src/commit/ba6c6203fc91643d9018f2432bfab12173ca5174/bwas_comparison](https://codeberg.org/bio-pype/test_workflows/src/commit/ba6c6203fc91643d9018f2432bfab12173ca5174/bwas_comparison) [Commit ba6c6203fc91643d9018f2432bfab12173ca5174; cited 2026 Nov 8.]
 
-3. <a id="ref-3"></a> fg-labs. bwa-mem3: Three ways to run it [Software documentation]. GitHub [cited 2026 Nov 8]. [Repository](https://github.com/fg-labs/bwa-mem3#three-ways-to-run-it--plain---compat---fast).
+3. <a id="ref-3"></a> fg-labs. (n.d.). *bwa-mem3: Three ways to run it* [Software documentation]. GitHub. [https://github.com/fg-labs/bwa-mem3#three-ways-to-run-it--plain---compat---fast](https://github.com/fg-labs/bwa-mem3#three-ways-to-run-it--plain---compat---fast) [Cited 2026 Nov 8.]
 
-4. <a id="ref-4"></a> NVIDIA. fq2bam (BWA-MEM + GATK) [Software documentation]. Parabricks v4.8.0 [cited 2026 Nov 8]. [Official documentation](https://docs.nvidia.com/clara/parabricks/tool-reference/tools/fq2bam).
+4. <a id="ref-4"></a> NVIDIA. (n.d.). *fq2bam (BWA-MEM + GATK)* (Parabricks v4.8.0) [Software documentation]. [https://docs.nvidia.com/clara/parabricks/tool-reference/tools/fq2bam](https://docs.nvidia.com/clara/parabricks/tool-reference/tools/fq2bam) [Official documentation; cited 2026 Nov 8.]
 
-5. <a id="ref-5"></a> Genome in a Bottle. giab_latest_release [Dataset documentation]. GitHub [cited 2026 Nov 8]. [Benchmark release directory](https://github.com/genome-in-a-bottle/giab_latest_release).
+5. <a id="ref-5"></a> Genome in a Bottle. (n.d.). *giab_latest_release* [Dataset documentation]. GitHub. [https://github.com/genome-in-a-bottle/giab_latest_release](https://github.com/genome-in-a-bottle/giab_latest_release) [Benchmark release directory; cited 2026 Nov 8.]

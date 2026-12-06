@@ -160,16 +160,16 @@ R²と相関係数の二乗は異なる指標であり、評価集合での再�
 ## 参照 {#references}
 
 <span id="ref-1"></span>
-1. Anand N, Goel R. The bitter lesson for biology. Bindwell. 2026 October 18. [Article](https://bindwell.com/posts/the-bitter-lesson-for-biology).
+1. Anand, N., & Goel, R. (2026, October 18). *The bitter lesson for biology*. Bindwell. [https://bindwell.com/posts/the-bitter-lesson-for-biology](https://bindwell.com/posts/the-bitter-lesson-for-biology)
 
 <span id="ref-2"></span>
-2. Valence Labs. Nesso-1 technical report. 2026. [Report](https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf).
+2. Valence Labs. (2026). *Nesso-1 technical report* [Technical report]. [https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf](https://www.valencelabs.com/wp-content/uploads/2026/07/nesso1.pdf)
 
 <span id="ref-3"></span>
-3. Zdrazil B, Felix E, Hunter F, Manners EJ, Blackshaw J, Corbett S, et al. The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods. Nucleic Acids Research. 2024;52:D1180–D1192. [doi:10.1093/nar/gkad1004](https://doi.org/10.1093/nar/gkad1004).
+3. Zdrazil, B., Felix, E., Hunter, F., Manners, E. J., Blackshaw, J., Corbett, S., de Veij, M., Ioannidis, H., Lopez, D. M., Mosquera, J. F., Magarinos, M. P., Bosc, N., Arcila, R., Kizilören, T., Gaulton, A., Bento, A. P., Adasme, M. F., Monecke, P., Landrum, G. A., & Leach, A. R. (2023). The ChEMBL Database in 2023: A drug discovery platform spanning multiple bioactivity data types and time periods. *Nucleic Acids Research*, *52*(D1), D1180–D1192. [https://doi.org/10.1093/nar/gkad1004](https://doi.org/10.1093/nar/gkad1004)
 
 <span id="ref-4"></span>
-4. Kramer C, Kalliokoski T, Gedeck P, Vulpetti A. The experimental uncertainty of heterogeneous public Ki data. Journal of Medicinal Chemistry. 2012;55:5165–5173. [doi:10.1021/jm300131x](https://doi.org/10.1021/jm300131x).
+4. Kramer, C., Kalliokoski, T., Gedeck, P., & Vulpetti, A. (2012). The experimental uncertainty of heterogeneous public ki data. *Journal of Medicinal Chemistry*, *55*(11), 5165–5173. [https://doi.org/10.1021/jm300131x](https://doi.org/10.1021/jm300131x)
 
 <span id="ref-5"></span>
-5. Landrum GA, Riniker S. Combining IC50 or Ki values from different sources is a source of significant noise. Journal of Chemical Information and Modeling. 2024;64:1560–1567. [doi:10.1021/acs.jcim.4c00049](https://doi.org/10.1021/acs.jcim.4c00049).
+5. Landrum, G. A., & Riniker, S. (2024). Combining IC 50 or K i values from different sources Is a source of significant noise. *Journal of Chemical Information and Modeling*, *64*(5), 1560–1567. [https://doi.org/10.1021/acs.jcim.4c00049](https://doi.org/10.1021/acs.jcim.4c00049)

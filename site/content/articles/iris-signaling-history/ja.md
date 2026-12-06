@@ -91,7 +91,7 @@ IRISでは、発現応答から刺激候補を推定する部分と、細胞を�
 ## 参照 {#references}
 
 <span id="ref-1"></span>
-1. Hutchins NT, Meziane M, Lu C, Mitalipova M, Fischer DS, Li P. Reconstructing signaling histories of single cells via perturbation screens and transfer learning. Nature Methods. 2026;23:1973–1983. [doi:10.1038/s41592-026-03213-8](https://doi.org/10.1038/s41592-026-03213-8).
+1. Hutchins, N. T., Meziane, M., Lu, C., Mitalipova, M., Fischer, D. S., & Li, P. (2026). Reconstructing signaling histories of single cells via perturbation screens and transfer learning. *Nature Methods*, *23*(10), 1973–1983. [https://doi.org/10.1038/s41592-026-03213-8](https://doi.org/10.1038/s41592-026-03213-8)
 
 <span id="ref-2"></span>
-2. Massachusetts Institute of Technology. AI model decodes the language cells use to communicate. MIT News. 2026 October 15. [Article](https://news.mit.edu/2026/ai-model-decodes-language-cells-use-communicate-1015).
+2. Massachusetts Institute of Technology. (2026, October 15). *AI model decodes the language cells use to communicate*. MIT News. [https://news.mit.edu/2026/ai-model-decodes-language-cells-use-communicate-1015](https://news.mit.edu/2026/ai-model-decodes-language-cells-use-communicate-1015)

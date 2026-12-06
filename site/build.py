@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse
 import hashlib
 import html
+from markupsafe import Markup, escape
 import json
 import re
 import sys
@@ -396,7 +397,10 @@ def build(project=BASE, preview=False, strict_translations=False):
         if 'en' in m['locales']:
             file=file.removesuffix('-ja.html').removesuffix('-en.html').removesuffix('.html')+('' if m['source_language']=='en' else '-en')+'.html'
         punctuation='' if not language_note and citation_title.endswith(('?', '!')) else '.'
-        return f"Kumakura, D. ({m['date'][:4]}). {citation_title}{language_note}{punctuation} daikikumakura.github.io. {SITE_URL}writing/{file}"
+        # APA 7 blog post: Author. (Year, Month Day). *Title* [Description]. Site name. URL
+        when=date.fromisoformat(m['date'][:10])
+        dated=f"{when.year}, {when.strftime('%B')} {when.day}"
+        return Markup(f"Kumakura, D. ({dated}). <i>{escape(citation_title)}</i>{escape(language_note)}{punctuation} daikikumakura.github.io. {escape(SITE_URL)}writing/{escape(file)}")
     def glossary_terms(slug,language):
         """Glossary pages that list this article as related, in the article's language."""
         found=[]

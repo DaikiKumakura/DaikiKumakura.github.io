@@ -15,7 +15,7 @@
 </section>
 {% endif %}
 <section><h2>Status</h2><p>{{ sw.note }}</p></section>
-{% if sw.get("doi") %}<section><h2>Cite this software</h2><p>Kumakura, D. {{ sw.id }}. Zenodo. <a href="https://doi.org/{{ sw.doi }}">https://doi.org/{{ sw.doi }}</a></p><p class="meta">The DOI refers to the archived release; the Zenodo record lists all versions. A CITATION.cff file is in the <a href="{{ sw.url }}">repository</a>.</p></section>{% endif %}
+{% if sw.get("doi") %}<section><h2>Cite this software</h2><p>{% if sw.apa is defined %}{{ sw.apa|safe }}{% else %}Kumakura, D. <i>{{ sw.id }}</i> [Computer software]. Zenodo. <a href="https://doi.org/{{ sw.doi }}">https://doi.org/{{ sw.doi }}</a>{% endif %}</p><p class="meta">The DOI refers to the archived release; the Zenodo record lists all versions. A CITATION.cff file is in the <a href="{{ sw.url }}">repository</a>.</p></section>{% endif %}
 {% if related %}<section class="related" aria-labelledby="same-questions"><h2 id="same-questions">Analyses on the same questions or toolchain</h2><ul>{% for r in related %}<li><a href="{{ root }}{{ r.href }}" lang="{{ r.lang }}">{{ r.title }}</a>{% if r.note %} <span class="meta">({{ r.note }})</span>{% endif %}</li>{% endfor %}</ul></section>{% endif %}
 <p><a href="{{ root }}software.html">All software</a></p>
 </article>

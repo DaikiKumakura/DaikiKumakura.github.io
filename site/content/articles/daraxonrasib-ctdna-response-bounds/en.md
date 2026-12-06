@@ -16,4 +16,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/daraxonrasib-ctdn
 
 ## References
 
-1. <a id="ref-1"></a> Revolution Medicines. Daraxonrasib in patients with previously treated pancreatic ductal adenocarcinoma. ASCO Gastrointestinal Cancers Symposium; 2025. [Sponsor poster](https://www.revmed.com/wp-content/uploads/2025/01/ASCO-GI-RMC-6236-poster-16Jan2025-FINAL-for-uploading.pdf).
+1. <a id="ref-1"></a> Revolution Medicines. (2025). *Daraxonrasib in patients with previously treated pancreatic ductal adenocarcinoma* [Poster presentation]. ASCO Gastrointestinal Cancers Symposium. [https://www.revmed.com/wp-content/uploads/2025/01/ASCO-GI-RMC-6236-poster-16Jan2025-FINAL-for-uploading.pdf](https://www.revmed.com/wp-content/uploads/2025/01/ASCO-GI-RMC-6236-poster-16Jan2025-FINAL-for-uploading.pdf) [Sponsor poster.]

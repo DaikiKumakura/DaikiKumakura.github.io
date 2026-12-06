@@ -76,6 +76,6 @@ SEは標準誤差（standard error）。発現指標の単位は任意単位、�
 
 ## 参照
 
-1. <a id="ref-1"></a> Zhou W, Cuomo ASE, Hu L, Xue A, Kanai M, Liu YC, et al. Efficient and accurate mixed model association tool for single-cell eQTL analysis. Nature Genetics. 2026 Nov 6. [https://doi.org/10.1038/s41588-026-02798-2](https://doi.org/10.1038/s41588-026-02798-2).
+1. <a id="ref-1"></a> Zhou, W., Cuomo, A. S. E., Hu, L., Xue, A., Kanai, M., Liu, Y. C., Kang, T., Kim, Y., Rodriguez, A., Madduri, R. K., Gorissen, B. L., Chau, G., Senabouth, A., Gordon, M. G., Perez, R., Kathail, P., Kim, M. C., Ye, C. J., Krishna, C., . . . Neale, B. M. (2026). Efficient and accurate mixed model association tool for single-cell eQTL analysis. *Nature Genetics*, *58*(11), 2984–2992. [https://doi.org/10.1038/s41588-026-02798-2](https://doi.org/10.1038/s41588-026-02798-2)
 
-2. <a id="ref-2"></a> SAIGE-QTL developers. SAIGE-QTL documentation [Internet]. Version 0.3.6.0 release notes dated 2026 Apr 15 [cited 2026 Nov 8]. [Official documentation](https://weizhou0.github.io/SAIGE-QTL-doc/).
+2. <a id="ref-2"></a> SAIGE-QTL developers. (2026, April 15). *SAIGE-QTL documentation* (Version 0.3.6.0) [Software documentation]. [https://weizhou0.github.io/SAIGE-QTL-doc/](https://weizhou0.github.io/SAIGE-QTL-doc/) [Date is of the version 0.3.6.0 release notes; cited 2026 Nov 8.]

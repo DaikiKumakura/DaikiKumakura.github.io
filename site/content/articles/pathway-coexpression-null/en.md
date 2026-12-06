@@ -16,4 +16,4 @@ Run `python analysis.py` from the [reproduction ZIP](shared/pathway-coexpression
 
 ## References
 
-1. <a id="ref-1"></a> Xie Y, Ferrer O, Xie J. Using gene co-expression graph topological fingerprints to enhance pathway activity scoring via xGATE. Genome Biol. 2026. [Publisher's accepted article](https://link.springer.com/article/10.1186/s13059-026-04341-2).
+1. <a id="ref-1"></a> Xie, Y., Ferrer, O., & Xie, J. (2026). Using gene co-expression graph topological fingerprints to enhance pathway activity scoring via xGATE. *Genome Biology*. [https://doi.org/10.1186/s13059-026-04341-2](https://doi.org/10.1186/s13059-026-04341-2)

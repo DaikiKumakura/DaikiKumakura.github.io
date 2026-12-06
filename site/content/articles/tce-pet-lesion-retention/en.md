@@ -92,9 +92,9 @@ The four-patient benchmark did not support continuing the 3–6-hour slope to 24
 
 ## References
 
-<span id="ref-1"></span>1. Moek KL, Waaijer SJH, Kok IC, et al. 89Zr-labeled Bispecific T-cell Engager AMG 211 PET Shows AMG 211 Accumulation in CD3-rich Tissues and Clear, Heterogeneous Tumor Uptake. *Clinical Cancer Research*. 2019;25(12):3517–3527. [doi:10.1158/1078-0432.CCR-18-2918](https://doi.org/10.1158/1078-0432.CCR-18-2918).
+<span id="ref-1"></span>1. Moek, K. L., Waaijer, S. J., Kok, I. C., Suurs, F. V., Brouwers, A. H., Menke-van der Houven van Oordt, C. W., Wind, T. T., Gietema, J. A., Schröder, C. P., Mahesh, S. V., Jorritsma-Smit, A., Lub-de Hooge, M. N., Fehrmann, R. S., de Groot, D. J. A., & de Vries, E. G. (2019). 89Zr-labeled bispecific T-cell engager AMG 211 PET shows AMG 211 accumulation in CD3-rich tissues and clear, heterogeneous tumor uptake. *Clinical Cancer Research*, *25*(12), 3517–3527. [https://doi.org/10.1158/1078-0432.CCR-18-2918](https://doi.org/10.1158/1078-0432.CCR-18-2918)
 
-<span id="ref-2"></span>2. Moek KL, et al. Supplementary Data_clean. Supplementary methods and Table S3. [Publisher-linked public supplement](https://aacr.figshare.com/articles/journal_contribution/22470416). CC BY 4.0.
+<span id="ref-2"></span>2. Moek, K. L., et al. (n.d.). *Supplementary Data_clean* [Supplementary material]. AACR figshare. [https://aacr.figshare.com/articles/journal_contribution/22470416](https://aacr.figshare.com/articles/journal_contribution/22470416) [Supplementary methods and Table S3; publisher-linked public supplement; CC BY 4.0.]
 
 ## Cite this article
 

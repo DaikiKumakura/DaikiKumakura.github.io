@@ -16,4 +16,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/editing-survivor-
 
 ## References
 
-1. <a id="ref-1"></a> Haapaniemi E, Botla S, Persson J, Schmierer B, Taipale J. CRISPR–Cas9 genome editing induces a p53-mediated DNA damage response. Nat Med. 2018;24:927–930. [DOI](https://doi.org/10.1038/s41591-018-0049-z).
+1. <a id="ref-1"></a> Haapaniemi, E., Botla, S., Persson, J., Schmierer, B., & Taipale, J. (2018). CRISPR–Cas9 genome editing induces a p53-mediated DNA damage response. *Nature Medicine*, *24*(7), 927–930. [https://doi.org/10.1038/s41591-018-0049-z](https://doi.org/10.1038/s41591-018-0049-z)

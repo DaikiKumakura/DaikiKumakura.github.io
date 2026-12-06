@@ -25,4 +25,4 @@ The differences and variances are hypothetical. The [companion ZIP](shared/paire
 
 ## References
 
-1. <a id="ref-1"></a> Squair JW, Gautier M, Kathe C, Anderson MA, James ND, Hutson TH, et al. Confronting false discoveries in single-cell differential expression. Nat Commun. 2021;12:5692. [doi:10.1038/s41467-021-25960-2](https://doi.org/10.1038/s41467-021-25960-2).
+1. <a id="ref-1"></a> Squair, J. W., Gautier, M., Kathe, C., Anderson, M. A., James, N. D., Hutson, T. H., Hudelle, R., Qaiser, T., Matson, K. J. E., Barraud, Q., Levine, A. J., La Manno, G., Skinnider, M. A., & Courtine, G. (2021). Confronting false discoveries in single-cell differential expression. *Nature Communications*, *12*(1), Article 5692. [https://doi.org/10.1038/s41467-021-25960-2](https://doi.org/10.1038/s41467-021-25960-2)

@@ -20,4 +20,4 @@
 ## 参照
 
 <a id="ref-1"></a>
-1. Wang Q et al. [Cancer-selective gene circuits via intrinsic ribosomal frameshifting](https://doi.org/10.1038/s41586-026-11200-4). Nature (2026).
+1. Wang, Q., Chen, A., Liu, Y., Yu, X., Zhang, H., Yu, Y., Chen, P., Zhang, Y., Chan, F. K.-M., Gao, X., & Mao, Y. (2026). Cancer-selective gene circuits via intrinsic ribosomal frameshifting. *Nature*, *659*(8141), 806–815. [https://doi.org/10.1038/s41586-026-11200-4](https://doi.org/10.1038/s41586-026-11200-4) Nature (2026).

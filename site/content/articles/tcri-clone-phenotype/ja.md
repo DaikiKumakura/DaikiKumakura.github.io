@@ -70,6 +70,6 @@ TCRiが加える視点は、T細胞がどれほど多様かという一本の軸
 
 ## 参照
 
-1. <a id="ref-1"></a> Ceglia N, Salehi S, Sethna ZM, Elhanati Y, Freeman SS, Lyudovyk O, et al. An information-theoretic framework for inferring T cell dynamics from single-cell RNA and T cell receptor sequencing. Nature Genetics. 2026 Nov 5. [https://doi.org/10.1038/s41588-026-02781-x](https://doi.org/10.1038/s41588-026-02781-x).
+1. <a id="ref-1"></a> Ceglia, N., Salehi, S., Sethna, Z. M., Elhanati, Y., Freeman, S. S., Lyudovyk, O., Burman, B., Chow, A., Zamarin, D., DeWolf, S., Shahid, S., Bojilova, V., Rusk, N., Balachandran, V. P., McPherson, A., Shah, S. P., & Greenbaum, B. D. (2026). An information-theoretic framework for inferring T cell dynamics from single-cell RNA and T cell receptor sequencing. *Nature Genetics*, *58*(11), 2869–2879. [https://doi.org/10.1038/s41588-026-02781-x](https://doi.org/10.1038/s41588-026-02781-x)
 
-2. <a id="ref-2"></a> TCRi developers. TCRi: Information Theoretic Framework for Paired Single Cell Gene Expression and TCR Sequencing [Software documentation]. GitHub [cited 2026 Nov 8]. [Repository](https://github.com/nceglia/tcri).
+2. <a id="ref-2"></a> TCRi developers. (n.d.). *TCRi: Information theoretic framework for paired single cell gene expression and TCR sequencing* [Software documentation]. GitHub. [https://github.com/nceglia/tcri](https://github.com/nceglia/tcri) [Cited 2026 Nov 8.]

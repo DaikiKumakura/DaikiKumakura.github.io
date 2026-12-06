@@ -116,5 +116,5 @@ Methodsは、ヒット判定にFDR < 0.05、標的対入力の濃縮、ビーズ
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Rao P, Sirkovic P, Pawlosky A. Grounding AI agents in biological reality: building blocks for autonomous wet labs. Google Research Blog. 2026 Oct 16. [Research blog](https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/).
-2. <span id="ref-2"></span>Cutts Z, Coller J, Chen R, Tang H, Bellaiche M, Easterlin R, et al. Aptamers as a sandbox for lab-in-the-loop agentic molecular discovery. Google Research [research report; not peer reviewed]. 2026 Oct 12. [Report PDF](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf).
+1. <span id="ref-1"></span>Rao, P., Sirkovic, P., & Pawlosky, A. (2026, October 16). *Grounding AI agents in biological reality: Building blocks for autonomous wet labs*. Google Research Blog. [https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/](https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/)
+2. <span id="ref-2"></span>Cutts, Z., Coller, J., Chen, R., Tang, H., Bellaiche, M., Easterlin, R., et al. (2026, October 12). *Aptamers as a sandbox for lab-in-the-loop agentic molecular discovery* [Research report]. Google Research. [https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf) [Not peer reviewed.]

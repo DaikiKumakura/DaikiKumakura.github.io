@@ -23,4 +23,4 @@ The [reproducibility ZIP](shared/microbial-growth-concentration-scale/companion.
 
 ## References
 
-1. <a id="ref-1"></a> [Kumakura D, Yamaguchi R, Hara A, Nakaoka S. Disentangling the growth curve of microbial culture. J Theor Biol. 2023;573:111597.](https://doi.org/10.1016/j.jtbi.2023.111597)
+1. <a id="ref-1"></a> Kumakura, D., Yamaguchi, R., Hara, A., & Nakaoka, S. (2023). Disentangling the growth curve of microbial culture. *Journal of Theoretical Biology*, *573*, Article 111597. [https://doi.org/10.1016/j.jtbi.2023.111597](https://doi.org/10.1016/j.jtbi.2023.111597)

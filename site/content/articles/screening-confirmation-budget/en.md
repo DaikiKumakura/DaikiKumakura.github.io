@@ -32,5 +32,5 @@ All inputs are hypothetical and specified above. Run `python analysis.py` with t
 
 ## References
 
-1. <a id="ref-1"></a> Saito T, Rehmsmeier M. The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS One. 2015;10(3):e0118432. [DOI](https://doi.org/10.1371/journal.pone.0118432) · [Table 1](https://doi.org/10.1371/journal.pone.0118432.t001).
-2. <a id="ref-2"></a> Truchon JF, Bayly CI. Evaluating virtual screening methods: good and bad metrics for the “early recognition” problem. J Chem Inf Model. 2007;47(2):488–508. [DOI](https://doi.org/10.1021/ci600426e).
+1. <a id="ref-1"></a> Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot Is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. *PLOS ONE*, *10*(3), e0118432. [https://doi.org/10.1371/journal.pone.0118432](https://doi.org/10.1371/journal.pone.0118432) · [Table 1](https://doi.org/10.1371/journal.pone.0118432.t001).
+2. <a id="ref-2"></a> Truchon, J.-F., & Bayly, C. I. (2007). Evaluating virtual screening methods: Good and bad metrics for the “early recognition” problem. *Journal of Chemical Information and Modeling*, *47*(2), 488–508. [https://doi.org/10.1021/ci600426e](https://doi.org/10.1021/ci600426e)

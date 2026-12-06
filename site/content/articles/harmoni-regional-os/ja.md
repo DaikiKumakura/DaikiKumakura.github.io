@@ -25,5 +25,5 @@ HARMONiは、上皮成長因子受容体（EGFR）変異陽性で第三世代EGF
 
 ## 参照
 
-1. <a id="ref-1"></a> Summit Therapeutics Inc. Updated HARMONi data presented at WCLC 2026. 2026 Sep 15. Form 8-K, Exhibit 99.1. [SEC filing](https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm).
-2. <a id="ref-2"></a> Summit Therapeutics Inc. HARMONi longer-term follow-up and overall survival subgroup analysis. 2025 Sep 5. [Presentation and original subgroup forest plot](https://www.sec.gov/Archives/edgar/data/1599298/000159929825000137/a20250905wclcupdatecallp014.jpg).
+1. <a id="ref-1"></a> Summit Therapeutics Inc. (2026, September 15). *Updated HARMONi data presented at WCLC 2026* [Form 8-K, Exhibit 99.1]. U.S. Securities and Exchange Commission. [https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm](https://www.sec.gov/Archives/edgar/data/1599298/000159929826000081/a2026_prx0915xharmoniltf.htm)
+2. <a id="ref-2"></a> Summit Therapeutics Inc. (2025, September 5). *HARMONi longer-term follow-up and overall survival subgroup analysis* [Conference presentation]. [https://www.sec.gov/Archives/edgar/data/1599298/000159929825000137/a20250905wclcupdatecallp014.jpg](https://www.sec.gov/Archives/edgar/data/1599298/000159929825000137/a20250905wclcupdatecallp014.jpg) [Presentation and original subgroup forest plot.]

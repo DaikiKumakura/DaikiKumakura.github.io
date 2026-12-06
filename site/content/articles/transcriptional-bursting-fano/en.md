@@ -97,6 +97,6 @@ The full re-run materials are in the [companion archive](shared/transcriptional-
 
 ## References
 
-<span id="ref-1"></span>1. Golding I, Paulsson J, Zawilski SM, Cox EC. Real-time kinetics of gene activity in individual bacteria. Cell. 2005;123(6):1025–1036. [doi:10.1016/j.cell.2005.09.031](https://doi.org/10.1016/j.cell.2005.09.031)
+<span id="ref-1"></span>1. Golding, I., Paulsson, J., Zawilski, S. M., & Cox, E. C. (2005). Real-time kinetics of gene activity in individual bacteria. *Cell*, *123*(6), 1025–1036. [https://doi.org/10.1016/j.cell.2005.09.031](https://doi.org/10.1016/j.cell.2005.09.031)
 
-<span id="ref-2"></span>2. Raj A, Peskin CS, Tranchina D, Vargas DY, Tyagi S. Stochastic mRNA synthesis in mammalian cells. PLoS Biol. 2006;4(10):e309. [doi:10.1371/journal.pbio.0040309](https://doi.org/10.1371/journal.pbio.0040309)
+<span id="ref-2"></span>2. Raj, A., Peskin, C. S., Tranchina, D., Vargas, D. Y., & Tyagi, S. (2006). Stochastic mRNA synthesis in mammalian cells. *PLoS Biology*, *4*(10), e309. [https://doi.org/10.1371/journal.pbio.0040309](https://doi.org/10.1371/journal.pbio.0040309)

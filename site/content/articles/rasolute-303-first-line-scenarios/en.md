@@ -26,6 +26,6 @@ The inputs are the trial registry, the published MPACT median, and the hypotheti
 
 ## References
 
-1. <a id="ref-1"></a> ClinicalTrials.gov. [RASolute 303, NCT07491445](https://clinicaltrials.gov/study/NCT07491445).
-2. <a id="ref-2"></a> Health Research Authority. [RASolute 303 research summary](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/rasolute-303/).
-3. <a id="ref-3"></a> Von Hoff DD, et al. [Increased survival in pancreatic cancer with nab-paclitaxel plus gemcitabine](https://www.nejm.org/doi/full/10.1056/nejmoa1304369). *N Engl J Med*. 2013;369:1691–1703.
+1. <a id="ref-1"></a> ClinicalTrials.gov. (n.d.). *RASolute 303* (NCT07491445). [https://clinicaltrials.gov/study/NCT07491445](https://clinicaltrials.gov/study/NCT07491445)
+2. <a id="ref-2"></a> Health Research Authority. (n.d.). *RASolute 303 research summary*. [https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/rasolute-303/](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/rasolute-303/)
+3. <a id="ref-3"></a> Von Hoff, D. D., Ervin, T., Arena, F. P., Chiorean, E. G., Infante, J., Moore, M., Seay, T., Tjulandin, S. A., Ma, W. W., Saleh, M. N., Harris, M., Reni, M., Dowden, S., Laheru, D., Bahary, N., Ramanathan, R. K., Tabernero, J., Hidalgo, M., Goldstein, D., . . . Renschler, M. F. (2013). Increased survival in pancreatic cancer with nab-paclitaxel plus gemcitabine. *New England Journal of Medicine*, *369*(18), 1691–1703. [https://doi.org/10.1056/nejmoa1304369](https://doi.org/10.1056/nejmoa1304369) *N Engl J Med*. 2013;369:1691–1703.

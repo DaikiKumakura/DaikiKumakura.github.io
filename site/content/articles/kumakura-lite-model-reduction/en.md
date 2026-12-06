@@ -292,26 +292,26 @@ The full re-run materials are in the [companion archive](shared/kumakura-lite-mo
 
 ## References
 
-<span id="ref-1"></span>1. Kumakura D, Yamaguchi R, Hara A, Nakaoka S. Disentangling the growth curve of microbial culture. J Theor Biol. 2023;573:111597. [https://doi.org/10.1016/j.jtbi.2023.111597](https://doi.org/10.1016/j.jtbi.2023.111597)
+<span id="ref-1"></span>1. Kumakura, D., Yamaguchi, R., Hara, A., & Nakaoka, S. (2023). Disentangling the growth curve of microbial culture. *Journal of Theoretical Biology*, *573*, Article 111597. [https://doi.org/10.1016/j.jtbi.2023.111597](https://doi.org/10.1016/j.jtbi.2023.111597)
 
-<span id="ref-2"></span>2. Kumakura D. Functional specialization and phenotypic plasticity: a mathematical modeling approach to microbial growth dynamics [Doctoral thesis]. Hokkaido University; 2025 Mar 25. Dissertation no. 16276. [https://doi.org/10.14943/doctoral.k16276](https://doi.org/10.14943/doctoral.k16276). Full text: [https://hdl.handle.net/2115/95430](https://hdl.handle.net/2115/95430)
+<span id="ref-2"></span>2. 熊倉大騎. (2025). Functional specialization and phenotypic plasticity: A mathematical modeling approach to microbial growth dynamics. [https://doi.org/10.14943/doctoral.k16276](https://doi.org/10.14943/doctoral.k16276) Full text: [https://hdl.handle.net/2115/95430](https://hdl.handle.net/2115/95430)
 
-<span id="ref-3"></span>3. Segel LA, Slemrod M. The quasi-steady-state assumption: a case study in perturbation. SIAM Rev. 1989;31(3):446–477. [https://doi.org/10.1137/1031091](https://doi.org/10.1137/1031091)
+<span id="ref-3"></span>3. Segel, L. A., & Slemrod, M. (1989). The quasi-steady-state assumption: A case study in perturbation. *SIAM Review*, *31*(3), 446–477. [https://doi.org/10.1137/1031091](https://doi.org/10.1137/1031091)
 
-<span id="ref-4"></span>4. Fenichel N. Geometric singular perturbation theory for ordinary differential equations. J Differ Equ. 1979;31(1):53–98. [https://doi.org/10.1016/0022-0396(79)90152-9](https://doi.org/10.1016/0022-0396(79)90152-9)
+<span id="ref-4"></span>4. Fenichel, N. (1979). Geometric singular perturbation theory for ordinary differential equations. *Journal of Differential Equations*, *31*(1), 53–98. [https://doi.org/10.1016/0022-0396(79)90152-9](https://doi.org/10.1016/0022-0396%2879%2990152-9) 90152-9)
 
-<span id="ref-5"></span>5. Monod J. The growth of bacterial cultures. Annu Rev Microbiol. 1949;3:371–394. [https://doi.org/10.1146/annurev.mi.03.100149.002103](https://doi.org/10.1146/annurev.mi.03.100149.002103)
+<span id="ref-5"></span>5. Monod, J. (1949). THE GROWTH OF BACTERIAL CULTURES. *Annual Review of Microbiology*, *3*(1), 371–394. [https://doi.org/10.1146/annurev.mi.03.100149.002103](https://doi.org/10.1146/annurev.mi.03.100149.002103)
 
-<span id="ref-6"></span>6. Contois DE. Kinetics of bacterial growth: relationship between population density and specific growth rate of continuous cultures. J Gen Microbiol. 1959;21(1):40–50. [https://doi.org/10.1099/00221287-21-1-40](https://doi.org/10.1099/00221287-21-1-40)
+<span id="ref-6"></span>6. CONTOIS, D. E. (1959). Kinetics of bacterial growth: Relationship between population density and specific growth rate of continuous cultures. *Journal of General Microbiology*, *21*(1), 40–50. [https://doi.org/10.1099/00221287-21-1-40](https://doi.org/10.1099/00221287-21-1-40)
 
-<span id="ref-7"></span>7. Sun TA, Kičiatovas D, Aapalampi I, Kuosmanen T, Hiltunen T, Mustonen V. Discovering data-driven microbial growth models with symbolic regression. Methods Ecol Evol. 2026;17(7):2135–2148. [https://doi.org/10.1111/2041-210x.70335](https://doi.org/10.1111/2041-210x.70335)
+<span id="ref-7"></span>7. Sun, T. A., Kičiatovas, D., Aapalampi, I., Kuosmanen, T., Hiltunen, T., & Mustonen, V. (2026). Discovering data‐driven microbial growth models with symbolic regression. *Methods in Ecology and Evolution*, *17*(7), 2135–2148. [https://doi.org/10.1111/2041-210x.70335](https://doi.org/10.1111/2041-210x.70335)
 
-<span id="ref-8"></span>8. Sun TA et al. SR-Monod: symbolic regression and Monod dynamics to study bacterial growth [Software and data]. GitHub; [cited 2026 Nov 6]. GPL-3.0 as stated in the repository; files used are listed with SHA-256 hashes in the companion material. Available from: [https://github.com/anthony-sun/SR-Monod](https://github.com/anthony-sun/SR-Monod)
+<span id="ref-8"></span>8. Sun, T. A., et al. (n.d.). *SR-Monod: Symbolic regression and Monod dynamics to study bacterial growth* [Computer software and data set]. GitHub. [https://github.com/anthony-sun/SR-Monod](https://github.com/anthony-sun/SR-Monod) [Cited 2026 Nov 6. GPL-3.0 as stated in the repository; files used are listed with SHA-256 hashes in the companion material.]
 
-<span id="ref-9"></span>9. Sun TA, Kičiatovas D, Aapalampi I, Kuosmanen T, Hiltunen T, Mustonen V. Discovering data-driven microbial growth models with symbolic regression [Preprint]. bioRxiv; 2025 Jun 4. [https://doi.org/10.1101/2025.06.02.657040](https://doi.org/10.1101/2025.06.02.657040)
+<span id="ref-9"></span>9. Sun, T. A., Kičiatovas, D., Aapalampi, I.-K., Kuosmanen, T., Hiltunen, T., & Mustonen, V. (2025, June 4). *Discovering data-driven microbial growth models with symbolic regression* [Preprint]. openRxiv. [https://doi.org/10.1101/2025.06.02.657040](https://doi.org/10.1101/2025.06.02.657040)
 
-<span id="ref-10"></span>10. Zwietering MH, Jongenburger I, Rombouts FM, van 't Riet K. Modeling of the bacterial growth curve. Appl Environ Microbiol. 1990;56(6):1875–1881. [https://doi.org/10.1128/aem.56.6.1875-1881.1990](https://doi.org/10.1128/aem.56.6.1875-1881.1990)
+<span id="ref-10"></span>10. Zwietering, M. H., Jongenburger, I., Rombouts, F. M., & van 't Riet, K. (1990). Modeling of the bacterial growth curve. *Applied and Environmental Microbiology*, *56*(6), 1875–1881. [https://doi.org/10.1128/aem.56.6.1875-1881.1990](https://doi.org/10.1128/aem.56.6.1875-1881.1990)
 
-<span id="ref-11"></span>11. Baranyi J, Roberts TA. A dynamic approach to predicting bacterial growth in food. Int J Food Microbiol. 1994;23(3–4):277–294. [https://doi.org/10.1016/0168-1605(94)90157-0](https://doi.org/10.1016/0168-1605(94)90157-0)
+<span id="ref-11"></span>11. Baranyi, J., & Roberts, T. A. (1994). A dynamic approach to predicting bacterial growth in food. *International Journal of Food Microbiology*, *23*(3-4), 277–294. [https://doi.org/10.1016/0168-1605(94)90157-0](https://doi.org/10.1016/0168-1605%2894%2990157-0) 90157-0)
 
-<span id="ref-12"></span>12. Aida H, Ying BW. Population dynamics of *Escherichia coli* growing under chemically defined media. Sci Data. 2025;12(1):984. [https://doi.org/10.1038/s41597-025-05356-3](https://doi.org/10.1038/s41597-025-05356-3)
+<span id="ref-12"></span>12. Aida, H., & Ying, B.-W. (2025). Population dynamics of Escherichia coli growing under chemically defined media. *Scientific Data*, *12*(1), Article 984. [https://doi.org/10.1038/s41597-025-05356-3](https://doi.org/10.1038/s41597-025-05356-3)

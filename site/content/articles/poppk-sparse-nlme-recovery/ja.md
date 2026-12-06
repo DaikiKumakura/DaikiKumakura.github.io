@@ -134,6 +134,6 @@ CL・V・kaにランダム効果を持つ1コンパートメントの経口モ�
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Lindstrom MJ, Bates DM. Nonlinear mixed effects models for repeated measures data. Biometrics. 1990;46(3):673–687. [doi:10.2307/2532087](https://doi.org/10.2307/2532087)
-2. <span id="ref-2"></span>Pinheiro J, Bates D, R Core Team. nlme: linear and nonlinear mixed effects models [Software]. 2025. Version 3.1-168. [CRAN](https://CRAN.R-project.org/package=nlme)
-3. <span id="ref-3"></span>R Core Team. R: A language and environment for statistical computing [Software]. 2026. Version 4.5.3. [R Project](https://www.r-project.org/)
+1. <span id="ref-1"></span>Lindstrom, M. J., & Bates, D. M. (1990). Nonlinear mixed effects models for repeated measures data. *Biometrics*, *46*(3), 673. [https://doi.org/10.2307/2532087](https://doi.org/10.2307/2532087)
+2. <span id="ref-2"></span>Pinheiro, J., Bates, D., & R Core Team. (2025). *nlme: Linear and nonlinear mixed effects models* (Version 3.1-168) [Computer software]. CRAN. [https://CRAN.R-project.org/package=nlme](https://CRAN.R-project.org/package=nlme)
+3. <span id="ref-3"></span>R Core Team. (2026). *R: A language and environment for statistical computing* (Version 4.5.3) [Computer software]. [https://www.r-project.org/](https://www.r-project.org/)

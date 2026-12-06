@@ -41,6 +41,6 @@ The inputs are the published counts from Tables 3 and 4. The [companion archive]
 
 ## References
 
-<span id="ref-1"></span>1. Chan A, Ruiz-Borrego M, Marx G, Chien AJ, Rugo HS, Brufsky A, et al. Final findings from the CONTROL trial: strategies to reduce the incidence and severity of neratinib-associated diarrhea in patients with HER2-positive early-stage breast cancer. Breast. 2023;67:94–101. [doi:10.1016/j.breast.2022.12.003](https://doi.org/10.1016/j.breast.2022.12.003)
+<span id="ref-1"></span>1. Chan, A., Ruiz-Borrego, M., Marx, G., Chien, A. J., Rugo, H. S., Brufsky, A., Thirlwell, M., Trudeau, M., Bose, R., García-Sáenz, J. A., Egle, D., Pistilli, B., Wassermann, J., Cheong, K. A., Schnappauf, B., Semsek, D., Singer, C. F., Foruzan, N., DiPrimeo, D., . . . Barcenas, C. H. (2023). Final findings from the CONTROL trial: Strategies to reduce the incidence and severity of neratinib-associated diarrhea in patients with HER2-positive early-stage breast cancer. *The Breast*, *67*, 94–101. [https://doi.org/10.1016/j.breast.2022.12.003](https://doi.org/10.1016/j.breast.2022.12.003)
 
-<span id="ref-2"></span>2. Newcombe RG. Interval estimation for the difference between independent proportions: comparison of eleven methods. Stat Med. 1998;17(8):873–890. [PMID:9595617](https://pubmed.ncbi.nlm.nih.gov/9595617/)
+<span id="ref-2"></span>2. Newcombe, R. G. (1998). Interval estimation for the difference between independent proportions: Comparison of eleven methods. *Statistics in Medicine*, *17*(8), 873–890. [https://pubmed.ncbi.nlm.nih.gov/9595617/](https://pubmed.ncbi.nlm.nih.gov/9595617/) [PMID: 9595617.]

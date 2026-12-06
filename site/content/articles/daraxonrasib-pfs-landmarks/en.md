@@ -30,6 +30,6 @@ The inputs are public aggregate data from the FDA review. The calculation script
 
 ## References
 
-1. <a id="ref-1"></a> FDA. [Daraxonrasib multidisciplinary review, NDA 220910](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf#page=156).
-2. <a id="ref-2"></a> O'Reilly EM, et al. [Daraxonrasib in previously treated metastatic pancreatic cancer](https://doi.org/10.1056/NEJMoa2605555). *N Engl J Med*. 2026.
-3. <a id="ref-3"></a> FDA. [Daraxonrasib prescribing information, Section 14](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf#page=16).
+1. <a id="ref-1"></a> U.S. Food and Drug Administration. (2026). *Daraxonrasib multidisciplinary review, NDA 220910*. [https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf#page=156](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf#page=156)
+2. <a id="ref-2"></a> O’Reilly, E. M., Wainberg, Z. A., Hendifar, A. E., Borad, M. J., Pietrantonio, F., Pant, S., Hammel, P., Cremolini, C., Manji, G. A., Oberstein, P. E., Garrido-Laguna, I., Springfeld, C., Azad, N. S., Ueno, M., Chui, S. Y., Zhang, Y., Patel, H., Lee, Y., Salman, Z., & Wolpin, B. M. (2026). Daraxonrasib or chemotherapy in previously treated metastatic pancreatic cancer. *New England Journal of Medicine*, *395*(4), 325–337. [https://doi.org/10.1056/NEJMoa2605555](https://doi.org/10.1056/NEJMoa2605555) *N Engl J Med*. 2026.
+3. <a id="ref-3"></a> U.S. Food and Drug Administration. (2026). *Daraxonrasib* [Package insert]. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf#page=16](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220910Orig1s000lbl.pdf#page=16) [Section 14.]

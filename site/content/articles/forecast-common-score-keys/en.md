@@ -24,5 +24,5 @@ Coverage among scored keys differs from the submission rate among all expected f
 
 ## References
 
-1. <a id="ref-1"></a>Ecological Forecasting Initiative Research Coordination Network. *NEON Ecological Forecasting Challenge Documentation*. April 10, 2024. [Section 6.1, scoring metric](https://projects.ecoforecast.org/neon4cast-docs/Evaluation.html#scoring-metric-continuous-ranked-probability-score).
-2. <a id="ref-2"></a>Ecological Forecasting Initiative. *neon4cast-scores* [dataset]. Hugging Face. [Aquatics archive at revision 7dbc0b56b5e9b16f998c23ff5d8ece266d23e449](https://huggingface.co/datasets/eco4cast/neon4cast-scores/tree/7dbc0b56b5e9b16f998c23ff5d8ece266d23e449/parquet/aquatics).
+1. <a id="ref-1"></a>Ecological Forecasting Initiative Research Coordination Network. (2024, April 10). *NEON Ecological Forecasting Challenge documentation*. [https://projects.ecoforecast.org/neon4cast-docs/Evaluation.html#scoring-metric-continuous-ranked-probability-score](https://projects.ecoforecast.org/neon4cast-docs/Evaluation.html#scoring-metric-continuous-ranked-probability-score) [Section 6.1, scoring metric.]
+2. <a id="ref-2"></a>Ecological Forecasting Initiative. (n.d.). *neon4cast-scores* [Data set]. Hugging Face. [https://huggingface.co/datasets/eco4cast/neon4cast-scores/tree/7dbc0b56b5e9b16f998c23ff5d8ece266d23e449/parquet/aquatics](https://huggingface.co/datasets/eco4cast/neon4cast-scores/tree/7dbc0b56b5e9b16f998c23ff5d8ece266d23e449/parquet/aquatics) [Aquatics archive at revision 7dbc0b56b5e9b16f998c23ff5d8ece266d23e449.]

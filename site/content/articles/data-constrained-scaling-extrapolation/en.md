@@ -106,8 +106,8 @@ The full re-run materials are in the [companion archive](shared/data-constrained
 
 ## References
 
-<span id="ref-1"></span>1. Vegesna A, Baron E, Satheesh A, Dahal S. Quadrillion-parameter transformers and how to train them [Internet]. Q Labs Research. 2026 Nov [cited 2026 Nov 3]. Available from: https://qlabs.sh/research/parameters
+<span id="ref-1"></span>1. Vegesna, A., Baron, E., Satheesh, A., & Dahal, S. (2026, November). *Quadrillion-parameter transformers and how to train them*. Q Labs Research. [https://qlabs.sh/research/parameters](https://qlabs.sh/research/parameters) [Cited 2026 Nov 3.]
 
-<span id="ref-2"></span>2. Baron E, Berman S, Satheesh A, Vegesna A, Dahal S, Wilson AG. Improving data-constrained scaling with hyperparameter transfer and ensembling [Preprint, version 1]. arXiv. 2026 Oct 27 [cited 2026 Nov 3]. arXiv:2610.37842. Available from: https://arxiv.org/abs/2610.37842. Not peer reviewed. Full text read; released code not read.
+<span id="ref-2"></span>2. Baron, E., Berman, S., Satheesh, A., Vegesna, A., Dahal, S., & Wilson, A. G. (2026, October 27). *Improving data-constrained scaling with hyperparameter transfer and ensembling* (arXiv:2610.37842; Version 1) [Preprint]. arXiv. [https://arxiv.org/abs/2610.37842](https://arxiv.org/abs/2610.37842) [Cited 2026 Nov 3. Not peer reviewed. Full text read; released code not read.]
 
-<span id="ref-3"></span>3. Hoffmann J, Borgeaud S, Mensch A, Buchatskaya E, Cai T, Rutherford E, et al. Training compute-optimal large language models [Preprint]. arXiv. 2022 [cited 2026 Nov 3]. arXiv:2203.15556. Available from: https://arxiv.org/abs/2203.15556. Not read here; the 20 tokens-per-parameter figure is as cited by [1] and [2].
+<span id="ref-3"></span>3. Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., et al. (2022). *Training compute-optimal large language models* (arXiv:2203.15556) [Preprint]. arXiv. [https://arxiv.org/abs/2203.15556](https://arxiv.org/abs/2203.15556) [Cited 2026 Nov 3. Not read here; the 20 tokens-per-parameter figure is as cited by [1] and [2].]

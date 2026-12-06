@@ -111,7 +111,7 @@ Numerical integration checks the example’s means and variances, and simulated 
 ## References {#references}
 
 <span id="ref-1"></span>
-1. Yan Y, Bian Y. Learning perturbation-specific representations through conditional energy prior for cellular response prediction. arXiv. 2026 October 13. Version 1. [arXiv:2610.18456v1](https://arxiv.org/abs/2610.18456v1). Preprint.
+1. Yan, Y., & Bian, Y. (2026, October 13). *Learning perturbation-specific representations through conditional energy prior for cellular response prediction* (Version 1; arXiv:2610.18456v1) [Preprint]. arXiv. [https://arxiv.org/abs/2610.18456v1](https://arxiv.org/abs/2610.18456v1)
 
 <span id="ref-2"></span>
-2. BlueWhaleLab. PerturbEnergy. GitHub repository. Commit 0d0e32e80f0aecb43a439b5ad92bb8e167f73865. [Source code](https://github.com/BlueWhaleLab/PerturbEnergy/tree/0d0e32e80f0aecb43a439b5ad92bb8e167f73865).
+2. BlueWhaleLab. (n.d.). *PerturbEnergy* [Computer software]. GitHub. [https://github.com/BlueWhaleLab/PerturbEnergy/tree/0d0e32e80f0aecb43a439b5ad92bb8e167f73865](https://github.com/BlueWhaleLab/PerturbEnergy/tree/0d0e32e80f0aecb43a439b5ad92bb8e167f73865) [Commit 0d0e32e80f0aecb43a439b5ad92bb8e167f73865.]

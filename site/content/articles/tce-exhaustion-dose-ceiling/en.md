@@ -78,7 +78,7 @@ This distinction matters when asking whether more drug restores a response. In t
 
 ## References
 
-1. <span id="ref-1"></span>Hutter-Karakoc I, Varypataki EM, Neelakandhan A, Lang S, Kramar V, Varol A, et al. Chronic antigen stimulation in melanoma induces T cell exhaustion and limits efficacy of T cell bispecific therapies. Oncoimmunology. 2025;14(1):2526444. [doi:10.1080/2162402X.2025.2526444](https://doi.org/10.1080/2162402X.2025.2526444).
+1. <span id="ref-1"></span>Hutter-Karakoc, I., Varypataki, E. M., Neelakandhan, A., Lang, S., Kramar, V., Varol, A., Simons, S., Richard, M., Pincha, M., Venetz, D., Sam, J., Joller, N., Münz, C., Umana, P., Klein, C., & Amann, M. (2025). Chronic antigen stimulation in melanoma induces T cell exhaustion and limits efficacy of T cell bispecific therapies. *OncoImmunology*, *14*(1), Article 2526444. [https://doi.org/10.1080/2162402X.2025.2526444](https://doi.org/10.1080/2162402X.2025.2526444)
 
 
 <span id="cite-this-article"></span>

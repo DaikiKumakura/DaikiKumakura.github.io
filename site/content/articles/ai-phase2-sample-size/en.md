@@ -70,13 +70,13 @@ The four-of-ten example is not a verified numerator and denominator from Jayatun
 ## References {#references}
 
 <span id="ref-1"></span>
-1. Jayatunga MKP, Ayers M, Bruens L, Jayanth D, Meier C. How successful are AI-discovered drugs in clinical trials? A first analysis and emerging lessons. Drug Discovery Today. 2024;29(6):104009. [doi:10.1016/j.drudis.2024.104009](https://doi.org/10.1016/j.drudis.2024.104009).
+1. KP Jayatunga, M., Ayers, M., Bruens, L., Jayanth, D., & Meier, C. (2024). How successful are AI-discovered drugs in clinical trials? A first analysis and emerging lessons. *Drug Discovery Today*, *29*(6), Article 104009. [https://doi.org/10.1016/j.drudis.2024.104009](https://doi.org/10.1016/j.drudis.2024.104009)
 
 <span id="ref-2"></span>
-2. Genetic Engineering & Biotechnology News. Recursion halts four pipeline programs, sharpening cancer, rare disease focus. 2025 May 5. [Article](https://www.genengnews.com/topics/artificial-intelligence/recursion-halts-four-pipeline-programs-sharpening-cancer-rare-disease-focus/). Secondary reporting on the first-quarter 2025 announcement.
+2. Genetic Engineering & Biotechnology News. (2025, May 5). *Recursion halts four pipeline programs, sharpening cancer, rare disease focus*. [https://www.genengnews.com/topics/artificial-intelligence/recursion-halts-four-pipeline-programs-sharpening-cancer-rare-disease-focus/](https://www.genengnews.com/topics/artificial-intelligence/recursion-halts-four-pipeline-programs-sharpening-cancer-rare-disease-focus/) [Secondary reporting on the first-quarter 2025 announcement.]
 
 <span id="ref-3"></span>
-3. BIO, Informa Pharma Intelligence, QLS Advisors. Clinical development success rates and contributing factors 2011–2020. 2021. [Report](https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf).
+3. BIO, Informa Pharma Intelligence, & QLS Advisors. (2021). *Clinical development success rates and contributing factors 2011–2020* [Report]. [https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf](https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf)
 
 <span id="ref-4"></span>
-4. IQVIA. IQVIA Institute’s Global R&D Trends 2026 report finds credible signal on AI-enabled programs. 2026 May. [Article](https://www.iqvia.com/blogs/2026/05/iqvia-institutes-global-r-and-d-trends-2026-report-finds-credible-signal-on-ai-enabled-programs).
+4. IQVIA. (2026, May). *IQVIA Institute’s Global R&D Trends 2026 report finds credible signal on AI-enabled programs*. [https://www.iqvia.com/blogs/2026/05/iqvia-institutes-global-r-and-d-trends-2026-report-finds-credible-signal-on-ai-enabled-programs](https://www.iqvia.com/blogs/2026/05/iqvia-institutes-global-r-and-d-trends-2026-report-finds-credible-signal-on-ai-enabled-programs)

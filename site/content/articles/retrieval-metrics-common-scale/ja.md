@@ -173,14 +173,14 @@ ExPert の公開値で、同じ「偶然に対する倍率」が定義によっ�
 
 ## 参照
 
-<span id="ref-1"></span>1. Schwartz L, Schlamowitz JL, Kuznets-Speck B, Johnson CW, Das D, Grody EI, et al. ExPert infers causal perturbations from cell states across biological and clinical contexts [Preprint]. bioRxiv; 2026. Version 1, posted 2026 Nov 3. Not peer reviewed. [doi:10.64898/2026.11.02.762549](https://doi.org/10.64898/2026.11.02.762549).
+<span id="ref-1"></span>1. Schwartz, L., Schlamowitz, J. L., Kuznets-Speck, B., Johnson, C. W., Das, D., Grody, E. I., Bai, T., Sun, H., Senthilkumar, I., Primavera, G., Jung, J., Kuusik, B., Grant, R. A., Rojas, E., Abdrabou, A. M., Peiffer, B., Sun, Z., Diehl, A. M., Marr, C., . . . Goyal, Y. (2026, November 3). *ExPert infers causal perturbations from cell states across biological and clinical contexts* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.11.02.762549](https://doi.org/10.64898/2026.11.02.762549)
 
-<span id="ref-2"></span>2. Fleetwood C, Adduri A. Arc Virtual Cell Challenge: a primer [Internet]. Hugging Face Blog; 2025 Jul 18 [cited 2026 Nov 7]. Available from: https://huggingface.co/blog/virtual-cell-challenge
+<span id="ref-2"></span>2. Fleetwood, C., & Adduri, A. (2025, July 18). *Arc Virtual Cell Challenge: A primer*. Hugging Face Blog. [https://huggingface.co/blog/virtual-cell-challenge](https://huggingface.co/blog/virtual-cell-challenge) [Cited 2026 Nov 7.]
 
-<span id="ref-3"></span>3. Wu Y, Wershof E, Schmon SM, Nassar M, Osiński B, Eksi R, et al. PerturBench: benchmarking machine learning models for cellular perturbation analysis [Preprint]. arXiv; 2024. Version 4, 2025 Oct 24. [arXiv:2408.10609](https://arxiv.org/abs/2408.10609).
+<span id="ref-3"></span>3. Wu, Y., Wershof, E., Schmon, S. M., Nassar, M., Osiński, B., Eksi, R., et al. (2024). *PerturBench: Benchmarking machine learning models for cellular perturbation analysis* (Version 4) [Preprint]. arXiv. [https://arxiv.org/abs/2408.10609](https://arxiv.org/abs/2408.10609) [arXiv:2408.10609; version 4, 2025 Oct 24.]
 
-<span id="ref-4"></span>4. Grabski IN, Lee J, Blair J, Dalgarno C, Mascio I, Bradu A, et al. Mapping transcriptional responses to cellular perturbation dictionaries with RNA fingerprinting [Preprint]. bioRxiv; 2025. Version 1, posted 2025 Sep 20. [doi:10.1101/2025.09.19.676866](https://doi.org/10.1101/2025.09.19.676866).
+<span id="ref-4"></span>4. Grabski, I. N., Lee, J., Blair, J., Dalgarno, C., Mascio, I., Bradu, A., Knowles, D. A., & Satija, R. (2025, September 20). *Mapping transcriptional responses to cellular perturbation dictionaries with RNA fingerprinting* [Preprint]. openRxiv. [https://doi.org/10.1101/2025.09.19.676866](https://doi.org/10.1101/2025.09.19.676866)
 
-<span id="ref-5"></span>5. Schwartz L, Schlamowitz JL, Kuznets-Speck B, Johnson CW, Das D, Grody EI, et al. ExPert - figure data [Dataset]. Zenodo; 2026. Version v0.1.0 (2026 Oct 28). [doi:10.5281/zenodo.23740198](https://doi.org/10.5281/zenodo.23740198). CC BY 4.0.
+<span id="ref-5"></span>5. Schwartz, L., Schlamowitz, J. L., Kuznets-Speck, B., Johnson, C. W., Das, D., Grody, E. I., Bai, T., Sun, H., Senthilkumar, I., Primavera, G., Jung, J., Kuusik, B., Grant, R. A., Rojas, E., Abdrabou, A. M., Peiffer, B., Sun, Z., Diehl, A. M., Marr, C., . . . Goyal, Y. (2026). *ExPert - figure data* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.23740198](https://doi.org/10.5281/zenodo.23740198) CC BY 4.0.
 
-<span id="ref-6"></span>6. Hacker MJ, Ratcliff R. A revised table of d′ for M-alternative forced choice. Percept Psychophys. 1979;26:168–170. [doi:10.3758/BF03208311](https://doi.org/10.3758/BF03208311).
+<span id="ref-6"></span>6. Hacker, M. J., & Ratcliff, R. (1979). A revised table of d’ for M-alternative forced choice. *Perception & Psychophysics*, *26*(2), 168–170. [https://doi.org/10.3758/BF03208311](https://doi.org/10.3758/BF03208311)

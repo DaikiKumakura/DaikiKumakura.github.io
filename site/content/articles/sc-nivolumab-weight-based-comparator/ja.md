@@ -56,4 +56,4 @@
 
 ## 参照
 
-<span id="ref-1"></span>1. Bristol-Myers Squibb Company. OPDIVO QVANTIG (nivolumab and hyaluronidase-nvhy) injection, for subcutaneous use. Prescribing information [Internet]. U.S. Food and Drug Administration; 2024 Dec [cited 2026 Nov 1]. Sections 12.3 and 14.1. Reference ID 5503239. Available from: https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761381s000lbl.pdf
+<span id="ref-1"></span>1. Bristol-Myers Squibb Company. (2024, December). *OPDIVO QVANTIG (nivolumab and hyaluronidase-nvhy) injection, for subcutaneous use* [Package insert]. U.S. Food and Drug Administration. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761381s000lbl.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761381s000lbl.pdf) [Sections 12.3 and 14.1; Reference ID 5503239; cited 2026 Nov 1.]

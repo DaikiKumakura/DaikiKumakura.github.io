@@ -24,4 +24,4 @@ The calculation uses hypothetical inputs. [Download the Python code and output](
 
 ## References
 
-1. <a id="ref-1"></a> [Begg CB, Greenes RA. Assessment of diagnostic tests when disease verification is subject to selection bias. Biometrics. 1983;39(1):207–215.](https://doi.org/10.2307/2530820)
+1. <a id="ref-1"></a> Begg, C. B., & Greenes, R. A. (1983). Assessment of diagnostic tests when disease verification is subject to selection bias. *Biometrics*, *39*(1), 207. [https://doi.org/10.2307/2530820](https://doi.org/10.2307/2530820)

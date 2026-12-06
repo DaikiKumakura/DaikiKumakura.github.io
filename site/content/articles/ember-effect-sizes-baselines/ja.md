@@ -74,4 +74,4 @@ EMBERは、補足表の数値で、外部ベースラインより高いAUPRCを�
 
 ## 参照
 
-<span id="ref-1"></span>1. Ho N, Xing EP, Ma J. EMBER: contextualized gene representations enable compositional prediction across cellular perturbations [Preprint, version 1]. bioRxiv. 2026 Oct 31 [cited 2026 Nov 3]. [doi:10.64898/2026.10.28.762655](https://doi.org/10.64898/2026.10.28.762655). Not peer reviewed. Full text and supplementary tables read.
+<span id="ref-1"></span>1. Ho, N., Xing, E. P., & Ma, J. (2026, October 31). *EMBER: Contextualized gene representations enable compositional prediction across cellular perturbations* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.28.762655](https://doi.org/10.64898/2026.10.28.762655) Not peer reviewed. Full text and supplementary tables read.

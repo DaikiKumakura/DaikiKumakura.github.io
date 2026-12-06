@@ -95,13 +95,13 @@ AUCと半減期が制約する曝露の量については、ラベルなしラ�
 ## 参照 {#references}
 
 <span id="ref-1"></span>
-1. National Center for Advancing Translational Sciences. Fast Response Database [Internet]. NCATS; version 2024-12-30 [cited 2026 Nov 26]. Available from: [https://drugs.ncats.io/downloads-public](https://drugs.ncats.io/downloads-public).
+1. National Center for Advancing Translational Sciences. (n.d.). *Fast Response Database* (Version 2024-12-30) [Data set]. [https://drugs.ncats.io/downloads-public](https://drugs.ncats.io/downloads-public) [Cited 2026 Nov 26.]
 
 <span id="ref-2"></span>
-2. Fidler M, Schoemaker R, Baron K, Wendling T, Grasella T, Weil C, et al. nlmixr2data: nonlinear mixed effects models in population PK/PD, data [Software]. Version 2.0.10. [https://CRAN.R-project.org/package=nlmixr2data](https://CRAN.R-project.org/package=nlmixr2data).
+2. Fidler, M., Schoemaker, R., Baron, K., Wendling, T., Grasella, T., Weil, C., et al. (n.d.). *nlmixr2data: Nonlinear mixed effects models in population PK/PD, data* (Version 2.0.10) [Computer software]. CRAN. [https://CRAN.R-project.org/package=nlmixr2data](https://CRAN.R-project.org/package=nlmixr2data)
 
 <span id="ref-3"></span>
-3. O'Reilly RA, Aggeler PM, Leong LS. Studies of the coumarin anticoagulant drugs: the pharmacodynamics of warfarin in man. J Clin Invest. 1963;42(10):1542–1551. [doi:10.1172/JCI104839](https://doi.org/10.1172/JCI104839).
+3. O'Reilly, R. A., Aggeler, P. M., & Leong, L. S. (1963). STUDIES ON THE COUMARIN ANTICOAGULANT DRUGS: THE PHARMACODYNAMICS OF WARFARIN IN MAN\*. *Journal of Clinical Investigation*, *42*(10), 1542–1551. [https://doi.org/10.1172/JCI104839](https://doi.org/10.1172/JCI104839)
 
 <span id="ref-4"></span>
-4. Chen T, Guestrin C. XGBoost: a scalable tree boosting system. In: Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. 2016:785–794. [doi:10.1145/2939672.2939785](https://doi.org/10.1145/2939672.2939785).
+4. Chen, T., & Guestrin, C. (2016). XGBoost: A scalable tree boosting system. In *Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining* (pp. 785–794). ACM. [https://doi.org/10.1145/2939672.2939785](https://doi.org/10.1145/2939672.2939785)

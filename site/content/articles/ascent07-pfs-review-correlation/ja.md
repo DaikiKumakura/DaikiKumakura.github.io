@@ -25,4 +25,4 @@ ASCENT-07は、内分泌療法後に初回化学療法の候補となるホル�
 
 ## 参照
 
-1. <a id="ref-1"></a>Jhaveri KL, Park Y, Barrios C, Curigliano G, Iwata H, Cortés J, et al. Sacituzumab govitecan vs chemotherapy as first therapy after endocrine therapy in HR+/HER2− (IHC 0, 1+, 2+/ISH−) metastatic breast cancer: Primary results from ASCENT-07. *Clinical Cancer Research*. 2026;32(4 Suppl):GS1-09. [Abstract and results table](https://aacrjournals.org/clincancerres/article-split/32/4_Supplement/GS1-09/772427/Abstract-GS1-09-Sacituzumab-govitecan-vs).
+1. <a id="ref-1"></a>Jhaveri, K. L., Park, Y., Barrios, C., Curigliano, G., Iwata, H., Cortés, J., et al. (2026). Sacituzumab govitecan vs chemotherapy as first therapy after endocrine therapy in HR+/HER2− (IHC 0, 1+, 2+/ISH−) metastatic breast cancer: Primary results from ASCENT-07 [Abstract GS1-09]. *Clinical Cancer Research*, *32*(4 Suppl), GS1-09. [https://aacrjournals.org/clincancerres/article-split/32/4_Supplement/GS1-09/772427/Abstract-GS1-09-Sacituzumab-govitecan-vs](https://aacrjournals.org/clincancerres/article-split/32/4_Supplement/GS1-09/772427/Abstract-GS1-09-Sacituzumab-govitecan-vs) [Abstract and results table.]

@@ -83,4 +83,4 @@ Evo 2のICLの計算時間の節約は、通過した設計が64個の比較で�
 
 ## 参照
 
-<span id="ref-1"></span>1. Brixi G, Hao YA, Nori D, Merchant A, Widatalla T, King SH, et al. Efficient biological design via genomic in-context learning [Preprint, version 1]. bioRxiv. 2026 Oct 29 [cited 2026 Nov 3]. [doi:10.64898/2026.10.28.762643](https://doi.org/10.64898/2026.10.28.762643). Not peer reviewed. Full text read; supplementary material not read.
+<span id="ref-1"></span>1. Brixi, G., Hao, Y. A., Nori, D., Merchant, A., Widatalla, T., King, S. H., Shalvarjian, K. E., Park, D. M., & Hie, B. L. (2026, October 29). *Efficient biological design via genomic in-context learning* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.28.762643](https://doi.org/10.64898/2026.10.28.762643) Not peer reviewed. Full text read; supplementary material not read.

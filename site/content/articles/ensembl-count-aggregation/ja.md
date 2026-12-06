@@ -82,19 +82,19 @@ scVIは遺伝子発現カウントをモデル化する。公式FAQは、scVIの
 ## 参照
 
 <a id="ref-1"></a>
-1. Reddit user. Handling many-to-one gene name mappings [Reddit discussion; editorially shortened title]. r/bioinformatics. [cited 2026 Nov 1]. Available from: [Discussion permalink](https://www.reddit.com/r/bioinformatics/comments/1xjdmkb/handling_manytoone_gene_name_mappings_eg/).
+1. Reddit user. (n.d.). *Handling many-to-one gene name mappings* [Post; editorially shortened title]. Reddit, r/bioinformatics. [https://www.reddit.com/r/bioinformatics/comments/1xjdmkb/handling_manytoone_gene_name_mappings_eg/](https://www.reddit.com/r/bioinformatics/comments/1xjdmkb/handling_manytoone_gene_name_mappings_eg/) [Cited 2026 Nov 1.]
 
 <a id="ref-2"></a>
-2. Ensembl. I have an Ensembl ID, what can I tell about it from the ID? Ensembl release 116 documentation [Internet]. [cited 2026 Nov 1]. Available from: [Ensembl FAQ](https://jun2026.archive.ensembl.org/Help/Faq?id=488).
+2. Ensembl. (n.d.). *I have an Ensembl ID, what can I tell about it from the ID?* Ensembl release 116 documentation. [https://jun2026.archive.ensembl.org/Help/Faq?id=488](https://jun2026.archive.ensembl.org/Help/Faq?id=488) [Ensembl FAQ; cited 2026 Nov 1.]
 
 <a id="ref-3"></a>
-3. Ensembl. Ensembl Core API Tutorial: Genes, Transcripts, and Exons [Internet]. [cited 2026 Nov 1]. Available from: [Core API tutorial](https://asia.ensembl.org/info/docs/api/core/core_tutorial.html).
+3. Ensembl. (n.d.). *Ensembl Core API tutorial: Genes, transcripts, and exons*. [https://asia.ensembl.org/info/docs/api/core/core_tutorial.html](https://asia.ensembl.org/info/docs/api/core/core_tutorial.html) [Cited 2026 Nov 1.]
 
 <a id="ref-4"></a>
-4. IDTrack developers. Reference; External Mappers. IDTrack 0.0.5 documentation [Internet]. [cited 2026 Nov 1]. Available from: [Reference](https://idtrack.readthedocs.io/en/latest/reference.html); [External Mappers](https://idtrack.readthedocs.io/en/latest/reference/external_mappers.html).
+4. IDTrack developers. (n.d.). *Reference; External mappers* [Software documentation]. IDTrack 0.0.5 documentation. [https://idtrack.readthedocs.io/en/latest/reference.html](https://idtrack.readthedocs.io/en/latest/reference.html) [External Mappers: [https://idtrack.readthedocs.io/en/latest/reference/external_mappers.html](https://idtrack.readthedocs.io/en/latest/reference/external_mappers.html); cited 2026 Nov 1.]
 
 <a id="ref-5"></a>
-5. scvi-tools developers. Frequently asked questions. scvi-tools documentation [Internet]. [cited 2026 Nov 1]. Available from: [Frequently asked questions](https://docs.scvi-tools.org/en/stable/faq.html).
+5. scvi-tools developers. (n.d.). *Frequently asked questions*. scvi-tools documentation. [https://docs.scvi-tools.org/en/stable/faq.html](https://docs.scvi-tools.org/en/stable/faq.html) [Cited 2026 Nov 1.]
 
 <a id="ref-6"></a>
-6. scvi-tools developers. Integration and label transfer with Tabula Muris. scvi-tools documentation [Internet]. [cited 2026 Nov 1]. Available from: [Tabula Muris tutorial](https://docs.scvi-tools.org/en/stable/tutorials/notebooks/scrna/tabula_muris.html).
+6. scvi-tools developers. (n.d.). *Integration and label transfer with Tabula Muris*. scvi-tools documentation. [https://docs.scvi-tools.org/en/stable/tutorials/notebooks/scrna/tabula_muris.html](https://docs.scvi-tools.org/en/stable/tutorials/notebooks/scrna/tabula_muris.html) [Tabula Muris tutorial; cited 2026 Nov 1.]

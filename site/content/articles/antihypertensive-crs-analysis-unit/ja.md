@@ -65,4 +65,4 @@ ICC が 0.1 なら解析式の p 値は 0.056、0.5 なら 0.129 になった（
 
 ## 参照
 
-1. <a id="ref-1"></a>Nguyen M, Espinosa G, Rauscher J, Clancy K, Binder A. Antihypertensives' effect on incidence and severity of cytokine release syndrome with bi-specific therapies [Abstract 6177]. 2026 ASH Annual Meeting; 2026 Dec 14 [cited 2026 Dec 6]. Available from: https://onlineprogram.hematology.org/paper-details.aspx?pid=689134
+1. <a id="ref-1"></a>Nguyen, M., Espinosa, G., Rauscher, J., Clancy, K., & Binder, A. (2026, December 14). *Antihypertensives' effect on incidence and severity of cytokine release syndrome with bi-specific therapies* [Abstract 6177]. 2026 ASH Annual Meeting. [https://onlineprogram.hematology.org/paper-details.aspx?pid=689134](https://onlineprogram.hematology.org/paper-details.aspx?pid=689134) [Cited 2026 Dec 6.]

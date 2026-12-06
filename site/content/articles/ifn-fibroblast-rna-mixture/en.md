@@ -23,5 +23,5 @@ Run `python analysis.py` to obtain the public counts and regenerate the CPM scor
 
 ## References
 
-1. <a id="ref-1"></a> [Conservation of the tumour microenvironment across organs and species](https://doi.org/10.1038/s41586-026-11270-4). Nature (2026), Fig. 4c,d.
-2. <a id="ref-2"></a> NCBI GEO. [GSE348821](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE348821). Fibroblast stimulation experiment and counts.
+1. <a id="ref-1"></a> Januszyk, M., Lu, J. M., Korah, M., Jing, S. L., Xie, P. Y., Fallah, M., Pham, B., Guo, J. L., Berry, C. E., Wang, H. H., Talbott, H. E., Nee, K., Le, T., Garcia, C. A., Gonçalves, A., Nosrati, F., Bauer-Rowe, K. E., Guo, C., Agolia, J. P., . . . Longaker, M. T. (2026). Conservation of the tumour microenvironment across organs and species. *Nature*. [https://doi.org/10.1038/s41586-026-11270-4](https://doi.org/10.1038/s41586-026-11270-4) Nature (2026), Fig. 4c,d.
+2. <a id="ref-2"></a> NCBI GEO. (n.d.). *GSE348821* [Data set]. [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE348821](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE348821) [Fibroblast stimulation experiment and counts.]

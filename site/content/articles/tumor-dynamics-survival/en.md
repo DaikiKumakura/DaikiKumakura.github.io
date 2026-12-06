@@ -112,6 +112,6 @@ The companion contains acquisition scripts, R estimation code, aggregate tables,
 
 ## References {#sources}
 
-1. <span id="ref-1"></span>frailtypack developers. frailtypack [Software and dataset documentation]. Version 3.8.1. CRAN. [Longitudinal dataset documentation](https://search.r-project.org/CRAN/refmans/frailtypack/html/colorectalLongi.html). The acquired source archive and extracted files are identified by SHA-256 in the companion acquisition record.
-2. <span id="ref-2"></span>Chiou SH, Xu G, Yan J, Huang CY. Regression modeling for recurrent events possibly with an informative terminal event using R package reReg. J Stat Softw. 2023;105(5):1–34. [doi:10.18637/jss.v105.i05](https://doi.org/10.18637/jss.v105.i05).
-3. <span id="ref-3"></span>Therneau TM. survival: a package for survival analysis in R [Software]. Version 3.8-3. CRAN. [Package documentation](https://cran.r-project.org/package=survival).
+1. <span id="ref-1"></span>frailtypack developers. (n.d.). *frailtypack* (Version 3.8.1) [Computer software and data set documentation]. CRAN. [https://search.r-project.org/CRAN/refmans/frailtypack/html/colorectalLongi.html](https://search.r-project.org/CRAN/refmans/frailtypack/html/colorectalLongi.html) [Longitudinal dataset documentation. The acquired source archive and extracted files are identified by SHA-256 in the companion acquisition record.]
+2. <span id="ref-2"></span>Chiou, S. H., Xu, G., Yan, J., & Huang, C.-Y. (2023). Regression modeling for recurrent events possibly with an informative terminal event using R package reReg. *Journal of Statistical Software*, *105*(5). [https://doi.org/10.18637/jss.v105.i05](https://doi.org/10.18637/jss.v105.i05)
+3. <span id="ref-3"></span>Therneau, T. M. (n.d.). *survival: A package for survival analysis in R* (Version 3.8-3) [Computer software]. CRAN. [https://cran.r-project.org/package=survival](https://cran.r-project.org/package=survival) [Package documentation.]

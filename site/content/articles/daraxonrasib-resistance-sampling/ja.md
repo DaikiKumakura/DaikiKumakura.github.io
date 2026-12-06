@@ -20,4 +20,4 @@ Daraxonrasib投与後の変異を探した研究では、治療前と進行時�
 
 ## 参照
 
-1. <a id="ref-1"></a> [Aronchik I, Kar S, Zhuang Y, Ahler E, Lai LP, Seshadri V, et al. Acquired resistance to the RAS(ON) multi-selective inhibitor daraxonrasib guides rational combination therapy strategies in pancreatic cancer. Nat Med. 2026;32:2865–2877.](https://doi.org/10.1038/s41591-026-04537-w)
+1. <a id="ref-1"></a> Aronchik, I., Kar, S., Zhuang, Y., Ahler, E., Lai, L. P., Seshadri, V., Yang, Y. C., Bulle, A., Menard, M., Nayak, B., Labrecque, M. P., Dilly, J., Kim, E., Jiang, L., Yano, J., Wasko, U. N., Helland, C., Bredeson, S., Garrick, B., . . . Singh, M. (2026). Acquired resistance to the RAS(ON) multi-selective inhibitor daraxonrasib guides rational combination therapy strategies in pancreatic cancer. *Nature Medicine*, *32*(8), 2865–2877. [https://doi.org/10.1038/s41591-026-04537-w](https://doi.org/10.1038/s41591-026-04537-w)

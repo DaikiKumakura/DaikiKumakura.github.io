@@ -88,5 +88,5 @@ The independent calculation uses hypothetical compositions throughout. The [anal
 
 ## References
 
-1. <span id="ref-1"></span>Wang Q, Zhai Z, Lian Q, Song D, Li JJ. Categorization and analysis of 16 computational methods for estimating cell potency from single-cell RNA-seq data. Cell Systems. 2026:101762. Published online October 29. Abstract and bibliographic information consulted. [https://doi.org/10.1016/j.cels.2026.101762](https://doi.org/10.1016/j.cels.2026.101762).
-2. <span id="ref-2"></span>Wang Q, Zhai Z, Lian Q, Song D, Li JJ. Categorization and analysis of 14 computational methods for estimating cell potency from single-cell RNA-seq data [Preprint]. arXiv; 2024. Version 2, August 31. Version identity and abstract consulted. [https://arxiv.org/abs/2309.13518v2](https://arxiv.org/abs/2309.13518v2).
+1. <span id="ref-1"></span>Wang, Q., Zhai, Z., Lian, Q., Song, D., & Li, J. J. (2026). Categorization and analysis of 16 computational methods for estimating cell potency from single-cell RNA-seq data. *Cell Systems*, Article 101762. [https://doi.org/10.1016/j.cels.2026.101762](https://doi.org/10.1016/j.cels.2026.101762)
+2. <span id="ref-2"></span>Wang, Q., Zhai, Z., Lian, Q., Song, D., & Li, J. J. (2024). *Categorization and analysis of 14 computational methods for estimating cell potency from single-cell RNA-seq data* (Version 2) [Preprint]. arXiv. [https://arxiv.org/abs/2309.13518v2](https://arxiv.org/abs/2309.13518v2) [Version 2, August 31. Version identity and abstract consulted.]

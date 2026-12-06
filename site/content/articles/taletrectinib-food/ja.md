@@ -108,6 +108,6 @@ $\bar F_{\text{rel}}$は、日ごとの食事の状態の割合で重みづけ�
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>US Food and Drug Administration. NDA 219713 Multi-disciplinary Review and Evaluation: IBTROZI (taletrectinib). 2025. [Review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219713Orig1s000MultidisciplineR.pdf). Tables 74, 77, 79, and 88; Section 19.4 and postmarketing requirements.
+1. <span id="ref-1"></span>US Food and Drug Administration. (2025). *NDA 219713 multi-disciplinary review and evaluation: IBTROZI (taletrectinib)*. [https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219713Orig1s000MultidisciplineR.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219713Orig1s000MultidisciplineR.pdf) [Tables 74, 77, 79, and 88; Section 19.4 and postmarketing requirements.]
 
 <span id="_5"></span>

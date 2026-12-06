@@ -25,4 +25,4 @@
 
 ## 参照
 
-<span id="ref-1"></span>1. Säilynoja T, Schmitt M, Bürkner PC, Vehtari A. Posterior SBC: simulation-based calibration checking conditional on data. Stat Comput. 2026;36:78. [doi:10.1007/s11222-026-10825-9](https://doi.org/10.1007/s11222-026-10825-9)
+<span id="ref-1"></span>1. Säilynoja, T., Schmitt, M., Bürkner, P.-C., & Vehtari, A. (2026). Posterior SBC: Simulation-based calibration checking conditional on data. *Statistics and Computing*, *36*(2), Article 78. [https://doi.org/10.1007/s11222-026-10825-9](https://doi.org/10.1007/s11222-026-10825-9)

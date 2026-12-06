@@ -25,4 +25,4 @@ Extract the [reproduction code](shared/vcc-replicate-score/companion.zip) and ru
 
 ## References
 
-1. <a id="ref-1"></a> Arc Institute. Virtual Cell Challenge 2026: Winners and Wrap-Up. November 19, 2026. [Scoring and results](https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up#results).
+1. <a id="ref-1"></a> Arc Institute. (2026, November 19). *Virtual Cell Challenge 2026: Winners and wrap-up*. [https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up#results](https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up#results) [Scoring and results.]

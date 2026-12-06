@@ -126,8 +126,8 @@ IHC面積と反応比はいずれも測定値の平均であるが、ここで�
 
 ## 参照
 
-1. <span id="ref-1"></span>Harter MF, Recaldin T, Gerard R, Avignon B, Bollen Y, Esposito C, et al. Analysis of off-tumour toxicities of T-cell-engaging bispecific antibodies via donor-matched intestinal organoids and tumouroids. Nat Biomed Eng. 2024;8(4):345–360. Published online December 19, 2023. [doi:10.1038/s41551-023-01156-5](https://doi.org/10.1038/s41551-023-01156-5). Source Data for Figure 5, CC BY 4.0. Changes: donor-level table extraction, source-sheet concordance checks, regression, cross-validation, bootstrap and new figures.
-2. <span id="ref-2"></span>Varma S, Simon R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics. 2006;7:91. [doi:10.1186/1471-2105-7-91](https://doi.org/10.1186/1471-2105-7-91).
+1. <span id="ref-1"></span>Harter, M. F., Recaldin, T., Gerard, R., Avignon, B., Bollen, Y., Esposito, C., Guja-Jarosz, K., Kromer, K., Filip, A., Aubert, J., Schneider, A., Bacac, M., Bscheider, M., Stokar-Regenscheit, N., Piscuoglio, S., Beumer, J., & Gjorevski, N. (2023). Analysis of off-tumour toxicities of T-cell-engaging bispecific antibodies via donor-matched intestinal organoids and tumouroids. *Nature Biomedical Engineering*, *8*(4), 345–360. [https://doi.org/10.1038/s41551-023-01156-5](https://doi.org/10.1038/s41551-023-01156-5) Source Data for Figure 5, CC BY 4.0. Changes: donor-level table extraction, source-sheet concordance checks, regression, cross-validation, bootstrap and new figures.
+2. <span id="ref-2"></span>Varma, S., & Simon, R. (2006). Bias in error estimation when using cross-validation for model selection. *BMC Bioinformatics*, *7*(1), Article 91. [https://doi.org/10.1186/1471-2105-7-91](https://doi.org/10.1186/1471-2105-7-91)
 
 
 <span id="cite-this-article"></span>

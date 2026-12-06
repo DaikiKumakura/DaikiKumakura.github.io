@@ -27,4 +27,4 @@
 
 ## 参照
 
-1. <a id="ref-1"></a>U.S. Food and Drug Administration. *AVMAPKI FAKZYNJA CO-PACK prescribing information*. 2025. [Avutometinib schedule](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf#page=2). [Defactinib schedule](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf#page=3). [Clinical pharmacology](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf#page=18).
+1. <a id="ref-1"></a>U.S. Food and Drug Administration. (2025). *AVMAPKI FAKZYNJA CO-PACK* [Package insert]. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf#page=2](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf#page=2) [Avutometinib schedule; [Defactinib schedule](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf#page=3); [Clinical pharmacology](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219616s000lbl.pdf#page=18).]

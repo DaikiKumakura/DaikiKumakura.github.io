@@ -61,10 +61,10 @@ FL単剤では、3段階のコホートで最初の48 mgの後の割合（37%）
 ## 参照 {#references}
 
 <span id="ref-1"></span>
-1. Genmab US, Inc. EPKINLY (epcoritamab-bysp) injection, for subcutaneous use. US Prescribing Information. Revised 6/2026. Sections 2.1 and 5.1. [accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761324s011lbl.pdf).
+1. Genmab US, Inc. (2026, June). *EPKINLY (epcoritamab-bysp) injection, for subcutaneous use* [Package insert]. U.S. Food and Drug Administration. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761324s011lbl.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761324s011lbl.pdf) [Sections 2.1 and 5.1.]
 
 <span id="ref-2"></span>
-2. Genmab US, Inc. EPKINLY (epcoritamab-bysp) injection. US Prescribing Information. Revised 5/2023. [accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761324Orig1s000lbl.pdf).
+2. Genmab US, Inc. (2023, May). *EPKINLY (epcoritamab-bysp) injection* [Package insert]. U.S. Food and Drug Administration. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761324Orig1s000lbl.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761324Orig1s000lbl.pdf)
 
 <span id="ref-3"></span>
-3. Sinnollareddy M, Sanghavi K, Gibiansky L, Li T, Putnins M, Mohamed MEF, et al. Exposure–response analyses to inform the optimal epcoritamab monotherapy dosing regimen in relapsed or refractory follicular lymphoma. Clinical Pharmacokinetics. 2026;65:1415–1428. [doi:10.1007/s40262-026-01661-1](https://doi.org/10.1007/s40262-026-01661-1).
+3. Sinnollareddy, M., Sanghavi, K., Gibiansky, L., Li, T., Putnins, M., Mohamed, M.-E. F., Patah, P., Favaro, E., Gupta, M., Parikh, A., & Xu, S. (2026). Exposure–response analyses to inform the optimal epcoritamab monotherapy dosing regimen in relapsed or refractory follicular lymphoma. *Clinical Pharmacokinetics*, *65*(9), 1415–1428. [https://doi.org/10.1007/s40262-026-01661-1](https://doi.org/10.1007/s40262-026-01661-1)

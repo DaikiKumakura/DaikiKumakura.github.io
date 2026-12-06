@@ -20,5 +20,5 @@ Run `python analysis.py` from the [reproduction ZIP](shared/rnai-response-identi
 
 ## References
 
-1. <a id="ref-1"></a> Celaj A. Introducing DeepRNAi. Deep Genomics. 2026. [Developer report](https://www.deepgenomics.com/blog/introducing-deeprnai-a-transcriptome-wide-model-for-preventing-sirna-drug-failure).
-2. <a id="ref-2"></a> Masse NY, et al. DeepRNAi: Predicting on- and off-target siRNA activity and establishing a benchmark. bioRxiv. 2026. [Preprint DOI](https://doi.org/10.64898/2026.11.12.766311), [Project overview and preprint citation](https://github.com/deepgenomics/DeepRNAi).
+1. <a id="ref-1"></a> Celaj, A. (2026). *Introducing DeepRNAi* [Developer report]. Deep Genomics. [https://www.deepgenomics.com/blog/introducing-deeprnai-a-transcriptome-wide-model-for-preventing-sirna-drug-failure](https://www.deepgenomics.com/blog/introducing-deeprnai-a-transcriptome-wide-model-for-preventing-sirna-drug-failure)
+2. <a id="ref-2"></a> Masse, N. Y., Lau, T. T., Wintersinger, J., Slobodyanyuk, M., Li, R., Chu, V. S., Zhu, H., Kanuparthi, B., La, J., Fischbacher, B., Arseneault, K., Johnson, S., Lu, W.-T., Lorincz-Comi, N., Bohn, E., Cole, C. B., Hoffman, G. R., Lazar, N. H., Findlay, S. D., . . . Frey, B. J. (2026, November 13). *DeepRNAi: Predicting on- and off-target siRNA activity and establishing a benchmark* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.11.12.766311](https://doi.org/10.64898/2026.11.12.766311) [Project overview and preprint citation](https://github.com/deepgenomics/DeepRNAi).

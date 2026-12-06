@@ -60,4 +60,4 @@ Inputs are numbers from the abstract, written in the code. `stats.py` computes t
 
 ## References
 
-1. <a id="ref-1"></a>Papayannidis C, Zeidner JF, Erba H, Fukushima K, Shima T, Cluzeau T, et al. Enzomenib dose optimization and determination of the recommended Phase 2 dose in patients (pts) with relapsed or refractory NPM1m acute leukemia [Abstract 5152]. 2026 ASH Annual Meeting; 2026 Dec 14 [cited 2026 Dec 6]. Available from: https://onlineprogram.hematology.org/paper-details.aspx?pid=682745
+1. <a id="ref-1"></a>Papayannidis, C., Zeidner, J. F., Erba, H., Fukushima, K., Shima, T., Cluzeau, T., et al. (2026, December 14). *Enzomenib dose optimization and determination of the recommended phase 2 dose in patients (pts) with relapsed or refractory NPM1m acute leukemia* [Abstract 5152]. 2026 ASH Annual Meeting. [https://onlineprogram.hematology.org/paper-details.aspx?pid=682745](https://onlineprogram.hematology.org/paper-details.aspx?pid=682745) [Cited 2026 Dec 6.]

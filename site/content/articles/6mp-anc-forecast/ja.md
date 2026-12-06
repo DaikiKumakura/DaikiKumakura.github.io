@@ -207,8 +207,8 @@ Karppinenらの白血球・CRPの研究は別のコホートであり、本解�
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Jost F, Zierk J, Le TTT, Raupach T, Rauh M, Suttorp M, et al. Model-Based Simulation of Maintenance Therapy of Childhood Acute Lymphoblastic Leukemia. Frontiers in Physiology. 2020;11:217. [doi:10.3389/fphys.2020.00217](https://doi.org/10.3389/fphys.2020.00217).
-2. <span id="ref-2"></span>Friberg LE, Henningsson A, Maas H, Nguyen L, Karlsson MO. Model of Chemotherapy-Induced Myelosuppression With Parameter Consistency Across Drugs. Journal of Clinical Oncology. 2002;20(24):4713–4721. [doi:10.1200/JCO.2002.02.140](https://doi.org/10.1200/JCO.2002.02.140).
-3. <span id="ref-3"></span>Karppinen S, Lohi O, Vihola M. Prediction of leukocyte counts during paediatric acute lymphoblastic leukaemia maintenance therapy. Scientific Reports. 2019;9(1):18076. [doi:10.1038/s41598-019-54492-5](https://doi.org/10.1038/s41598-019-54492-5).
+1. <span id="ref-1"></span>Jost, F., Zierk, J., Le, T. T. T., Raupach, T., Rauh, M., Suttorp, M., Stanulla, M., Metzler, M., & Sager, S. (2020). Model-based simulation of maintenance therapy of childhood acute lymphoblastic leukemia. *Frontiers in Physiology*, *11*, Article 217. [https://doi.org/10.3389/fphys.2020.00217](https://doi.org/10.3389/fphys.2020.00217)
+2. <span id="ref-2"></span>Friberg, L. E., Henningsson, A., Maas, H., Nguyen, L., & Karlsson, M. O. (2002). Model of chemotherapy-induced myelosuppression with parameter consistency across drugs. *Journal of Clinical Oncology*, *20*(24), 4713–4721. [https://doi.org/10.1200/JCO.2002.02.140](https://doi.org/10.1200/JCO.2002.02.140)
+3. <span id="ref-3"></span>Karppinen, S., Lohi, O., & Vihola, M. (2019). Prediction of leukocyte counts during paediatric acute lymphoblastic leukaemia maintenance therapy. *Scientific Reports*, *9*(1), Article 18076. [https://doi.org/10.1038/s41598-019-54492-5](https://doi.org/10.1038/s41598-019-54492-5)
 
 <span id="_7"></span>

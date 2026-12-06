@@ -23,4 +23,4 @@ SELFTACの開発構想では、小さな二分子が脳内で可逆的に会合�
 
 ## 参照
 
-1. <a id="ref-1"></a> Oyster Therapeutics. SELFTAC platform and tau program. [Platform description](https://oyster-tx.com/#solve).
+1. <a id="ref-1"></a> Oyster Therapeutics. (n.d.). *SELFTAC platform and tau program*. [https://oyster-tx.com/#solve](https://oyster-tx.com/#solve) [Platform description.]

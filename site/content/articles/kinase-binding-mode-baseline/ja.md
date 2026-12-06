@@ -16,4 +16,4 @@ Type IIの候補を実験に回す場合は適合率も必要になる。同じ�
 
 ## 参照
 
-1. <a id="ref-1"></a> Rodríguez-Pérez R, Miljković F, Bajorath J. Assessing the information content of structural and protein–ligand interaction representations for the classification of kinase inhibitor binding modes via machine learning and active learning. J Cheminform. 2020;12:36. [Original source](https://doi.org/10.1186/s13321-020-00434-7).
+1. <a id="ref-1"></a> Rodríguez-Pérez, R., Miljković, F., & Bajorath, J. (2020). Assessing the information content of structural and protein–ligand interaction representations for the classification of kinase inhibitor binding modes via machine learning and active learning. *Journal of Cheminformatics*, *12*(1), Article 36. [https://doi.org/10.1186/s13321-020-00434-7](https://doi.org/10.1186/s13321-020-00434-7)

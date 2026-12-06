@@ -83,6 +83,6 @@
 
 ## 参照
 
-<span id="ref-1"></span>1. Sng CCT, Starling N, et al. The genomic and epigenomic evolution of colorectal cancer. Nat Rev Gastroenterol Hepatol. 2026 Nov 2 [cited 2026 Nov 3]. [doi:10.1038/s41575-026-01265-x](https://doi.org/10.1038/s41575-026-01265-x). Abstract and key points read; full text not read.
+<span id="ref-1"></span>1. Sng, C. C. T., Starling, N., Graham, T. A., & Sottoriva, A. (2026). The genomic and epigenomic evolution of colorectal cancer. *Nature Reviews Gastroenterology & Hepatology*. [https://doi.org/10.1038/s41575-026-01265-x](https://doi.org/10.1038/s41575-026-01265-x) Abstract and key points read; full text not read.
 
-<span id="ref-2"></span>2. Zhang J, Cunningham JJ, Brown JS, Gatenby RA. Integrating evolutionary dynamics into treatment of metastatic castrate-resistant prostate cancer. Nat Commun. 2017;8:1816. [doi:10.1038/s41467-017-01968-5](https://doi.org/10.1038/s41467-017-01968-5)
+<span id="ref-2"></span>2. Zhang, J., Cunningham, J. J., Brown, J. S., & Gatenby, R. A. (2017). Integrating evolutionary dynamics into treatment of metastatic castrate-resistant prostate cancer. *Nature Communications*, *8*(1), Article 1816. [https://doi.org/10.1038/s41467-017-01968-5](https://doi.org/10.1038/s41467-017-01968-5)

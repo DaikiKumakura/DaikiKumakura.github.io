@@ -23,5 +23,5 @@ Boltz-2は小分子とタンパク質の結合親和性を予測するモデル�
 
 ## 参照
 
-1. <a id="ref-1"></a> Passaro S, Corso G, Wohlwend J, Reveiz M, Thaler S, Somnath VR, et al. Boltz-2: Towards accurate and efficient binding affinity prediction. bioRxiv. 2025. Preprint. [DOI](https://doi.org/10.1101/2025.06.14.659707).
-2. <a id="ref-2"></a> Beaini D. I ran Boltz-2 100 million times to check if it can simulate cell biology. Valence Labs. 2026. [Technical report](https://valencelabs.substack.com/p/i-ran-boltz-2-100-million-times-to).
+1. <a id="ref-1"></a> Passaro, S., Corso, G., Wohlwend, J., Reveiz, M., Thaler, S., Somnath, V. R., Getz, N., Portnoi, T., Roy, J., Stark, H., Kwabi-Addo, D., Beaini, D., Jaakkola, T., & Barzilay, R. (2025, June 18). *Boltz-2: Towards accurate and efficient binding affinity prediction* [Preprint]. openRxiv. [https://doi.org/10.1101/2025.06.14.659707](https://doi.org/10.1101/2025.06.14.659707)
+2. <a id="ref-2"></a> Beaini, D. (2026). *I ran Boltz-2 100 million times to check if it can simulate cell biology* [Technical report]. Valence Labs. [https://valencelabs.substack.com/p/i-ran-boltz-2-100-million-times-to](https://valencelabs.substack.com/p/i-ran-boltz-2-100-million-times-to)

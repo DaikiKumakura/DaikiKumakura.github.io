@@ -92,13 +92,13 @@ The [diagnostic code and aggregate inputs](shared/subcellpert-spatial-response/s
 ## References {#references}
 
 <span id="ref-1"></span>
-1. Wang J, Cao H, Dang X, Zhou T, Zhao Y, Hsieh CY, et al. SubcellPert: benchmarking subcellular perturbation prediction. bioRxiv. 2026 October 17. Version 1. [doi:10.64898/2026.10.11.758305](https://doi.org/10.64898/2026.10.11.758305). Preprint.
+1. Wang, J., Cao, H., Dang, X., Zhou, T., Zhao, Y., Hsieh, C.-Y., Gu, C., & Heng, P. A. (2026, October 17). *SubcellPert: Benchmarking subcellular perturbation prediction* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.11.758305](https://doi.org/10.64898/2026.10.11.758305) Preprint.
 
 <span id="ref-2"></span>
-2. king159. SubcellPert. GitHub repository. [Source code and evaluation specification](https://github.com/king159/SubcellPert).
+2. king159. (n.d.). *SubcellPert* [Computer software; GitHub repository]. GitHub. [https://github.com/king159/SubcellPert](https://github.com/king159/SubcellPert) [Source code and evaluation specification.]
 
 <span id="ref-3"></span>
-3. Binan L, Jiang A, Danquah SA, Valakh V, Simonton B, Bezney J, et al. Simultaneous CRISPR screening and spatial transcriptomics reveal intracellular, intercellular, and functional transcriptional circuits. Cell. 2025;188:2141–2158.e18. [doi:10.1016/j.cell.2025.02.012](https://doi.org/10.1016/j.cell.2025.02.012).
+3. Binan, L., Jiang, A., Danquah, S. A., Valakh, V., Simonton, B., Bezney, J., Manguso, R. T., Yates, K. B., Nehme, R., Cleary, B., & Farhi, S. L. (2025). Simultaneous CRISPR screening and spatial transcriptomics reveal intracellular, intercellular, and functional transcriptional circuits. *Cell*, *188*(8), 2141–2158.e18. [https://doi.org/10.1016/j.cell.2025.02.012](https://doi.org/10.1016/j.cell.2025.02.012)
 
 <span id="ref-4"></span>
-4. king159. SubcellPert datasets: PF-Astro reconstruction. Hugging Face. [Dataset repository](https://huggingface.co/datasets/king159/SubcellPert).
+4. king159. (n.d.). *SubcellPert datasets: PF-Astro reconstruction* [Data set]. Hugging Face. [https://huggingface.co/datasets/king159/SubcellPert](https://huggingface.co/datasets/king159/SubcellPert)

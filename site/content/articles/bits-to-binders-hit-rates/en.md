@@ -169,14 +169,14 @@ The full re-run materials are in the [companion archive](shared/bits-to-binders-
 
 ## References
 
-<span id="ref-1"></span>1. Anthropic. How Claude designed protein binders against scorpion neurotoxins [Internet]. Anthropic; 2026 Oct 20 [cited 2026 Oct 30]. Available from: https://anthropic.com/research/claude-scorpion-toxin-binder-design
+<span id="ref-1"></span>1. Anthropic. (2026, October 20). *How Claude designed protein binders against scorpion neurotoxins*. [https://anthropic.com/research/claude-scorpion-toxin-binder-design](https://anthropic.com/research/claude-scorpion-toxin-binder-design) [Cited 2026 Oct 30.]
 
-<span id="ref-2"></span>2. Aglietti RA, Ansari R, Bowers PM, Buelles TH, Chauvin H, Duplay TM, et al. Design of full-length agonist and antagonist antibodies for hard targets [Preprint]. bioRxiv; 2026. Version 1, posted 2026 Oct 26; not peer reviewed. [doi:10.64898/2026.10.21.760573](https://doi.org/10.64898/2026.10.21.760573)
+<span id="ref-2"></span>2. Aglietti, R. A., Ansari, R., Bowers, P. M., Buelles, T.-H., Chauvin, H., Duplay, T. M., El Hibouri, M., Jorda, J., Laniado, J., Malago, M. M. A., Meador, K., Polovina, A., Polyak, K., Sosna, J., Tacke, R., Yeates, T. O., & Zanini, L. (2026, October 26). *Design of full-length agonist and antagonist antibodies for hard targets* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.21.760573](https://doi.org/10.64898/2026.10.21.760573)
 
-<span id="ref-3"></span>3. Kosonocky CW, Abel AM, Feller AL, Cifuentes Rieffer AE, Woolley PR, Lála J, et al. Validation and analysis of 12,000 AI-driven CAR-T designs in the Bits to Binders competition [Preprint]. bioRxiv; 2026. Version 1, posted 2026 Mar 3; not peer reviewed. [doi:10.64898/2026.03.03.709355](https://doi.org/10.64898/2026.03.03.709355)
+<span id="ref-3"></span>3. Kosonocky, C. W., Abel, A. M., Feller, A. L., Cifuentes Rieffer, A. E., Woolley, P. R., Lála, J., Barth, D. R., Gardner, T., , Ekker, S. C., Ellington, A. D., Wierson, W. A., & Marcotte, E. M. (2026, March 3). *Validation and analysis of 12,000 AI-driven CAR-T designs in the bits to binders competition* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.03.03.709355](https://doi.org/10.64898/2026.03.03.709355)
 
-<span id="ref-4"></span>4. Kosonocky CW, et al. bits-to-binders [Dataset and software]. GitHub; 2026. Commit 43eeeaf7e6ab629e796c9fe8d20b0ef70a3610d9 [cited 2026 Oct 30]. [https://github.com/kosonocky/bits-to-binders](https://github.com/kosonocky/bits-to-binders)
+<span id="ref-4"></span>4. Kosonocky, C. W., et al. (2026). *bits-to-binders* [Data set and computer software]. GitHub. [https://github.com/kosonocky/bits-to-binders](https://github.com/kosonocky/bits-to-binders) [Commit 43eeeaf7e6ab629e796c9fe8d20b0ef70a3610d9; cited 2026 Oct 30.]
 
-<span id="ref-5"></span>5. Anthropic. scorpion-toxin-binder-design [Dataset]. Hugging Face; 2026. Revision 0bac3d0286f7f83b5339f5b4f1e67fbe47a6e7c1. CC BY 4.0 [cited 2026 Oct 30]. [https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design](https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design)
+<span id="ref-5"></span>5. Anthropic. (2026). *scorpion-toxin-binder-design* [Data set]. Hugging Face. [https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design](https://huggingface.co/datasets/Anthropic/scorpion-toxin-binder-design) [Revision 0bac3d0286f7f83b5339f5b4f1e67fbe47a6e7c1; CC BY 4.0; cited 2026 Oct 30.]
 
-<span id="ref-6"></span>6. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. Journal of the Royal Statistical Society: Series B (Methodological). 1995;57(1):289–300. [doi:10.1111/j.2517-6161.1995.tb02031.x](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x).
+<span id="ref-6"></span>6. Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. *Journal of the Royal Statistical Society Series B: Statistical Methodology*, *57*(1), 289–300. [https://doi.org/10.1111/j.2517-6161.1995.tb02031.x](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x)

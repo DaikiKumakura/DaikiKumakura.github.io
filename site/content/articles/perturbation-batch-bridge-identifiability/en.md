@@ -22,4 +22,4 @@ The calculation uses hypothetical inputs. [Download the Python code and output](
 
 ## References
 
-1. <a id="ref-1"></a> [Song F, Chan GMA, Wei Y. Flexible experimental designs for valid single-cell RNA-sequencing experiments allowing batch effects correction. Nat Commun. 2020;11:3274.](https://doi.org/10.1038/s41467-020-16905-2)
+1. <a id="ref-1"></a> Song, F., Chan, G. M. A., & Wei, Y. (2020). Flexible experimental designs for valid single-cell RNA-sequencing experiments allowing batch effects correction. *Nature Communications*, *11*(1), Article 3274. [https://doi.org/10.1038/s41467-020-16905-2](https://doi.org/10.1038/s41467-020-16905-2)

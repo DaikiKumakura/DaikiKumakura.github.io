@@ -92,7 +92,8 @@
         "status": "verified-bibliography",
         "source": "https://zenodo.org/api/records/24715880",
         "legacy_id": null
-      }
+      },
+      "apa": "Kumakura, D. (2026). <i>Fixation conditioning hides the sign of semidominant selection: Wright–Fisher path symmetry, dominance, and the linked-neutral site-frequency spectrum</i> [Preprint]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24715879\">https://doi.org/10.5281/zenodo.24715879</a>"
     },
     {
       "id": "growth-2023",
@@ -131,7 +132,8 @@
         "status": "verified-bibliography",
         "source": "https://api.crossref.org/works/10.1016/j.jtbi.2023.111597",
         "legacy_id": "P5"
-      }
+      },
+      "apa": "Kumakura, D., Yamaguchi, R., Hara, A., &amp; Nakaoka, S. (2023). Disentangling the growth curve of microbial culture. <i>Journal of Theoretical Biology</i>, <i>573</i>, Article 111597. <a href=\"https://doi.org/10.1016/j.jtbi.2023.111597\">https://doi.org/10.1016/j.jtbi.2023.111597</a>"
     },
     {
       "id": "bloom-2026",
@@ -219,7 +221,8 @@
         "source": "https://api.crossref.org/works/10.1016/j.ecoinf.2026.103615",
         "legacy_id": null
       },
-      "online_date": "2026-01-14"
+      "online_date": "2026-01-14",
+      "apa": "Perera, I. U., Fujiyoshi, S., Kumakura, D., Medel, C., Yarimizu, K., Artal, O., Reche, P., Espinoza-González, O., Guzman, L., Tucca, F., Jaramillo-Torres, A., Acuña, J. J., Jorquera, M. A., Nakaoka, S., Nagai, S., &amp; Maruyama, F. (2026). A prototype coupled modeling approach for predicting harmful algal blooms: A case study in Chile. <i>Ecological Informatics</i>, <i>94</i>, Article 103615. <a href=\"https://doi.org/10.1016/j.ecoinf.2026.103615\">https://doi.org/10.1016/j.ecoinf.2026.103615</a>"
     },
     {
       "id": "causal-2025",
@@ -303,7 +306,8 @@
         "source": "https://api.crossref.org/works/10.1016/j.marpolbul.2024.117432",
         "legacy_id": "P6"
       },
-      "online_date": "2024-12-15"
+      "online_date": "2024-12-15",
+      "apa": "Perera, I. U., Fujiyoshi, S., Kumakura, D., Medel, C., Yarimizu, K., Espinoza-González, O., Guzmán, L., Nakaoka, S., Tucca, F., Jaramillo-Torres, A., Tohsato, Y., Acuña, J. J., Jorquera, M. A., Lee, H., &amp; Maruyama, F. (2025). Causal interactions among phytoplankton and Pseudo-nitzschia species revealed by empirical dynamic modelling. <i>Marine Pollution Bulletin</i>, <i>211</i>, Article 117432. <a href=\"https://doi.org/10.1016/j.marpolbul.2024.117432\">https://doi.org/10.1016/j.marpolbul.2024.117432</a>"
     },
     {
       "id": "thesis-2025",
@@ -330,7 +334,8 @@
       "provenance": {
         "status": "verified-repository",
         "legacy_id": null
-      }
+      },
+      "apa": "Kumakura, D. (2025). <i>Functional specialization and phenotypic plasticity: A mathematical modeling approach to microbial growth dynamics</i> [Doctoral dissertation, Hokkaido University]. <a href=\"https://doi.org/10.14943/doctoral.k16276\">https://doi.org/10.14943/doctoral.k16276</a>"
     },
     {
       "id": "milk-2022",
@@ -385,7 +390,8 @@
         "status": "verified-bibliography",
         "source": "https://api.crossref.org/works/10.3389/fnut.2021.813690",
         "legacy_id": "P3"
-      }
+      },
+      "apa": "Komatsu, Y., Kumakura, D., Seto, N., Izumi, H., Takeda, Y., Ohnishi, Y., Nakaoka, S., &amp; Aizawa, T. (2022). Dynamic associations of milk components with the infant gut microbiome and fecal metabolites in a mother–infant model by microbiome, NMR metabolomic, and time-series clustering analyses. <i>Frontiers in Nutrition</i>, <i>8</i>, Article 813690. <a href=\"https://doi.org/10.3389/fnut.2021.813690\">https://doi.org/10.3389/fnut.2021.813690</a>"
     },
     {
       "id": "interactions-2022",
@@ -464,7 +470,8 @@
         "status": "verified-bibliography",
         "source": "https://api.crossref.org/works/10.3390/ijerph19031228",
         "legacy_id": "P4"
-      }
+      },
+      "apa": "Suzuki, K., Abe, M. S., Kumakura, D., Nakaoka, S., Fujiwara, F., Miyamoto, H., Nakaguma, T., Okada, M., Sakurai, K., Shimizu, S., Iwata, H., Masuya, H., Nihei, N., &amp; Ichihashi, Y. (2022). Chemical-mediated microbial interactions can reduce the effectiveness of time-series-based inference of ecological interaction networks. <i>International Journal of Environmental Research and Public Health</i>, <i>19</i>(3), 1228. <a href=\"https://doi.org/10.3390/ijerph19031228\">https://doi.org/10.3390/ijerph19031228</a>"
     },
     {
       "id": "embedding-2021",
@@ -495,7 +502,8 @@
         "status": "verified-bibliography",
         "source": "https://api.crossref.org/works/10.1007/978-981-16-4866-3_4",
         "legacy_id": "P2"
-      }
+      },
+      "apa": "Kumakura, D., &amp; Nakaoka, S. (2021). Exploring similarity between embedding dimension of time-series data and flows of an ecological population model. In <i>Springer Proceedings in Mathematics &amp; Statistics</i> (pp. 69–80). Springer Singapore. <a href=\"https://doi.org/10.1007/978-981-16-4866-3_4\">https://doi.org/10.1007/978-981-16-4866-3_4</a>"
     },
     {
       "id": "rlr-2021",
@@ -530,7 +538,8 @@
         "status": "verified-bibliography",
         "source": "https://api.crossref.org/works/10.1101/2021.01.25.428037",
         "legacy_id": null
-      }
+      },
+      "apa": "Kumakura, D., Yamaguchi, R., &amp; Nakaoka, S. (2021, January 26). <i>Extended applicability of causal inference to compositional data by reciprocal logarithmic ratio transformation</i> [Preprint]. bioRxiv. <a href=\"https://doi.org/10.1101/2021.01.25.428037\">https://doi.org/10.1101/2021.01.25.428037</a>"
     },
     {
       "id": "rumoiensis-2020",
@@ -601,7 +610,8 @@
         "status": "verified-bibliography",
         "source": "https://api.crossref.org/works/10.1111/1462-2920.15062",
         "legacy_id": "P1"
-      }
+      },
+      "apa": "Tanaka, M., Kumakura, D., Mino, S., Doi, H., Ogura, Y., Hayashi, T., Yumoto, I., Cai, M., Zhou, Y., Gomez‐Gil, B., Araki, T., &amp; Sawabe, T. (2020). Genomic characterization of closely related species in the Rumoiensis clade infers ecogenomic signatures to non‐marine environments. <i>Environmental Microbiology</i>, <i>22</i>(8), 3205–3217. <a href=\"https://doi.org/10.1111/1462-2920.15062\">https://doi.org/10.1111/1462-2920.15062</a>"
     },
     {
       "id": "gut-review-2020",
@@ -632,7 +642,8 @@
       "provenance": {
         "status": "verified-publisher",
         "legacy_id": "G1"
-      }
+      },
+      "apa": "Nakaoka, S., &amp; Kumakura, D. (2020). 腸内環境を保全するうえでの数理科学の役割. <i>実験医学</i>, <i>38</i>(18), 3078–3084. <a href=\"https://doi.org/10.18958/6685-00001-0001000-00\">https://doi.org/10.18958/6685-00001-0001000-00</a>"
     }
   ],
   "software": [
@@ -701,7 +712,8 @@
       ],
       "install_note": "Installing from GitHub compiles the Stan program once and needs a C++ toolchain.",
       "related_articles": [],
-      "list_description": "Fit Bayesian population PK models in R using NONMEM-style data."
+      "list_description": "Fit Bayesian population PK models in R using NONMEM-style data.",
+      "apa": "Kumakura, D. (2026). <i>bayespk: Bayesian population pharmacokinetics without writing Stan</i> (Version 0.2.0) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24395746\">https://doi.org/10.5281/zenodo.24395746</a>"
     },
     {
       "id": "geneticPoS",
@@ -756,7 +768,8 @@
       ],
       "install_note": "",
       "related_articles": [],
-      "list_description": "Relate cis-pQTL MR and colocalization results to the historical launch proportions of drug targets."
+      "list_description": "Relate cis-pQTL MR and colocalization results to the historical launch proportions of drug targets.",
+      "apa": "Kumakura, D. (2026). <i>geneticPoS</i> (Version 0.7.0) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24549534\">https://doi.org/10.5281/zenodo.24549534</a>"
     },
     {
       "id": "geneticValidity",
@@ -811,7 +824,8 @@
       ],
       "install_note": "The first call downloads about 500 MB of published predictions.",
       "related_articles": [],
-      "list_description": "Show published genetic target validity scores beside the historical launch proportions of drug targets."
+      "list_description": "Show published genetic target validity scores beside the historical launch proportions of drug targets.",
+      "apa": "Kumakura, D. (2026). <i>geneticValidity</i> (Version 0.1.1) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24814770\">https://doi.org/10.5281/zenodo.24814770</a>"
     },
     {
       "id": "pkident",
@@ -876,7 +890,8 @@
         "warfarin-pkpd",
         "psa-early-observation"
       ],
-      "list_description": "Check which PK/PD model parameters a sampling design can estimate."
+      "list_description": "Check which PK/PD model parameters a sampling design can estimate.",
+      "apa": "Kumakura, D. (2026). <i>pkident: Structural and practical identifiability for pharmacokinetic and pharmacodynamic models</i> (Version 0.1.0) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24210472\">https://doi.org/10.5281/zenodo.24210472</a>"
     },
     {
       "id": "bulkdeconv",
@@ -923,7 +938,8 @@
       ],
       "install_note": "See the package README for supported input scales and any method-specific dependencies.",
       "related_articles": [],
-      "list_description": "Estimate cell-type composition and abundance from tumor bulk RNA-seq."
+      "list_description": "Estimate cell-type composition and abundance from tumor bulk RNA-seq.",
+      "apa": "Kumakura, D. (2026). <i>bulkdeconv: Cell-type deconvolution of tumor bulk RNA-seq through one function</i> (Version 0.5.0) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24550757\">https://doi.org/10.5281/zenodo.24550757</a>"
     },
     {
       "id": "rsemverse",
@@ -970,7 +986,8 @@
       ],
       "install_note": "rsemverse needs R 4.1 or later; install the OrgDb package of the species you use (org.Hs.eg.db for human, org.Mm.eg.db for mouse).",
       "related_articles": [],
-      "list_description": "Prepare RSEM gene counts and TPM for downstream RNA-seq analysis."
+      "list_description": "Prepare RSEM gene counts and TPM for downstream RNA-seq analysis.",
+      "apa": "Kumakura, D. (2026). <i>rsemverse: From RSEM results to analysis-ready gene tables</i> (Version 0.8.0) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24545434\">https://doi.org/10.5281/zenodo.24545434</a>"
     },
     {
       "id": "rsemflow",
@@ -1033,7 +1050,8 @@
       ],
       "install_note": "rsemflow needs R 4.3 or later and several Bioconductor packages; human and mouse data are supported.",
       "related_articles": [],
-      "list_description": "Run bulk RNA-seq analyses from RSEM outputs and sample metadata."
+      "list_description": "Run bulk RNA-seq analyses from RSEM outputs and sample metadata.",
+      "apa": "Kumakura, D. (2026). <i>rsemflow: Metadata-driven downstream analysis for RSEM gene-level results</i> (Version 0.1.1) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24210478\">https://doi.org/10.5281/zenodo.24210478</a>"
     },
     {
       "id": "superslim",
@@ -1092,7 +1110,8 @@
       "install_note": "Requires Python 3.9 or newer and NumPy. A PyPI release is not available yet. The open model (CC BY-NC-SA 4.0, non-commercial) is downloaded on request and checked against its SHA-256.",
       "related_articles": [],
       "doi": "10.5281/zenodo.24573859",
-      "list_description": "Predict transcriptional responses to gene perturbations with a compact model."
+      "list_description": "Predict transcriptional responses to gene perturbations with a compact model.",
+      "apa": "Kumakura, D. (2026). <i>SuperSLIM: A compact NumPy-only predictor of transcriptome responses to gene perturbations</i> (Version 0.8.0) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24573859\">https://doi.org/10.5281/zenodo.24573859</a>"
     },
     {
       "id": "retiaudit",
@@ -1143,7 +1162,8 @@
       ],
       "install_note": "Not on CRAN; initial version.",
       "related_articles": [],
-      "list_description": "Diagnose how reticulate selects Python before it starts."
+      "list_description": "Diagnose how reticulate selects Python before it starts.",
+      "apa": "Kumakura, D. (2026). <i>retiaudit: Inspect Python selection hints without starting Python</i> (Version 0.1.0) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24210476\">https://doi.org/10.5281/zenodo.24210476</a>"
     },
     {
       "id": "CRiSM",

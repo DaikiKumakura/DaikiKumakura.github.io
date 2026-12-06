@@ -12,5 +12,5 @@
 
 ## 参照
 
-1. <a id="ref-1"></a> Park S, Widatalla TM, Driscoll C, Mille-Fragoso LS, Specht I, Gao XJ, et al. Antibody design across observed and forecasted antigenic evolution [preprint]. bioRxiv. 2026. [DOI](https://doi.org/10.64898/2026.11.10.765734).
-2. <a id="ref-2"></a> Hie B, Specht I, Park S, Widatalla T. antiGen and Germinal Multi. Arc Institute. 2026 Nov 17. [Researchers’ report, EGFR example](https://arcinstitute.org/news/antigen-and-germinal-multi).
+1. <a id="ref-1"></a> Park, S., Widatalla, T., Driscoll, C. L., Mille-Fragoso, L. S., Specht, I., Gao, X., & Hie, B. L. (2026, November 13). *Antibody design across observed and forecasted antigenic evolution* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.11.10.765734](https://doi.org/10.64898/2026.11.10.765734)
+2. <a id="ref-2"></a> Hie, B., Specht, I., Park, S., & Widatalla, T. (2026, November 17). *antiGen and Germinal Multi*. Arc Institute. [https://arcinstitute.org/news/antigen-and-germinal-multi](https://arcinstitute.org/news/antigen-and-germinal-multi) [Researchers’ report, EGFR example.]

@@ -26,4 +26,4 @@ Inputs are synthetic. Run `python analysis.py` with the standard library. The [c
 
 ## References
 
-<span id="ref-1"></span>1. Papadimitrakopoulou VA, Mok TS, Han JY, Ahn MJ, Delmonte A, Ramalingam SS, et al. Osimertinib versus platinum-pemetrexed for patients with EGFR T790M advanced NSCLC and progression on a prior EGFR-tyrosine kinase inhibitor: AURA3 overall survival analysis. Ann Oncol. 2020;31(11):1536–1544. [doi:10.1016/j.annonc.2020.08.2100](https://doi.org/10.1016/j.annonc.2020.08.2100)
+<span id="ref-1"></span>1. Papadimitrakopoulou, V., Mok, T., Han, J.-Y., Ahn, M.-J., Delmonte, A., Ramalingam, S., Kim, S., Shepherd, F., Laskin, J., He, Y., Akamatsu, H., Theelen, W., Su, W.-C., John, T., Sebastian, M., Mann, H., Miranda, M., Laus, G., Rukazenkov, Y., & Wu, Y.-L. (2020). Osimertinib versus platinum–pemetrexed for patients with EGFR T790M advanced NSCLC and progression on a prior EGFR-tyrosine kinase inhibitor: AURA3 overall survival analysis. *Annals of Oncology*, *31*(11), 1536–1544. [https://doi.org/10.1016/j.annonc.2020.08.2100](https://doi.org/10.1016/j.annonc.2020.08.2100)

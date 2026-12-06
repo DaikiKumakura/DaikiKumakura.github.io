@@ -58,8 +58,8 @@ The reanalysis uses Yang and colleagues' public [Table S2](https://ars.els-cdn.c
 
 ## References
 
-<span id="ref-1"></span>1. Thielert M, Ugur E, Zwiebel M, Oeller M, Diekmann C, Eikmeier N, et al. In the same cell, the proteome defines cellular state and the transcriptome marks transitions. bioRxiv [preprint]. Version 1. 2026 Aug 26. [doi:10.64898/2026.08.25.746940](https://doi.org/10.64898/2026.08.25.746940)
+<span id="ref-1"></span>1. Thielert, M., Ugur, E., Zwiebel, M., Oeller, M., Diekmann, C., Eikmeier, N., Suppinger, S., Diedrich, L., Steigerwald, S., Sinha, A., Liberali, P., Ziegenhain, C., & Mann, M. (2026, August 26). *In the same cell, the proteome defines cellular state and the transcriptome marks transitions* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.08.25.746940](https://doi.org/10.64898/2026.08.25.746940)
 
-<span id="ref-2"></span>2. Weinreb C, Wolock S, Tusi BK, Socolovsky M, Klein AM. Fundamental limits on dynamic inference from single-cell snapshots. Proc Natl Acad Sci U S A. 2018;115(10):E2467–E2476. [doi:10.1073/pnas.1714723115](https://doi.org/10.1073/pnas.1714723115)
+<span id="ref-2"></span>2. Weinreb, C., Wolock, S., Tusi, B. K., Socolovsky, M., & Klein, A. M. (2018). Fundamental limits on dynamic inference from single-cell snapshots. *Proceedings of the National Academy of Sciences*, *115*(10). [https://doi.org/10.1073/pnas.1714723115](https://doi.org/10.1073/pnas.1714723115)
 
-<span id="ref-3"></span>3. Yang P, Humphrey SJ, Cinghu S, Pathania R, Oldfield AJ, Kumar D, et al. Multi-omic profiling reveals dynamics of the phased progression of pluripotency. Cell Syst. 2019;8(5):427–445.e10. [doi:10.1016/j.cels.2019.03.012](https://doi.org/10.1016/j.cels.2019.03.012)
+<span id="ref-3"></span>3. Yang, P., Humphrey, S. J., Cinghu, S., Pathania, R., Oldfield, A. J., Kumar, D., Perera, D., Yang, J. Y., James, D. E., Mann, M., & Jothi, R. (2019). Multi-omic profiling reveals dynamics of the phased progression of pluripotency. *Cell Systems*, *8*(5), 427–445.e10. [https://doi.org/10.1016/j.cels.2019.03.012](https://doi.org/10.1016/j.cels.2019.03.012)

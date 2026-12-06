@@ -21,4 +21,4 @@
 
 ## 参照
 
-1. <a id="ref-1"></a> [Stegherr R, Schmoor C, Beyersmann J, Rufibach K, Jehl V, Brückner A, et al. Survival analysis for AdVerse events with VarYing follow-up times (SAVVY)-estimation of adverse event risks. Trials. 2021;22:420.](https://doi.org/10.1186/s13063-021-05354-x)
+1. <a id="ref-1"></a> Stegherr, R., Schmoor, C., Beyersmann, J., Rufibach, K., Jehl, V., Brückner, A., Eisele, L., Künzel, T., Kupas, K., Langer, F., Leverkus, F., Loos, A., Norenberg, C., Voss, F., & Friede, T. (2021). Survival analysis for AdVerse events with VarYing follow-up times (SAVVY)—estimation of adverse event risks. *Trials*, *22*(1), Article 420. [https://doi.org/10.1186/s13063-021-05354-x](https://doi.org/10.1186/s13063-021-05354-x)

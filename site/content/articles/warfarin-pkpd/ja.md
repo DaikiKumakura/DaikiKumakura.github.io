@@ -201,7 +201,7 @@ PD感受性とベースラインの不確実性は十分には分離できず、
 
 ## 参照 {#revision-section-15}
 
-1. <span id="ref-1"></span>nlmixr2data developers. Warfarin PK/PD data [Dataset documentation]. nlmixr2data. Source commit f2cfb01ade88d4d30e66f56b19efce2a2c6e26bd. [Dataset reference](https://nlmixr2.github.io/nlmixr2data/reference/warfarin.html).
-2. <span id="ref-2"></span>Holford N. nlmixr: original and simulated warfarin datasets [Internet]. University of Auckland [cited 2026 Oct 27]. Available from: [Original and simulated datasets](https://holford.fmhs.auckland.ac.nz/research/nlmixr/).
-3. <span id="ref-3"></span>O’Reilly RA, Aggeler PM, Leong LS. Studies on the coumarin anticoagulant drugs: the pharmacodynamics of warfarin in man. J Clin Invest. 1963;42(10):1542–1551. [doi:10.1172/JCI104839](https://doi.org/10.1172/JCI104839).
-4. <span id="ref-4"></span>Wright DFB, Winter HR, Duffull SB. Understanding the time course of pharmacological effect: a PKPD approach. Br J Clin Pharmacol. 2011;71(6):815–823. [doi:10.1111/j.1365-2125.2011.03925.x](https://doi.org/10.1111/j.1365-2125.2011.03925.x).
+1. <span id="ref-1"></span>nlmixr2data developers. (n.d.). *Warfarin PK/PD data* [Data set documentation]. nlmixr2data. [https://nlmixr2.github.io/nlmixr2data/reference/warfarin.html](https://nlmixr2.github.io/nlmixr2data/reference/warfarin.html) [Source commit f2cfb01ade88d4d30e66f56b19efce2a2c6e26bd.]
+2. <span id="ref-2"></span>Holford, N. (n.d.). *nlmixr: Original and simulated warfarin datasets* [Data set]. University of Auckland. [https://holford.fmhs.auckland.ac.nz/research/nlmixr/](https://holford.fmhs.auckland.ac.nz/research/nlmixr/) [Cited 2026 Oct 27.]
+3. <span id="ref-3"></span>O'Reilly, R. A., Aggeler, P. M., & Leong, L. S. (1963). STUDIES ON THE COUMARIN ANTICOAGULANT DRUGS: THE PHARMACODYNAMICS OF WARFARIN IN MAN\*. *Journal of Clinical Investigation*, *42*(10), 1542–1551. [https://doi.org/10.1172/JCI104839](https://doi.org/10.1172/JCI104839)
+4. <span id="ref-4"></span>Wright, D. F. B., Winter, H. R., & Duffull, S. B. (2011). Understanding the time course of pharmacological effect: A PKPD approach. *British Journal of Clinical Pharmacology*, *71*(6), 815–823. [https://doi.org/10.1111/j.1365-2125.2011.03925.x](https://doi.org/10.1111/j.1365-2125.2011.03925.x)

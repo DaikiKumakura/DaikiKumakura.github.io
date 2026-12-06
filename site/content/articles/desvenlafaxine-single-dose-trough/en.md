@@ -37,4 +37,4 @@ The article uses the public tables as context and synthetic absorption inputs fo
 
 ## References
 
-<span id="ref-1"></span>1. Mangas-Sanjuán V, Simón M, González-Rojano E, Ochoa D, Abad-Santos F, Román M, et al. Alternative pharmacokinetic metrics in single-dose studies to ensure bioequivalence of prolonged-release products at steady state: a case study. Pharmaceutics. 2023;15(2):409. [doi:10.3390/pharmaceutics15020409](https://doi.org/10.3390/pharmaceutics15020409)
+<span id="ref-1"></span>1. Mangas-Sanjuán, V., Simón, M., González-Rojano, E., Ochoa, D., Abad-Santos, F., Román, M., Ramos, M., Govantes, C., & García-Arieta, A. (2023). Alternative pharmacokinetic metrics in single-dose studies to ensure bioequivalence of prolonged-release products at steady State—A case study. *Pharmaceutics*, *15*(2), 409. [https://doi.org/10.3390/pharmaceutics15020409](https://doi.org/10.3390/pharmaceutics15020409)

@@ -71,6 +71,6 @@ AIによるCYP阻害予測で分かるのは、薬物相互作用に関わる酵
 
 ## 参照
 
-1. <a id="ref-1"></a> Castellanos M, Swain J, MacDermott-Opeskin H. Take Me Heme, Binding Modes: Wrapping up the CYP Inhibition Challenge [Internet]. OpenADMET; 2026 Nov 5 [cited 2026 Nov 8]. [https://doi.org/10.5281/zenodo.23985044](https://doi.org/10.5281/zenodo.23985044).
+1. <a id="ref-1"></a> Castellanos, M., Swain, J., & MacDermott-Opeskin, H. (2026). Take me heme, binding modes: Wrapping up the CYP inhibition challenge. [https://doi.org/10.5281/zenodo.23985044](https://doi.org/10.5281/zenodo.23985044)
 
-2. <a id="ref-2"></a> International Council for Harmonisation. Drug Interaction Studies M12 [Guideline]. Final version; 2024 May 21. [Official guideline](https://database.ich.org/sites/default/files/ICH_M12_Step4_Guideline_2024_0521_0.pdf).
+2. <a id="ref-2"></a> International Council for Harmonisation. (2024, May 21). *Drug interaction studies M12* [Guideline; final version]. [https://database.ich.org/sites/default/files/ICH_M12_Step4_Guideline_2024_0521_0.pdf](https://database.ich.org/sites/default/files/ICH_M12_Step4_Guideline_2024_0521_0.pdf)

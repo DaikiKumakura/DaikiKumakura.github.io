@@ -29,5 +29,5 @@
 
 ## 参照
 
-1. <a id="ref-1"></a>Landau WM. *The targets R package user manual*. [External input files](https://books.ropensci.org/targets/data.html#external-files).
-2. <a id="ref-2"></a>Quarto. *Managing Execution*. [Freeze](https://quarto.org/docs/projects/code-execution.html#freeze).
+1. <a id="ref-1"></a>Landau, W. M. (n.d.). *The targets R package user manual*. [https://books.ropensci.org/targets/data.html#external-files](https://books.ropensci.org/targets/data.html#external-files) [External input files.]
+2. <a id="ref-2"></a>Quarto. (n.d.). *Managing execution*. [https://quarto.org/docs/projects/code-execution.html#freeze](https://quarto.org/docs/projects/code-execution.html#freeze) [Freeze.]

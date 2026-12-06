@@ -23,5 +23,5 @@ Extract the [reproduction ZIP](shared/extension-trial-selection/companion.zip) a
 
 ## References
 
-1. <a id="ref-1"></a> Biogen. Diranersen two-year results from Phase 2 CELIA. Sponsor release. November 17, 2026. [Week 76 and Week 96 results](https://investors.biogen.com/node/31166/pdf#page=1).
-2. <a id="ref-2"></a> Biogen. Topline results from Phase 2 CELIA study of diranersen. Sponsor release. May 14, 2026. [Trial design and primary endpoint](https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first).
+1. <a id="ref-1"></a> Biogen. (2026, November 17). *Diranersen two-year results from Phase 2 CELIA* [Press release]. [https://investors.biogen.com/node/31166/pdf#page=1](https://investors.biogen.com/node/31166/pdf#page=1) [Week 76 and Week 96 results.]
+2. <a id="ref-2"></a> Biogen. (2026, May 14). *Topline results from Phase 2 CELIA study of diranersen* [Press release]. [https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first](https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first) [Trial design and primary endpoint.]

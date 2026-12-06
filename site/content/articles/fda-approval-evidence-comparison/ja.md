@@ -18,6 +18,6 @@ Cemdisiranの米国適応は抗アセチルコリン受容体抗体陽性の全�
 
 ## 参照
 
-1. <a id="ref-1"></a> US Food and Drug Administration. NELKARMI prescribing information. 2026. [Table 5](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220936s000lbl.pdf#page=12).
-2. <a id="ref-2"></a> US Food and Drug Administration. NELKARMI accelerated approval letter, NDA 220936. 2026. [Approval letter](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220936Orig1s000ltr.pdf).
-3. <a id="ref-3"></a> US Food and Drug Administration. LIVSAYIS prescribing information. 2026. [Table 2](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221251Orig1s000lbl.pdf#page=13).
+1. <a id="ref-1"></a> US Food and Drug Administration. (2026). *NELKARMI prescribing information* [Package insert]. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220936s000lbl.pdf#page=12](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220936s000lbl.pdf#page=12) [Table 5.]
+2. <a id="ref-2"></a> US Food and Drug Administration. (2026). *NELKARMI accelerated approval letter, NDA 220936*. [https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220936Orig1s000ltr.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220936Orig1s000ltr.pdf)
+3. <a id="ref-3"></a> US Food and Drug Administration. (2026). *LIVSAYIS prescribing information* [Package insert]. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221251Orig1s000lbl.pdf#page=13](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221251Orig1s000lbl.pdf#page=13) [Table 2.]

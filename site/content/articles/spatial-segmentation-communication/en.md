@@ -80,5 +80,5 @@ The independent calculation uses hypothetical assumptions throughout. The [analy
 
 ## References
 
-1. <span id="ref-1"></span>Martínez-de-Morentin X, Khan SA, Maillo A, Lehmann R, Kiani NA, Lagani V, et al. Benchmarking segmentation methods for spatial transcriptomics. Nat Methods. 2026. Published online October 23. [https://doi.org/10.1038/s41592-026-03272-x](https://doi.org/10.1038/s41592-026-03272-x).
-2. <span id="ref-2"></span>TranslationalBioinformaticsUnit. Benchmarking-SegmentationMethods-ST [Software]. GitHub; [cited 2026 Nov 1]. Available from: [https://github.com/TranslationalBioinformaticsUnit/Benchmarking-SegmentationMethods-ST](https://github.com/TranslationalBioinformaticsUnit/Benchmarking-SegmentationMethods-ST).
+1. <span id="ref-1"></span>Martínez-de-Morentin, X., Khan, S. A., Maillo, A., Lehmann, R., Kiani, N. A., Lagani, V., Gomez-Cabrero, D., & Tegner, J. (2026). Benchmarking segmentation methods for spatial transcriptomics. *Nature Methods*, *23*(11), 2286–2299. [https://doi.org/10.1038/s41592-026-03272-x](https://doi.org/10.1038/s41592-026-03272-x)
+2. <span id="ref-2"></span>TranslationalBioinformaticsUnit. (n.d.). *Benchmarking-SegmentationMethods-ST* [Computer software]. GitHub. [https://github.com/TranslationalBioinformaticsUnit/Benchmarking-SegmentationMethods-ST](https://github.com/TranslationalBioinformaticsUnit/Benchmarking-SegmentationMethods-ST) [Cited 2026 Nov 1.]

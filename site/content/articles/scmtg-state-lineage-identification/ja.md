@@ -21,4 +21,4 @@ $q=0$ と $q=\log(5)/2$ を比較した。どちらのモデルも任意の時�
 
 ## 参照
 
-1. <a id="ref-1"></a> Cui X, Wang H, Gao Z, Jiang R, Wong WH, Liu Q. scMTG reconstructs single-cell temporal dynamics with Markov transition generators. bioRxiv. 2026. Version 2. [Preprint](https://www.biorxiv.org/content/10.64898/2026.06.04.730241v2) · [Code](https://github.com/liuq-lab/scMTG).
+1. <a id="ref-1"></a> Cui, X., Wang, H., Gao, Z., Jiang, R., Wong, W. H., & Liu, Q. (2026, June 6). *scMTG reconstructs single-cell temporal dynamics with Markov transition generators* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.06.04.730241v2](https://doi.org/10.64898/2026.06.04.730241v2) · [Code](https://github.com/liuq-lab/scMTG).

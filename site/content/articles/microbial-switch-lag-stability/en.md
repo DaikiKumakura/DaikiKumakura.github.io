@@ -24,4 +24,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/microbial-switch-
 
 ## References
 
-1. <a id="ref-1"></a> Kumakura D. Functional specialization and phenotypic plasticity: a mathematical modeling approach to microbial growth dynamics [dissertation]. Hokkaido University; 2025. [Model equations](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/95430/Daiki_Kumakura.pdf#page=21).
+1. <a id="ref-1"></a> Kumakura, D. (2025). *Functional specialization and phenotypic plasticity: A mathematical modeling approach to microbial growth dynamics* [Doctoral dissertation, Hokkaido University]. [https://eprints.lib.hokudai.ac.jp/repo/huscap/all/95430/Daiki_Kumakura.pdf#page=21](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/95430/Daiki_Kumakura.pdf#page=21) [Model equations.]

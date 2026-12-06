@@ -154,10 +154,10 @@ The full re-run materials are in the [companion archive](shared/oveporexton-orex
 
 ## References
 
-<span id="ref-1"></span>1. Takeda. ORZEYFUL Approved in Japan to Treat Narcolepsy Type 1 [Internet]. Takeda; 2026 Aug 24 [cited 2026 Oct 30]. Available from: [https://www.takeda.com/newsroom/newsreleases/2026/orzeyful-approved-japan-narcolepsy/](https://www.takeda.com/newsroom/newsreleases/2026/orzeyful-approved-japan-narcolepsy/).
+<span id="ref-1"></span>1. Takeda. (2026, August 24). *ORZEYFUL approved in Japan to treat narcolepsy type 1* [Press release]. [https://www.takeda.com/newsroom/newsreleases/2026/orzeyful-approved-japan-narcolepsy/](https://www.takeda.com/newsroom/newsreleases/2026/orzeyful-approved-japan-narcolepsy/) [Cited 2026 Oct 30.]
 
-<span id="ref-2"></span>2. Takeda. A Study of TAK-861 in Participants With Narcolepsy Type 1 [Dataset; ClinicalTrials.gov identifier NCT05687903]. ClinicalTrials.gov; results first posted 2025 Jan 9 [cited 2026 Oct 30]. Available from: [https://clinicaltrials.gov/study/NCT05687903](https://clinicaltrials.gov/study/NCT05687903).
+<span id="ref-2"></span>2. Takeda. (2025, January 9). *A study of TAK-861 in participants with narcolepsy type 1* (ClinicalTrials.gov identifier NCT05687903) [Data set]. ClinicalTrials.gov. [https://clinicaltrials.gov/study/NCT05687903](https://clinicaltrials.gov/study/NCT05687903) [Date is results first posted; cited 2026 Oct 30.]
 
-<span id="ref-3"></span>3. Takeda. A Study of TAK-861 for the Treatment of Narcolepsy Type 1 [Dataset; ClinicalTrials.gov identifier NCT06470828]. ClinicalTrials.gov; results first posted 2026 Aug 31 [cited 2026 Oct 30]. Available from: [https://clinicaltrials.gov/study/NCT06470828](https://clinicaltrials.gov/study/NCT06470828).
+<span id="ref-3"></span>3. Takeda. (2026, August 31). *A study of TAK-861 for the treatment of narcolepsy type 1* (ClinicalTrials.gov identifier NCT06470828) [Data set]. ClinicalTrials.gov. [https://clinicaltrials.gov/study/NCT06470828](https://clinicaltrials.gov/study/NCT06470828) [Date is results first posted; cited 2026 Oct 30.]
 
-<span id="ref-4"></span>4. Takeda. A Study of TAK-861 in People With Narcolepsy Type 1 [Dataset; ClinicalTrials.gov identifier NCT06505031]. ClinicalTrials.gov; results first posted 2026 Jul 16 [cited 2026 Oct 30]. Available from: [https://clinicaltrials.gov/study/NCT06505031](https://clinicaltrials.gov/study/NCT06505031).
+<span id="ref-4"></span>4. Takeda. (2026, July 16). *A study of TAK-861 in people with narcolepsy type 1* (ClinicalTrials.gov identifier NCT06505031) [Data set]. ClinicalTrials.gov. [https://clinicaltrials.gov/study/NCT06505031](https://clinicaltrials.gov/study/NCT06505031) [Date is results first posted; cited 2026 Oct 30.]

@@ -22,7 +22,7 @@ After verifying independence, specify how the continuous state coordinates map t
 ## References
 
 <a id="ref-1"></a>
-1. Google DeepMind. [AlphaGenome 2](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/).
+1. Google DeepMind. (n.d.). *AlphaGenome 2*. [https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/)
 
 <a id="ref-2"></a>
-2. Nathan A et al. [Single-cell eQTL models reveal dynamic T cell state dependence of disease loci](https://pmc.ncbi.nlm.nih.gov/articles/PMC9842455/). Nature 606, 120–128 (2022).
+2. Nathan, A., et al. (2022). Single-cell eQTL models reveal dynamic T cell state dependence of disease loci. *Nature*, *606*, 120–128. [https://pmc.ncbi.nlm.nih.gov/articles/PMC9842455/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9842455/)

@@ -12,4 +12,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/crc-cd4-bulk-stat
 
 ## References
 
-1. <a id="ref-1"></a> Zhang Y, Nie H, Dai Z, Zhao L, Wan Y, Wang Y, et al. Differentiation of stem-like CD4+ T cells modulates early effector responses in colorectal cancer. Science. 2026;394:eady7788. [PubMed](https://pubmed.ncbi.nlm.nih.gov/43019438/).
+1. <a id="ref-1"></a> Zhang, Y., Nie, H., Dai, Z., Zhao, L., Wan, Y., Wang, Y., et al. (2026). Differentiation of stem-like CD4+ T cells modulates early effector responses in colorectal cancer. *Science*, *394*, eady7788. [https://pubmed.ncbi.nlm.nih.gov/43019438/](https://pubmed.ncbi.nlm.nih.gov/43019438/) [PubMed.]

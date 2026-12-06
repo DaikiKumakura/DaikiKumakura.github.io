@@ -16,6 +16,6 @@ Leanのカーネルによる検査の対象は、指定された環境で宣言�
 
 ## 参照
 
-1. <a id="ref-1"></a> Lean community. Riemann Hypothesis formalization repository. [Source and revision history](https://github.com/leanprover-community/riemann-hypothesis).
-2. <a id="ref-2"></a> Naskręcki B. Riemann proof atlas. [Atlas history](https://nasqret.github.io/riemann-proof-atlas/daily.html).
-3. <a id="ref-3"></a> Lžičař M. Riemann Proof Map. [Graph construction and viewer](https://github.com/mireklzicar/riemann-proof-map).
+1. <a id="ref-1"></a> Lean community. (n.d.). *Riemann Hypothesis formalization repository* [Computer software]. GitHub. [https://github.com/leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) [Source and revision history.]
+2. <a id="ref-2"></a> Naskręcki, B. (n.d.). *Riemann proof atlas*. [https://nasqret.github.io/riemann-proof-atlas/daily.html](https://nasqret.github.io/riemann-proof-atlas/daily.html) [Atlas history.]
+3. <a id="ref-3"></a> Lžičař, M. (n.d.). *Riemann proof map* [Computer software]. GitHub. [https://github.com/mireklzicar/riemann-proof-map](https://github.com/mireklzicar/riemann-proof-map) [Graph construction and viewer.]

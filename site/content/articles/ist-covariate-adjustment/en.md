@@ -26,6 +26,6 @@ Obtain `IST_corrected.csv` from the [public version 2 data release](https://doi.
 
 ## References
 
-<span id="ref-1"></span>1. International Stroke Trial Collaborative Group. The International Stroke Trial (IST): a randomised trial of aspirin, subcutaneous heparin, both, or neither among 19435 patients with acute ischaemic stroke. Lancet. 1997;349(9065):1569–1581. [doi:10.1016/S0140-6736(97)04011-7](https://doi.org/10.1016/S0140-6736(97)04011-7)
+<span id="ref-1"></span>1. (1997). The International Stroke Trial (IST): A randomised trial of aspirin, subcutaneous heparin, both, or neither among 19 435 patients with acute ischaemic stroke. *The Lancet*, *349*(9065), 1569–1581. [https://doi.org/10.1016/S0140-6736(97)04011-7](https://doi.org/10.1016/S0140-6736%2897%2904011-7) 04011-7)
 
-<span id="ref-2"></span>2. Sandercock P, Niewada M, Członkowska A. International Stroke Trial database (version 2). University of Edinburgh; 2011. [doi:10.7488/ds/104](https://doi.org/10.7488/ds/104)
+<span id="ref-2"></span>2. Sandercock, P., Niewada, M., & Czlonkowska, A. (2011). *International stroke trial database (version 2)* [Data set]. University of Edinburgh. Department of Clinical Neurosciences. [https://doi.org/10.7488/ds/104](https://doi.org/10.7488/ds/104)

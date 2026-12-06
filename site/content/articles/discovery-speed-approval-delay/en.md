@@ -20,4 +20,4 @@ Run `analysis.py` under Python 3 after extracting the [reproducibility ZIP](shar
 
 ## References
 
-1. <a id="ref-1"></a> Wong CH, Siah KW, Lo AW. Estimation of clinical trial success rates and related parameters. Biostatistics. 2019;20(2):273–286. [doi:10.1093/biostatistics/kxx069](https://doi.org/10.1093/biostatistics/kxx069).
+1. <a id="ref-1"></a> Wong, C. H., Siah, K. W., & Lo, A. W. (2018). Estimation of clinical trial success rates and related parameters. *Biostatistics*, *20*(2), 273–286. [https://doi.org/10.1093/biostatistics/kxx069](https://doi.org/10.1093/biostatistics/kxx069)

@@ -80,4 +80,4 @@
 
 ## 参照
 
-<span id="ref-1"></span>1. Merck Sharp & Dohme LLC. KEYTRUDA QLEX (pembrolizumab and berahyaluronidase alfa-pmph) injection, for subcutaneous use. Prescribing information [Internet]. U.S. Food and Drug Administration; 2025 Sep [cited 2026 Nov 1]. Section 12.3. Available from: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lbl.pdf
+<span id="ref-1"></span>1. Merck Sharp & Dohme LLC. (2025, September). *KEYTRUDA QLEX (pembrolizumab and berahyaluronidase alfa-pmph) injection, for subcutaneous use* [Package insert]. U.S. Food and Drug Administration. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lbl.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761467s000lbl.pdf) [Section 12.3; cited 2026 Nov 1.]

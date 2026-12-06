@@ -18,4 +18,4 @@ BioReason論文の京都遺伝子ゲノム百科事典（KEGG）由来課題で�
 
 ## 参照
 
-1. <a id="ref-1"></a> Fallahpour A, Magnuson A, Gupta P, et al. BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model. OpenReview manuscript. [Table 1](https://openreview.net/pdf/b440ce6c896fafc49a94e23b3af12c4501c8b7b4.pdf#page=8), [Appendix A.3](https://openreview.net/pdf/b440ce6c896fafc49a94e23b3af12c4501c8b7b4.pdf#page=18).
+1. <a id="ref-1"></a> Fallahpour, A., Magnuson, A., Gupta, P., et al. (n.d.). *BioReason: Incentivizing multimodal biological reasoning within a DNA-LLM model* [Manuscript]. OpenReview. [https://openreview.net/pdf/b440ce6c896fafc49a94e23b3af12c4501c8b7b4.pdf#page=8](https://openreview.net/pdf/b440ce6c896fafc49a94e23b3af12c4501c8b7b4.pdf#page=8) [Table 1; Appendix A.3: [https://openreview.net/pdf/b440ce6c896fafc49a94e23b3af12c4501c8b7b4.pdf#page=18](https://openreview.net/pdf/b440ce6c896fafc49a94e23b3af12c4501c8b7b4.pdf#page=18).]

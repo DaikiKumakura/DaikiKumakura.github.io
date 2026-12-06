@@ -22,4 +22,4 @@ Wilson区間は候補が独立に同じ確率で成功する二項モデルに�
 
 ## 参照
 
-1. <a id="ref-1"></a> LoPrete E, Jeremić P. Confident and Wrong: Structure Confidence Is a Poor Selection Filter for Protein Function. arXiv:2611.17391v1. 12 November 2026. Preprint. [Methods and results](https://arxiv.org/html/2611.17391v1).
+1. <a id="ref-1"></a> LoPrete, E., & Jeremić, P. (2026, November 12). *Confident and wrong: Structure confidence is a poor selection filter for protein function* (arXiv:2611.17391v1) [Preprint]. arXiv. [https://arxiv.org/html/2611.17391v1](https://arxiv.org/html/2611.17391v1) [Methods and results.]

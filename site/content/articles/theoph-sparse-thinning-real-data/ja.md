@@ -182,9 +182,9 @@ Theophデータセットの12被験者を1人2〜6点に間引くと、1コン�
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Kumakura D. [What does nlme recover from sparse sampling in a population pharmacokinetic analysis? Simulated studies with 20 to 80 subjects and 2 to 6 samples per subject](https://daikikumakura.github.io/writing/poppk-sparse-nlme-recovery.html) [Internet]. 2026 Dec 29.
-2. <span id="ref-2"></span>R Core Team. Pharmacokinetics of theophylline (Theoph) [Dataset documentation]. R datasets package; R-patched documentation [cited 2026 Nov 20]. Available from: [https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/Theoph.html](https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/Theoph.html)
-3. <span id="ref-3"></span>Pinheiro JC, Bates DM. Mixed-effects models in S and S-PLUS. New York: Springer; 2000. [doi:10.1007/978-1-4419-0318-1](https://doi.org/10.1007/978-1-4419-0318-1)
-4. <span id="ref-4"></span>Lindstrom MJ, Bates DM. Nonlinear mixed effects models for repeated measures data. Biometrics. 1990;46(3):673–687. [doi:10.2307/2532087](https://doi.org/10.2307/2532087)
-5. <span id="ref-5"></span>Pinheiro J, Bates D, R Core Team. nlme: linear and nonlinear mixed effects models [Software]. 2025. Version 3.1-168. [CRAN](https://CRAN.R-project.org/package=nlme)
-6. <span id="ref-6"></span>R Core Team. R: A language and environment for statistical computing [Software]. 2026. Version 4.5.3. [R Project](https://www.r-project.org/)
+1. <span id="ref-1"></span>Kumakura, D. (2026, December 29). *What does nlme recover from sparse sampling in a population pharmacokinetic analysis? Simulated studies with 20 to 80 subjects and 2 to 6 samples per subject*. [https://daikikumakura.github.io/writing/poppk-sparse-nlme-recovery.html](https://daikikumakura.github.io/writing/poppk-sparse-nlme-recovery.html)
+2. <span id="ref-2"></span>R Core Team. (n.d.). *Pharmacokinetics of theophylline (Theoph)* [Data set documentation]. R datasets package; R-patched documentation. [https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/Theoph.html](https://stat.ethz.ch/R-manual/R-patched/library/datasets/html/Theoph.html) [Cited 2026 Nov 20.]
+3. <span id="ref-3"></span>Pinheiro, J. C., & Bates, D. M. (2000). *Mixed-Effects Models in Sand S-PLUS*. Springer New York. [https://doi.org/10.1007/978-1-4419-0318-1](https://doi.org/10.1007/978-1-4419-0318-1)
+4. <span id="ref-4"></span>Lindstrom, M. J., & Bates, D. M. (1990). Nonlinear mixed effects models for repeated measures data. *Biometrics*, *46*(3), 673. [https://doi.org/10.2307/2532087](https://doi.org/10.2307/2532087)
+5. <span id="ref-5"></span>Pinheiro, J., Bates, D., & R Core Team. (2025). *nlme: Linear and nonlinear mixed effects models* (Version 3.1-168) [Computer software]. CRAN. [https://CRAN.R-project.org/package=nlme](https://CRAN.R-project.org/package=nlme)
+6. <span id="ref-6"></span>R Core Team. (2026). *R: A language and environment for statistical computing* (Version 4.5.3) [Computer software]. [https://www.r-project.org/](https://www.r-project.org/)

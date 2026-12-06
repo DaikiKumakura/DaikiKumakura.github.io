@@ -18,4 +18,4 @@ Extract the [reproduction ZIP](shared/cellcompass-measurement-identifiability/co
 
 ## References
 
-1. <a id="ref-1"></a> Zhang Z, Wang Z, Tian Q, et al. Building virtual cell dynamics that evolve with biological measurements. bioRxiv. 2026. [Preprint](https://www.biorxiv.org/content/10.64898/2026.10.23.761350v1).
+1. <a id="ref-1"></a> Zhang, Z., Wang, Z., Tian, Q., Zhou, B., Zhou, T., Nie, Q., & Zhou, P. (2026, October 27). *Building virtual cell dynamics that evolve with biological measurements* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.23.761350v1](https://doi.org/10.64898/2026.10.23.761350v1)

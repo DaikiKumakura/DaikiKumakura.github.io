@@ -23,4 +23,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/tau-degrader-expo
 
 ## References
 
-1. <a id="ref-1"></a> Oyster Therapeutics. SELFTAC platform and tau program. [Platform description](https://oyster-tx.com/#solve).
+1. <a id="ref-1"></a> Oyster Therapeutics. (n.d.). *SELFTAC platform and tau program*. [https://oyster-tx.com/#solve](https://oyster-tx.com/#solve) [Platform description.]

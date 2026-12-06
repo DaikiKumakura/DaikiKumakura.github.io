@@ -103,13 +103,13 @@ The prediction CSVs were retrieved from a [pinned public repository commit](http
 ## References
 
 <a id="ref-1"></a>
-1. Murphy A, Koo PK. Benchmarking seq2func models on distal enhancer effects with CRISPRi screens. Genomics x AI. Published June 25, 2026; updated November 4, 2026. [Article](https://genomicsxai.github.io/blogs/2026-007/).
+1. Murphy, A., & Koo, P. K. (2026, June 25). *Benchmarking seq2func models on distal enhancer effects with CRISPRi screens*. Genomics x AI. [https://genomicsxai.github.io/blogs/2026-007/](https://genomicsxai.github.io/blogs/2026-007/) [Updated November 4, 2026.]
 
 <a id="ref-2"></a>
-2. Murphy A. seq2func_crispri_eval. GitHub repository. Snapshot b4917f5b1a5ccdac8800d00ed31f65cfcb483093. [Code and prediction tables](https://github.com/Al-Murphy/seq2func_crispri_eval/tree/b4917f5b1a5ccdac8800d00ed31f65cfcb483093).
+2. Murphy, A. (n.d.). *seq2func_crispri_eval* [Computer software; GitHub repository]. GitHub. [https://github.com/Al-Murphy/seq2func_crispri_eval/tree/b4917f5b1a5ccdac8800d00ed31f65cfcb483093](https://github.com/Al-Murphy/seq2func_crispri_eval/tree/b4917f5b1a5ccdac8800d00ed31f65cfcb483093) [Code and prediction tables; snapshot b4917f5b1a5ccdac8800d00ed31f65cfcb483093.]
 
 <a id="ref-3"></a>
-3. Fulco CP, Nasser J, Jones TR, Munson G, Bergman DT, Subramanian V, et al. Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations. Nature Genetics. 2019;51:1664–1669. [doi:10.1038/s41588-019-0538-0](https://doi.org/10.1038/s41588-019-0538-0).
+3. Fulco, C. P., Nasser, J., Jones, T. R., Munson, G., Bergman, D. T., Subramanian, V., Grossman, S. R., Anyoha, R., Doughty, B. R., Patwardhan, T. A., Nguyen, T. H., Kane, M., Perez, E. M., Durand, N. C., Lareau, C. A., Stamenova, E. K., Aiden, E. L., Lander, E. S., & Engreitz, J. M. (2019). Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations. *Nature Genetics*, *51*(12), 1664–1669. [https://doi.org/10.1038/s41588-019-0538-0](https://doi.org/10.1038/s41588-019-0538-0)
 
 <a id="ref-4"></a>
-4. Gasperini M, Hill AJ, McFaline-Figueroa JL, Martin B, Kim S, Zhang MD, et al. A Genome-wide Framework for Mapping Gene Regulation via Cellular Genetic Screens. Cell. 2019;176(1–2):377–390.e19. [doi:10.1016/j.cell.2018.11.029](https://doi.org/10.1016/j.cell.2018.11.029).
+4. Gasperini, M., Hill, A. J., McFaline-Figueroa, J. L., Martin, B., Kim, S., Zhang, M. D., Jackson, D., Leith, A., Schreiber, J., Noble, W. S., Trapnell, C., Ahituv, N., & Shendure, J. (2019). A genome-wide framework for mapping gene regulation via cellular genetic screens. *Cell*, *176*(1-2), 377–390.e19. [https://doi.org/10.1016/j.cell.2018.11.029](https://doi.org/10.1016/j.cell.2018.11.029)

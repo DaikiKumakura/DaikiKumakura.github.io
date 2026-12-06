@@ -23,5 +23,5 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/synthetic-data-ex
 
 ## References
 
-1. <a id="ref-1"></a> Morris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Stat Med. 2019, 38(11), 2074–2102. [Section 2](https://onlinelibrary.wiley.com/doi/full/10.1002/sim.8086).
-2. <a id="ref-2"></a> Subbaswamy A, Schulam P, Saria S. Preventing failures due to dataset shift: Learning predictive models that transport. Proc Mach Learn Res. 2019, 89, 3118–3127. [Article](https://proceedings.mlr.press/v89/subbaswamy19a.html).
+1. <a id="ref-1"></a> Morris, T. P., White, I. R., & Crowther, M. J. (2019). Using simulation studies to evaluate statistical methods. *Statistics in Medicine*, *38*(11), 2074–2102. [https://doi.org/10.1002/sim.8086](https://doi.org/10.1002/sim.8086)
+2. <a id="ref-2"></a> Subbaswamy, A., Schulam, P., & Saria, S. (2019). Preventing failures due to dataset shift: Learning predictive models that transport. *Proceedings of Machine Learning Research*, *89*, 3118–3127. [https://proceedings.mlr.press/v89/subbaswamy19a.html](https://proceedings.mlr.press/v89/subbaswamy19a.html)

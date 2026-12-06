@@ -130,10 +130,10 @@ Tests compare the exact normal/probit expression against independent numerical i
 ## References {#references}
 
 <span id="ref-1"></span>
-1. Pridham G, Hayut Y, Lavi-Shoseyov N, Neeman M, Hovav N, Toledano Y, et al. Population-scale reconstruction of menopause dynamics reveals a physiological cliff at the final menstrual period. Nature Medicine. 2026;32:3823–3831. [doi:10.1038/s41591-026-04614-0](https://doi.org/10.1038/s41591-026-04614-0).
+1. Pridham, G., Hayut, Y., Lavi-Shoseyov, N., Neeman, M., Hovav, N., Toledano, Y., & Alon, U. (2026). Population-scale reconstruction of menopause dynamics reveals a physiological cliff at the final menstrual period. *Nature Medicine*, *32*(10), 3823–3831. [https://doi.org/10.1038/s41591-026-04614-0](https://doi.org/10.1038/s41591-026-04614-0)
 
 <span id="ref-2"></span>
-2. National Institute on Aging. What is menopause? [Health information](https://www.nia.nih.gov/health/menopause/what-menopause).
+2. National Institute on Aging. (n.d.). *What is menopause?* [https://www.nia.nih.gov/health/menopause/what-menopause](https://www.nia.nih.gov/health/menopause/what-menopause) [Health information.]
 
 <span id="ref-3"></span>
-3. Alon Lab. YoGlen. GitHub repository. [Source code](https://github.com/AlonLabWIS/YoGlen).
+3. Alon Lab. (n.d.). *YoGlen* [Computer software]. GitHub. [https://github.com/AlonLabWIS/YoGlen](https://github.com/AlonLabWIS/YoGlen)

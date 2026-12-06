@@ -27,5 +27,5 @@ The analysis used [reproducibility ZIP](shared/scrna-zero-imputation/companion.z
 
 ## References
 
-1. <a id="ref-1"></a> Andrews TS, Hemberg M. False signals induced by single-cell imputation. F1000Res. 2018;7:1740. Version 2, 2019. [DOI](https://doi.org/10.12688/f1000research.16613.2).
-2. <a id="ref-2"></a> Kang HM, Subramaniam M, Targ S, Nguyen M, Maliskova L, McCarthy E, et al. Multiplexed droplet single-cell RNA-sequencing using natural genetic variation. Nat Biotechnol. 2018;36:89–94. [DOI](https://doi.org/10.1038/nbt.4042) · [GEO GSE96583](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583).
+1. <a id="ref-1"></a> Andrews, T. S., & Hemberg, M. (2019). False signals induced by single-cell imputation. *F1000Research*, *7*, 1740. [https://doi.org/10.12688/f1000research.16613.2](https://doi.org/10.12688/f1000research.16613.2)
+2. <a id="ref-2"></a> Kang, H. M., Subramaniam, M., Targ, S., Nguyen, M., Maliskova, L., McCarthy, E., Wan, E., Wong, S., Byrnes, L., Lanata, C. M., Gate, R. E., Mostafavi, S., Marson, A., Zaitlen, N., Criswell, L. A., & Ye, C. J. (2017). Multiplexed droplet single-cell RNA-sequencing using natural genetic variation. *Nature Biotechnology*, *36*(1), 89–94. [https://doi.org/10.1038/nbt.4042](https://doi.org/10.1038/nbt.4042) · [GEO GSE96583](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583).

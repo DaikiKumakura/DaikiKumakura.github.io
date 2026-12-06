@@ -16,5 +16,5 @@ Extract the [reproduction code](shared/feature-selection-null-auc/companion.zip)
 
 ## References
 
-1. <a id="ref-1"></a> Wu H, et al. An attention-based transformer feature selection method for high-dimensional, low-sample gene expression data. BMC Bioinformatics. 2026. [Abstract](https://link.springer.com/article/10.1186/s12859-026-06747-y#Abs1).
-2. <a id="ref-2"></a> Ambroise C, McLachlan GJ. Selection bias in gene extraction on the basis of microarray gene-expression data. Proc Natl Acad Sci USA. 2002, 99(10), 6562–6566. [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC124442/).
+1. <a id="ref-1"></a> Wu, H., Liu, Z., Xiao, X., Liu, X., Lin, W. Z., & Qiu, W.-R. (2026). An attention-based transformer feature selection method for high-dimensional, low-sample gene expression data. *BMC Bioinformatics*. [https://doi.org/10.1186/s12859-026-06747-y#Abs1](https://doi.org/10.1186/s12859-026-06747-y#Abs1)
+2. <a id="ref-2"></a> Ambroise, C., & McLachlan, G. J. (2002). Selection bias in gene extraction on the basis of microarray gene-expression data. *Proceedings of the National Academy of Sciences of the United States of America*, *99*(10), 6562–6566. [https://pmc.ncbi.nlm.nih.gov/articles/PMC124442/](https://pmc.ncbi.nlm.nih.gov/articles/PMC124442/)

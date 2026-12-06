@@ -29,5 +29,5 @@
 
 ## 参照
 
-1. <a id="ref-1"></a>Fell G, Redd RA, Vanderbeek AM, Rahman R, Louv B, McDunn J, et al. KMDATA: a curated database of reconstructed individual patient-level data from 153 oncology clinical trials. *Database*. 2021;2021:baab037. [Article](https://doi.org/10.1093/database/baab037).
-2. <a id="ref-2"></a>Fell G, Redd R, Ventz S, Trippa L, Rahman R. Phase 3 Clinical Trial Data. Figshare. 2021. Version 1. [Versioned data record](https://doi.org/10.6084/m9.figshare.14642247.v1).
+1. <a id="ref-1"></a>Fell, G., Redd, R. A., Vanderbeek, A. M., Rahman, R., Louv, B., McDunn, J., Arfè, A., Alexander, B. M., Ventz, S., & Trippa, L. (2021). KMDATA: A curated database of reconstructed individual patient-level data from 153 oncology clinical trials. *Database*, *2021*, Article baab037. [https://doi.org/10.1093/database/baab037](https://doi.org/10.1093/database/baab037)
+2. <a id="ref-2"></a>Fell, G., Redd, R., Ventz, S., Trippa, L., & Rifaquat Rahman. (2021). *Phase 3 clinical trial data* [Data set]. figshare. [https://doi.org/10.6084/m9.figshare.14642247.v1](https://doi.org/10.6084/m9.figshare.14642247.v1)

@@ -79,6 +79,6 @@ The full re-run materials are in the [companion archive](shared/aav-landscape-tr
 
 ## References
 
-<span id="ref-1"></span>1. Sinai S [@samsinai]. 1/ Like many nerdy teenagers, cosmology was deeply fascinating to me [X post]. X. 2026 Nov 2 [cited 2026 Nov 4]. Available from: https://x.com/samsinai/status/2117002122034020818. The opening post was read in a Japanese machine translation; the English opening words are given as an identifying label and are not a verified quotation.
+<span id="ref-1"></span>1. Sinai, S. [@samsinai]. (2026, November 2). *1/ Like many nerdy teenagers, cosmology was deeply fascinating to me* [Post]. X. [https://x.com/samsinai/status/2117002122034020818](https://x.com/samsinai/status/2117002122034020818) [Cited 2026 Nov 4. The opening post was read in a Japanese machine translation; the English opening words are given as an identifying label and are not a verified quotation.]
 
-<span id="ref-2"></span>2. Sinai S, Gane A, Jain N, Bryant D, Bileschi M, Bashir A, et al. A vast navigable protein sequence subspace [Preprint, version 1]. bioRxiv. 2026 Oct 22 [cited 2026 Nov 4]. [doi:10.64898/2026.10.18.759989](https://doi.org/10.64898/2026.10.18.759989). Not peer reviewed. Full text read; data and code announced for deposit, not yet available.
+<span id="ref-2"></span>2. Sinai, S., Gane, A., Jain, N., Bryant, D., Bileschi, M., Bashir, A., Church, G. M., Kelsic, E., & Colwell, L. (2026, October 22). *A vast navigable protein sequence subspace* [Preprint]. openRxiv. [https://doi.org/10.64898/2026.10.18.759989](https://doi.org/10.64898/2026.10.18.759989) Not peer reviewed. Full text read; data and code announced for deposit, not yet available.

@@ -17,5 +17,5 @@ Run `python analysis.py` from the [reproduction ZIP](shared/lpa-genetic-trial-es
 
 ## References
 
-1. <a id="ref-1"></a> Burgess S, Ference BA, Staley JR, et al. Association of LPA Variants With Risk of Coronary Disease and the Implications for Lipoprotein(a)-Lowering Therapies. JAMA Cardiol. 2018;3(7):619–627. [Article](https://jamanetwork.com/journals/jamacardiology/fullarticle/2685216).
-2. <a id="ref-2"></a> ClinicalTrials.gov. OCEAN(a)-Outcomes. NCT05581303. [Trial design and outcomes](https://clinicaltrials.gov/study/NCT05581303#study-plan).
+1. <a id="ref-1"></a> Burgess, S., Ference, B. A., Staley, J. R., et al. (2018). Association of LPA variants with risk of coronary disease and the implications for lipoprotein(a)-lowering therapies. *JAMA Cardiology*, *3*(7), 619–627. [https://jamanetwork.com/journals/jamacardiology/fullarticle/2685216](https://jamanetwork.com/journals/jamacardiology/fullarticle/2685216)
+2. <a id="ref-2"></a> ClinicalTrials.gov. (n.d.). *OCEAN(a)-Outcomes* (NCT05581303). [https://clinicaltrials.gov/study/NCT05581303#study-plan](https://clinicaltrials.gov/study/NCT05581303#study-plan) [Trial design and outcomes.]

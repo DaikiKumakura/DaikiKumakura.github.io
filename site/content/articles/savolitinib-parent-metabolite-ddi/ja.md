@@ -101,7 +101,7 @@ Python 3.12、NumPy、pandas、Matplotlibを使用した。`python analysis/run.
 
 ## 参照
 
-<span id="ref-1"></span>1. Miah K, Reddy J, Sharma P, et al. Evaluating the Impact of CYP1A2 Inhibition on the Pharmacokinetics of Savolitinib: A Phase 1 Open-Label Study. *Pharmacology Research & Perspectives*. 2026;14(5):e70321. [doi:10.1002/prp2.70321](https://doi.org/10.1002/prp2.70321). Table 2 and study methods; accessed October 30, 2026.
+<span id="ref-1"></span>1. Miah, K., Reddy, J., Sharma, P., Igwegbe, I., Nelson, S., Muldoon, C., Goldwater, R., & Vishwanathan, K. (2026). Evaluating the impact of CYP1A2 inhibition on the pharmacokinetics of savolitinib: A phase 1 Open‐Label study. *Pharmacology Research & Perspectives*, *14*(5), Article e70321. [https://doi.org/10.1002/prp2.70321](https://doi.org/10.1002/prp2.70321) Table 2 and study methods; accessed October 30, 2026.
 
 ## この記事の引用
 

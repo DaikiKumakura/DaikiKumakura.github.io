@@ -140,14 +140,14 @@ CRISPRaのデータの102摂動であり、VCCはCRISPRi（遺伝子発現の抑
 
 ## 参照
 
-<span id="ref-1"></span>1. Arc Institute. The 2026 Virtual Cell Challenge: predicting perturbation responses in cell contexts a model has never seen [Internet]. Arc Institute; 2026 Aug 20 [cited 2026 Oct 31]. Available from: https://arcinstitute.org/news/virtual-cell-challenge-2026
+<span id="ref-1"></span>1. Arc Institute. (2026, August 20). *The 2026 Virtual Cell Challenge: Predicting perturbation responses in cell contexts a model has never seen*. [https://arcinstitute.org/news/virtual-cell-challenge-2026](https://arcinstitute.org/news/virtual-cell-challenge-2026) [Cited 2026 Oct 31.]
 
-<span id="ref-2"></span>2. Pinho R. VCC 2026: public perturbation prediction pipeline [Software]. GitHub; 2026. Commit 2fc9097 (2026 Oct 29); RETRO.md and README.md. Available from: https://github.com/rpinho/virtual-cell-challenge/blob/2fc9097716b94bc4c02de3aa4c5d9bbe06b94749/RETRO.md
+<span id="ref-2"></span>2. Pinho, R. (2026). *VCC 2026: Public perturbation prediction pipeline* [Computer software]. GitHub. [https://github.com/rpinho/virtual-cell-challenge/blob/2fc9097716b94bc4c02de3aa4c5d9bbe06b94749/RETRO.md](https://github.com/rpinho/virtual-cell-challenge/blob/2fc9097716b94bc4c02de3aa4c5d9bbe06b94749/RETRO.md) [Commit 2fc9097 (2026 Oct 29); RETRO.md and README.md.]
 
-<span id="ref-3"></span>3. cell-eval2 contributors (maintainer: Dobin A). cell-eval2 [Software]. PyPI; 2026. Version 0.20.0 (released 2026 Oct 23) [cited 2026 Oct 31]. Wheel contents examined: AUTHORS, cell_eval2/metrics/discrimination.py. Available from: https://pypi.org/project/cell-eval2/
+<span id="ref-3"></span>3. cell-eval2 contributors (maintainer: Dobin, A.). (2026, October 23). *cell-eval2* (Version 0.20.0) [Computer software]. PyPI. [https://pypi.org/project/cell-eval2/](https://pypi.org/project/cell-eval2/) [Date is the version release date; cited 2026 Oct 31. Wheel contents examined: AUTHORS, cell_eval2/metrics/discrimination.py.]
 
-<span id="ref-4"></span>4. Norman TM, Horlbeck MA, Replogle JM, Ge AY, Xu A, Jost M, et al. Exploring genetic interaction manifolds constructed from rich single-cell phenotypes. Science. 2019;365(6455):786–793. [doi:10.1126/science.aax4438](https://doi.org/10.1126/science.aax4438).
+<span id="ref-4"></span>4. Norman, T. M., Horlbeck, M. A., Replogle, J. M., Ge, A. Y., Xu, A., Jost, M., Gilbert, L. A., & Weissman, J. S. (2019). Exploring genetic interaction manifolds constructed from rich single-cell phenotypes. *Science*, *365*(6455), 786–793. [https://doi.org/10.1126/science.aax4438](https://doi.org/10.1126/science.aax4438)
 
-<span id="ref-5"></span>5. Peidli S, Green TD, Shen C, Gross T, Min J, Garda S, et al. scPerturb: harmonized single-cell perturbation data. Nat Methods. 2024;21(3):531–540. [doi:10.1038/s41592-023-02144-y](https://doi.org/10.1038/s41592-023-02144-y).
+<span id="ref-5"></span>5. Peidli, S., Green, T. D., Shen, C., Gross, T., Min, J., Garda, S., Yuan, B., Schumacher, L. J., Taylor-King, J. P., Marks, D. S., Luna, A., Blüthgen, N., & Sander, C. (2024). scPerturb: Harmonized single-cell perturbation data. *Nature Methods*, *21*(3), 531–540. [https://doi.org/10.1038/s41592-023-02144-y](https://doi.org/10.1038/s41592-023-02144-y)
 
-<span id="ref-6"></span>6. Peidli S, Green TD, Shen C, Gross T, Min J, Taylor-King JP, et al. scPerturb single-cell perturbation data: RNA and protein h5ad files [Dataset]. Zenodo; 2022. Version 1.0. [doi:10.5281/zenodo.7041849](https://doi.org/10.5281/zenodo.7041849). CC BY 4.0.
+<span id="ref-6"></span>6. Peidli, S., Green, T. D., Shen, C., Gross, T., Min, J., Taylor-King, J. P., Marks, D. S., Luna, A., Blüthgen, N., & Sander, C. (2022). *scPerturb Single-Cell Perturbation Data: RNA and protein h5ad files* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.7041849](https://doi.org/10.5281/zenodo.7041849) CC BY 4.0.

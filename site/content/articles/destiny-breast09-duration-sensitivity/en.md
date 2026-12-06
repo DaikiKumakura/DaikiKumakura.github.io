@@ -22,5 +22,5 @@ Run `analysis.py` under Python 3 after extracting the [reproducibility ZIP](shar
 
 ## References
 
-1. <a id="ref-1"></a> Tolaney SM, Jiang Z, Zhang Q, et al. Trastuzumab Deruxtecan plus Pertuzumab for HER2-Positive Metastatic Breast Cancer. N Engl J Med. [doi:10.1056/NEJMoa2508668](https://doi.org/10.1056/NEJMoa2508668).
-2. <a id="ref-2"></a> U.S. Food and Drug Administration. Enhertu prescribing information. 2026. Section 14, DESTINY-Breast09, Table 28 and Figure 2. [Label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s041s043lbl.pdf#page=48).
+1. <a id="ref-1"></a> Tolaney, S. M., Jiang, Z., Zhang, Q., Barroso-Sousa, R., Park, Y. H., Rimawi, M. F., Saura, C., Schneeweiss, A., Toi, M., Chae, Y. S., Kemal, Y., Chaudhari, M., Şendur, M. A., Yamashita, T., Casalnuovo, M., Danso, M. A., Liu, J., Shetty, J., Herbolsheimer, P., & Loibl, S. (2026). Trastuzumab deruxtecan plus pertuzumab for HER2-positive metastatic breast cancer. *New England Journal of Medicine*, *394*(6), 551–562. [https://doi.org/10.1056/NEJMoa2508668](https://doi.org/10.1056/NEJMoa2508668)
+2. <a id="ref-2"></a> U.S. Food and Drug Administration. (2026). *Enhertu prescribing information* [Package insert]. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s041s043lbl.pdf#page=48](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761139s041s043lbl.pdf#page=48) [Section 14, DESTINY-Breast09, Table 28 and Figure 2.]

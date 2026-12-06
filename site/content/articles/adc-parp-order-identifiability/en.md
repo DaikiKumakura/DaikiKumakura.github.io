@@ -16,4 +16,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/adc-parp-order-id
 
 ## References
 
-1. <a id="ref-1"></a> Kinneer K, Wortmann P, Cooper ZA, Dickinson NJ, Masterson L, Cailleau T, et al. Design and preclinical evaluation of a novel B7-H4-directed antibody-drug conjugate, AZD8205, alone and in combination with the PARP1-selective inhibitor AZD5305. Clin Cancer Res. 2023;29(6):1086. [Original source](https://doi.org/10.1158/1078-0432.CCR-22-2630).
+1. <a id="ref-1"></a> Kinneer, K., Wortmann, P., Cooper, Z. A., Dickinson, N. J., Masterson, L., Cailleau, T., Hutchinson, I., Vijayakrishnan, B., McFarlane, M., Ball, K., Davies, M., Lewis, A., Huang, Y., Rosenbaum, A. I., Yuan, J., Chesebrough, J., Anderton, J., Monks, N., Novick, S., . . . Sapra, P. (2022). Design and preclinical evaluation of a novel B7-H4–directed antibody–drug conjugate, AZD8205, alone and in combination with the PARP1-selective inhibitor AZD5305. *Clinical Cancer Research*, *29*(6), 1086–1101. [https://doi.org/10.1158/1078-0432.CCR-22-2630](https://doi.org/10.1158/1078-0432.CCR-22-2630)

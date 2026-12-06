@@ -179,16 +179,16 @@ The [code, parameters, histories, eight CSV summaries, and three figures](shared
 
 ## References
 
-1. <span id="ref-1"></span>US Food and Drug Administration. Veppanu (vepdegestrant): US prescribing information. 2026. [Label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219835Orig1s000lbl.pdf).
+1. <span id="ref-1"></span>US Food and Drug Administration. (2026). *Veppanu (vepdegestrant): US prescribing information* [Package insert]. [https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219835Orig1s000lbl.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219835Orig1s000lbl.pdf)
 
-2. <span id="ref-2"></span>Yang DZ, Masters JC, Wang H, Tran L, Zhang Y, Lee KC, et al. Population Pharmacokinetics and Exposure–Response Analyses of Vepdegestrant, a First‐in‐Class PROteolysis‐TArgeting Chimera Estrogen Receptor Degrader. J Clin Pharmacol. 2026;66(8):e70252. [doi:10.1002/jcph.70252](https://doi.org/10.1002/jcph.70252).
+2. <span id="ref-2"></span>Yang, D. Z., Masters, J. C., Wang, H., Tran, L., Zhang, Y., Lee, K. C., Tan, W., & Jermain, B. (2026). Population pharmacokinetics and exposure–response analyses of vepdegestrant, a First‐in‐Class PROteolysis‐TArgeting chimera estrogen receptor degrader. *The Journal of Clinical Pharmacology*, *66*(8), Article e70252. [https://doi.org/10.1002/jcph.70252](https://doi.org/10.1002/jcph.70252)
 
-3. <span id="ref-3"></span>US Food and Drug Administration. Vepdegestrant, NDA 219835: multidisciplinary review. 2026. Table 75, PDF p. 234. [Review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219835Orig1s000MultidisciplineR.pdf).
+3. <span id="ref-3"></span>US Food and Drug Administration. (2026). *Vepdegestrant, NDA 219835: Multidisciplinary review*. [https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219835Orig1s000MultidisciplineR.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219835Orig1s000MultidisciplineR.pdf) [Table 75, PDF p. 234.]
 
-4. <span id="ref-4"></span>Yang DZ, Matschke KT, Winton JA, Lee KC, Zhang Y, Tan W. A relative bioavailability study of vepdegestrant tablets in healthy adult participants. Eur J Drug Metab Pharmacokinet. 2026;51(5):613–621. [doi:10.1007/s13318-026-01018-w](https://doi.org/10.1007/s13318-026-01018-w).
+4. <span id="ref-4"></span>Yang, D. Z., Matschke, K. T., Winton, J. A., Lee, K. C., Zhang, Y., & Tan, W. (2026). A relative bioavailability study of vepdegestrant tablets in healthy adult participants. *European Journal of Drug Metabolism and Pharmacokinetics*, *51*(5), 613–621. [https://doi.org/10.1007/s13318-026-01018-w](https://doi.org/10.1007/s13318-026-01018-w)
 
-5. <span id="ref-5"></span>Iwata H, Naito Y, Hattori M, Yoshimura A, Yonemori K, Aizawa M, et al. Safety and pharmacokinetics of vepdegestrant in Japanese patients with ER+ advanced breast cancer: a phase 1 study. Int J Clin Oncol. 2025;30(1):72–82. [doi:10.1007/s10147-024-02648-3](https://doi.org/10.1007/s10147-024-02648-3).
+5. <span id="ref-5"></span>Iwata, H., Naito, Y., Hattori, M., Yoshimura, A., Yonemori, K., Aizawa, M., Mori, Y., Yoshimitsu, J., Umeyama, Y., & Mukohara, T. (2024). Safety and pharmacokinetics of vepdegestrant in Japanese patients with ER+ advanced breast cancer: A phase 1 study. *International Journal of Clinical Oncology*, *30*(1), 72–82. [https://doi.org/10.1007/s10147-024-02648-3](https://doi.org/10.1007/s10147-024-02648-3)
 
-6. <span id="ref-6"></span>Xu B, Yang J, Zhang P, Wang W, Zhang L, Zhao X, et al. A phase 1, open-label study evaluating the pharmacokinetics, safety, and tolerability of vepdegestrant in Chinese patients with ER+/HER2- advanced breast cancer. Cancer Chemother Pharmacol. 2026;96(1):90. [doi:10.1007/s00280-026-04921-w](https://doi.org/10.1007/s00280-026-04921-w).
+6. <span id="ref-6"></span>Xu, B., Yang, J., Zhang, P., Wang, W., Zhang, L., Zhao, X., Guan, F., Chen, N., Zhao, H., & Fei, C. (2026). A phase 1, open-label study evaluating the pharmacokinetics, safety, and tolerability of vepdegestrant in Chinese patients with ER+/HER2- advanced breast cancer. *Cancer Chemotherapy and Pharmacology*, *96*(1), Article 90. [https://doi.org/10.1007/s00280-026-04921-w](https://doi.org/10.1007/s00280-026-04921-w)
 
-7. <span id="ref-7"></span>Savic RM, Karlsson MO. Importance of shrinkage in empirical Bayes estimates for diagnostics: problems and solutions. AAPS J. 2009;11(3):558–569. [doi:10.1208/s12248-009-9133-0](https://doi.org/10.1208/s12248-009-9133-0).
+7. <span id="ref-7"></span>Savic, R. M., & Karlsson, M. O. (2009). Importance of shrinkage in empirical bayes estimates for diagnostics: Problems and solutions. *The AAPS Journal*, *11*(3), 558–569. [https://doi.org/10.1208/s12248-009-9133-0](https://doi.org/10.1208/s12248-009-9133-0)

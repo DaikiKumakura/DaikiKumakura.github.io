@@ -26,5 +26,5 @@ TCEで生き残る集合をA、ADCで生き残る集合をBとする。両方に
 
 ## 参照
 
-1. <a id="ref-1"></a> Mishra A, Meador CB, Kikkeri K, Cunneely Q, Lin M, Carmona-LaSalle TJ, et al. Circulating Tumor Cells Predict Response to the DLL3-Targeting Bispecific Antibody Tarlatamab. Cancer Discov. 2026;16(5):911–930. [doi:10.1158/2159-8290.CD-25-1483](https://doi.org/10.1158/2159-8290.CD-25-1483)
-2. <a id="ref-2"></a> Combination therapy for small cell lung cancer. Published patent application WO2026193244A1, Examples 1–2. [Public patent record](https://patents.google.com/patent/WO2026193244A1/en)
+1. <a id="ref-1"></a> Mishra, A., Meador, C. B., Kikkeri, K., Cunneely, Q., Lin, M., Carmona-LaSalle, T. J., Huang, S.-B., Bell, R., Putaturo, V., Xia, W., Liang, J. H., Fang, J., San Vicente, S., Zielinski, C. E., Digumarthy, S. R., Hung, Y. P., Yeap, B. Y., Edd, J. F., Lawrence, M. S., . . . Haber, D. A. (2026). Circulating tumor cells predict response to the DLL3-targeting bispecific antibody tarlatamab. *Cancer Discovery*, *16*(5), 911–930. [https://doi.org/10.1158/2159-8290.CD-25-1483](https://doi.org/10.1158/2159-8290.CD-25-1483)
+2. <a id="ref-2"></a> *Combination therapy for small cell lung cancer* (Patent application WO2026193244A1). (n.d.). Google Patents. [https://patents.google.com/patent/WO2026193244A1/en](https://patents.google.com/patent/WO2026193244A1/en) [Examples 1–2.]

@@ -33,6 +33,6 @@ The [companion ZIP](shared/dose-selection-with-deferral/companion.zip) contains 
 
 ## References
 
-1. <a id="ref-1"></a> US Food and Drug Administration. Optimizing the Dosage of Human Prescription Drugs and Biological Products for the Treatment of Oncologic Diseases. Guidance for Industry. 2024. [FDA guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/optimizing-dosage-human-prescription-drugs-and-biological-products-treatment-oncologic-diseases).
-2. <a id="ref-2"></a> Wang S, Yuan Y, Liu S. Randomized optimal selection design for dose optimization. Biometrics. 2025;81(4):ujaf124. [doi:10.1093/biomtc/ujaf124](https://doi.org/10.1093/biomtc/ujaf124).
-3. <a id="ref-3"></a> Newcombe RG. Interval estimation for the difference between independent proportions: comparison of eleven methods. Stat Med. 1998;17:873–890. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9595617/).
+1. <a id="ref-1"></a> US Food and Drug Administration. (2024). *Optimizing the dosage of human prescription drugs and biological products for the treatment of oncologic diseases: Guidance for industry*. [https://www.fda.gov/regulatory-information/search-fda-guidance-documents/optimizing-dosage-human-prescription-drugs-and-biological-products-treatment-oncologic-diseases](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/optimizing-dosage-human-prescription-drugs-and-biological-products-treatment-oncologic-diseases)
+2. <a id="ref-2"></a> Wang, S., Yuan, Y., & Liu, S. (2025). Randomized optimal selection design for dose optimization. *Biometrics*, *81*(4), Article ujaf124. [https://doi.org/10.1093/biomtc/ujaf124](https://doi.org/10.1093/biomtc/ujaf124)
+3. <a id="ref-3"></a> Newcombe, R. G. (1998). Interval estimation for the difference between independent proportions: Comparison of eleven methods. *Statistics in Medicine*, *17*, 873–890. [https://pubmed.ncbi.nlm.nih.gov/9595617/](https://pubmed.ncbi.nlm.nih.gov/9595617/)

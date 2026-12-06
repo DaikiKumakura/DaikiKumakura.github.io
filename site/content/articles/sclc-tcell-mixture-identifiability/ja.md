@@ -23,4 +23,4 @@
 
 ## 参照
 
-1. <a id="ref-1"></a> Ng J, You Y, Zhang TZ, Hess JB, Best SA, Caneborg A, et al. γδ T cells modulate anti-tumor immunity in small cell lung cancer. Cancer Cell. 2026;44(10):1963–1980.e9. [doi:10.1016/j.ccell.2026.08.015](https://doi.org/10.1016/j.ccell.2026.08.015)
+1. <a id="ref-1"></a> Ng, J., You, Y., Zhang, T. Z., Hess, J. B., Best, S. A., Caneborg, A., Schmiel, M., Diepstraten, S. T., Spelman, T., Gray, J. I., Godfrey, D. I., Wu, Y., Tothill, R. W., Anttila, C. J., Baldwin, T. M., Naik, S. H., Amann-Zalcenstein, D., Kersbergen, A. J., Leong, T. L., . . . Sutherland, K. D. (2026). γδ T cells modulate anti-tumor immunity in small cell lung cancer. *Cancer Cell*, *44*(10), 1963–1980.e9. [https://doi.org/10.1016/j.ccell.2026.08.015](https://doi.org/10.1016/j.ccell.2026.08.015)

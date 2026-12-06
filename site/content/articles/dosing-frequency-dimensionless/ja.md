@@ -91,4 +91,4 @@ FRDBの1,994薬での $\alpha_{qd}$ の5、25、50、75、95パーセンタイ�
 ## 参照 {#references}
 
 <span id="ref-1"></span>
-1. National Center for Advancing Translational Sciences. Fast Response Database [Internet]. NCATS; version 2024-12-30 [cited 2026 Nov 26]. Available from: [https://drugs.ncats.io/downloads-public](https://drugs.ncats.io/downloads-public).
+1. National Center for Advancing Translational Sciences. (n.d.). *Fast Response Database* (Version 2024-12-30) [Data set]. [https://drugs.ncats.io/downloads-public](https://drugs.ncats.io/downloads-public) [Cited 2026 Nov 26.]

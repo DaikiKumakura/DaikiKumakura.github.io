@@ -25,4 +25,4 @@ Run `python analysis.py` from the [reproducibility ZIP](shared/batch-metabolite-
 
 ## References
 
-1. <a id="ref-1"></a> Kumakura D. Functional specialization and phenotypic plasticity: a mathematical modeling approach to microbial growth dynamics [dissertation]. Hokkaido University; 2025. [DOI](https://doi.org/10.14943/doctoral.k16276).
+1. <a id="ref-1"></a> 熊倉大騎. (2025). Functional specialization and phenotypic plasticity: A mathematical modeling approach to microbial growth dynamics. [https://doi.org/10.14943/doctoral.k16276](https://doi.org/10.14943/doctoral.k16276)

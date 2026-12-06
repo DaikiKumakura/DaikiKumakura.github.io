@@ -24,5 +24,5 @@ Run `python analysis.py` with NumPy to regenerate the table from PDB-format coor
 
 ## References
 
-1. <a id="ref-1"></a> RCSB PDB. [3EML](https://www.rcsb.org/structure/3EML) and [5G53](https://www.rcsb.org/structure/5G53). Experimental structures of human A2A adenosine receptor.
-2. <a id="ref-2"></a> EMBL-EBI. [AlphaFold Protein Structure Database FAQ](https://www.alphafold.ebi.ac.uk/faq). Local confidence and predicted aligned error.
+1. <a id="ref-1"></a> RCSB PDB. (n.d.). *3EML and 5G53: Experimental structures of human A2A adenosine receptor* [Data set]. [https://www.rcsb.org/structure/3EML](https://www.rcsb.org/structure/3EML) [Also: [5G53](https://www.rcsb.org/structure/5G53).]
+2. <a id="ref-2"></a> EMBL-EBI. (n.d.). *AlphaFold Protein Structure Database FAQ*. [https://www.alphafold.ebi.ac.uk/faq](https://www.alphafold.ebi.ac.uk/faq) [Local confidence and predicted aligned error.]

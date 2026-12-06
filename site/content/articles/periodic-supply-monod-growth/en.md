@@ -267,32 +267,32 @@ The material for re-running (the scripts in `analysis/`, the tables, figures and
 
 ## References
 
-<span id="ref-1"></span>1. Monod J. The growth of bacterial cultures. Annu Rev Microbiol. 1949;3:371–394. [doi:10.1146/annurev.mi.03.100149.002103](https://doi.org/10.1146/annurev.mi.03.100149.002103). Bibliographic data only.
+<span id="ref-1"></span>1. Monod, J. (1949). THE GROWTH OF BACTERIAL CULTURES. *Annual Review of Microbiology*, *3*(1), 371–394. [https://doi.org/10.1146/annurev.mi.03.100149.002103](https://doi.org/10.1146/annurev.mi.03.100149.002103) Bibliographic data only.
 
-<span id="ref-2"></span>2. Jensen JLWV. Sur les fonctions convexes et les inégalités entre les valeurs moyennes [On convex functions and the inequalities between mean values; English title translated by the author]. Acta Math. 1906;30:175–193. [doi:10.1007/BF02418571](https://doi.org/10.1007/BF02418571). Bibliographic data only.
+<span id="ref-2"></span>2. Jensen, J. L. W. V. (1906). Sur les fonctions convexes et les inégalités entre les valeurs moyennes [On convex functions and the inequalities between mean values; English title translated by the author]. *Acta Mathematica*, *30*, 175–193. [https://doi.org/10.1007/BF02418571](https://doi.org/10.1007/BF02418571) [Bibliographic data only.]
 
-<span id="ref-3"></span>3. Ruel JJ, Ayres MP. Jensen's inequality predicts effects of environmental variation. Trends Ecol Evol. 1999;14(9):361–366. [doi:10.1016/S0169-5347(99)01664-X](https://doi.org/10.1016/S0169-5347(99)01664-X). Indexing pages and summaries read; full text not checked.
+<span id="ref-3"></span>3. Ruel, J. J., & Ayres, M. P. (1999). Jensen’s inequality predicts effects of environmental variation. *Trends in Ecology & Evolution*, *14*(9), 361–366. [https://doi.org/10.1016/S0169-5347(99)01664-X](https://doi.org/10.1016/S0169-5347%2899%2901664-X) 01664-X). Indexing pages and summaries read; full text not checked.
 
-<span id="ref-4"></span>4. Armstrong RA, McGehee R. Competitive exclusion. Am Nat. 1980;115(2):151–170. [doi:10.1086/283553](https://doi.org/10.1086/283553). Bibliographic data only.
+<span id="ref-4"></span>4. Armstrong, R. A., & McGehee, R. (1980). Competitive Exclusion. *The American Naturalist*, *115*(2), 151–170. [https://doi.org/10.1086/283553](https://doi.org/10.1086/283553) Bibliographic data only.
 
-<span id="ref-5"></span>5. Chesson P. Mechanisms of maintenance of species diversity. Annu Rev Ecol Syst. 2000;31:343–366. [doi:10.1146/annurev.ecolsys.31.1.343](https://doi.org/10.1146/annurev.ecolsys.31.1.343). Bibliographic data only.
+<span id="ref-5"></span>5. Chesson, P. (2000). Mechanisms of maintenance of species diversity. *Annual Review of Ecology and Systematics*, *31*(1), 343–366. [https://doi.org/10.1146/annurev.ecolsys.31.1.343](https://doi.org/10.1146/annurev.ecolsys.31.1.343) Bibliographic data only.
 
-<span id="ref-6"></span>6. Smith HL, Waltman P. The theory of the chemostat: dynamics of microbial competition. Cambridge: Cambridge University Press; 1995. [doi:10.1017/CBO9780511530043](https://doi.org/10.1017/CBO9780511530043). Bibliographic data and search summaries only; full text not checked.
+<span id="ref-6"></span>6. Smith, H. L., & Waltman, P. (1995). *The theory of the chemostat: Dynamics of microbial competition*. Cambridge University Press. [https://doi.org/10.1017/CBO9780511530043](https://doi.org/10.1017/CBO9780511530043) Bibliographic data and search summaries only; full text not checked.
 
-<span id="ref-7"></span>7. Pandey PP, Jain S. Analytic derivation of bacterial growth laws from a simple model of intracellular chemical dynamics. Theory Biosci. 2016;135(3):121–130. [doi:10.1007/s12064-016-0227-9](https://doi.org/10.1007/s12064-016-0227-9). Bibliographic data only.
+<span id="ref-7"></span>7. Pandey, P. P., & Jain, S. (2016). Analytic derivation of bacterial growth laws from a simple model of intracellular chemical dynamics. *Theory in Biosciences*, *135*(3), 121–130. [https://doi.org/10.1007/s12064-016-0227-9](https://doi.org/10.1007/s12064-016-0227-9) Bibliographic data only.
 
-<span id="ref-8"></span>8. Yamagishi JF, Hatakeyama TS. Global constraint principle for microbial growth laws. Proc Natl Acad Sci U S A. 2025;122(40):e2515031122. [doi:10.1073/pnas.2515031122](https://doi.org/10.1073/pnas.2515031122). Open-access summary read; full text not checked. The concavity with respect to nutrient influx is as stated in the summary.
+<span id="ref-8"></span>8. Yamagishi, J. F., & Hatakeyama, T. S. (2025). Global constraint principle for microbial growth laws. *Proceedings of the National Academy of Sciences*, *122*(40), Article e2515031122. [https://doi.org/10.1073/pnas.2515031122](https://doi.org/10.1073/pnas.2515031122) Open-access summary read; full text not checked. The concavity with respect to nutrient influx is as stated in the summary.
 
-<span id="ref-9"></span>9. Nguyen J, Fernandez V, Pontrelli S, Sauer U, Ackermann M, Stocker R. A distinct growth physiology enhances bacterial growth under rapid nutrient fluctuations. Nat Commun. 2021;12:3662. [doi:10.1038/s41467-021-23439-8](https://doi.org/10.1038/s41467-021-23439-8). Abstract-level summary read; full text not checked.
+<span id="ref-9"></span>9. Nguyen, J., Fernandez, V., Pontrelli, S., Sauer, U., Ackermann, M., & Stocker, R. (2021). A distinct growth physiology enhances bacterial growth under rapid nutrient fluctuations. *Nature Communications*, *12*(1), Article 3662. [https://doi.org/10.1038/s41467-021-23439-8](https://doi.org/10.1038/s41467-021-23439-8) Abstract-level summary read; full text not checked.
 
-<span id="ref-10"></span>10. Pascual M. Periodic response to periodic forcing of the Droop equations for phytoplankton growth. J Math Biol. 1994;32(8):743–759. [doi:10.1007/BF00168795](https://doi.org/10.1007/BF00168795). Bibliographic data only.
+<span id="ref-10"></span>10. Pascual, M. (1994). Periodic response to periodic forcing of the Droop equations for phytoplankton growth. *Journal of Mathematical Biology*, *32*(8), 743–759. [https://doi.org/10.1007/BF00168795](https://doi.org/10.1007/BF00168795) Bibliographic data only.
 
-<span id="ref-11"></span>11. Python Software Foundation. Python [Software]. 2024. Version 3.12.4. Available from: [https://www.python.org/](https://www.python.org/)
+<span id="ref-11"></span>11. Python Software Foundation. (2024). *Python* (Version 3.12.4) [Computer software]. [https://www.python.org/](https://www.python.org/)
 
-<span id="ref-12"></span>12. Harris CR, Millman KJ, van der Walt SJ, Gommers R, Virtanen P, Cournapeau D, et al. Array programming with NumPy. Nature. 2020;585(7825):357–362. [doi:10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2). Software: NumPy, version 2.2.6.
+<span id="ref-12"></span>12. Harris, C. R., Millman, K. J., van der Walt, S. J., Gommers, R., Virtanen, P., Cournapeau, D., Wieser, E., Taylor, J., Berg, S., Smith, N. J., Kern, R., Picus, M., Hoyer, S., van Kerkwijk, M. H., Brett, M., Haldane, A., del Río, J. F., Wiebe, M., Peterson, P., . . . Oliphant, T. E. (2020). Array programming with NumPy. *Nature*, *585*(7825), 357–362. [https://doi.org/10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2) Software: NumPy, version 2.2.6.
 
-<span id="ref-13"></span>13. Virtanen P, Gommers R, Oliphant TE, Haberland M, Reddy T, Cournapeau D, et al. SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat Methods. 2020;17(3):261–272. [doi:10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2). Software: SciPy, version 1.14.0.
+<span id="ref-13"></span>13. Virtanen, P., Gommers, R., Oliphant, T. E., Haberland, M., Reddy, T., Cournapeau, D., Burovski, E., Peterson, P., Weckesser, W., Bright, J., van der Walt, S. J., Brett, M., Wilson, J., Millman, K. J., Mayorov, N., Nelson, A. R. J., Jones, E., Kern, R., Larson, E., . . . Vázquez-Baeza, Y. (2020). SciPy 1.0: Fundamental algorithms for scientific computing in Python. *Nature Methods*, *17*(3), 261–272. [https://doi.org/10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2) Software: SciPy, version 1.14.0.
 
-<span id="ref-14"></span>14. McKinney W. Data structures for statistical computing in Python. In: Proceedings of the 9th Python in Science Conference. 2010. p. 56–61. [doi:10.25080/Majora-92bf1922-00a](https://doi.org/10.25080/Majora-92bf1922-00a). Software: pandas, version 2.2.2.
+<span id="ref-14"></span>14. McKinney, W. (2010). Data structures for statistical computing in Python. In *Proceedings of the Python in Science Conference* (pp. 56–61). SciPy. [https://doi.org/10.25080/Majora-92bf1922-00a](https://doi.org/10.25080/Majora-92bf1922-00a) Software: pandas, version 2.2.2.
 
-<span id="ref-15"></span>15. Hunter JD. Matplotlib: a 2D graphics environment. Comput Sci Eng. 2007;9(3):90–95. [doi:10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55). Software: Matplotlib, version 3.9.1.
+<span id="ref-15"></span>15. Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. *Computing in Science & Engineering*, *9*(3), 90–95. [https://doi.org/10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55) Software: Matplotlib, version 3.9.1.

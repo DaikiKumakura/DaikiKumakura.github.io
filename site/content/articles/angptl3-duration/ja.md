@@ -66,6 +66,6 @@ ANGPTL3の3年追跡は、投与回数だけでは表せない持続的な標的
 
 ## 参照
 
-1. <a id="ref-1"></a> Mizoguchi T, DeNizio JE, Chadwick AC, Mazzola AM, Brown MP, Mishra S, et al. In Vivo CRISPR Base Editing of ANGPTL3 for Durable Lipid Lowering. Nature. 2026 Nov 6. Accepted article, early release. [https://doi.org/10.1038/s41586-026-11233-9](https://doi.org/10.1038/s41586-026-11233-9).
+1. <a id="ref-1"></a> Mizoguchi, T., DeNizio, J. E., Chadwick, A. C., Mazzola, A. M., Brown, M. P., Mishra, S., Damle, M., Matsumoto, Y., Neang, V., Garrity, R., Mantri, M., Olorife, J. O., Hsu, H.-T., Peshdary, V., Shabani, E., Ganey, J. D., Santos, R., Federico, A., Garcia, S. P., . . . Khera, A. V. (2026). In vivo CRISPR base editing of ANGPTL3 for durable lipid lowering. *Nature*. [https://doi.org/10.1038/s41586-026-11233-9](https://doi.org/10.1038/s41586-026-11233-9)
 
-2. <a id="ref-2"></a> Verve Therapeutics. Pulse-1 [Internet]. Verve Clinical Trials [cited 2026 Nov 8]. [Study sponsor's description](https://verveclinicaltrials.com/pulse-1/).
+2. <a id="ref-2"></a> Verve Therapeutics. (n.d.). *Pulse-1*. Verve Clinical Trials. [https://verveclinicaltrials.com/pulse-1/](https://verveclinicaltrials.com/pulse-1/) [Study sponsor's description; cited 2026 Nov 8.]

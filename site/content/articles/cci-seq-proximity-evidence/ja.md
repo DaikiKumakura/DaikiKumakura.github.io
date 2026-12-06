@@ -121,6 +121,6 @@ CCI-seqは、発現だけでは分からなかった同じ塊の由来を記録�
 
 ## 参照 {#article-references}
 
-1. <span id="ref-1"></span>Tang L, Tian K, Fu X, Xu Y, Wu J, Zhang J, et al. Resolving cell–cell interaction networks and their molecular logic in complex tissues. Nature Methods. 2026;23(10):2042–2053. [doi:10.1038/s41592-026-03237-0](https://doi.org/10.1038/s41592-026-03237-0).
-2. <span id="ref-2"></span> Tian K, Tang L. Code for: Resolving cell-cell interaction networks and their molecular logic in complex tissues [Computational notebook and processed data]. Version v5. Zenodo; 2026 Apr 14. [doi:10.5281/zenodo.19544434](https://doi.org/10.5281/zenodo.19544434).
-3. <span id="ref-3"></span> Zhang laboratory. CCI-seq: Figure 2 interaction analysis [Notebook]. Commit 327725c97d82e8918d880e439d57e4133cfa93d4. [GitHub notebook](https://github.com/zhangqf-lab/CCI-seq/blob/327725c97d82e8918d880e439d57e4133cfa93d4/notebook/Fig.2/03.interaction.ipynb).
+1. <span id="ref-1"></span>Tang, L., Tian, K., Fu, X., Xu, Y., Wu, J., Zhang, J., Wang, X.-W., Ye, C., Wu, Q., Wu, W., Feng, C., & Zhang, Q. C. (2026). Resolving cell–cell interaction networks and their molecular logic in complex tissues. *Nature Methods*, *23*(10), 2042–2053. [https://doi.org/10.1038/s41592-026-03237-0](https://doi.org/10.1038/s41592-026-03237-0)
+2. <span id="ref-2"></span> Tian, K., & Tang, L. (2026). Code for : Resolving cell-cell interaction networks and their molecular logic in complex tissues. [https://doi.org/10.5281/zenodo.19544434](https://doi.org/10.5281/zenodo.19544434)
+3. <span id="ref-3"></span> Zhang laboratory. (n.d.). *CCI-seq: Figure 2 interaction analysis* [Notebook]. GitHub. [https://github.com/zhangqf-lab/CCI-seq/blob/327725c97d82e8918d880e439d57e4133cfa93d4/notebook/Fig.2/03.interaction.ipynb](https://github.com/zhangqf-lab/CCI-seq/blob/327725c97d82e8918d880e439d57e4133cfa93d4/notebook/Fig.2/03.interaction.ipynb) [Commit 327725c97d82e8918d880e439d57e4133cfa93d4.]

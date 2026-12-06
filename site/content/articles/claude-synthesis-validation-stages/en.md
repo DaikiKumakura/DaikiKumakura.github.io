@@ -20,4 +20,4 @@ Run `analysis.py` under Python 3 after extracting the [reproducibility ZIP](shar
 
 ## References
 
-1. <a id="ref-1"></a> Anthropic. Blind tests of Claude on unpublished total syntheses. Technical report. [Overview and Newhouse test](https://assets.claude.com/d9fab5459563a779c65b97040ad4d2e41f0b9464.pdf#page=4).
+1. <a id="ref-1"></a> Anthropic. (n.d.). *Blind tests of Claude on unpublished total syntheses* [Technical report]. [https://assets.claude.com/d9fab5459563a779c65b97040ad4d2e41f0b9464.pdf#page=4](https://assets.claude.com/d9fab5459563a779c65b97040ad4d2e41f0b9464.pdf#page=4) [Overview and Newhouse test.]

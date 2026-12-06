@@ -21,5 +21,5 @@ Lashは、集合や配列を小さく要約するゲノムスケッチのツー�
 
 ## 参照
 
-1. <a id="ref-1"></a> Lash contributors. Lash source repository. [GitHub](https://github.com/jianshu93/lash).
-2. <a id="ref-2"></a> Yu YW, Weber GM. HyperMinHash: MinHash in LogLog space. IEEE Trans Knowl Data Eng. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824537/).
+1. <a id="ref-1"></a> Lash contributors. (n.d.). *Lash source repository* [Computer software]. GitHub. [https://github.com/jianshu93/lash](https://github.com/jianshu93/lash)
+2. <a id="ref-2"></a> Yu, Y. W., & Weber, G. M. (n.d.). HyperMinHash: MinHash in LogLog space. *IEEE Transactions on Knowledge and Data Engineering*. [https://pmc.ncbi.nlm.nih.gov/articles/PMC10824537/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10824537/) [Full text.]

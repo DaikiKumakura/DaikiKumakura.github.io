@@ -182,10 +182,10 @@ The [analysis archive](shared/daraxonrasib-dose-fractionation/daraxonrasib-analy
 ## References {#references}
 
 <span id="ref-1"></span>
-1. US Food and Drug Administration. FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma. 2026. [Approval information](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma).
+1. US Food and Drug Administration. (2026). *FDA approves daraxonrasib for metastatic pancreatic adenocarcinoma*. [https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma)
 
 <span id="ref-2"></span>
-2. US Food and Drug Administration. Daraxonrasib: multidisciplinary review, NDA 220910. 2026. [Review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf).
+2. US Food and Drug Administration. (2026). *Daraxonrasib: Multidisciplinary review, NDA 220910*. [https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf)
 
 <span id="ref-3"></span>
-3. US Food and Drug Administration. Rasonque (daraxonrasib) tablets: US prescribing information. Revised August 2026. [Label](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf).
+3. US Food and Drug Administration. (2026, August). *Rasonque (daraxonrasib) tablets: US prescribing information* [Package insert]. [https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf)

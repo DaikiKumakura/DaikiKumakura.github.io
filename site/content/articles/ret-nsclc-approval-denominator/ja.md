@@ -25,6 +25,6 @@
 
 ## 参照
 
-1. <a id="ref-1"></a> Drilon A, Rekhtman N, Arcila M, Wang L, Ni A, Albano M, et al. Cabozantinib in patients with advanced RET-rearranged non-small-cell lung cancer: an open-label, single-centre, phase 2, single-arm trial. Lancet Oncol. 2016;17(12):1653–1660. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5143197/).
-2. <a id="ref-2"></a> FDA. FDA approval summary: selpercatinib for the treatment of lung and thyroid cancers with RET gene mutations or fusions. [Approval summary](https://pubmed.ncbi.nlm.nih.gov/33239432/).
-3. <a id="ref-3"></a> FDA. Pralsetinib orphan drug designation and approval record. [Labeled indication and approval date](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=634318).
+1. <a id="ref-1"></a> Drilon, A., Rekhtman, N., Arcila, M., Wang, L., Ni, A., Albano, M., et al. (2016). Cabozantinib in patients with advanced RET-rearranged non-small-cell lung cancer: An open-label, single-centre, phase 2, single-arm trial. *The Lancet Oncology*, *17*(12), 1653–1660. [https://pmc.ncbi.nlm.nih.gov/articles/PMC5143197/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5143197/)
+2. <a id="ref-2"></a> U.S. Food and Drug Administration. (n.d.). *FDA approval summary: Selpercatinib for the treatment of lung and thyroid cancers with RET gene mutations or fusions*. PubMed. [https://pubmed.ncbi.nlm.nih.gov/33239432/](https://pubmed.ncbi.nlm.nih.gov/33239432/)
+3. <a id="ref-3"></a> U.S. Food and Drug Administration. (n.d.). *Pralsetinib orphan drug designation and approval record*. [https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=634318](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=634318) [Labeled indication and approval date.]
