@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "locales": {
+    "ja": {
+      "title": "MOIOの中間解析で非劣性について何が分かったか",
+      "summary": "MOIOのPFS中間解析をもとに、非劣性マージン、登録中止基準、OSの所見を整理する。"
+    },
+    "en": {
+      "title": "What did the MOIO interim analysis show about noninferiority?",
+      "summary": "The MOIO interim results distinguish the final noninferiority margin from the PFS stopping rule and the OS signal."
+    }
+  },
+  "source_language": "ja",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2027-01-28",
+  "math": false,
+  "publish_at": "2027-01-28T18:00:00+09:00",
+  "reviewed": {
+    "en": "ef25911622b76f8c20ba69dd05d3f032e394c9ca8133440a031753c2d1c96d8c"
+  }
+}
