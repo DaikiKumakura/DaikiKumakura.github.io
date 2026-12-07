@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "グロフィタマブの感染は31日目以降だけ多いのか 期間別の有意差と交互作用の検出力",
+      "summary": "ASH 2026 抄録 2713 の期間別発生率比から交互作用検定を再現した。独立仮定で p = 0.16、報告値 p = 0.085。観測された大きさでも検出力は 29〜41% で、交互作用がなくても後期だけ有意になる並びは 15〜19% の確率で生じる。",
+      "seo_description": "グロフィタマブ対CAR-Tの感染の期間別発生率比から交互作用検定を再現し、検出力と期間別に有意差が分かれる確率を計算した。31日目以降だけ多いという解釈は検出力不足と区別できない。",
+      "seo_title": "グロフィタマブの感染と期間の交互作用"
+    },
+    "en": {
+      "title": "Are glofitamab infections higher only from day 31? Period-specific significance and the power of the interaction test",
+      "summary": "Reproducing the interaction test from the period-specific rate ratios in ASH 2026 abstract 2713 gives p = 0.16 under independence (reported p = 0.085). Power at the observed size is 29–41%, and the late-only significant pattern arises 15–19% of the time with no interaction.",
+      "seo_description": "Back-calculating SEs from glofitamab vs CAR-T infection rate ratios by period, the interaction test, power and split-significance probability show the late-only reading is indistinguishable from low power.",
+      "seo_title": "Glofitamab infections and period interaction"
+    }
+  },
+  "date": "2027-02-10",
+  "publish_at": "2027-02-10T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "24a03aa43fbb1afbd5456131be770560890c8e5a8afb694442fd0a7200e5a5bd"
+  }
+}

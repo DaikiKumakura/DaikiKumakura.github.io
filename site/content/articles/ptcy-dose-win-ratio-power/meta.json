@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "勝率型の評価項目は PTCy 25 mg/kg と 50 mg/kg の差をどこまで検出できるか",
+      "summary": "NCT07972640 の階層型勝率（死亡、再発、GVHD、心毒性、感染、生着）を仮定の発生率でシミュレーションした。306 例の検出力は毒性だけの改善で 27%、死亡だけの 5 ポイント減で 12%、両方で 59%。死亡で決まる組は約 3 分の 1 で、死亡の差は勝率 1.39 から 1.12 に薄まった。",
+      "seo_description": "PTCy 25 mg/kg 対 50 mg/kg の第3相試験の階層型勝率をシミュレーション。306例の検出力と、勝率が死亡と下位成分のどちらで決まるかを分解した。",
+      "seo_title": "PTCy減量試験の勝率と検出力"
+    },
+    "en": {
+      "title": "How much can a win ratio detect between PTCy 25 and 50 mg/kg?",
+      "summary": "I simulated the hierarchical win ratio of NCT07972640 under assumed rates. With 306 patients, power was 27% for toxicity gains alone, 12% for 5 points less death alone and 59% for both. Death decided about one-third of pairs, diluting a death-only win ratio of 1.39 to 1.12.",
+      "seo_description": "Simulation of the hierarchical win ratio in a phase 3 trial of PTCy 25 vs 50 mg/kg: power with 306 patients and how much of the ratio death versus lower components decide.",
+      "seo_title": "Win ratio power in a PTCy dose trial"
+    }
+  },
+  "date": "2027-02-10",
+  "publish_at": "2027-02-10T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "0764d3adc84b03e9d5cbb2c49eae7f2c6a219fd9ca95c8d754cbff851a2a8a5e"
+  }
+}

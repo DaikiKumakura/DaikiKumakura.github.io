@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "減量で始めたADCのPFSが標準用量と同等に見える理由",
+      "summary": "T-DXdとサシツズマブ ゴビテカンを減量で始めた後ろ向き研究で、PFSに差がなかったことは用量の効果を示すか。群の定義による不死時間バイアス、開始用量を決める背景の交絡、例数による検出力の不足を合成コホートで示す。",
+      "seo_description": "減量開始のT-DXdとサシツズマブ ゴビテカンでPFSが標準用量と同等に見えた後ろ向き研究を、不死時間バイアスと交絡、検出力の合成コホートで検討する。",
+      "seo_title": "減量開始ADCの実臨床PFSと偏り"
+    },
+    "en": {
+      "title": "Why reduced-start ADCs can look as good as the standard dose in real-world PFS",
+      "summary": "A retrospective study found no PFS difference between reduced-start and standard-dose T-DXd and sacituzumab govitecan. Synthetic cohorts show how group definition (immortal time), confounding by starting-dose choice and low power can produce apparent equivalence.",
+      "seo_description": "A retrospective study saw equal PFS with reduced-start T-DXd and sacituzumab govitecan. Synthetic cohorts show how immortal time, confounding and low power create apparent equivalence.",
+      "seo_title": "Reduced-start ADCs and real-world PFS bias"
+    }
+  },
+  "date": "2027-02-09",
+  "publish_at": "2027-02-09T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "fb513836f41cbfe45c7880237873f5f643502e33dcef770397eba3f44c57c58d"
+  }
+}

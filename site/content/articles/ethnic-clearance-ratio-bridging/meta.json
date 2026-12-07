@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "日本人と欧米人の経口クリアランス比は試験間変動だけでどれだけ外れるか",
+      "summary": "81剤673試験のメタ解析（Data S1）を階層モデルで再解析した。真の比が1でも、別々の試験を各12人で比べると、比が0.8〜1.25を外れる確率は腎排泄で18.7%、CYP3Aの基質で53.1%で、人数を増やしても下限が残る。",
+      "seo_description": "日本人と欧米人の経口クリアランス比を81剤673試験で再解析。真の比が1でもCYP3Aの基質では別々の試験の比が約半数で0.8〜1.25を外れ、同じ試験内の比較で大きく下がる。",
+      "seo_title": "民族比と試験間変動"
+    },
+    "en": {
+      "title": "How often the Japanese/Western oral clearance ratio leaves 0.8–1.25 through interstudy variability alone",
+      "summary": "A hierarchical reanalysis of a meta-analysis of 81 drugs and 673 studies (Data S1). With a true ratio of 1, separate studies of 12 subjects each give a ratio outside 0.8–1.25 with probability 18.7% for renal clearance and 53.1% for CYP3A substrates, with a floor that more subjects cannot remove.",
+      "seo_description": "Reanalysis of 81 drugs and 673 studies: even with no ethnic difference, about half of CYP3A bridging ratios from separate studies fall outside 0.8–1.25; within-study comparison removes most of it.",
+      "seo_title": "Ethnic ratio and interstudy variability"
+    }
+  },
+  "date": "2027-02-09",
+  "publish_at": "2027-02-09T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "26954de64370c0bf0e10c3f926b09fccb008aa5d9bf8494ed64766f69ce76331"
+  }
+}

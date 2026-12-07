@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "三重特異性抗体IBI3003の3用量の奏効率は推奨用量を選べるか",
+      "summary": "ASH 2026抄録269で、1対1対1に無作為化した120・360・540 μg/kgの奏効率13/21・13/17・12/19を再解析した。用量傾向も異質性も平坦な用量反応と区別できず、単調な真の用量反応でもこの程度の中間用量の山は探索範囲で最大約22%で生じる。360 μg/kgの84.6%は非無作為化の9/9を含む。",
+      "seo_description": "IBI3003の無作為化3用量の奏効率を正確検定と全組合せの計算で再解析。中間用量の山は偶然で説明でき、各用量が最良に見える確率はほぼ3分の1ずつだった。",
+      "seo_title": "IBI3003の非単調な用量反応を検定する"
+    },
+    "en": {
+      "title": "Can three randomized doses of the trispecific IBI3003 pick a dose from ORR?",
+      "summary": "Reanalysis of ASH 2026 abstract 269: ORRs of 13/21, 13/17 and 12/19 at 120, 360 and 540 μg/kg randomized 1:1:1. Neither trend nor heterogeneity tests distinguish them from a flat response; a middle-dose peak this large arises with up to about 22% probability under a monotone truth within the searched range. The 84.6% at 360 μg/kg includes non-randomized 9/9.",
+      "seo_description": "Exact tests and full enumeration of IBI3003's three randomized dose arms show the middle-dose ORR peak is compatible with chance; each dose looks best about a third of the time.",
+      "seo_title": "Testing IBI3003's non-monotone dose response"
+    }
+  },
+  "date": "2027-02-09",
+  "publish_at": "2027-02-09T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "77141f72144d5a810dda42c98226f370e9ddbc92af5d9548078f5830d952fcad"
+  }
+}
