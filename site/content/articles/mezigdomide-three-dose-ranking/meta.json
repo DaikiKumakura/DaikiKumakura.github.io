@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "メジグドミド3用量の順位はどこまで偶然と区別できるか",
+      "summary": "SUCCESSOR-2第1段階の抄録の数値から、有効性と毒性の用量傾向を Cochran–Armitage 検定で比べ、観測値を真とした場合に各用量が最良に選ばれる確率をシミュレーションした。血小板減少と減量の1.0 mgと0.3 mgの差（27.3、25.7ポイント）は区間が0から離れたが、奏効率・≥CRの差の区間は0を含み、奏効率で1.0 mgが最良に選ばれる確率は56%だった。",
+      "seo_description": "SUCCESSOR-2のメジグドミド1.0・0.6・0.3 mgを抄録の数値で再解析。血小板減少と減量の用量傾向は有効性より検出しやすく、1.0 mgと0.6 mgの奏効率の順位は偶然と区別しにくい。",
+      "seo_title": "メジグドミド3用量の順位と用量傾向"
+    },
+    "en": {
+      "title": "How far the ranking of three mezigdomide doses can be told apart from chance",
+      "summary": "Using the SUCCESSOR-2 stage 1 abstract, I compared efficacy and toxicity dose trends with Cochran–Armitage tests and simulated how often each dose would be picked as best if the observed rates were true. The 1.0 vs 0.3 mg differences in thrombocytopenia and dose reduction (27.3, 25.7 points) had intervals away from 0, whereas those for ORR and ≥CR included 0; 1.0 mg would be best on ORR 56% of the time.",
+      "seo_description": "Reanalysis of SUCCESSOR-2 mezigdomide 1.0, 0.6 and 0.3 mg from abstract numbers: thrombocytopenia and dose-reduction trends are easier to detect than efficacy trends, and the 1.0 vs 0.6 mg ORR ranking is close to chance.",
+      "seo_title": "Mezigdomide three-dose ranking and dose trends"
+    }
+  },
+  "date": "2027-02-08",
+  "publish_at": "2027-02-08T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "cb9e0fc2105da4f80dea203d060272d3a1f4ce85c0e4876609fe4327cbcce291"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "ICANS は何回目の投与で起きるか タルクエタマブとテクリスタマブの添付文書を投与回ごとに読む",
+      "summary": "米国添付文書の投与回ごとの ICANS 発現率から条件付き発現率と累積発現率を計算した。タルクエタマブでは各回の人数の合計が全体の人数に達し、再発を含むかは判別できないため、累積は上限にとどまる。2 週ごとのスケジュールは 7 日目までの発現を変えず、10 日目の投与の分を加えた。",
+      "seo_description": "タルクエタマブとテクリスタマブの添付文書の投与回ごとの ICANS 発現率を再計算。各回の値が再発を含むかは判別できず、2 週ごとの投与は発現を後ろへずらさず投与 1 回分を加えた。",
+      "seo_title": "ICANS の投与回ごとの発現率"
+    },
+    "en": {
+      "title": "Which dose triggers ICANS? Reading the talquetamab and teclistamab labels dose by dose",
+      "summary": "From the per-dose ICANS rates in the US prescribing information, I computed conditional and cumulative rates. For talquetamab the per-dose counts reach the overall count, and because it cannot be told whether they include recurrences, summed rates are only upper bounds. The biweekly schedule leaves ICANS up to day 7 unchanged and adds the day 10 dose.",
+      "seo_description": "Per-dose ICANS rates for talquetamab and teclistamab recalculated from the US labels: whether values include recurrences cannot be told, and biweekly talquetamab adds one dose's risk rather than delaying ICANS.",
+      "seo_title": "ICANS rates by step-up dose"
+    }
+  },
+  "date": "2027-02-08",
+  "publish_at": "2027-02-08T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "679df6f268f1aa1777e92fed8c4cec963cceaa541dc705907f478749e2778133"
+  }
+}

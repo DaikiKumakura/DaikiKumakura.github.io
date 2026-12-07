@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "18例中2奏効未満で用量を止める規則は2つの用量をどこまで区別するか",
+      "summary": "2026年に登録された2つの用量比較試験の中止規則を、登録簿の記述から二項計算で評価した。18例中2奏効未満の基準は奏効率5%の用量を0.77の確率で止めるが、20%以上の用量はほとんど止めず、用量の区別はおもに第2段階後の比較に委ねられる。",
+      "seo_description": "18例中2奏効未満で用量を止める規則と15例対15例の中間解析が、低い用量と高い用量をどこまで区別するかを二項計算で示す。早期中止確率と用量選択の確率。",
+      "seo_title": "18例中2奏効未満の中止規則と用量の区別"
+    },
+    "en": {
+      "title": "How well does stopping a dose at fewer than 2 responses in 18 separate two doses?",
+      "summary": "Using exact binomial calculations on the designs stated in two 2026 registry records, the fewer-than-2-in-18 rule stops a 5% dose with probability 0.77 but almost never a dose at 20% or above, so separating the doses rests mainly on the comparison after Stage 2.",
+      "seo_description": "Exact binomial operating characteristics of a fewer-than-2-in-18 stopping rule and a 15-versus-15 interim analysis: early stopping, both doses continuing, and choosing the better dose.",
+      "seo_title": "A 2-in-18 stopping rule and dose selection"
+    }
+  },
+  "date": "2027-02-08",
+  "publish_at": "2027-02-08T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "2ad12e6d4d660f027eab48a787abda16286ac502df0e4c3fef3773d4cbf786db"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "CAR-T 後24時間以内の発熱で ICANS 36% という数字は何を条件付けているか",
+      "summary": "ASH 2026 の axi-cel 222 例の抄録で、最初の発熱が24時間以内ならグレード3以上の ICANS が36%とされた。区間別リスク36・19・6・5%を粗い割合と読むと、全体の43例と中央値29時間に両立させるには不自然な発熱時刻の分布が要る。オッズ比0.51との整合と、24時間ランドマークでの比較（36%対6〜17%）、CRS との重なりを検討した。",
+      "seo_description": "axi-cel 後の最初の発熱時刻別の ICANS リスク36・19・6・5%を、全体43/222と中央値29時間から検算し、オッズ比0.51との整合と24時間ランドマークの条件付けを示した。",
+      "seo_title": "発熱時刻と ICANS 36% の検算"
+    },
+    "en": {
+      "title": "What does a 36% ICANS risk after fever within 24 hours of CAR-T condition on?",
+      "summary": "An ASH 2026 abstract on 222 axi-cel patients reported a 36% risk of grade ≥3 ICANS when first fever came within 24 hours. Read as crude proportions, the interval risks of 36, 19, 6 and 5% fit the overall 43 events and the 29-hour median only with an unnatural fever-time distribution. The fit with an odds ratio of 0.51, a 24-hour landmark comparison (36% against 6–17%) and the overlap with CRS are examined.",
+      "seo_description": "Interval ICANS risks of 36, 19, 6 and 5% by time to first fever after axi-cel, checked against 43/222 events and a 29-hour median, an odds ratio of 0.51 and a 24-hour landmark.",
+      "seo_title": "Fever timing and the 36% ICANS figure"
+    }
+  },
+  "date": "2027-02-07",
+  "publish_at": "2027-02-07T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "f85934be1acc62d43780b31a0b90703e5b21248e99403fbf7b76ef845f8c516b"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "陽性5組のホールドアウトで AUC 0.925 はどこまで支持されるか",
+      "summary": "ASH 2026 抄録 2315 の BCMA 変異分類器のホールドアウト（13組）を陽性5・陰性8に復元し、AUC の刻みが 0.025 であること、識別力なしとは区別できる（片側 p = 0.0054）こと、0.70 と区別できるかは標準誤差の置き方で変わる（p = 0.078 または 0.0061）こと、95% 区間が方法により 0.749〜1.000 から 0.796〜0.984 まで変わること、有病率 1.4% を目安とした陽性的中率が 3.6% になることを計算した。",
+      "seo_description": "BCMA 変異分類器の AUC 0.925 を陽性5・陰性8の組で再計算した。取りうる値は 0.025 刻み、95% 区間は上限 1.000 に達し、有病率 1.4% の陽性的中率は 3.6%。",
+      "seo_title": "小さなホールドアウトの AUC"
+    },
+    "en": {
+      "title": "How far does an AUC of 0.925 go with five positive held-out pairs?",
+      "summary": "The 13-pair held-out set of the BCMA variant classifier in ASH 2026 abstract 2315 is reconstructed as 5 positive and 8 negative pairs. The attainable AUC values are spaced 0.025 apart; 0.925 is distinguishable from no discrimination (one-sided p = 0.0054), while whether it is distinguishable from 0.70 depends on where the standard error is evaluated (p = 0.078 or 0.0061); the 95% interval ranges from 0.749–1.000 to 0.796–0.984 depending on method; and the positive predictive value at an indicative 1.4% prevalence is 3.6%.",
+      "seo_description": "Recomputing an AUC of 0.925 on 5 positive and 8 negative pairs: attainable values step by 0.025, 95% intervals reach 1.000, and the PPV at 1.4% prevalence is 3.6%.",
+      "seo_title": "AUC from a tiny held-out set"
+    }
+  },
+  "date": "2027-02-07",
+  "publish_at": "2027-02-07T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "e82ac83c80a2842ae5299703ba828d79fe1d0004167b595c237ed1d951bcb71b"
+  }
+}
