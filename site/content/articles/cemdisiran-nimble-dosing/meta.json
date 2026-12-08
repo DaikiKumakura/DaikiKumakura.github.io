@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "セムジシランの NIMBLE 試験が答える問いと 3 か月ごとの投与の根拠",
+      "summary": "米国添付文書と学会抄録の数値から、NIMBLE の MG-ADL・QMG・改善例の割合が答える問いと、承認用量 567 mg・3 か月ごとの根拠として一次資料から読める範囲を分けて検討した。",
+      "seo_description": "セムジシランの承認用量 567 mg は試験の 600 mg（ナトリウム塩）と同量。NIMBLE の指標はプラセボとの比較に答えるが、量と間隔の最適性には直接答えないことを数値で示した。",
+      "seo_title": "セムジシラン NIMBLE と投与間隔の根拠"
+    },
+    "en": {
+      "title": "What NIMBLE answers about cemdisiran and the basis for dosing every 3 months",
+      "summary": "Using the US label and a meeting abstract, I separated the question answered by NIMBLE's MG-ADL, QMG and responder results from the basis for the approved 567 mg every 3 months that can be read from primary sources.",
+      "seo_description": "Cemdisiran's approved 567 mg equals the trial's 600 mg sodium salt. NIMBLE's endpoints answer the placebo comparison, not whether the amount and 3-month interval are optimal.",
+      "seo_title": "Cemdisiran NIMBLE and the dosing interval"
+    }
+  },
+  "date": "2027-02-14",
+  "publish_at": "2027-02-14T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "0728b565ee13fce86b3f9dc5585d81af58ebddcebe235efd2406a3760e0870de"
+  }
+}

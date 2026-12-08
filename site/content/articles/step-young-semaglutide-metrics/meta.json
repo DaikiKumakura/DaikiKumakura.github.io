@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "小児のセマグルチド試験 STEP Young の効果は指標と時点でどう変わるか",
+      "summary": "NEJM の抄録と企業発表の数値だけから、BMI の変化率の差と比、68 週と 104 週、BMI カテゴリーの割合とオッズ比、推定対象の違い、身長の伸びを仮定した体重への換算で、効果の見え方がどう変わるかを確かめた。",
+      "seo_description": "小児セマグルチド試験 STEP Young の抄録から、104 週の差の拡大がプラセボ群の上昇によること、割合がモデル推定値であること、BMI の変化率と体重の関係が身長に依存することを示した。",
+      "seo_title": "STEP Young の効果と指標の選び方"
+    },
+    "en": {
+      "title": "How the effect in the paediatric semaglutide trial STEP Young changes with measure and time point",
+      "summary": "Using only the NEJM abstract and the sponsor's announcement, I checked how the effect looks under differences versus ratios of BMI change, weeks 68 and 104, category proportions versus odds ratios, different estimands, and a weight conversion under assumed height growth.",
+      "seo_description": "In the STEP Young abstract, the wider week-104 difference reflects placebo BMI rise, category figures are model estimates, and BMI change maps to weight only via assumed height growth.",
+      "seo_title": "STEP Young: effect size by measure and window"
+    }
+  },
+  "date": "2027-02-14",
+  "publish_at": "2027-02-14T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "1ab3c24c6d4f0b950efe46c55effa3c40d1d10d2dad31d56e12a74bed89751a8"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "LX2020のNSVT平均80%減少は計数窓と欠測でどこまで動くか",
+      "summary": "PKP2不整脈原性心筋症の遺伝子治療LX2020について、スポンサー発表の「NSVT平均80%減少」が計数窓・ベースライン・欠測の扱いを記載していないことを確かめ、7例の仮想試験で、これらの選び方だけで平均減少率がどれだけ変わるかを示す。",
+      "seo_description": "LX2020の中間結果（スポンサー発表）のNSVT平均80%減少を監査。7例の仮想試験では、効果がなくても計数窓1日で24.3%の確率で80%以上の減少が出る。",
+      "seo_title": "LX2020のNSVT 80%減少を監査する"
+    },
+    "en": {
+      "title": "How far the LX2020 80% NSVT reduction moves with the counting window and missing data",
+      "summary": "For the PKP2 cardiomyopathy gene therapy LX2020, I confirm that the sponsor's \"mean 80% NSVT reduction\" does not state the counting window, baseline or missing-data handling, and use simulated 7-patient trials to show how much these choices alone change the mean reduction.",
+      "seo_description": "Auditing the sponsor-reported 80% mean NSVT reduction for LX2020. In simulated 7-patient trials with no effect, a 1-day window gives >=80% reduction 24.3% of the time.",
+      "seo_title": "Auditing the LX2020 80% NSVT reduction"
+    }
+  },
+  "date": "2027-02-15",
+  "publish_at": "2027-02-15T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "95713e7dd627eb4409889c3e0e0ce9fc6ccdd4de37f44b6ff2bcae45d9751da8"
+  }
+}

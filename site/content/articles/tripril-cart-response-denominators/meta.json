@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "TriPRIL CAR-T第1相の奏効と安全性を分母と評価時点から読む",
+      "summary": "APRILを組み込んだBCMA・TACI二重標的CAR-T「TriPRIL」の第1相試験について、抄録の安全性と報道発表の有効性を切り分け、正確信頼区間と分母を変えた計算で、15例の数字から言えることと言えないことを示す。",
+      "seo_description": "TriPRIL CAR-T第1相の奏効12/15と活動性病変なし8/15を正確信頼区間で再計算し、評価時点の不明さと推奨用量群で2/9〜8/9まで定まらない点を示す。",
+      "seo_title": "TriPRIL CAR-T第1相の数字を読む"
+    },
+    "en": {
+      "title": "Reading the TriPRIL CAR T phase 1 results through denominators and assessment timing",
+      "summary": "For the phase 1 trial of TriPRIL, an APRIL-based CAR targeting BCMA and TACI, I separate the safety figures in the abstract from the efficacy figures in the press release and use exact confidence intervals and alternative denominators to show what 15 patients can and cannot tell us.",
+      "seo_description": "TriPRIL CAR T phase 1: exact CIs for response 12/15 and no active disease 8/15, unknown assessment timing, and a recommended-dose range of 2/9 to 8/9.",
+      "seo_title": "TriPRIL CAR T phase 1 in numbers"
+    }
+  },
+  "date": "2027-02-14",
+  "publish_at": "2027-02-14T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "c395a9abea0f730fdd4da3d0969f0390c15bbdd7780d0995e05d96309578847c"
+  }
+}

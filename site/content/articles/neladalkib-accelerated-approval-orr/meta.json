@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "ネラダルキブの迅速承認で単群の奏効率が支えるもの",
+      "summary": "米国添付文書の百分率と信頼区間から ALKOVE-1 の奏効例数を復元し、単群の奏効率・奏効期間の分母・G1202R 部分集団の重み・一次治療を対象とする確認試験が、承認判断の何を支えるかを検討した。",
+      "seo_description": "ネラダルキブの迅速承認を支えた ALKOVE-1 の奏効率 33/67 と 49/155 を添付文書から復元し、信頼区間、奏効期間の分母、G1202R 部分集団、確認試験の対象を検討した。",
+      "seo_title": "ネラダルキブ迅速承認と単群奏効率"
+    },
+    "en": {
+      "title": "What a single-arm response rate supports in the accelerated approval of neladalkib",
+      "summary": "I reconstructed ALKOVE-1 responder counts from the US label's percentages and confidence intervals, and examined what the single-arm response rate, the denominator of response duration, the G1202R subgroup and a first-line confirmatory trial support in the approval.",
+      "seo_description": "Responder counts for neladalkib (33/67, 49/155) reconstructed from the US label, with exact CIs, response-duration denominators, the G1202R subgroup and the first-line confirmatory trial.",
+      "seo_title": "Neladalkib accelerated approval and single-arm ORR"
+    }
+  },
+  "date": "2027-02-15",
+  "publish_at": "2027-02-15T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "c3e7e238deb3d0a27777279956905fdc7cf682cf5839f11b76d43df04699dd10"
+  }
+}
