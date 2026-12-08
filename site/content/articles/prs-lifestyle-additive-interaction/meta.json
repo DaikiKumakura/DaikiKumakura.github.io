@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "相加的交互作用はあるが乗法的交互作用はない大腸がんの PRS と生活習慣",
+      "summary": "PLCO 試験の抄録の効果量を使い、PRS と生活習慣が独立にハザードを掛け算で変える場合でも相加的交互作用が正になり、本記事の区分では同規模のコホートの36%で有意になることを計算した。",
+      "seo_description": "大腸がんの PRS（ハザード比1.51）と生活習慣スコア（0.81）を交互作用のない乗法モデルに置くと、RERI は0.86になり、本記事の区分で59,280人のコホートの36%で相加的交互作用が有意になった。",
+      "seo_title": "PRS と生活習慣の相加的交互作用"
+    },
+    "en": {
+      "title": "An additive but not multiplicative interaction between PRS and lifestyle in colorectal cancer",
+      "summary": "Using effect sizes from the PLCO abstract, I showed that additive interaction is positive even when PRS and lifestyle change the hazard independently and multiplicatively, and, with the split used here, is significant in 36% of cohorts of the same size.",
+      "seo_description": "With a colorectal cancer PRS (hazard ratio 1.51 per SD) and lifestyle score (0.81 per SD) in a multiplicative model without interaction, the RERI is 0.86 and additive interaction is significant in 36% of simulated 59,280-person cohorts.",
+      "seo_title": "Additive interaction of PRS and lifestyle"
+    }
+  },
+  "date": "2027-02-16",
+  "publish_at": "2027-02-16T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "0109e7ad6de4b8dfaf064746996f6b971be598571c22926a60018b85bcc09dbd"
+  }
+}
