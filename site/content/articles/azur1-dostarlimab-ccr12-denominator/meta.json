@@ -1,0 +1,24 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "AZUR-1 の cCR12 47% と 68% はどの分母で割った数字か",
+      "summary": "ドスタルリマブの直腸がん承認の根拠 AZUR-1 で、12 か月持続完全奏効 47% と 68% の分母を添付文書から再計算した。47% は判定待ちの cCR 38 例を除くと考えられる 54/116。154 例に揃えても判定者間の差は残るが、その大きさは 3.9〜35.1 ポイントと分母の扱いで動き、承認通知の信頼区間下限 27% は件数と合わない。",
+      "seo_description": "AZUR-1 の cCR12 47%（54/116）と 68%（98/144）の分母を添付文書から検算。154 例での上下限と Clopper–Pearson 信頼区間、承認通知との食い違いを示す。",
+      "seo_title": "AZUR-1 の cCR12 の分母"
+    },
+    "en": {
+      "title": "Which denominators give the 47% and 68% cCR12 rates in AZUR-1",
+      "summary": "In AZUR-1, the basis for dostarlimab's rectal cancer approval, I recalculated the denominators of the 47% and 68% sustained complete response rates from the prescribing information. The 47% is 54/116, probably excluding 38 patients with cCR awaiting assessment. The reader gap persists on a common denominator of 154, though its size moves from 3.9 to 35.1 points with the handling of non-evaluable patients, and the 27% lower limit in the FDA notice does not fit the counts.",
+      "seo_description": "AZUR-1 cCR12 of 47% (54/116) and 68% (98/144) rechecked from the label: bounds over 154 patients, Clopper–Pearson intervals and a discrepancy in the FDA notice.",
+      "seo_title": "AZUR-1 cCR12 denominators"
+    }
+  },
+  "date": "2027-02-11",
+  "publish_at": "2027-02-11T13:00:00+09:00",
+  "draft": false
+}

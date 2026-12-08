@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "6 例ずつの用量群で in vivo CAR-T の用量反応はどこまで言えるか",
+      "summary": "LB2501 の用量別データ（DL1 0/6、DL2 6/6）を企業の提出資料で確かめ、正確な信頼区間、6 例ずつの 2 群の検出力、単調なベイズモデルを計算した。6/6 の真の奏効率は 54〜100% のどこでもありうる。DL3 で 6/6 が続いても、1×10⁹ TU が推奨用量の候補である事後確率は 0.54 にとどまった。",
+      "seo_description": "in vivo CAR-T の LB2501 の 6 例ずつの用量群を一次資料で確認し、Clopper–Pearson 区間、用量差の検出力、ベイズ単調モデルで推奨用量がどこまで絞れるかを計算した。",
+      "seo_title": "in vivo CAR-T の 6 例用量群"
+    },
+    "en": {
+      "title": "How much six-patient dose cohorts can say about in vivo CAR-T dose response",
+      "summary": "I checked LB2501's dose-level data (DL1 0/6, DL2 6/6) in company filings and computed exact confidence intervals, power for two six-patient cohorts and monotone Bayesian models. The true response rate behind 6/6 could be anywhere from 54% to 100%. Even if DL3 also gives 6/6, the posterior probability that 1×10⁹ TU is the candidate recommended dose stays at 0.54.",
+      "seo_description": "LB2501 in vivo CAR-T six-patient dose cohorts checked in primary sources: Clopper–Pearson intervals, power to detect dose differences and a monotone Bayesian model for the recommended dose.",
+      "seo_title": "In vivo CAR-T six-patient cohorts"
+    }
+  },
+  "date": "2027-02-12",
+  "publish_at": "2027-02-12T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "fc3eebc9d5b4739a05e771626a6a5d61b056ec1ef8c9563581413054804041fe"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "共折りたたみの成功は訓練データとの類似度だけでどこまで予測できるか",
+      "summary": "Runs N' Poses の 2,364 件の系ごとの結果で、訓練データとの SuCOS–pocket 類似度だけを使って成功を回帰した。交差検証 AUC は 0.753 から 0.801 で較正は良好だが、類似度 80 以上でも 12 から 19% が失敗する。類似度は手法自身の信頼度より当否をよく当て、手法間の差は低類似度側に集まる。",
+      "seo_description": "Runs N' Poses の系ごとの結果を再解析し、訓練データとの類似度だけで AlphaFold3・Chai-1・Protenix・Boltz-1 の成功を回帰。AUC、較正、手法自身の信頼度との比較を示す。",
+      "seo_title": "類似度だけで共折りたたみの成功を予測する"
+    },
+    "en": {
+      "title": "How far does training-set similarity alone predict cofolding success?",
+      "summary": "Using the per-system results of Runs N' Poses (2,364 system ligands), I regressed success on SuCOS–pocket similarity to the training data alone. Cross-validated AUC is 0.753 to 0.801 with good calibration, yet 12 to 19% of systems above similarity 80 still fail. Similarity anticipates the outcome better than each method's own confidence score, and the differences between methods concentrate at low similarity.",
+      "seo_description": "A re-analysis of the Runs N' Poses per-system results, regressing AlphaFold3, Chai-1, Protenix and Boltz-1 success on training-set similarity alone: AUC, calibration and confidence scores.",
+      "seo_title": "Predicting cofolding success from similarity"
+    }
+  },
+  "date": "2027-02-10",
+  "publish_at": "2027-02-10T18:00:00+09:00",
+  "draft": false
+}

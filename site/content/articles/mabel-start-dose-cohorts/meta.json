@@ -1,0 +1,24 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "MABELの前提は開始用量を何倍動かすか：三分子複合体モデルによる感度と漸増コホート数への換算",
+      "summary": "T細胞誘導二重特異性抗体のMABELの前提（E:T比、CD3と標的のKD、受容体数）を一つずつ変え、開始用量の倍率と、倍増・半対数・修正Fibonacci漸増で省ける・増えるコホート数を三分子複合体の平衡モデルで計算した。",
+      "seo_description": "開始用量はE:T比10:1から1:1で9.7倍、CD3のKD 683 nMで44倍動き、受容体数は1桁未満だった。10倍の変化は半対数で2、倍増で3か4、修正Fibonacciで数え方により5〜9または6コホートに当たる。",
+      "seo_title": "MABELの前提と漸増コホート数"
+    },
+    "en": {
+      "title": "How far MABEL assumptions move a T-cell engager starting dose: ternary-complex sensitivity in escalation cohorts",
+      "summary": "Changing MABEL assumptions one at a time (E:T ratio, CD3 and target KD, receptor copies) in an equilibrium ternary-complex model, the fold change in starting dose was converted into cohorts saved or added under doubling, half-log and modified Fibonacci escalation.",
+      "seo_description": "The starting dose moved 9.7-fold for E:T 10:1 to 1:1 and 44-fold for a CD3 KD of 683 nM; receptor copies moved it under 10-fold. A 10-fold change is 2, 3-4, or 5-9 or 6 cohorts by scheme and counting rule.",
+      "seo_title": "MABEL assumptions in escalation cohorts"
+    }
+  },
+  "date": "2027-02-11",
+  "publish_at": "2027-02-11T09:00:00+09:00",
+  "draft": false
+}

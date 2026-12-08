@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "腫瘍の用量比較試験は1群何例で用量を選ぼうとしているか",
+      "summary": "2026年6月1日〜12月5日にClinicalTrials.govへ初回掲載された腫瘍の無作為化第1〜2相試験438件を全数取得し、規則で判定した用量比較試験50件の1群例数（単一段階の試験で中央値43例）を、ORRの高い用量を正しく選ぶ確率と対応付けた。",
+      "seo_description": "2026年後半に登録された腫瘍の無作為化用量比較試験50件の1群例数は中央値43例。ORR差10ポイントでは高い用量を選べる確率は約8割にとどまる。",
+      "seo_title": "用量比較試験の1群例数の全数集計"
+    },
+    "en": {
+      "title": "How many patients per arm do registered oncology dose-comparison trials plan?",
+      "summary": "I retrieved all 438 randomised phase 1–2 oncology trials first posted on ClinicalTrials.gov from 1 June to 5 December 2026, classified 50 as dose comparisons by explicit rules, and set their planned patients per arm (median 43 in single-stage trials) against the probability of picking the dose with the higher ORR.",
+      "seo_description": "Oncology dose-comparison trials registered in late 2026 plan a median of 43 patients per arm, enough for 15–20-point ORR differences but not reliably for 10 points.",
+      "seo_title": "Patients per arm in oncology dose trials"
+    }
+  },
+  "date": "2027-02-11",
+  "publish_at": "2027-02-11T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "e671ed1c96d0535db1ffe3873723ca056798cb63a195bc7376795b9e627d973f"
+  }
+}
