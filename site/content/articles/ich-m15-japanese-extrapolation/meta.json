@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "ICH M15 は日本人データなしの外挿を認めたか",
+      "summary": "ICH M15・E5(R1)・2023年の日本人第I相試験に関する通知を照合し、M15 が外挿や試験の省略を定めていないことを確かめた。国際共同治験で日本人の曝露差を判断するのに必要な例数も計算した。",
+      "seo_description": "ICH M15 の評価枠組みと ICH E5、2023年の日本人第I相試験の通知を照合し、日本人6〜100例の PK で幾何平均比をどの精度で推定できるかを計算した。",
+      "seo_title": "ICH M15 と日本人データの外挿"
+    },
+    "en": {
+      "title": "Does ICH M15 allow extrapolation to Japanese patients without Japanese data?",
+      "summary": "I compared ICH M15, ICH E5(R1) and the 2023 Japanese notification on phase 1 studies, confirmed that M15 does not define extrapolation or study waivers, and calculated how many Japanese participants are needed to judge an exposure difference in a multiregional trial.",
+      "seo_description": "ICH M15's assessment framework compared with ICH E5 and the 2023 Japanese phase 1 notification, with the precision of Japanese/non-Japanese exposure ratios from 6–100 Japanese participants.",
+      "seo_title": "ICH M15 and extrapolation to Japanese patients"
+    }
+  },
+  "date": "2027-02-15",
+  "publish_at": "2027-02-15T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "cef8a50f0bf4046002fb52e305dfd303da387f36b47d557ba5ae509df68264f7"
+  }
+}
