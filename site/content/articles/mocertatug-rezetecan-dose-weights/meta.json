@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "B7-H4 ADC モセルタツグ・レゼテカンの用量は毒性の重みでどこまで入れ替わるか",
+      "summary": "BEHOLD-1 のプラチナ抵抗性卵巣がんで無作為化された 3 用量の奏効率と Grade 3 以上の治療関連有害事象から、効用の重みで最良用量が切り替わる境界と、標本変動を入れた各用量の選ばれる確率を計算した。",
+      "seo_description": "BEHOLD-1 の 2.8・4.8・5.8 mg/kg の奏効率と重い毒性から、重い毒性を奏効 0.26 個分より重く見ると最良用量が 5.8 から 4.8 mg/kg へ入れ替わることと、その不確実性を示す。",
+      "seo_title": "モセルタツグ・レゼテカンの用量と毒性の重み"
+    },
+    "en": {
+      "title": "How much weight on toxicity flips the dose choice for the B7-H4 ADC mocertatug rezetecan",
+      "summary": "Using the response rates and grade ≥3 treatment-related adverse events of the three randomised doses in the PROC cohort of BEHOLD-1, this note computes the utility weights at which the best dose switches and the probability that each dose is selected under sampling variation.",
+      "seo_description": "In BEHOLD-1 PROC, 5.8 mg/kg is best only if a grade ≥3 TRAE counts for less than 0.26 of a response; with 45 patients per arm the choice between 4.8 and 5.8 mg/kg stays uncertain.",
+      "seo_title": "Mocertatug rezetecan dose and toxicity weight"
+    }
+  },
+  "date": "2027-02-12",
+  "publish_at": "2027-02-12T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "75769ab9b385ea9f33a6fcef4e4085781894e296a90866d09984cb5db300164c"
+  }
+}

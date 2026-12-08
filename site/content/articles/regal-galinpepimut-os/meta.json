@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "第2寛解期AMLのWT1ワクチンREGAL試験のOSは公表数値からどこまで読めるか",
+      "summary": "galinpepimut-Sの第3相REGAL試験の発表数値（HR 0.59、p = 0.035、80イベント）から信頼区間と検出力を逆算し、打ち切りが多いときの中央値のばらつきとランドマーク解析の不死時間バイアスを計算した。",
+      "seo_description": "WT1ワクチンgalinpepimut-SのREGAL試験の発表値から、HRの95%信頼区間0.36〜0.96、観測HRを真値とした検出力66%、中央値差のばらつき、不死時間バイアスを計算した。",
+      "seo_title": "REGAL試験のOSを公表数値で読む"
+    },
+    "en": {
+      "title": "How far can the OS result of the REGAL trial of a WT1 vaccine in second-remission AML be read from the published numbers?",
+      "summary": "From the announced numbers of the Phase 3 REGAL trial of galinpepimut-S (HR 0.59, p = 0.035, 80 events), I back-calculated the confidence interval and power and computed the spread of medians under heavy censoring and immortal time bias in landmark analyses.",
+      "seo_description": "From REGAL's announced numbers for galinpepimut-S, the HR 95% CI back-calculates to 0.36-0.96, with 66% power if the observed HR were true; medians vary widely and landmark analyses risk immortal time bias.",
+      "seo_title": "Reading REGAL OS from published numbers"
+    }
+  },
+  "date": "2027-02-13",
+  "publish_at": "2027-02-13T09:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "60324d6a9791a2ee64654dfcfbd8af4e52496ff7dd32b28aca0d77043f843972"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "超低用量モスネツズマブの10例は承認用量の何%の曝露で得られたか",
+      "summary": "ASH 2026 抄録 3544 の超低用量モスネツズマブ（合計 5 mg）を公開 PopPK モデルで承認用量と比べた。全曝露は 8 サイクルの 1.35%、奏効率 5/10 の 95% 信頼区間は 18.7〜81.3%。B 細胞の消失は承認用量と同じ投与の時点で測られ、用量を区別しない。",
+      "seo_description": "合計 5 mg の超低用量モスネツズマブは承認用量の全曝露の約 1.35%。10 例の奏効率の正確な区間と、B 細胞の消失が用量を区別しない理由を公開 PopPK モデルで示す。",
+      "seo_title": "超低用量モスネツズマブの曝露と10例の結果"
+    },
+    "en": {
+      "title": "At what fraction of approved exposure did 10 patients respond to ultra-low-dose mosunetuzumab?",
+      "summary": "The ultra-low-dose mosunetuzumab regimen of ASH 2026 Abstract 3544 (5 mg in total) compared with the approved regimen in the published PopPK model. Total exposure is 1.35% of 8 cycles; the 95% CI for the 5/10 response rate is 18.7–81.3%. B-cell aplasia was measured when dosing was still identical and does not distinguish doses.",
+      "seo_description": "Ultra-low-dose mosunetuzumab (5 mg total) gives about 1.35% of approved total exposure. Exact intervals for 10 patients and why B-cell aplasia does not distinguish doses.",
+      "seo_title": "Ultra-low-dose mosunetuzumab: exposure and 10 patients"
+    }
+  },
+  "date": "2027-02-13",
+  "publish_at": "2027-02-13T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "14cd985e7277087f36d7d71f521f8b698341b5d1cc9b2bd50fb477de23ab9634"
+  }
+}

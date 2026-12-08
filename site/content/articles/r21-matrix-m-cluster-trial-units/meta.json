@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "R21/Matrix-Mの54村試験を村単位と感染の指標から読む",
+      "summary": "54村のクラスター無作為化試験の抄録から、信頼区間が何人分の独立な情報か、級内相関とデザイン効果、村単位の区間、オッズ比と有病率比、感染と発症の違いを計算した。",
+      "seo_description": "R21/Matrix-Mの季節性集団接種試験の抄録から、デザイン効果による有効標本数、村単位の信頼区間、オッズ比と有病率の減少、感染と臨床発症の違いを計算した。",
+      "seo_title": "R21マラリアワクチン試験の解析単位"
+    },
+    "en": {
+      "title": "Reading the 54-village R21/Matrix-M trial through its analysis unit and infection endpoint",
+      "summary": "From the abstract of a 54-village cluster-randomised trial, I calculated how many independent people the confidence intervals are worth, the role of the ICC and design effect, village-level intervals, odds versus prevalence ratios, and why infection and disease differ.",
+      "seo_description": "From the R21/Matrix-M seasonal mass vaccination trial abstract: effective sample size under design effects, village-level intervals, odds ratio versus prevalence reduction, and infection versus clinical malaria.",
+      "seo_title": "R21 malaria trial: analysis unit"
+    }
+  },
+  "date": "2027-02-12",
+  "publish_at": "2027-02-12T18:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "eab0a4d87f3f3746848e96f1076080b9ee1b82fe75162cf4dff96e3979af2699"
+  }
+}

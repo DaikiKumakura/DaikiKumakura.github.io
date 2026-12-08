@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "math": true,
+  "author": "Daiki Kumakura",
+  "version": "1.0",
+  "locales": {
+    "ja": {
+      "title": "低用量アシミニブの12か月奏効は評価できなかった患者の数え方でどこまで変わるか",
+      "summary": "ASH 2026 抄録 3757 は、標準より低い用量のアシミニブで 12 か月時点の BCR::ABL1 1%IS 以下を評価例の 96.2% と 90.2% と報告した。開始例数を分母に評価できなかった患者を非奏効とすると 70.4% と 56.9% に下がり、その幅は評価例だけの信頼区間より大きい。",
+      "seo_description": "低用量アシミニブの後ろ向き研究（ASH 2026 抄録 3757）で、評価できなかった患者の扱いを変えると12か月時点の1%IS以下の割合が96.2%から70.4%までどう動くかを正確な区間で示す。",
+      "seo_title": "低用量アシミニブの奏効と欠測の扱い"
+    },
+    "en": {
+      "title": "Lower-dose asciminib: how much the 12-month response depends on non-evaluable patients",
+      "summary": "ASH 2026 abstract 3757 reported BCR::ABL1 at or below 1%IS at 12 months in 96.2% and 90.2% of evaluable patients on lower-than-standard asciminib. With all starters as denominator and non-evaluable patients counted as non-responders, the figures fall to 70.4% and 56.9%, a range wider than the evaluable-only confidence intervals.",
+      "seo_description": "In a retrospective lower-dose asciminib study (ASH 2026 abstract 3757), the 12-month response moves from 96.2% to 70.4% depending on how non-evaluable patients are counted. Exact intervals and sensitivity lines.",
+      "seo_title": "Lower-dose asciminib and missing-data bounds"
+    }
+  },
+  "date": "2027-02-13",
+  "publish_at": "2027-02-13T13:00:00+09:00",
+  "draft": false,
+  "reviewed": {
+    "en": "53fcb3f6ab1a9ef92f03ee5acb359098f504928d65987e5cc0cee669a977afda"
+  }
+}
