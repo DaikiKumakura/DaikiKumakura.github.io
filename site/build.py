@@ -190,7 +190,7 @@ def render_body(article, lang):
     def include(match):
         language, filename = match.groups()
         relative = safe_relative(filename)
-        shared = (article['folder'] / 'shared').resolve()
+        shared = shared_asset_root(article).resolve()
         path = (shared / relative).resolve()
         if not path.is_relative_to(shared) or not path.is_file():
             raise ValueError(f'Missing shared code: {filename}')
@@ -241,9 +241,17 @@ def image_size(path):
                 return round(float(box[1])), round(float(box[2]))
     return None
 
+def shared_asset_root(article):
+    """Support a staging bundle that retained its outer article directory."""
+    shared = article['folder'] / 'shared'
+    nested = shared / article['slug']
+    if nested.is_dir() and not nested.is_symlink() and all(p == nested for p in shared.iterdir()):
+        return nested
+    return shared
+
 def add_image_attributes(body, article):
     """Reserve figure space (no layout shift) and lazy-load all but the first figure."""
-    shared = article['folder'] / 'shared'
+    shared = shared_asset_root(article)
     count = 0
     def attributes(match):
         nonlocal count
@@ -502,8 +510,9 @@ def build(project=BASE, preview=False, strict_translations=False):
             body=add_image_attributes(body,a)
             page=env.get_template('article.html').render(site=site,lang=language,ui=ui,preview=preview,active='writing',root='../',alternatives=alternatives,title=m['locales'][language]['title'],description=m['locales'][language]['summary'],math=m.get('math',False),author=m.get('author',site['name']),date=m['date'],category=m['category'],version=m.get('version',''),draft=m['draft'],stale=a['stale'][language],body=body,toc=toc,has_abstract=bool(re.search(r'<h2[^>]*>(?:要旨|Abstract)</h2>',body)),key_findings=m['locales'][language].get('key_findings',[]),english=m.get('english') if language!='en' and 'en' not in m['locales'] else None,cite=cite_text(m,m['locales'][language]['title'],alternatives[language]),terms=glossary_terms(a['slug'],language),related=related_articles(a['slug'],language),related_software=software_by_article.get(a['slug'], []))
             output('writing/'+alternatives[language],page,language,m,og_card,terms=glossary_terms(a['slug'],language))
-        for asset in (a['folder']/'shared').rglob('*'):
-            if asset.is_file():outputs[f"writing/shared/{a['slug']}/{asset.relative_to(a['folder']/'shared').as_posix()}"]=asset.read_bytes()
+        shared = shared_asset_root(a)
+        for asset in shared.rglob('*'):
+            if asset.is_file():outputs[f"writing/shared/{a['slug']}/{asset.relative_to(shared).as_posix()}"]=asset.read_bytes()
     for sw in site['software']:
         if 'slug' not in sw:continue
         related_live=[published[x] for x in sw.get('related_articles',[]) if x in published]

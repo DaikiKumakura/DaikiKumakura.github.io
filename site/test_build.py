@@ -456,6 +456,26 @@ class BuildTests(unittest.TestCase):
   self.assertIn('xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"',sitemap)
   self.assertIn('<image:loc>'+build.SITE_URL+'writing/shared/logistic-example/figure.png</image:loc>',sitemap)
   self.assertTrue((self.root/'dist/writing/shared/logistic-example/figure.png').is_file())
+ def test_nested_staging_bundle_serves_canonical_shared_urls(self):
+  self.publish_fixtures()
+  folder=self.root/'content/articles/logistic-example'
+  shared=folder/'shared'
+  nested=shared/'logistic-example'
+  nested.mkdir()
+  for asset in tuple(shared.iterdir()):
+   if asset!=nested: asset.rename(nested/asset.name)
+  original=(nested/'example.zip')
+  original.write_bytes(b'test companion bytes')
+  fixture_svg='<svg xmlns="http://www.w3.org/2000/svg" width="30" height="20"></svg>'
+  (nested/'figure.svg').write_text(fixture_svg,encoding='utf-8')
+  md=folder/'en.md'
+  md.write_text(md.read_text(encoding='utf-8')+chr(10)*2+'![Example](shared/logistic-example/figure.svg)'+chr(10),encoding='utf-8')
+  build.build(self.root)
+  out=self.root/'dist/writing/shared/logistic-example'
+  self.assertEqual((out/'example.zip').read_bytes(),original.read_bytes())
+  self.assertEqual((out/'figure.svg').read_text(encoding='utf-8').strip(),fixture_svg)
+  self.assertFalse((out/'logistic-example').exists())
+  self.assertIn('width="30" height="20"',build.add_image_attributes('<img alt="Example" src="shared/logistic-example/figure.svg" />',{'folder':folder,'slug':'logistic-example'}))
  def test_about_page_is_listed_first_and_is_an_about_page(self):
   self.add_term('about-these-analyses','policy');build.build(self.root)
   self.assertIn('AboutPage',self.text('about/about-these-analyses.html'));self.assertIn('about/about-these-analyses-ja.html',self.text('sitemap.xml'))
