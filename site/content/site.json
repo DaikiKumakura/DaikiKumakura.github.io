@@ -863,6 +863,10 @@
       "featured": false,
       "links": [
         {
+          "url": "https://daikikumakura.github.io/pkpdspace/",
+          "label": "Documentation"
+        },
+        {
           "url": "https://github.com/DaikiKumakura/pkpdspace/releases/tag/v0.1.0",
           "label": "Release"
         },
