@@ -855,6 +855,62 @@
       "apa": "Kumakura, D. (2026). <i>geneticValidity</i> (Version 0.1.1) [Computer software]. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24814770\">https://doi.org/10.5281/zenodo.24814770</a>"
     },
     {
+      "id": "pkpdspace",
+      "tech": "R",
+      "url": "https://github.com/DaikiKumakura/pkpdspace",
+      "status": "R package (v0.1.0)",
+      "description": "An R package for constructing virtual pharmacokinetic and pharmacodynamic profiles without drug, target or modality labels, comparing dosing regimens at equal total dose, and mapping summaries of real drugs onto the virtual space afterwards with explicit uncertainty and abstention. Intended for methodological research and exploratory assessment of dosing strategies; it is not a clinical dosing or regulatory decision tool.",
+      "featured": false,
+      "links": [
+        {
+          "url": "https://github.com/DaikiKumakura/pkpdspace/releases/tag/v0.1.0",
+          "label": "Release"
+        },
+        {
+          "url": "https://daikikumakura.r-universe.dev/pkpdspace",
+          "label": "R-universe"
+        },
+        {
+          "url": "https://github.com/DaikiKumakura/pkpdspace/blob/main/DATA_SOURCES.md",
+          "label": "Data sources"
+        },
+        {
+          "url": "https://github.com/DaikiKumakura/pkpdspace/tree/main/validation",
+          "label": "Validation"
+        }
+      ],
+      "note": "Mapping of real-drug summaries beat a population-median baseline for held-out Cmax (log RMSE 1.11 against 1.85), but its 90% intervals covered 71% of observations, and it did not beat a population-profile baseline on two individual time-course sets. Published-model reproduction and a second independent real summary dataset were not evaluated. Real data are not redistributed. Not on CRAN.",
+      "ja": {
+        "status": "Rパッケージ（v0.1.0）",
+        "description": "薬剤名・標的・モダリティに依存しない仮想PK/PD動態を生成し、等総用量の投与レジメンを比較し、後から公開薬剤の要約値を仮想空間へ不確実性と判定保留つきで対応付けるRパッケージ。方法論の研究と投与方針の探索的な検討に限定し、臨床の投与量や規制判断のための道具ではない。",
+        "note": "公開薬剤の要約値の対応付けは、保留したCmaxで集団中央値のベースラインより良かった（対数RMSE 1.11、ベースライン1.85）が、90%区間の被覆率は71%だった。個人の時系列2件では、集団プロファイルのベースラインに勝てなかった。公表モデルの再現と、独立した2つ目の実薬要約データは未評価。実データは再配布しない。CRANには未登録。",
+        "list_description": "投与レジメンの違いがPK/PDの応答に与える影響を、仮想薬剤の空間で比べる。"
+      },
+      "doi": "10.5281/zenodo.25039085",
+      "slug": "pkpdspace",
+      "headline": "pkpdspace: simulation and exploration of PK/PD spaces",
+      "summary": "R package for virtual PK/PD profiles, equal-dose regimen comparison and label-free mapping of real-drug summaries.",
+      "details": [
+        "Virtual drugs: 16 PK/PD structures (five PK, five PD or toxicity-proxy components) sampled with a randomly shifted Sobol design, simulated in chunks with resume.",
+        "Regimens: equal-total-dose comparison, Pareto summaries and a dimensionless phase diagram.",
+        "Real evidence: importers and audit for user-supplied files, mapping with abstention, labels attached afterwards.",
+        "Not included: clinical dose recommendation, first-in-human dose selection, regulatory use."
+      ],
+      "install": [
+        {
+          "label": "R-universe",
+          "code": "install.packages(\"pkpdspace\", repos = c(\"https://daikikumakura.r-universe.dev\", \"https://cloud.r-project.org\"))"
+        },
+        {
+          "label": "GitHub",
+          "code": "install.packages(\"remotes\")\nremotes::install_github(\"DaikiKumakura/pkpdspace\")"
+        }
+      ],
+      "install_note": "Requires R >= 4.5.0; rxode2 is needed for ODE structures, xgboost only for the optional surrogate.",
+      "related_articles": [],
+      "list_description": "Compare dosing strategies across whole families of virtual PK/PD models."
+    },
+    {
       "id": "pkident",
       "tech": "R",
       "url": "https://github.com/DaikiKumakura/pkident",
