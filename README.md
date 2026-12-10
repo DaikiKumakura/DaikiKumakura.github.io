@@ -1,6 +1,6 @@
 # Daiki Kumakura — portfolio
 
-[Website](https://daikikumakura.github.io/) · One English site. Articles may be in English or Japanese; translations are optional.
+[Website](https://daikikumakura.github.io/) · One site with full Japanese and English versions of each article, linked to each other.
 
 ## Where to edit
 
