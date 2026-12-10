@@ -20,5 +20,8 @@
   },
   "date": "2027-02-11",
   "publish_at": "2027-02-11T13:00:00+09:00",
-  "draft": false
+  "draft": false,
+  "reviewed": {
+    "en": "2bf13cb930bbbc28cd95db6498dfd2dbc2c3887edd3d02f9afbc37b98076b3c0"
+  }
 }
