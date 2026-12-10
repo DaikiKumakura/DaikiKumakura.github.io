@@ -470,11 +470,23 @@ class BuildTests(unittest.TestCase):
   (nested/'figure.svg').write_text(fixture_svg,encoding='utf-8')
   md=folder/'en.md'
   md.write_text(md.read_text(encoding='utf-8')+chr(10)*2+'![Example](shared/logistic-example/figure.svg)'+chr(10),encoding='utf-8')
+  meta=build.read_json(folder/'meta.json')
+  fingerprint=build.fingerprint(folder,meta)
+  for root in (shared,nested):
+   cache=root/'__pycache__'
+   cache.mkdir()
+   (cache/'fixture.pyc').write_bytes(b'cache')
+  (nested/'fixture.pyo').write_bytes(b'cache')
+  self.assertEqual(build.fingerprint(folder,meta),fingerprint)
   build.build(self.root)
   out=self.root/'dist/writing/shared/logistic-example'
   self.assertEqual((out/'example.zip').read_bytes(),original.read_bytes())
   self.assertEqual((out/'figure.svg').read_text(encoding='utf-8').strip(),fixture_svg)
   self.assertFalse((out/'logistic-example').exists())
+  self.assertEqual({path.name for path in out.iterdir()},
+                   {path.name for path in nested.iterdir() if path.name not in ('__pycache__','fixture.pyo')})
+  original.write_bytes(b'updated companion bytes')
+  self.assertNotEqual(build.fingerprint(folder,meta),fingerprint)
   self.assertIn('width="30" height="20"',build.add_image_attributes('<img alt="Example" src="shared/logistic-example/figure.svg" />',{'folder':folder,'slug':'logistic-example'}))
  def test_about_page_is_listed_first_and_is_an_about_page(self):
   self.add_term('about-these-analyses','policy');build.build(self.root)

@@ -114,6 +114,15 @@ def validate_site(site):
             raise ValueError('Invalid legacy topic path: '+path)
 
 
+def is_python_cache(path):
+    return "__pycache__" in path.parts or path.suffix in (".pyc", ".pyo")
+
+
+def shared_files(root):
+    return (path for path in root.rglob("*")
+            if not is_python_cache(path.relative_to(root)) and path.is_file())
+
+
 def fingerprint(folder, meta):
     """Original title, summary, body, and all shared assets form one revision.
 
@@ -125,10 +134,9 @@ def fingerprint(folder, meta):
     digest.update(json.dumps(original, sort_keys=True, ensure_ascii=False).encode())
     digest.update((folder / f'{source}.md').read_bytes().replace(b'\r\n', b'\n'))
     # Sort by POSIX string: Windows paths compare case-insensitively, Linux paths do not.
-    for path in sorted((folder / 'shared').rglob('*'), key=lambda p: p.relative_to(folder).as_posix()):
-        if path.is_file():
-            digest.update(path.relative_to(folder).as_posix().encode())
-            digest.update(path.read_bytes().replace(b'\r\n', b'\n'))
+    for path in sorted(shared_files(folder / 'shared'), key=lambda p: p.relative_to(folder).as_posix()):
+        digest.update(path.relative_to(folder).as_posix().encode())
+        digest.update(path.read_bytes().replace(b'\r\n', b'\n'))
     return digest.hexdigest()
 
 def load_articles(content, preview=False, now=None):
@@ -245,7 +253,7 @@ def shared_asset_root(article):
     """Support a staging bundle that retained its outer article directory."""
     shared = article['folder'] / 'shared'
     nested = shared / article['slug']
-    if nested.is_dir() and not nested.is_symlink() and all(p == nested for p in shared.iterdir()):
+    if nested.is_dir() and not nested.is_symlink() and all(p == nested or is_python_cache(p.relative_to(shared)) for p in shared.iterdir()):
         return nested
     return shared
 
@@ -511,8 +519,8 @@ def build(project=BASE, preview=False, strict_translations=False):
             page=env.get_template('article.html').render(site=site,lang=language,ui=ui,preview=preview,active='writing',root='../',alternatives=alternatives,title=m['locales'][language]['title'],description=m['locales'][language]['summary'],math=m.get('math',False),author=m.get('author',site['name']),date=m['date'],category=m['category'],version=m.get('version',''),draft=m['draft'],stale=a['stale'][language],body=body,toc=toc,has_abstract=bool(re.search(r'<h2[^>]*>(?:要旨|Abstract)</h2>',body)),key_findings=m['locales'][language].get('key_findings',[]),english=m.get('english') if language!='en' and 'en' not in m['locales'] else None,cite=cite_text(m,m['locales'][language]['title'],alternatives[language]),terms=glossary_terms(a['slug'],language),related=related_articles(a['slug'],language),related_software=software_by_article.get(a['slug'], []))
             output('writing/'+alternatives[language],page,language,m,og_card,terms=glossary_terms(a['slug'],language))
         shared = shared_asset_root(a)
-        for asset in shared.rglob('*'):
-            if asset.is_file():outputs[f"writing/shared/{a['slug']}/{asset.relative_to(shared).as_posix()}"]=asset.read_bytes()
+        for asset in shared_files(shared):
+            outputs[f"writing/shared/{a['slug']}/{asset.relative_to(shared).as_posix()}"]=asset.read_bytes()
     for sw in site['software']:
         if 'slug' not in sw:continue
         related_live=[published[x] for x in sw.get('related_articles',[]) if x in published]
