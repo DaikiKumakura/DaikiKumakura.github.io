@@ -50,7 +50,7 @@ class BuildTests(unittest.TestCase):
   self.assertEqual(re.findall(r'data-article="([^"]+)"',self.text('writing.html')),['logistic-example','japanese-note'])
  def test_preserves_records(self):
   site=build.read_json(self.root/'content/site.json');build.build(self.root)
-  self.assertEqual(len(site['publications']),11);self.assertEqual(len(site['activities']),70)
+  self.assertEqual(len(site['publications']),12);self.assertEqual(len(site['activities']),70)
   for a in site['activities']:self.assertIn('activity-'+a['id'],self.text('activity.html'))
   for p in site['publications']:self.assertIn(p['doi'],self.text('publication.html'))
  def test_home_profile_and_navigation(self):
