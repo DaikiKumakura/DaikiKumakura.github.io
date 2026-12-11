@@ -675,6 +675,48 @@
   ],
   "software": [
     {
+      "id": "Tumor Footprints Validator",
+      "tech": "Python",
+      "url": "https://github.com/DaikiKumakura/tumor-footprints",
+      "status": "Command-line tool (v0.1.0, MIT)",
+      "description": "A local Python tool for analysts who have already defined a linear gene-expression score and want to check its group contrast on an evaluation table. It reads TSV files for fixed feature weights, expression and group labels. It checks identifiers and reports matched weight coverage, group means, the contrast and SHA-256 hashes of the input files in JSON.",
+      "featured": false,
+      "links": [
+        {
+          "url": "https://github.com/DaikiKumakura/tumor-footprints/blob/v0.1.0/README.md",
+          "label": "Get started"
+        },
+        {
+          "url": "https://github.com/DaikiKumakura/tumor-footprints/releases/tag/v0.1.0",
+          "label": "Release"
+        }
+      ],
+      "note": "The four-sample synthetic example demonstrates the calculation, not biological or clinical validity. The tool does not train scores, estimate uncertainty, or verify that cohorts are independent. It ships no trained weights or study data and runs without network access after download.",
+      "ja": {
+        "status": "コマンドラインツール（v0.1.0、MIT）",
+        "description": "あらかじめ決めた遺伝子発現スコアを、評価データで比較したい解析者向けのPythonツール。重み・発現値・群ラベルを記載した3つのTSVを読み込み、IDの整合性を確認する。対応した特徴量が全重みの絶対値の合計に占める割合、群別平均、群間差、入力ファイルのSHA-256をJSONで出力する。",
+        "note": "Python 3.11以上で動作し、追加パッケージは不要。付属の合成データ4例では重みのカバー率は100%、対照群平均1.75、比較群平均3.75、差は2.0。実データによる妥当性の検証ではなく、スコアの学習・不確実性の推定・コホートの独立性の確認は行わない。学習済みの重みや研究データは含まない。",
+        "list_description": "あらかじめ固定した遺伝子発現スコアの群間差を、入力の整合性と重みのカバー率とともに確認する。"
+      },
+      "slug": "tumor-footprints",
+      "headline": "Tumor Footprints Validator: audit a fixed expression score",
+      "summary": "Check a fixed gene-expression score on an evaluation table and report group contrasts, matched weight coverage and input hashes.",
+      "details": [
+        "Before looking at the evaluation result, define the expected contrast direction and fix the score weights.",
+        "The synthetic example returns 100% weight coverage and a difference of 2.0 score units (comparison mean 3.75 minus control mean 1.75).",
+        "Each group must contain at least two samples. The default requires all nonzero weight mass to be matched; the report records coverage and exact input-file hashes."
+      ],
+      "install": [
+        {
+          "label": "Run the v0.1.0 synthetic example",
+          "code": "git clone --branch v0.1.0 --depth 1 https://github.com/DaikiKumakura/tumor-footprints.git\ncd tumor-footprints\npython tumor_footprints_validator.py --weights examples/weights.tsv --expression examples/expression.tsv --groups examples/groups.tsv --fit-cohort synthetic-fit --evaluation-cohort synthetic-eval"
+        }
+      ],
+      "install_note": "Requires Python 3.11 or newer. No pip installation or third-party packages are required. Download the release ZIP instead if you do not use Git, then run the Python command from the extracted directory.",
+      "related_articles": [],
+      "list_description": "Audit a fixed expression score and reproduce its group contrast from three local TSV files."
+    },
+    {
       "id": "bayespk",
       "tech": "R",
       "url": "https://github.com/DaikiKumakura/bayespk",
