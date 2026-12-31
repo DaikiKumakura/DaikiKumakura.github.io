@@ -1,0 +1,16 @@
+{
+  "draft": false,
+  "locales": {
+    "en": {
+      "title": "One EC50, two answers",
+      "summary": "Does masking IL-2 prolong CD8 signaling enough to offset competition for PD-1? I used a spatial model of XTX501 to decide which experiment to run next.",
+      "seo_title": "One EC50, two answers | XTX501 and spatial QSP"
+    }
+  },
+  "source_language": "en",
+  "version": "1.0",
+  "category": "essay",
+  "author": "Daiki Kumakura",
+  "date": "2026-12-31",
+  "math": true
+}
