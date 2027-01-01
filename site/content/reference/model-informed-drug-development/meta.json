@@ -2,7 +2,10 @@
   "kind": "term",
   "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "ich-m15-model-risk-dose-analyses",
+    "ich-m15-japanese-extrapolation"
+  ],
   "locales": {
     "en": {
       "title": "Model-informed drug development (MIDD)",

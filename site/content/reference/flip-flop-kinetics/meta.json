@@ -1,8 +1,11 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "oral-pk-flip-flop-formulation",
+    "theoph-sparse-thinning-real-data"
+  ],
   "locales": {
     "en": {
       "title": "Flip-flop kinetics",

@@ -2,7 +2,11 @@
   "kind": "term",
   "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "tarlatamab-summary-pk",
+    "mosunetuzumab-public-pk",
+    "mogamulizumab-q4w-peak-trough"
+  ],
   "locales": {
     "en": {
       "title": "Two-compartment PK model",

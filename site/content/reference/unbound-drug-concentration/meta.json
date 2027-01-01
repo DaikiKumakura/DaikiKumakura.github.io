@@ -2,7 +2,12 @@
   "kind": "term",
   "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "osimertinib-target-site",
+    "daraxonrasib-target",
+    "beacon2-dose-decomposition",
+    "linvoseltamab-ndmm-exposure-response"
+  ],
   "locales": {
     "en": {
       "title": "Unbound drug concentration",

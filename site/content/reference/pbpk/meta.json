@@ -1,8 +1,13 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "pkpd-pbpk-qsp",
+    "osimertinib-target-site",
+    "olaparib-ddi-transition",
+    "menin-azole-ddi"
+  ],
   "locales": {
     "en": {
       "title": "Physiologically based pharmacokinetics (PBPK)",

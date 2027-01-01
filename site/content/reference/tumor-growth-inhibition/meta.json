@@ -1,8 +1,13 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "tgi-growth-model-misspecification",
+    "tumor-kinetics-landmark",
+    "tumor-dropout-sensitivity",
+    "dll3-il2-combination-prediction"
+  ],
   "locales": {
     "en": {
       "title": "Tumor growth inhibition (TGI) models",

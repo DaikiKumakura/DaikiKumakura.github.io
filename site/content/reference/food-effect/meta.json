@@ -1,8 +1,11 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "camizestrant-formulation-food",
+    "taletrectinib-food"
+  ],
   "locales": {
     "en": {
       "title": "Food effect on drug exposure",

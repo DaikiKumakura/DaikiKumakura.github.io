@@ -2,7 +2,10 @@
   "kind": "term",
   "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "dose-proportionality-sparse-sampling",
+    "ivonescimab-exposure-response-optimization"
+  ],
   "locales": {
     "en": {
       "title": "Noncompartmental analysis (NCA)",

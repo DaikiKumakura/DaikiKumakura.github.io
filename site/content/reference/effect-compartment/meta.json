@@ -2,7 +2,11 @@
   "kind": "term",
   "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "er-protac-pkpd",
+    "dosing-frequency-dimensionless",
+    "remifentanil-post-infusion-eeg"
+  ],
   "locales": {
     "en": {
       "title": "Effect compartment models",

@@ -1,8 +1,13 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "pkpd-pbpk-qsp",
+    "tce-antigen-effector-prediction",
+    "tce-early-late-prediction",
+    "mabel-start-dose-cohorts"
+  ],
   "locales": {
     "en": {
       "title": "Quantitative systems pharmacology (QSP)",

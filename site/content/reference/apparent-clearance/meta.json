@@ -1,8 +1,13 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "inavolisib-renal-dose",
+    "real-drug-pk-label-free-mapping",
+    "oral-pk-flip-flop-formulation",
+    "larotrectinib-pediatric-exposure"
+  ],
   "locales": {
     "en": {
       "title": "Apparent clearance and volume",

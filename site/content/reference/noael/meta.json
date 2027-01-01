@@ -1,8 +1,10 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "mabel-effector-target-ratio"
+  ],
   "locales": {
     "en": {
       "title": "No observed adverse effect level (NOAEL)",

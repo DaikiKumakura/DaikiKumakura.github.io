@@ -1,8 +1,11 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "nimotuzumab-poppk",
+    "warfarin-pkpd"
+  ],
   "locales": {
     "en": {
       "title": "Eta shrinkage in PopPK",

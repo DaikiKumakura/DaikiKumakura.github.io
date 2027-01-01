@@ -1,8 +1,12 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
-  "related_articles": [],
+  "related_articles": [
+    "mrna-tce-repeat-pk",
+    "psa-early-observation",
+    "warfarin-pkpd"
+  ],
   "locales": {
     "en": {
       "title": "Below the limit of quantification (BLQ)",
