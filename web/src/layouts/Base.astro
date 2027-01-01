@@ -35,7 +35,7 @@ const path = Astro.url.pathname.replace(/\.html$/, '/').replace(/\/?$/, '/'), he
     </header>
     <main id="main" tabindex="-1"><slot /></main>
     <footer transition:persist="foot">
-      <p>Articles and packages are personal research that uses only public data, published literature and simulations. The views are my own. <a href={full('about/about-these-analyses.html')}>Analysis and correction policy</a>. <a href={full('privacy.html')}>Privacy</a>. {!PREVIEW && <button type="button" id="analytics-settings" class="text-button">Analytics settings</button>}</p>
+      <p>Articles and packages are personal research that uses only public data, published literature and simulations. The views are my own. <a href={full('reference.html')}>Glossary and tools</a>. <a href={full('about/about-these-analyses.html')}>Analysis and correction policy</a>. <a href={full('privacy.html')}>Privacy</a>. {!PREVIEW && <button type="button" id="analytics-settings" class="text-button">Analytics settings</button>}</p>
       <ul class="links">{LINKS.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
     </footer>
     <script>import '../scripts/smooth';</script>
