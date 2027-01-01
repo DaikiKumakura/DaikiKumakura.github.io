@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "How should 48 surveys be divided between years and within-year repeats?",
-      "summary": "A Gompertz state-space simulation compares more years with more within-year repeats for a fixed survey budget."
+      "summary": "A Gompertz state-space simulation compares more years with more within-year repeats for a fixed survey budget.",
+      "seo_title": "Dividing 48 surveys between years and repeats"
     }
   },
   "source_language": "ja",

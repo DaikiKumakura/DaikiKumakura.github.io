@@ -2,17 +2,40 @@
 import html
 import json
 import re
+import unicodedata
 from urllib.parse import urljoin
 
 DESCRIPTIONS = {
  'home': 'Daiki Kumakura (熊倉大騎), mathematical biologist and bioinformatics researcher. PK/PD and dosing analyses of public data, research software and publications.',
  'profile': 'Profile of Daiki Kumakura: mathematical modeling and statistical inference, with public-data analyses of population PK, PK/PD, exposure–response and dosing.',
- 'writing': 'Analysis tutorials, technical notes, blog posts and working papers by Daiki Kumakura. Each article is available in its original language.',
+ 'writing': 'Articles by Daiki Kumakura on pharmacokinetics and dosing, T-cell engagers, clinical trials, omics, mathematical biology and AI, in English and Japanese.',
+ 'research/': 'Research by Daiki Kumakura in mathematical modeling, mathematical biology and bioinformatics: the questions, the methods, and the papers and software.',
+ 'blog/': 'Blog of Daiki Kumakura on mathematical models that connect a drug, its target and the response, with worked analyses of public data and reproducible code.',
  'software': 'Research software by Daiki Kumakura for Bayesian population PK, PK/PD identifiability, RNA-seq analysis and deconvolution. Documentation and citations.',
  'publication': 'Papers, preprints and doctoral thesis by Daiki Kumakura on population genetics, microbial dynamics and ecological time series, with DOI and code links.',
  'activity': 'Conference presentations, teaching, event organization, outreach and media activities by Daiki Kumakura, grouped by year and category.'}
 
 HOME_TITLE='Daiki Kumakura / 熊倉大騎 — PK/PD and Mathematical Biology'  # 58 cells: not cut in search results
+
+# Search-result titles of the section pages. The headings on the pages stay short.
+TITLES={
+ 'profile':'CV: Mathematical Biology, Bioinformatics | Daiki Kumakura',
+ 'research/':'Mathematical Modeling and Biology Research | Daiki Kumakura',
+ 'blog/':'Blog: Modeling Drugs, Targets and Response | Daiki Kumakura',
+ 'writing':'Articles on PK/PD, Omics and Modeling | Daiki Kumakura',
+ 'publication':'Publications, Preprints and Thesis | Daiki Kumakura',
+ 'software':'R and Python Packages for PK/PD and RNA-seq | Daiki Kumakura',
+ 'activity':'Talks, Seminars and Outreach | Daiki Kumakura'}
+
+def display_width(text):
+ """Width in half-width cells: full-width (CJK) characters count twice."""
+ return sum(2 if unicodedata.east_asian_width(c) in 'WF' else 1 for c in text)
+
+def search_title(data, site_name):
+ """Search-result title of an article: its seo_title, or its title with the site name when both fit in about 60 cells."""
+ if data.get('seo_title'):return data['seo_title']
+ full=f"{data['title']} | {site_name}"
+ return full if display_width(full)<=60 else data['title']
 
 DEFAULT_IMAGE='assets/og-default.png'
 IMAGE_SIZE=(1200,630)
@@ -42,9 +65,12 @@ def enrich(page, name, site, site_url, article=None, og_image=None, topics=None,
  locale=(article or {}).get('locales',{}).get(lang,{})
  # Search-result text may be shorter than the article's own title and summary;
  # the heading, the structured-data headline and the page itself keep the full text.
- if locale.get('seo_title'):title=locale['seo_title']
+ if locale.get('title') and headline==locale['title']:title=search_title(locale,site['name'])
+ elif locale.get('seo_title'):title=locale['seo_title']
+ elif name.startswith('software/'):title=search_title({'title':headline},site['name'])
  if locale.get('seo_description'):description=locale['seo_description']
  if home:title=HOME_TITLE
+ title=TITLES.get(key,title)
  page=re.sub(r'<title>.*?</title>',lambda _: '<title>'+html.escape(title)+'</title>',page)
  page=re.sub(r'\s*<meta name="description" content="[^"]*">','',page)
  page=re.sub(r'(<link rel="alternate" hreflang="[^"]+" href=")([^"]+)',lambda m:m[1]+urljoin(canonical,m[2]),page)
@@ -150,7 +176,7 @@ def enrich(page, name, site, site_url, article=None, og_image=None, topics=None,
    questions={'@context':'https://schema.org','@type':'FAQPage','inLanguage':lang,'mainEntity':[{'@type':'Question','name':html.unescape(q),'acceptedAnswer':{'@type':'Answer','text':html.unescape(re.sub(r'<[^>]+>','',a))}} for q,a in faq]}
    metadata.append('<script type="application/ld+json">'+json.dumps(questions,ensure_ascii=False).replace('<','\\u003c')+'</script>')
   schema={k:v for k,v in schema.items() if v is not None}
- elif key in ('writing','writing-ja','activity','reference'):
+ elif key in ('writing','writing-ja','activity','reference','research/','blog/'):
   schema={'@context':'https://schema.org','@type':'CollectionPage','url':canonical,'name':title,'about':person}
   if key in ('writing','writing-ja'):
    schema['inLanguage']=lang

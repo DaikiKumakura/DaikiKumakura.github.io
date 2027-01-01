@@ -14,7 +14,7 @@
     "en": {
       "title": "How far the LX2020 80% NSVT reduction moves with the counting window and missing data",
       "summary": "For the PKP2 cardiomyopathy gene therapy LX2020, I confirm that the sponsor's \"mean 80% NSVT reduction\" does not state the counting window, baseline or missing-data handling, and use simulated 7-patient trials to show how much these choices alone change the mean reduction.",
-      "seo_description": "Auditing the sponsor-reported 80% mean NSVT reduction for LX2020. In simulated 7-patient trials with no effect, a 1-day window gives >=80% reduction 24.3% of the time.",
+      "seo_description": "Auditing the reported 80% mean NSVT reduction for LX2020. In simulated 7-patient trials with no effect, a 1-day window gives ≥80% 24.3% of the time.",
       "seo_title": "Auditing the LX2020 80% NSVT reduction"
     }
   },

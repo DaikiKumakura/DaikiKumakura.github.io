@@ -18,7 +18,7 @@
         "The priorsense power-scaling check flagged the SD 0.05 prior as influential in 92% to 100% of fits whether or not it was right; for the SD 0.25 prior it flagged a prior–likelihood conflict in 0% to 9% of fits without a departure and 82% to 97% at two-fold departures, but less often for moderate ones (24% to 79%)."
       ],
       "seo_title": "Discounting an adult prior for sparse paediatric PK",
-      "seo_description": "A simulation of how much an adult posterior used as the prior improves or biases typical clearance in sparse paediatric PK, and whether priorsense detects the conflict."
+      "seo_description": "How much does an adult posterior used as the prior improve or bias typical clearance in sparse paediatric PK? A simulation with priorsense."
     },
     "ja": {
       "title": "成人の事後分布はどこまで割り引けば小児のスパースな薬物動態データの事前分布に使えるか 真値の分かるシミュレーション",

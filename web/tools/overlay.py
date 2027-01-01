@@ -1,6 +1,6 @@
 # site/dist（記事などのページ）に web/dist（新しいページ）を重ねる。site/ の仕組みは変えない。
 # 1 新しいページに検索用の情報を付けて置く  2 前のページは新しい URL へ転送  3 記事などのバナー・フッター・見た目をそろえる  4 サイトマップなどの URL を直す
-import copy, html, pathlib, re, shutil, sys
+import copy, html, json, pathlib, re, shutil, subprocess, sys
 web = pathlib.Path(__file__).resolve().parents[1]; site = web.parent / 'site'; D, W = site / 'dist', web / 'dist'; sys.path.insert(0, str(site))
 import build, seo
 U = build.SITE_URL; MOVED = {'profile.html': 'cv/', 'publication.html': 'publications/', 'activity.html': 'talks/', 'software.html': 'packages/', 'writing.html': 'blog/archive/'}
@@ -8,6 +8,7 @@ read = lambda p: p.read_text(encoding='utf-8'); write = lambda p, s: (p.parent.m
 absolute = re.compile(re.escape(U) + r'(' + '|'.join(map(re.escape, MOVED)) + r')(?![\w-])')
 relative = re.compile(r'(\shref=")(?:\.\./)?(' + '|'.join(map(re.escape, MOVED)) + r')(?=["#])')
 new = lambda s: relative.sub(lambda m: m[1] + '/' + MOVED[m[2]], absolute.sub(lambda m: U + MOVED[m[1]], s)).replace('/cv/#selected-analyses', '/blog/archive/')
+SECTION = {'cv/': 'CV', 'research/': 'Research', 'blog/': 'Blog', 'blog/archive/': 'Archive', 'publications/': 'Publications', 'packages/': 'Packages', 'talks/': 'Talks'}
 S = build.read_json(site / 'content/site.json'); old = {n: read(D / n) for n in MOVED}
 
 # 1 新しいページ
@@ -19,6 +20,10 @@ for f in sorted(W.rglob('index.html')):
     url = f.relative_to(W).as_posix().removesuffix('index.html'); name = back.get(url) or url or 'index.html'; s = read(f)
     alt = ''.join(re.findall(r'<link rel="alternate" hreflang="(?!x-default)[^>]*>', old.get(name, '')))
     s = seo.enrich(s.replace('</head>', alt + '</head>'), name, C, U).replace('</head>', f'<link rel="canonical" href="{U}{url}">\n</head>')
+    if url:
+        trail = [('Home', U)] + ([('Blog', U + 'blog/')] if url == 'blog/archive/' else []) + [(SECTION[url], U + url)]
+        crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(trail, 1)]}
+        s = s.replace('</head>', '<script type="application/ld+json">' + json.dumps(crumbs) + '</script>\n</head>')
     write(D / url / 'index.html', new(s)); pages.append(url)
 env = build.Environment(loader=build.FileSystemLoader(site / 'templates'), autoescape=True)
 def go(source, url):
@@ -53,10 +58,20 @@ for f in D.rglob('*.html'):
     if t != s: write(f, t)
 
 # 4 機械が読むファイル
+# 新しいページの更新日は、そのページのファイルを最後にコミットした日。履歴が浅い写しでは正しい日が出ないので書かない
+git = lambda *a: subprocess.run(['git', '-C', str(web), *a], capture_output=True, text=True, encoding='utf-8').stdout.strip()
+deep = git('rev-parse', '--is-shallow-repository') == 'false'; changed = lambda *p: git('log', '-1', '--format=%cs', '--', *(f'src/pages/{x}' for x in p)) if deep else ''
+latest = max((p['date'] for p in build.read_json(web / 'src/data/posts.json')), default='')
+updated = {'': max(latest, changed('_home', 'cv', 'research', 'publications', 'packages')), 'blog/': max(latest, changed('blog/index.astro')), **{u: changed(u) for u in ('cv/', 'research/', 'publications/', 'packages/', 'talks/')}}
 for f in [*D.glob('*.xml'), *D.glob('llms*.txt')]:
     s = new(read(f))
     if f.name in ('sitemap.xml', 'sitemap-pages.xml'):
         for url in pages:
-            if f'<loc>{U}{url}</loc>' not in s: s = s.replace('</urlset>', f'<url><loc>{U}{url}</loc></url></urlset>')
+            loc = f'<loc>{U}{url}</loc>'; day = updated.get(url) if deep else None
+            if loc not in s: s = s.replace('</urlset>', f'<url>{loc}</url></urlset>')
+            if day: s = re.sub(re.escape(loc) + r'(?:<lastmod>[^<]*</lastmod>)?', lambda _: f'{loc}<lastmod>{day}</lastmod>', s, count=1)
+    if f.name == 'llms.txt':
+        for a, b in {'[Profile](': '[CV](', '[Writing](': '[Blog archive](', '[Software](': '[Packages](', '[Publication](': '[Publications](', '[Activity](': '[Talks]('}.items(): s = s.replace('- ' + a + U, '- ' + b + U, 1)
+        s = s.replace(f'- [Blog archive]({U}', f'- [Research]({U}research/)\n- [Blog]({U}blog/)\n- [Blog archive]({U}', 1)
     write(f, s)
 print(f'新しいページ {len(pages)}、見た目をそろえたページ {n}')

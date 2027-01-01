@@ -14,7 +14,7 @@
     "en": {
       "title": "Are glofitamab infections higher only from day 31? Period-specific significance and the power of the interaction test",
       "summary": "Reproducing the interaction test from the period-specific rate ratios in ASH 2026 abstract 2713 gives p = 0.16 under independence (reported p = 0.085). Power at the observed size is 29–41%, and the late-only significant pattern arises 15–19% of the time with no interaction.",
-      "seo_description": "Back-calculating SEs from glofitamab vs CAR-T infection rate ratios by period, the interaction test, power and split-significance probability show the late-only reading is indistinguishable from low power.",
+      "seo_description": "Glofitamab vs CAR-T infection rate ratios by period: back-calculated SEs and the interaction test cannot separate a late-only effect from low power.",
       "seo_title": "Glofitamab infections and period interaction"
     }
   },

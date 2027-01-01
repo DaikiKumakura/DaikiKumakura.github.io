@@ -35,6 +35,14 @@ class MathRenderingTests(unittest.TestCase):
             self.assertIn('Price $5 and $6.', rendered)
             self.assertNotIn('$w', rendered)
 
+    def test_math_in_alt_text_becomes_plain_text(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            folder = Path(temporary)
+            (folder / 'ja.md').write_text(r'![Loss for \(R\ge2\) and \(R<2\)](a.png)' + '\n\n' + r'\(R\ge2\)', encoding='utf-8')
+            rendered, _ = build.render_body({'folder': folder, 'meta': {'math': True}}, 'ja')
+            self.assertIn('alt="Loss for R≥2 and R&lt;2"', rendered)
+            self.assertEqual(rendered.count('class="math"'), 1)
+
     def test_template_uses_single_runtime_backslash(self):
         template = (build.BASE / 'templates/base.html').read_text(encoding='utf-8')
         self.assertIn(r"inlineMath:[['\\(','\\)']]", template)

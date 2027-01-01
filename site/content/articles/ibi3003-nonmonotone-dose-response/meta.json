@@ -14,7 +14,7 @@
     "en": {
       "title": "Can three randomized doses of the trispecific IBI3003 pick a dose from ORR?",
       "summary": "Reanalysis of ASH 2026 abstract 269: ORRs of 13/21, 13/17 and 12/19 at 120, 360 and 540 μg/kg randomized 1:1:1. Neither trend nor heterogeneity tests distinguish them from a flat response; a middle-dose peak this large arises with up to about 22% probability under a monotone truth within the searched range. The 84.6% at 360 μg/kg includes non-randomized 9/9.",
-      "seo_description": "Exact tests and full enumeration of IBI3003's three randomized dose arms show the middle-dose ORR peak is compatible with chance; each dose looks best about a third of the time.",
+      "seo_description": "IBI3003’s three randomized dose arms: exact tests show the middle-dose ORR peak is compatible with chance; each looks best about a third of the time.",
       "seo_title": "Testing IBI3003's non-monotone dose response"
     }
   },

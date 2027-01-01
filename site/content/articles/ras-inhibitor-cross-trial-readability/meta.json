@@ -14,7 +14,7 @@
     "en": {
       "title": "How far can a side-by-side figure of RAS inhibitor trial results be read as a cross-trial comparison?",
       "summary": "Numbers in a figure lining up RAS inhibitor results were recalculated where primary sources could be checked. Within-trial differences can be read with intervals, but cross-trial rankings cannot, because control arms differ and single-arm phase 1 intervals are wide.",
-      "seo_description": "Response rates of KRAS and RAS inhibitors were recalculated with exact intervals from reconstructed counts and intervals for randomized differences, separating what can and cannot be read across trials.",
+      "seo_description": "KRAS and RAS inhibitor response rates recalculated with exact intervals, separating what can and cannot be read across trials.",
       "seo_title": "Cross-trial comparison of RAS inhibitors"
     }
   },

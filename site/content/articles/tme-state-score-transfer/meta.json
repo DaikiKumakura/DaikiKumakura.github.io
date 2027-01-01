@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "Can a cell-state score threshold transfer across cancers when within-cancer rankings agree?",
-      "summary": "A worked example separates ranking within cancers from using one threshold across cancers."
+      "summary": "A worked example separates ranking within cancers from using one threshold across cancers.",
+      "seo_title": "Do cell-state score thresholds transfer across cancers?"
     }
   },
   "reviewed": {

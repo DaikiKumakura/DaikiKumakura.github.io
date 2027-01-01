@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "How much does the whole sample tell us about T-cell states near a tumor?",
-      "summary": "Aggregate counts give bounds on state enrichment near tumor cells."
+      "summary": "Aggregate counts give bounds on state enrichment near tumor cells.",
+      "seo_title": "T-cell states near a tumor: bounds from the whole sample"
     }
   },
   "reviewed": {

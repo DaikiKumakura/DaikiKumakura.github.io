@@ -14,7 +14,7 @@
     "en": {
       "title": "What does the 82.1% recovery of the GWAS interpretation system PGI count? Reading denominators and intervals side by side",
       "summary": "The numbers in the preprint of the GWAS interpretation system PGI were reread by denominator and interval. The 82.1% is a mean of per-study recovery; at the path level, fully recovered paths were 21.0% and recoveries including extension 81.9%.",
-      "seo_description": "The recovery of 82.1%, the 86.3% benchmark, and the 1,041 GWAS with 530,949 evidence units in the PGI (Post-GWAS Intelligence) preprint, organized by denominator with exact intervals.",
+      "seo_description": "PGI (Post-GWAS Intelligence) preprint: the 82.1% recovery, 86.3% benchmark and 1,041 GWAS, organized by denominator with exact intervals.",
       "seo_title": "Reading PGI's numbers by denominator"
     }
   },

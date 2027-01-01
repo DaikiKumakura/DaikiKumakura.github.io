@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "What does median CRS onset tell us about events after the observation window?",
-      "summary": "Two synthetic onset samples show which features of CRS timing are identified by a median and range."
+      "summary": "Two synthetic onset samples show which features of CRS timing are identified by a median and range.",
+      "seo_title": "Median CRS onset and events after the observation window"
     }
   },
   "source_language": "ja",

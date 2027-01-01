@@ -14,7 +14,7 @@
     "en": {
       "title": "Back-calculating the noninferiority margin from p = .012 in GMMG-HD8",
       "summary": "ASH 2026 abstract 4010 reports noninferiority of subcutaneous isatuximab with p = .012 but no margin. Searching the arm sizes that reproduce the printed intervals and inverting Wald, Farrington–Manning and Newcombe tests gives about 10 points (9.90–10.09) if one-sided on the difference scale, about 0.88 as a ratio and about 11 points if two-sided; the margin itself remains unconfirmed.",
-      "seo_description": "From the GMMG-HD8 abstract's rates, Clopper–Pearson intervals and p = .012, the unstated noninferiority margin back-calculates to about 10 points if one-sided on the difference scale (0.88 as a ratio, 11 points if two-sided).",
+      "seo_description": "GMMG-HD8: the unstated noninferiority margin back-calculates to about 10 points if one-sided on the difference scale, or 11 points if two-sided.",
       "seo_title": "GMMG-HD8 noninferiority margin, back-calculated"
     }
   },

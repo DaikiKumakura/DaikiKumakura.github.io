@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "Detecting growth history after a return to the same nutrient concentration",
-      "summary": "A relaxation model shows how observation timing changes the detectable difference in growth after a nutrient switch."
+      "summary": "A relaxation model shows how observation timing changes the detectable difference in growth after a nutrient switch.",
+      "seo_title": "Detecting growth history after nutrients return"
     }
   },
   "reviewed": {

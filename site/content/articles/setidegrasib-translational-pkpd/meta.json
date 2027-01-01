@@ -14,7 +14,7 @@
     "en": {
       "title": "Is setidegrasib's dosing interval set by plasma half-life or intratumoral retention? What a mouse PK/PD degradation model can and cannot decide",
       "summary": "Continued KRAS G12D degradation after plasma concentration falls was explained equally well by intratumoral retention or slow target resynthesis. The ranking of dosing intervals was dominated by this structural choice and could not be identified from public mouse data alone.",
-      "seo_description": "From public mouse PK/PD data for setidegrasib (ASP3082), a degradation model with intratumoral retention and KRAS resynthesis was built and used to predict untrained doses and other tumor models, to test how the QW, BIW and Q2W ranking depends on structure, and to run human extrapolation scenarios.",
+      "seo_description": "Setidegrasib (ASP3082): a degradation model from public mouse PK/PD data, tested on untrained doses, and how the QW, BIW and Q2W ranking depends on it.",
       "seo_title": "What sets setidegrasib's dosing interval"
     }
   },

@@ -2,7 +2,7 @@ import json
 import re
 import unittest
 from pathlib import Path
-from seo import DESCRIPTIONS, enrich
+from seo import DESCRIPTIONS, TITLES, display_width, enrich, search_title
 
 class MetadataTests(unittest.TestCase):
     def test_page_descriptions_have_search_friendly_lengths(self):
@@ -82,6 +82,16 @@ class MetadataTests(unittest.TestCase):
         self.assertEqual(crumbs['itemListElement'][2]['name'], 'A very long research question about dosing')
         untouched = enrich(page, 'writing/x.html', site, 'https://daikikumakura.github.io/', {'date': '2026-10-01', 'locales': {'en': {'title': 'x', 'summary': 'y'}}})
         self.assertIn('<title>A very long research question about dosing | Daiki Kumakura</title>', untouched)
+
+    def test_site_name_is_dropped_only_when_the_title_would_be_cut(self):
+        long = 'How much can a long question about dosing and exposure say?'
+        self.assertEqual(search_title({'title': long}, 'Daiki Kumakura'), long)
+        self.assertEqual(search_title({'title': 'Short'}, 'Daiki Kumakura'), 'Short | Daiki Kumakura')
+        self.assertEqual(search_title({'title': long, 'seo_title': 'Dosing'}, 'Daiki Kumakura'), 'Dosing')
+
+    def test_section_pages_have_titles_that_fit(self):
+        for key, title in TITLES.items():
+            self.assertLessEqual(display_width(title), 60, key)
 
     def test_person_has_every_name_and_a_third_person_description(self):
         site = json.loads((Path(__file__).parent/'content/site.json').read_text(encoding='utf-8'))

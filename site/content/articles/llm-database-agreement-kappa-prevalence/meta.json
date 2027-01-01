@@ -14,7 +14,7 @@
     "en": {
       "title": "97.2% agreement, kappa 0.63: rereading an LLM's plasma cell leukemia extraction through its 2×2 table",
       "summary": "For ASH 2026 abstract 4333, only one 2×2 table fits LLM-database agreement of 97.2%, prevalence 3.7% and kappa 0.63 for plasma cell leukemia. Low prevalence explains the high agreement, not the low kappa, and adjudicating only discordant cases cannot see shared errors.",
-      "seo_description": "Why does 97.2% LLM-database agreement give kappa 0.63 in ASH 2026 abstract 4333? A 2x2 table reconstruction, prevalence analysis, PABAK, and the bias of adjudicating only discordant cases.",
+      "seo_description": "Why does 97.2% LLM-database agreement give kappa 0.63? A reconstructed 2x2 table, prevalence, PABAK and the bias of adjudicating only discordant cases.",
       "seo_title": "Why 97.2% agreement gives kappa 0.63"
     }
   },

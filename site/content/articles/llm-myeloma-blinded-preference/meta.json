@@ -14,7 +14,7 @@
     "en": {
       "title": "Was the myeloma specialist preferred over the LLM only when reviewers recognised the author?",
       "summary": "Reproducing the intervals in ASH 2026 Abstract 4612, this article bounds the specialist preference under maintained blinding (51.1–52.8% to 65.8%) from the stratification by authorship guess and estimates a design effect of about 1.4 from clustering.",
-      "seo_description": "In ASH 2026 Abstract 4612, reviewers chose the answer they believed human in 81.6% of votes. Bounds on the blinded specialist preference and the clustering design effect.",
+      "seo_description": "ASH 2026 abstract 4612: reviewers chose the answer they believed human in 81.6% of votes. Bounds on blinded preference and the clustering effect.",
       "seo_title": "Bounding a blinded LLM vs specialist preference"
     }
   },

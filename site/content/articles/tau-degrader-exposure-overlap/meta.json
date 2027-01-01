@@ -10,11 +10,13 @@
   "locales": {
     "ja": {
       "title": "二成分型タウ分解薬の前駆体の重なりは配分と時間差でどう変わるか",
-      "summary": "二成分型分解薬の共存を評価するために必要な情報を整理する。"
+      "summary": "二成分型分解薬の共存を評価するために必要な情報を整理する。",
+      "seo_title": "二成分型タウ分解薬の前駆体の重なりと配分・時間差"
     },
     "en": {
       "title": "How allocation and timing affect overlap for a two-component tau degrader",
-      "summary": "Determine what observations would constrain the co-occurrence of two precursor exposures."
+      "summary": "Determine what observations would constrain the co-occurrence of two precursor exposures.",
+      "seo_title": "Two-component tau degrader: allocation, timing, overlap"
     }
   },
   "reviewed": {

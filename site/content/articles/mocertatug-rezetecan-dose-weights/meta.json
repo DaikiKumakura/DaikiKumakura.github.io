@@ -14,7 +14,7 @@
     "en": {
       "title": "How much weight on toxicity flips the dose choice for the B7-H4 ADC mocertatug rezetecan",
       "summary": "Using the response rates and grade ≥3 treatment-related adverse events of the three randomised doses in the PROC cohort of BEHOLD-1, this note computes the utility weights at which the best dose switches and the probability that each dose is selected under sampling variation.",
-      "seo_description": "In BEHOLD-1 PROC, 5.8 mg/kg is best only if a grade ≥3 TRAE counts for less than 0.26 of a response; with 45 patients per arm the choice between 4.8 and 5.8 mg/kg stays uncertain.",
+      "seo_description": "BEHOLD-1 PROC: 5.8 mg/kg is best only if a grade ≥3 TRAE counts for less than 0.26 of a response. With 45 patients per arm the choice stays uncertain.",
       "seo_title": "Mocertatug rezetecan dose and toxicity weight"
     }
   },

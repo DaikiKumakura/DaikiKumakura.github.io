@@ -14,7 +14,7 @@
     "en": {
       "title": "How much adaptive dosing delays progression depends on how resistance arises: a sensitive–resistant competition model",
       "summary": "A minimal sensitive–resistant competition model was scanned for how much adaptive dosing with treatment breaks delays progression compared with continuous dosing. The benefit varied greatly with the strength of suppression by sensitive cells and the number of resistant cells, and turned into a slight disadvantage in some conditions where the drug partly acted on resistant cells.",
-      "seo_description": "Ratios of time to progression for adaptive versus continuous dosing in a sensitive–resistant competition model, scanned over competition strength, initial resistant fraction, residual drug effect and cost of resistance.",
+      "seo_description": "Adaptive versus continuous dosing in a sensitive–resistant competition model: time to progression scanned over competition and cost of resistance.",
       "seo_title": "When adaptive dosing helps"
     }
   },

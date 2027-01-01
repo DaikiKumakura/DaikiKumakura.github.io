@@ -14,7 +14,7 @@
     "en": {
       "title": "Does a global 1% false discovery rate bound the error rate of novel peptides? Target-decoy estimation in a rare subgroup",
       "summary": "Even with the overall FDR controlled at 1%, the error proportion among novel candidates alone reached 35-51% under the assumed conditions. The main cause is the low prior share of novel peptides; setting the FDR within the novel part lowers it to about 1-2% at the cost of fewer novel PSMs.",
-      "seo_description": "A target-decoy competition simulation shows why a global 1% FDR does not guarantee the error rate among novel peptides found in an enlarged search space in mass spectrometry.",
+      "seo_description": "Why a global 1% FDR does not guarantee the error rate among novel peptides in an enlarged mass spectrometry search space: a simulation.",
       "seo_title": "Novel peptide FDR and search space"
     }
   },

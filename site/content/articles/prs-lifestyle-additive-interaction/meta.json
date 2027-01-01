@@ -14,7 +14,7 @@
     "en": {
       "title": "An additive but not multiplicative interaction between PRS and lifestyle in colorectal cancer",
       "summary": "Using effect sizes from the PLCO abstract, I showed that additive interaction is positive even when PRS and lifestyle change the hazard independently and multiplicatively, and, with the split used here, is significant in 36% of cohorts of the same size.",
-      "seo_description": "With a colorectal cancer PRS (hazard ratio 1.51 per SD) and lifestyle score (0.81 per SD) in a multiplicative model without interaction, the RERI is 0.86 and additive interaction is significant in 36% of simulated 59,280-person cohorts.",
+      "seo_description": "A colorectal cancer PRS and lifestyle score in a model without interaction: RERI is 0.86, and additive interaction is significant in 36% of simulated cohorts.",
       "seo_title": "Additive interaction of PRS and lifestyle"
     }
   },

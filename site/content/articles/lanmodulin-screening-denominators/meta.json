@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "How many proteins selected by structure confidence bound terbium?",
-      "summary": "Compare terbium-binding yield per screened design and per assay-ready design."
+      "summary": "Compare terbium-binding yield per screened design and per assay-ready design.",
+      "seo_title": "Structure-confidence screening: how many bound terbium?"
     }
   },
   "reviewed": {

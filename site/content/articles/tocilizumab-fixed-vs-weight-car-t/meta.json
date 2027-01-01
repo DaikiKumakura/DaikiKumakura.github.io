@@ -14,7 +14,7 @@
     "en": {
       "title": "How much do fixed and weight-based tocilizumab doses change concentrations after CAR-T?",
       "summary": "ASH 2026 abstract 2401 reported that weight-based tocilizumab for CRS after CAR-T kept receptor saturation beyond 50 days and was associated with more neutropenia. A published population PK model shows the dosing rule alone shifts time above the threshold by only days; the observation points to slow elimination.",
-      "seo_description": "Fixed 600 mg vs 8 mg/kg tocilizumab after CAR-T, simulated with a published population PK model and compared with an ASH 2026 abstract's 50-day saturation and neutropenia findings.",
+      "seo_description": "Tocilizumab 600 mg vs 8 mg/kg after CAR-T, simulated with a published PopPK model and compared with an ASH 2026 abstract’s 50-day saturation.",
       "seo_title": "Tocilizumab fixed vs weight-based PK after CAR-T"
     }
   },

@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "Does matching cell-state distributions determine the lineage?",
-      "summary": "Separate agreement in cell-state distributions from agreement in lineage links."
+      "summary": "Separate agreement in cell-state distributions from agreement in lineage links.",
+      "seo_title": "Do matching cell-state distributions fix the lineage?"
     }
   },
   "reviewed": {

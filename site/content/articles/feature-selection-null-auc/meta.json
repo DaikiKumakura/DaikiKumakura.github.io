@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "How does using evaluation labels for feature selection change AUC?",
-      "summary": "A synthetic null example tests how feature selection changes reported AUC."
+      "summary": "A synthetic null example tests how feature selection changes reported AUC.",
+      "seo_title": "How feature selection on evaluation labels changes AUC"
     }
   },
   "reviewed": {

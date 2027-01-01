@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "Why can a Quarto report keep an old number after the analysis is rerun?",
-      "summary": "A minimal experiment tracks a CSV change through targets and Quarto to locate stale outputs."
+      "summary": "A minimal experiment tracks a CSV change through targets and Quarto to locate stale outputs.",
+      "seo_title": "Why a Quarto report can keep an old number after a rerun"
     }
   },
   "source_language": "ja",

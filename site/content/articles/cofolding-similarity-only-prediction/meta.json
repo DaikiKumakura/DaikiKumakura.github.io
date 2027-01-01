@@ -14,7 +14,7 @@
     "en": {
       "title": "How far does training-set similarity alone predict cofolding success?",
       "summary": "Using the per-system results of Runs N' Poses (2,364 system ligands), I regressed success on SuCOS–pocket similarity to the training data alone. Cross-validated AUC is 0.753 to 0.801 with good calibration, yet 12 to 19% of systems with a similarity score of at least 80 still fail. Similarity anticipates the outcome better than each method's own confidence score, and the differences between methods concentrate at low similarity.",
-      "seo_description": "A re-analysis of the Runs N' Poses per-system results, regressing AlphaFold3, Chai-1, Protenix and Boltz-1 success on training-set similarity alone: AUC, calibration and confidence scores.",
+      "seo_description": "How well does training-set similarity alone predict AlphaFold3, Chai-1, Protenix and Boltz-1 success? AUC, calibration and confidence scores.",
       "seo_title": "Predicting cofolding success from similarity"
     }
   },

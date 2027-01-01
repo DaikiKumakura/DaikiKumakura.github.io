@@ -5,7 +5,7 @@ web = pathlib.Path(__file__).resolve().parents[1]; site = web.parent / 'site'; D
 text = {f.relative_to(D).as_posix(): f.read_text(encoding='utf-8') for f in D.rglob('*.html')}
 files = {f.relative_to(D).as_posix() for f in D.rglob('*') if f.is_file()}
 have = lambda p: p in files or (p.rstrip('/') + '/index.html').lstrip('/') in files
-ids = {n: set(re.findall(r'\sid="([^"]+)"', s)) for n, s in text.items()}; other = tuple(p.split('/')[0] + '/' for p in __import__('ast').literal_eval(re.search(r'EXTRA_SITEMAPS = (\(.*?\))', (site / 'build.py').read_text(encoding='utf-8'))[1])) + ('geneticValidity/',) # ほかのリポジトリが出しているページ
+ids = {n: set(re.findall(r'\sid="([^"]+)"', s)) for n, s in text.items()}; other = tuple(p.split('/')[0] + '/' for p in __import__('ast').literal_eval(re.search(r'EXTRA_SITEMAPS = (\(.*?\))', (site / 'build.py').read_text(encoding='utf-8'))[1])) # ほかのリポジトリが出しているページ
 links = 0
 for n, s in text.items():
     if 'id="analytics-settings"' in s and not re.search(r'<script\b[^>]*src="[^"]*assets/analytics\.js"', s):

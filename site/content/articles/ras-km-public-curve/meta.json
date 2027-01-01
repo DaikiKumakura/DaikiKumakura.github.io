@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "Reading the 12-month mean survival difference from the daraxonrasib curves",
-      "summary": "Integration of the Phase 3 survival curves estimates the difference in time alive during the first 12 months."
+      "summary": "Integration of the Phase 3 survival curves estimates the difference in time alive during the first 12 months.",
+      "seo_title": "12-month mean survival difference from daraxonrasib curves"
     }
   },
   "reviewed": {

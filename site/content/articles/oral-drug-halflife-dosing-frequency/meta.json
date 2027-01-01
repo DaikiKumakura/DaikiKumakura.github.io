@@ -14,7 +14,7 @@
     "en": {
       "title": "How much does half-life explain once-daily dosing of oral drugs? 93 single-ingredient FDA approvals, 2020–2024",
       "summary": "Among 93 single-ingredient oral small-molecule drugs approved by the FDA in 2020–2024, I checked descriptively how much half-life explains whether a drug is dosed once daily. Half-life was a weak cue, and out-of-sample prediction could not be separated from the base rate.",
-      "seo_description": "A descriptive analysis of 93 single-ingredient FDA-approved oral small-molecule drugs: how far elimination half-life explains once-daily dosing, with out-of-sample prediction and simple threshold rules.",
+      "seo_description": "How far does elimination half-life explain once-daily dosing? 93 FDA-approved oral small-molecule drugs, out-of-sample prediction and threshold rules.",
       "seo_title": "How much does half-life explain once-daily dosing?"
     }
   },

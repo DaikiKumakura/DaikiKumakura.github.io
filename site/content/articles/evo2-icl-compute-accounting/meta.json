@@ -14,7 +14,7 @@
     "en": {
       "title": "Does in-context learning lower the compute of design? Decomposing Evo 2's \"81 hours versus 900 hours\" into yield and amortization",
       "summary": "The reported compute comparison for Evo 2 in-context learning was reread as pass rate and amortization of a fixed cost. For CRISPR-Cas the saving lasts only up to about 900 passing designs; for phage a 16.7-fold difference in pass rate is the main source.",
-      "seo_description": "The reported compute times for Evo 2 in-context learning (81 versus about 900 hours; 2.1 versus about 200 GPU hours) were decomposed into per-sample pass rate and amortization of the fine-tuning cost, and break-even points were computed.",
+      "seo_description": "Evo 2 in-context learning compute (81 versus about 900 hours) split into per-sample pass rate and fine-tuning amortization, with break-even points.",
       "seo_title": "Decomposing Evo 2 ICL compute"
     }
   },

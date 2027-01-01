@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "How does average precision change when the same score is used at a different prevalence?",
-      "summary": "A public diagnostic dataset shows how prevalence changes average precision when score distributions are held fixed."
+      "summary": "A public diagnostic dataset shows how prevalence changes average precision when score distributions are held fixed.",
+      "seo_title": "How average precision changes with prevalence"
     }
   },
   "source_language": "ja",

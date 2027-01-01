@@ -4,7 +4,7 @@ Scientific “skills” for AI agents are multiplying. K-Dense's Scientific Agen
 
 The accompanying paper describes 163 skills and starts from a sensible concern: writing executable code is different from producing a defensible analysis ([2](#ref-2)). The paper itself does not report task-level evaluation.
 
-I therefore gave AI agents the data and question from my previously published [warfarin PK/PD analysis](warfarin-pkpd-en.html). There were two runs with the skill and two without, four in total. The reference was version 1.0 of my article, dated October 4, 2026. The experiment subsequently led me to add absorption lag in version 1.1 on October 19 and estimate the Hill coefficient in version 1.2 on October 20, as discussed below.
+I therefore gave AI agents the data and question from my previously published [warfarin PK/PD analysis](warfarin-pkpd.html). There were two runs with the skill and two without, four in total. The reference was version 1.0 of my article, dated October 4, 2026. The experiment subsequently led me to add absorption lag in version 1.1 on October 19 and estimate the Hill coefficient in version 1.2 on October 20, as discussed below.
 
 The four runs produced similar major estimates and answers, but concealed implementation and refitting errors appeared on inspection. Within-condition variation was substantial; two runs per condition cannot establish a skill effect. The record below separates reported results from problems found by reading code.
 

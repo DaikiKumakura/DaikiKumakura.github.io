@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "Which tasks account for the gap over a retrieval baseline in molecular optimization?",
-      "summary": "A task-level audit of the score gap in a published 23-task benchmark."
+      "summary": "A task-level audit of the score gap in a published 23-task benchmark.",
+      "seo_title": "Molecular optimization vs retrieval: where the gap arises"
     }
   },
   "source_language": "ja",

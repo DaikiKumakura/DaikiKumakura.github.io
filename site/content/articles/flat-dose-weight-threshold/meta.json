@@ -19,7 +19,7 @@
     "en": {
       "title": "Is there a body-weight threshold for flat dosing? Computed from published clearance weight exponents of nine antibodies",
       "summary": "From the clearance weight exponents of published population PK models, the weight band in which exposure stays within 20% of the reference was computed for nine antibodies. The heavy-side limit of flat dosing was 96 to 141 kg and was uncertain even from the exponent's standard error alone. A difference in exposure is not a difference in efficacy; no dose is recommended.",
-      "seo_description": "For nine antibodies including pembrolizumab, weights at which flat and mg/kg exposure leave a reference band were computed from clearance weight exponents, with exponent uncertainty, the b = 0.5 variance crossover, weight-distribution sensitivity and the trough difference.",
+      "seo_description": "Nine antibodies including pembrolizumab: the body weights at which flat and mg/kg dosing leave a reference exposure band, with exponent uncertainty.",
       "seo_title": "Is there a body-weight threshold for flat dosing?",
       "key_findings": [
         "The weight band in which exposure stays within 20% of the reference was 40 to 62 kg (light side) and 96 to 141 kg (heavy side) for flat dosing. The limits depend on the exponent, the reference weight and the dose matching, and may be extrapolated at the ends of the source weight ranges.",

@@ -14,7 +14,7 @@
     "en": {
       "title": "How well does stopping a dose at fewer than 2 responses in 18 separate two doses?",
       "summary": "Using exact binomial calculations on the designs stated in two 2026 registry records, the fewer-than-2-in-18 rule stops a 5% dose with probability 0.77 but almost never a dose at 20% or above, so separating the doses rests mainly on the comparison after Stage 2.",
-      "seo_description": "Exact binomial operating characteristics of a fewer-than-2-in-18 stopping rule and a 15-versus-15 interim analysis: early stopping, both doses continuing, and choosing the better dose.",
+      "seo_description": "Exact operating characteristics of a fewer-than-2-in-18 stopping rule and a 15-versus-15 interim analysis: early stopping and choosing the better dose.",
       "seo_title": "A 2-in-18 stopping rule and dose selection"
     }
   },

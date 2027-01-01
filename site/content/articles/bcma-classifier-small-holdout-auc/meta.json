@@ -14,7 +14,7 @@
     "en": {
       "title": "How far does an AUC of 0.925 go with five positive held-out pairs?",
       "summary": "The 13-pair held-out set of the BCMA variant classifier in ASH 2026 abstract 2315 is reconstructed as 5 positive and 8 negative pairs. The attainable AUC values are spaced 0.025 apart; 0.925 is distinguishable from no discrimination (one-sided p = 0.0054), while whether it is distinguishable from 0.70 depends on where the standard error is evaluated (p = 0.078 or 0.0061); the 95% interval ranges from 0.749–1.000 to 0.796–0.984 depending on method; and the positive predictive value at an indicative 1.4% prevalence is 3.6%.",
-      "seo_description": "Recomputing an AUC of 0.925 on 5 positive and 8 negative pairs: attainable values step by 0.025, 95% intervals reach 1.000, and the PPV at 1.4% prevalence is 3.6%.",
+      "seo_description": "An AUC of 0.925 on 5 positive and 8 negative pairs: values step by 0.025, 95% intervals reach 1.000, and the PPV at 1.4% prevalence is 3.6%.",
       "seo_title": "AUC from a tiny held-out set"
     }
   },

@@ -14,7 +14,7 @@
     "en": {
       "title": "Larotrectinib 100 mg/m² is about 1.8 times the adult dose per m²: decomposing the age pattern of paediatric exposure with body-weight scaling",
       "summary": "How far the paediatric dose of 100 mg/m² plus weight^0.75 scaling of clearance explains the age-group AUC ratios in the European SmPC (4.5-fold at 1 to <3 months, for example), calculated with CDC growth charts, together with the step in dose-reduction levels at BSA 1 m².",
-      "seo_description": "100 mg/m² is about 1.8 times the adult dose per body surface area, so weight scaling alone gives about twice the adult AUC. The factor reconciling this with Table 8 moves from 0.45 to 1.85 with age but does not fit the published PK model structure.",
+      "seo_description": "Larotrectinib 100 mg/m² is about 1.8 times the adult dose per body surface area, so weight scaling alone gives about twice the adult AUC.",
       "seo_title": "Larotrectinib paediatric dose and exposure by age"
     }
   },

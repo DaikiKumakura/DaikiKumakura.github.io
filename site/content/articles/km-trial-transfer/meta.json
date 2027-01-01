@@ -3,7 +3,8 @@
   "locales": {
     "en": {
       "summary": "Trial-held-out validation shows the difference between fitting reconstructed survival curves and transferring their coefficients.",
-      "title": "Fitting published survival curves and predicting unseen trials"
+      "title": "Fitting published survival curves and predicting unseen trials",
+      "seo_title": "Fitted survival curves and prediction of unseen trials"
     },
     "ja": {
       "summary": "公開生存曲線への当てはまりと、未見試験への係数移植の誤差を比較する。",

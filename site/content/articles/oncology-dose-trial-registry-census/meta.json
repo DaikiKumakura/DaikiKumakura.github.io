@@ -14,7 +14,7 @@
     "en": {
       "title": "How many patients per arm do registered oncology dose-comparison trials plan?",
       "summary": "I retrieved all 438 randomised phase 1–2 oncology trials first posted on ClinicalTrials.gov from 1 June to 5 December 2026, classified 50 as dose comparisons by explicit rules, and set their planned patients per arm (median 43 in single-stage trials) against the probability of picking the dose with the higher ORR.",
-      "seo_description": "Oncology dose-comparison trials registered in late 2026 plan a median of 43 patients per arm, enough for 15–20-point ORR differences but not reliably for 10 points.",
+      "seo_description": "Oncology dose-comparison trials registered in late 2026 plan a median of 43 patients per arm: enough for 15–20-point ORR differences, not reliably for 10.",
       "seo_title": "Patients per arm in oncology dose trials"
     }
   },

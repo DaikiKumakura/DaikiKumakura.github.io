@@ -14,7 +14,7 @@
     "en": {
       "title": "How far is a Brier score of 0.220 from a prevalence-only prediction?",
       "summary": "The Brier score of 0.220 from external validation of a myeloma early-relapse model at ASH 2026 is compared with the 0.2205 reference from predicting prevalence alone. The Brier skill score is 0.002, indistinguishable from no skill. As a second case, the compatibility of AUROC 0.709 and AUPRC 0.436 from 22 early deaths in AML is computed.",
-      "seo_description": "An external Brier score of 0.220 for a myeloma relapse model versus the 0.2205 prevalence-only reference: Brier skill score, AUPRC baselines and count-based uncertainty.",
+      "seo_description": "A Brier score of 0.220 for a myeloma relapse model versus the 0.2205 prevalence-only reference: Brier skill score, AUPRC baselines and uncertainty.",
       "seo_title": "Brier score and the no-skill reference"
     }
   },

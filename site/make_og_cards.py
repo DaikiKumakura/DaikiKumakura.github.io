@@ -27,6 +27,7 @@ except ImportError:
 BASE = Path(__file__).resolve().parent
 SIZE = (1200, 630)
 ACCENT, INK, MUTED, WHITE = (37, 87, 123), (37, 37, 37), (89, 89, 89), (255, 255, 255)
+DARK, GOLD, LIGHT, SOFT = (22, 26, 30), (251, 187, 45), (219, 222, 226), (160, 168, 178)  # the site's own colors, for cards without a figure
 FONT_BOLD = [r'C:\Windows\Fonts\YuGothB.ttc', r'C:\Windows\Fonts\meiryob.ttc', r'C:\Windows\Fonts\segoeuib.ttf']
 FONT_REGULAR = [r'C:\Windows\Fonts\YuGothM.ttc', r'C:\Windows\Fonts\meiryo.ttc', r'C:\Windows\Fonts\segoeui.ttf']
 EDGE = [r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe', r'C:\Program Files\Microsoft\Edge\Application\msedge.exe']
@@ -114,9 +115,8 @@ def title_card(folder):
     """Card with the article title for articles that have no figure."""
     meta = json.loads((folder / 'meta.json').read_text(encoding='utf-8'))
     title = meta['locales'][meta['source_language']]['title']
-    image = Image.new('RGB', SIZE, WHITE)
+    image = Image.new('RGB', SIZE, DARK)
     draw = ImageDraw.Draw(image)
-    draw.rectangle([0, 0, 24, SIZE[1]], fill=ACCENT)
     size = 64
     while True:
         fnt = font(FONT_BOLD, size)
@@ -126,12 +126,12 @@ def title_card(folder):
         size -= 4
     y = 315 - len(lines) * (size + 18) // 2
     for line in lines:
-        draw.text((90, y), line, font=fnt, fill=INK)
+        draw.text((90, y), line, font=fnt, fill=LIGHT)
         y += size + 18
-    draw.text((90, 540), 'Daiki Kumakura', font=font(FONT_BOLD, 30), fill=ACCENT)
+    draw.text((90, 540), 'Daiki Kumakura', font=font(FONT_BOLD, 30), fill=GOLD)
     label = 'daikikumakura.github.io'
     right = font(FONT_REGULAR, 26)
-    draw.text((SIZE[0] - 60 - draw.textlength(label, font=right), 544), label, font=right, fill=MUTED)
+    draw.text((SIZE[0] - 90 - draw.textlength(label, font=right), 544), label, font=right, fill=SOFT)
     out = folder / 'og.png'
     image.save(out, optimize=True)
     print('wrote', out.relative_to(BASE.parent), f'({out.stat().st_size // 1024} KB, title card)')

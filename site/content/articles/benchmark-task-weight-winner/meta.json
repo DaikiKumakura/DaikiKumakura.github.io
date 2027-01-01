@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "When can a leaderboard winner withstand any change in task weights?",
-      "summary": "Rescoring 14 public model submissions shows whether reweighting seven tasks can change the winner."
+      "summary": "Rescoring 14 public model submissions shows whether reweighting seven tasks can change the winner.",
+      "seo_title": "When a leaderboard winner holds under any task weights"
     }
   },
   "source_language": "ja",

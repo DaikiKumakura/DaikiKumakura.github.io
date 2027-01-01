@@ -14,7 +14,7 @@
     "en": {
       "title": "Why can a sample of a few thousand support \"billions of functional trajectories\"? Reading a fitness-landscape preprint by its counting units and denominators",
       "summary": "The counts reported in an AAV capsid fitness-landscape preprint (billions of trajectories, up to 667 steps and so on) were reread by counting unit and denominator. Billions is about 6% of the 87 billion orderings of 15 seeds, and the proportion of paths that stayed viable is 27% or 46% depending on the denominator.",
-      "seo_description": "The billions of trajectories, maximum 667 steps, path discovery rate and exclusion-rule predictive values of an AAV capsid fitness-landscape preprint (bioRxiv 2026.10.18.759989) were recomputed from the printed numbers by counting unit and denominator.",
+      "seo_description": "An AAV capsid fitness-landscape preprint: its billions of trajectories, 667-step maximum and path discovery rate recomputed by counting unit.",
       "seo_title": "Reading landscape counts by unit and denominator"
     }
   },

@@ -3,7 +3,8 @@
   "locales": {
     "en": {
       "summary": "Public stroke trial records distinguish changes in precision from differences between conditional and marginal effects.",
-      "title": "Why can adjustment change an effect estimate in a randomized trial?"
+      "title": "Why can adjustment change an effect estimate in a randomized trial?",
+      "seo_title": "Why adjustment can change a randomized trial estimate"
     },
     "ja": {
       "summary": "公開脳卒中試験の個票で、共変量調整による精度と条件付き・周辺効果の違いを比較する。",

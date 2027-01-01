@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "BioReason answer accuracy and evidential support measure different things",
-      "summary": "Separate answer accuracy from evidence quality in evaluating BioReason."
+      "summary": "Separate answer accuracy from evidence quality in evaluating BioReason.",
+      "seo_title": "BioReason: answer accuracy versus evidential support"
     }
   },
   "reviewed": {

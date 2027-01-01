@@ -14,7 +14,7 @@
     "en": {
       "title": "Lower-dose asciminib: how much the 12-month response depends on non-evaluable patients",
       "summary": "ASH 2026 abstract 3757 reported BCR::ABL1 at or below 1%IS at 12 months in 96.2% and 90.2% of evaluable patients on lower-than-standard asciminib. With all starters as denominator and non-evaluable patients counted as non-responders, the figures fall to 70.4% and 56.9%, a range wider than the evaluable-only confidence intervals.",
-      "seo_description": "In a retrospective lower-dose asciminib study (ASH 2026 abstract 3757), the 12-month response moves from 96.2% to 70.4% depending on how non-evaluable patients are counted. Exact intervals and sensitivity lines.",
+      "seo_description": "Lower-dose asciminib (ASH 2026 abstract 3757): the 12-month response moves from 96.2% to 70.4% with the counting of non-evaluable patients.",
       "seo_title": "Lower-dose asciminib and missing-data bounds"
     }
   },

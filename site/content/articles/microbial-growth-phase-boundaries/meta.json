@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "An initial-substrate condition that removes a growth-phase boundary",
-      "summary": "A model-based check of when a stage of microbial growth ceases to appear."
+      "summary": "A model-based check of when a stage of microbial growth ceases to appear.",
+      "seo_title": "When initial substrate removes a growth-phase boundary"
     }
   },
   "reviewed": {

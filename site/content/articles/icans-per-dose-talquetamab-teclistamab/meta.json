@@ -14,7 +14,7 @@
     "en": {
       "title": "Which dose triggers ICANS? Reading the talquetamab and teclistamab labels dose by dose",
       "summary": "From the per-dose ICANS rates in the US prescribing information, I computed conditional and cumulative rates. For talquetamab the per-dose counts reach the overall count, and because it cannot be told whether they include recurrences, summed rates are only upper bounds. The biweekly schedule leaves ICANS up to day 7 unchanged and adds the day 10 dose.",
-      "seo_description": "Per-dose ICANS rates for talquetamab and teclistamab recalculated from the US labels: whether values include recurrences cannot be told, and biweekly talquetamab adds one dose's risk rather than delaying ICANS.",
+      "seo_description": "Per-dose ICANS rates for talquetamab and teclistamab from the US labels. Biweekly talquetamab adds one dose’s risk rather than delaying ICANS.",
       "seo_title": "ICANS rates by step-up dose"
     }
   },

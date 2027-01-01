@@ -14,7 +14,7 @@
     "en": {
       "title": "How firm is HR 0.27 in a machine-learned CLL high-benefit group?",
       "summary": "ASH 2026 abstract 4353 split 343 ELEVATE-TN patients by machine learning and reported an obinutuzumab add-on HR of 0.27 in the high-benefit group and 0.999 in the low-benefit group. From the confidence intervals the ratio of the high-benefit to low-benefit HR is 0.27 (0.11–0.69), interaction p = 0.0064. Searching the boundary on the same data yields a difference this large in 28.3% of null simulations. The abstract publishes the boundary equation but not the cohort on which it was optimized.",
-      "seo_description": "Testing HR 0.27 versus 1.0 in machine-learned CLL subgroups: interaction p = 0.0064 from printed CIs, and a null simulation showing how boundary search on the same data inflates the difference.",
+      "seo_description": "HR 0.27 versus 1.0 in machine-learned CLL subgroups: interaction p = 0.0064, and a null simulation of how boundary search inflates the difference.",
       "seo_title": "Machine-learned subgroups and HR 0.27"
     }
   },

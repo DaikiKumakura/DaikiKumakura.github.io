@@ -17,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0 # The sitemap takes the update date of each section page from the history.
+          filter: blob:none
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'

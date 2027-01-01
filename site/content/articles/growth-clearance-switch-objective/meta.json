@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "How does the objective weight affect when to switch from growth to clearance?",
-      "summary": "A one-switch model shows how the objective changes the choice between growth and clearance."
+      "summary": "A one-switch model shows how the objective changes the choice between growth and clearance.",
+      "seo_title": "Switching from growth to clearance: objective weights"
     }
   },
   "reviewed": {

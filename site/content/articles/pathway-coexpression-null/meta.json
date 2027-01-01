@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "What can a co-expression graph distinguish in pathway scoring?",
-      "summary": "Synthetic datasets with the same marginal distributions show what means and correlations can distinguish."
+      "summary": "Synthetic datasets with the same marginal distributions show what means and correlations can distinguish.",
+      "seo_title": "What a co-expression graph adds to pathway scoring"
     }
   },
   "reviewed": {

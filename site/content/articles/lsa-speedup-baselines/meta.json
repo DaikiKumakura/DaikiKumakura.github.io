@@ -14,7 +14,7 @@
     "en": {
       "title": "What do the \"22.7x and 72.4x\" speedups of Latent Sparse Attention compare? Reading per-layer speed and baselines from the paper's numbers",
       "summary": "The 22.7x and 72.4x of LSA are speeds of one attention layer at 10 million tokens for different models against different baselines. Whole-model speedups on a server are smaller, and relative to the sparse control for Qwen they range from 1.15x to 6.8x.",
-      "seo_description": "The 22.7x and 72.4x of Latent Sparse Attention (arXiv:2610.42147) were reread from the paper's numbers by model, baseline, unit of measurement, whole-model speedup, the indexer ceiling and the sample sizes behind the accuracy claims.",
+      "seo_description": "The 22.7x and 72.4x of Latent Sparse Attention (arXiv:2610.42147), reread by model, baseline, unit of measurement and whole-model speedup.",
       "seo_title": "Reading LSA's 22.7x and 72.4x"
     }
   },

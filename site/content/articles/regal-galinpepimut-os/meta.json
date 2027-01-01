@@ -14,7 +14,7 @@
     "en": {
       "title": "How far can the OS result of the REGAL trial of a WT1 vaccine in second-remission AML be read from the published numbers?",
       "summary": "From the announced numbers of the Phase 3 REGAL trial of galinpepimut-S (HR 0.59, p = 0.035, 80 events), I back-calculated the confidence interval and power and computed the spread of medians under heavy censoring and immortal time bias in landmark analyses.",
-      "seo_description": "From REGAL's announced numbers for galinpepimut-S, the HR 95% CI back-calculates to 0.36-0.96, with 66% power if the observed HR were true; medians vary widely and landmark analyses risk immortal time bias.",
+      "seo_description": "REGAL’s announced numbers for galinpepimut-S back-calculate to an HR 95% CI of 0.36–0.96, with 66% power if the observed HR were true.",
       "seo_title": "Reading REGAL OS from published numbers"
     }
   },

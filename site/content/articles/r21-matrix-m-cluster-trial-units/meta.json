@@ -14,7 +14,7 @@
     "en": {
       "title": "Reading the 54-village R21/Matrix-M trial through its analysis unit and infection endpoint",
       "summary": "From the abstract of a 54-village cluster-randomised trial, I calculated how many independent people the confidence intervals are worth, the role of the ICC and design effect, village-level intervals, odds versus prevalence ratios, and why infection and disease differ.",
-      "seo_description": "From the R21/Matrix-M seasonal mass vaccination trial abstract: effective sample size under design effects, village-level intervals, odds ratio versus prevalence reduction, and infection versus clinical malaria.",
+      "seo_description": "R21/Matrix-M mass vaccination trial: effective sample size under design effects, village-level intervals, and infection versus clinical malaria.",
       "seo_title": "R21 malaria trial: analysis unit"
     }
   },

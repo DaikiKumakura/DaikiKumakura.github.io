@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "Does T-cell abundance determine proximity to tumor cells in small-cell lung cancer?",
-      "summary": "An example holds the T-cell fraction fixed while varying proximity to tumor cells."
+      "summary": "An example holds the T-cell fraction fixed while varying proximity to tumor cells.",
+      "seo_title": "T-cell abundance versus tumor proximity in SCLC"
     }
   },
   "reviewed": {

@@ -10,11 +10,13 @@
   "locales": {
     "ja": {
       "title": "ダラキソンラシブ投与後のctDNA低下は画像奏効をどこまで説明できるか",
-      "summary": "分子指標の低下と画像奏効を同じ患者で照合する必要性を、仮想例の上下限で示す。"
+      "summary": "分子指標の低下と画像奏効を同じ患者で照合する必要性を、仮想例の上下限で示す。",
+      "seo_title": "ダラキソンラシブ：ctDNA低下は画像奏効を説明するか"
     },
     "en": {
       "title": "How much does ctDNA decline tell us about imaging response after daraxonrasib?",
-      "summary": "An illustrative bound shows what aggregate counts can establish about molecular and imaging response."
+      "summary": "An illustrative bound shows what aggregate counts can establish about molecular and imaging response.",
+      "seo_title": "Daraxonrasib: ctDNA decline and imaging response"
     }
   },
   "reviewed": {

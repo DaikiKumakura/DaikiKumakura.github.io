@@ -14,7 +14,7 @@
     "en": {
       "title": "How far MABEL assumptions move a T-cell engager starting dose: ternary-complex sensitivity in escalation cohorts",
       "summary": "Changing MABEL assumptions one at a time (E:T ratio, CD3 and target KD, receptor copies) in an equilibrium ternary-complex model, the fold change in starting dose was converted into cohorts saved or added under doubling, half-log and modified Fibonacci escalation.",
-      "seo_description": "The starting dose moved 9.7-fold for E:T 10:1 to 1:1 and 44-fold for a CD3 KD of 683 nM; receptor copies moved it under 10-fold. A 10-fold change is 2, 3-4, or 5-9 or 6 cohorts by scheme and counting rule.",
+      "seo_description": "The MABEL starting dose moved 9.7-fold from E:T 10:1 to 1:1 and 44-fold with a CD3 KD of 683 nM. What a 10-fold change means in dose cohorts.",
       "seo_title": "MABEL assumptions in escalation cohorts"
     }
   },

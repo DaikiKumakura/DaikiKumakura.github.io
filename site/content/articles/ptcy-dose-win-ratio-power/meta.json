@@ -14,7 +14,7 @@
     "en": {
       "title": "How much can a win ratio detect between PTCy 25 and 50 mg/kg?",
       "summary": "I simulated the hierarchical win ratio of NCT07972640 under assumed rates. With 306 patients, power was 27% for toxicity gains alone, 12% for 5 points less death alone and 59% for both. Death decided about one-third of pairs, diluting a death-only win ratio of 1.39 to 1.12.",
-      "seo_description": "Simulation of the hierarchical win ratio in a phase 3 trial of PTCy 25 vs 50 mg/kg: power with 306 patients and how much of the ratio death versus lower components decide.",
+      "seo_description": "The hierarchical win ratio in a phase 3 trial of PTCy 25 vs 50 mg/kg, simulated: power with 306 patients and how much death versus other parts decide.",
       "seo_title": "Win ratio power in a PTCy dose trial"
     }
   },

@@ -7,7 +7,6 @@ from markupsafe import Markup, escape
 import json
 import re
 import sys
-import unicodedata
 from datetime import date, datetime, timezone
 from urllib.parse import urljoin
 
@@ -20,7 +19,7 @@ LEGACY_REDIRECTS = {'japanese.html':'index.html', 'publication_jpn.html':'public
 LEGACY_REDIRECTS.update({f'{language}/{old}.html':new for language in ('ja','en') for old,new in LEGACY_PAGES.items()})
 LEGACY_REDIRECTS['writing/warfarin-pkpd-en.html'] = 'writing/warfarin-pkpd.html'
 # Documentation sites published under this domain by other repositories (pkgdown) with their own sitemaps.
-EXTRA_SITEMAPS = ('rsemflow/sitemap.xml', 'pkident/sitemap.xml', 'retiaudit/sitemap.xml', 'rsemverse/sitemap.xml', 'bulkdeconv/sitemap.xml', 'bayespk/sitemap.xml', 'geneticPoS/sitemap.xml', 'pkpdspace/sitemap.xml')
+EXTRA_SITEMAPS = ('rsemflow/sitemap.xml', 'pkident/sitemap.xml', 'retiaudit/sitemap.xml', 'rsemverse/sitemap.xml', 'bulkdeconv/sitemap.xml', 'bayespk/sitemap.xml', 'geneticPoS/sitemap.xml', 'geneticValidity/sitemap.xml', 'pkpdspace/sitemap.xml')
 # Reference pages (tools, glossary terms, catalogs): one folder per page in content/reference,
 # written in both languages. English is the default file name, Japanese ends in -ja.
 REFERENCE_KINDS = {'policy': 'about', 'tool': 'tools', 'term': 'glossary', 'catalog': 'catalog'}
@@ -62,6 +61,7 @@ RECENT_ON_HOME = 3
 FEED_SIZE = 50
 BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE / '.deps'))
+from seo import display_width, search_title
 import markdown
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
@@ -226,6 +226,13 @@ def render_body(article, lang):
         body = ''.join(parts)
     parser = markdown.Markdown(extensions=['fenced_code', 'tables', 'toc', 'attr_list'])
     rendered = parser.convert(body)
+    # An attribute such as the alt text of a figure takes plain text: markup there would end the tag.
+    def plain_math(match):
+        tex = math_fragments[int(match[1])][2:-2].strip()
+        for command, character in {r'\ge': '≥', r'\le': '≤', r'\times': '×'}.items():
+            tex = re.sub(re.escape(command) + r'(?![a-zA-Z])\s*', character, tex)
+        return tex
+    rendered = re.sub(r'="[^"]*MATHPLACEHOLDER\d+END[^"]*"', lambda m: re.sub(r'MATHPLACEHOLDER(\d+)END', plain_math, m[0]), rendered)
     for i, fragment in enumerate(math_fragments):
         rendered = rendered.replace(f'MATHPLACEHOLDER{i}END', '<span class="math">' + fragment + '</span>')
     from citations import link_numbered_references
@@ -278,10 +285,6 @@ def add_image_attributes(body, article):
         count += 1
         return re.sub(r'\s*/?>$', extra + ' />', tag, count=1)
     return re.sub(r'<img\b[^>]*\bsrc="([^"]+)"[^>]*>', attributes, body)
-
-def display_width(text):
-    """Width in half-width cells: full-width (CJK) characters count twice."""
-    return sum(2 if unicodedata.east_asian_width(c) in 'WF' else 1 for c in text)
 
 def load_reference(content, article_slugs):
     """Reference pages: interactive tools, glossary terms and catalogs, each in Japanese and English."""
@@ -351,11 +354,11 @@ def seo_warnings(entries, site_name):
     """Advisory checks of search-result text; they never fail a build.
 
     A title is cut at about 60 half-width cells and a description at about 160, so
-    the effective title (seo_title, or the title plus the site name) is measured."""
+    the effective title (seo.search_title) is measured."""
     notes = []
     for a in entries:
         for lang, data in a['meta']['locales'].items():
-            title = data.get('seo_title') or f"{data['title']} | {site_name}"
+            title = search_title(data, site_name)
             description = data.get('seo_description') or data['summary']
             where = f"{a['slug']}/{lang}"
             if display_width(title) > 60:

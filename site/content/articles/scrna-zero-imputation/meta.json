@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "Does filling single-cell RNA zeros preserve treatment effects?",
-      "summary": "Paired monocytes from eight donors show how one zero-filling rule changes treatment contrasts after count thinning."
+      "summary": "Paired monocytes from eight donors show how one zero-filling rule changes treatment contrasts after count thinning.",
+      "seo_title": "Does imputing scRNA-seq zeros preserve treatment effects?"
     }
   },
   "reviewed": {

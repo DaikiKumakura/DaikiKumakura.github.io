@@ -14,7 +14,7 @@
     "en": {
       "title": "How far did 26 Phase 1 patients constrain Phase 3? Daraxonrasib response and survival in public data",
       "summary": "From the 26 second-line patients (9 responders) of the daraxonrasib Phase 1 cohort, I checked retrospectively how far the response rate and survival in the RAS G12 population of the Phase 3 trial RASolute 302 were constrained. When the shift between trials is large, enlarging the cohort barely narrows the predictive interval.",
-      "seo_description": "A retrospective check of Phase 3 ORR and median PFS and OS against predictive intervals from the 26-patient daraxonrasib Phase 1 cohort, with a simulation of the value of a larger cohort.",
+      "seo_description": "Daraxonrasib phase 3 ORR, PFS and OS checked against predictive intervals from the 26-patient phase 1 cohort, and the value of a larger cohort.",
       "seo_title": "How far did 26 Phase 1 patients constrain Phase 3?"
     }
   },

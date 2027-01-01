@@ -16,7 +16,8 @@
     "en": {
       "title": "When is a surrogate for PK/PD simulation outputs worth using?",
       "seo_title": "Adopting a surrogate for PK/PD simulation",
-      "summary": "Boosted trees against a quadratic regression on virtual drugs for two PD mechanisms, judged by a pre-set rule: accuracy, speed and the limits of the range check."
+      "summary": "Boosted trees against a quadratic regression on virtual drugs for two PD mechanisms, judged by a pre-set rule: accuracy, speed and the limits of the range check.",
+      "seo_description": "Boosted trees against quadratic regression on virtual drugs for two PD mechanisms, judged by a pre-set rule: accuracy, speed and range-check limits."
     }
   },
   "english": {

@@ -14,7 +14,7 @@
     "en": {
       "title": "Can concentration explain teclistamab's restart rules after a dose delay? Comparing the weekly and every-2-weeks cutoffs with a public-data PK model",
       "summary": "Whether the days after which teclistamab step-up dosing must restart (28 and 56 days after weekly dosing, 63 and 112 days after dosing every 2 weeks) match the time for serum concentration to return to the step-up troughs, examined with a two-compartment model built from label and abstract values.",
-      "seo_description": "In a PK model built from public values, the every-2-weeks cutoffs match a concentration criterion, while the weekly 28 and 56 days are conservative by concentration alone. Clearance during a delay can halve the times.",
+      "seo_description": "A PK model from public values: the every-2-weeks restart cutoffs match a concentration criterion; the weekly ones are conservative by concentration alone.",
       "seo_title": "Teclistamab restart cutoffs checked by concentration"
     }
   },

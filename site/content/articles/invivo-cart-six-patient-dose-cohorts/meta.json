@@ -14,7 +14,7 @@
     "en": {
       "title": "How much six-patient dose cohorts can say about in vivo CAR-T dose response",
       "summary": "I checked LB2501's dose-level data (DL1 0/6, DL2 6/6) in company filings and computed exact confidence intervals, power for two six-patient cohorts and monotone Bayesian models. The true response rate behind 6/6 could be anywhere from 54% to 100%. Even if DL3 also gives 6/6, the posterior probability that 1×10⁹ TU is the candidate recommended dose stays at 0.54.",
-      "seo_description": "LB2501 in vivo CAR-T six-patient dose cohorts checked in primary sources: Clopper–Pearson intervals, power to detect dose differences and a monotone Bayesian model for the recommended dose.",
+      "seo_description": "LB2501 in vivo CAR-T: Clopper–Pearson intervals for six-patient dose cohorts, power to detect dose differences and a monotone Bayesian model.",
       "seo_title": "In vivo CAR-T six-patient cohorts"
     }
   },

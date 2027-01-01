@@ -14,7 +14,7 @@
     "en": {
       "title": "Counting step-up doses as independent: how far does p = 0.039 move at the patient level?",
       "summary": "The CRS comparison in ASH 2026 abstract 6177 (30/78 vs 10/48 doses, p = 0.039) (a secondary outcome) re-examined with design effects and beta-binomial simulation. At ICC 0 it stays at 0.039; for ICC 0.1 to 0.5 the p-value becomes 0.056 to 0.13, and up to 0.24 if doses per patient are skewed.",
-      "seo_description": "CRS in patients on antihypertensives (30/78 vs 10/48 doses, p = 0.039) rechecked for within-patient correlation: p rises to 0.056-0.13 for ICC 0.1-0.5. Design effect and simulation.",
+      "seo_description": "CRS on antihypertensives (30/78 vs 10/48 doses, p = 0.039), rechecked for within-patient correlation: p rises to 0.056–0.13 for ICC 0.1–0.5.",
       "seo_title": "Dose-level p-values and within-patient correlation"
     }
   },

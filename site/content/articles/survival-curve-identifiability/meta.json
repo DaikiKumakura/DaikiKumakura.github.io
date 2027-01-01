@@ -14,7 +14,7 @@
     "en": {
       "title": "The same survival curve does not imply the same patient population: what a Kaplan–Meier curve does and does not determine",
       "summary": "How much of patient heterogeneity and dose response a population Kaplan–Meier curve determines, examined with gamma-frailty simulations, a public individual-level colon cancer adjuvant trial (survival::colon), IPDfromKM reconstruction and Emax profile likelihoods.",
-      "seo_description": "Different patient models with one population survival curve, an HR barely changed by adjustment, reconstruction that cannot recover covariates, and ED50 identifiability with one or two dose arms.",
+      "seo_description": "Different patient models with one population survival curve: why reconstruction cannot recover covariates, and ED50 with one or two dose arms.",
       "seo_title": "What a Kaplan–Meier curve determines"
     }
   },

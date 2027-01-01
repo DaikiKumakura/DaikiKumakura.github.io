@@ -14,7 +14,7 @@
     "en": {
       "title": "How the effect in the paediatric semaglutide trial STEP Young changes with measure and time point",
       "summary": "Using only the NEJM abstract and the sponsor's announcement, I checked how the effect looks under differences versus ratios of BMI change, weeks 68 and 104, category proportions versus odds ratios, different estimands, and a weight conversion under assumed height growth.",
-      "seo_description": "In the STEP Young abstract, the wider week-104 difference reflects placebo BMI rise, category figures are model estimates, and BMI change maps to weight only via assumed height growth.",
+      "seo_description": "STEP Young abstract: the wider week-104 difference reflects placebo BMI rise, and BMI change maps to weight only via assumed height growth.",
       "seo_title": "STEP Young: effect size by measure and window"
     }
   },

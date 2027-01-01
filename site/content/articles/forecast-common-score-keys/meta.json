@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "Does matching forecast sites and dates change the ranking for dissolved oxygen?",
-      "summary": "Three dissolved-oxygen forecasts are compared on the same sites, forecast origins, and target timestamps."
+      "summary": "Three dissolved-oxygen forecasts are compared on the same sites, forecast origins, and target timestamps.",
+      "seo_title": "Dissolved oxygen forecasts: ranking on matched sites"
     }
   },
   "source_language": "ja",

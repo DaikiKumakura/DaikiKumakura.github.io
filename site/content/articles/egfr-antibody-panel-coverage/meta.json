@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "What does the complete-coverage count tell us about an EGFR variant panel?",
-      "summary": "Aggregate pan-panel binding counts bound mean target coverage in an EGFR variant screen."
+      "summary": "Aggregate pan-panel binding counts bound mean target coverage in an EGFR variant screen.",
+      "seo_title": "Reading complete coverage in an EGFR variant panel"
     }
   },
   "reviewed": {

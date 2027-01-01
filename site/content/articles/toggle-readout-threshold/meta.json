@@ -14,7 +14,8 @@
     },
     "en": {
       "title": "Does a shift in the readout threshold establish a shift in state switching?",
-      "summary": "A change in signal gain can produce different observed thresholds for the same underlying response."
+      "summary": "A change in signal gain can produce different observed thresholds for the same underlying response.",
+      "seo_title": "Does a readout threshold shift mean state switching moved?"
     }
   },
   "reviewed": {

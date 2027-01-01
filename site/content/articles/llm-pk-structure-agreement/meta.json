@@ -7,7 +7,8 @@
     },
     "en": {
       "title": "What does agreement measure when an LLM selects a pharmacokinetic model?",
-      "summary": "Two pharmacokinetic model-search benchmarks illustrate the difference between structure recovery and literature agreement."
+      "summary": "Two pharmacokinetic model-search benchmarks illustrate the difference between structure recovery and literature agreement.",
+      "seo_title": "What agreement measures when an LLM picks a PK model"
     }
   },
   "source_language": "ja",
