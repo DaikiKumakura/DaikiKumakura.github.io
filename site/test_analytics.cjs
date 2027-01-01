@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const code = fs.readFileSync(__dirname + '/assets/analytics.js', 'utf8');
-function page(saved = null, hostname = 'daikikumakura.github.io', blockedStorage = false) {
+function page(saved = null, hostname = 'daikikumakura.github.io', blockedStorage = false, referrer = 'https://www.google.com/search?q=private-query', search = '') {
   const tags = [], cookies = [], elements = {};
   const state = {value: saved, reloads: 0};
   for (const name of ['analytics-notice', 'analytics-allow', 'analytics-decline', 'analytics-settings']) {
@@ -10,13 +10,30 @@ function page(saved = null, hostname = 'daikikumakura.github.io', blockedStorage
   }
   const document = {currentScript: {dataset: {measurementId: 'G-JCF6NTYHW3'}},
     getElementById: id => elements[id], createElement: () => ({}),
-    head: {appendChild: tag => tags.push(tag)}, referrer: 'https://www.google.com/search?q=private-query'};
+    head: {appendChild: tag => tags.push(tag)}, referrer};
   Object.defineProperty(document, 'cookie', {set: value => cookies.push(value)});
   const context = {document, window: {}, URL, Date,
-    location: {hostname, protocol: 'https:', origin: 'https://' + hostname, pathname: '/writing/example.html', reload: () => state.reloads++},
+    location: {hostname, search, protocol: 'https:', origin: 'https://' + hostname, pathname: '/writing/example.html', reload: () => state.reloads++},
     localStorage: {getItem() {if (blockedStorage) throw Error(); return state.value;}, setItem(_, value) {if (blockedStorage) throw Error(); state.value = value;}}};
   vm.runInNewContext(code, context);
   return {context, elements, tags, cookies, state};
+}
+for (const [ref, query, expected] of [
+  ['https://claude.ai/chat/private-id', '', 'claude'],
+  ['', '?utm_source=chatgpt.com&prompt=private-id', 'chatgpt'],
+  ['https://gemini.google.com/app/private-id', '', 'gemini'],
+  ['https://www.perplexity.ai/search/private-id', '', 'perplexity'],
+  ['https://copilot.microsoft.com/chats/private-id', '', 'copilot'],
+  ['https://grok.com/chat/private-id', '', 'grok'],
+  ['https://daikikumakura.github.io/', '?utm_source=chatgpt.com', null],
+  ['https://claude.ai.example.org/', '?utm_source=private-id', null]
+]) {
+  const referral = page('granted', undefined, false, ref, query);
+  const events = referral.context.window.dataLayer.filter(x => x[0] === 'event');
+  assert.equal(events.length, expected ? 1 : 0);
+  if (expected) assert.equal(events[0][1], 'ai_referral_' + expected);
+  assert.doesNotMatch(JSON.stringify(referral.context.window.dataLayer), /private-id/);
+  assert.equal(page('denied', undefined, false, ref, query).tags.length, 0);
 }
 const fresh = page();
 assert.equal(fresh.tags.length, 0);

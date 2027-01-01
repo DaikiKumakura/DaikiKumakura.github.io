@@ -1,0 +1,36 @@
+{
+  "kind": "term",
+  "updated": "2027-01-01",
+  "math": false,
+  "related_articles": [
+    "tumor-dropout-sensitivity",
+    "ich-m15-model-risk-dose-analyses",
+    "tgi-growth-model-misspecification"
+  ],
+  "locales": {
+    "en": {
+      "title": "Sensitivity analysis vs uncertainty analysis",
+      "summary": "Uncertainty analysis asks how widely predictions vary. Sensitivity analysis asks how an input or assumption changes a prediction or contributes to that variation.",
+      "seo_title": "Sensitivity analysis vs uncertainty analysis",
+      "seo_description": "A two-input example shows why the steepest slope can contribute less than 1% of prediction variance and when a sensitivity ranking changes.",
+      "faq": [
+        {
+          "q": "Is the steepest slope always the largest source of uncertainty?",
+          "a": "No. A large slope has little impact on prediction variance when its input is known precisely."
+        }
+      ]
+    },
+    "ja": {
+      "title": "感度解析と不確実性解析の違い",
+      "summary": "不確実性解析は予測がどれだけばらつくかを調べる。感度解析は入力や仮定が予測をどう変えるか、ばらつきにどれだけ寄与するかを調べる。",
+      "seo_title": "感度解析と不確実性解析の違い",
+      "seo_description": "不確実性解析は予測がどれだけばらつくかを調べる。感度解析は入力や仮定が予測をどう変えるか、ばらつきにどれだけ寄与するかを調べる。",
+      "faq": [
+        {
+          "q": "傾きが最も急な入力が不確実性の最大の原因ですか。",
+          "a": "入力が精密に分かっていれば、傾きが大きくても予測の分散への寄与は小さくなりえます。"
+        }
+      ]
+    }
+  }
+}

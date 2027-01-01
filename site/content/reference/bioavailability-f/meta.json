@@ -3,7 +3,9 @@
   "updated": "2027-01-01",
   "math": false,
   "related_articles": [
-    "warfarin-pkpd"
+    "warfarin-pkpd",
+    "camizestrant-formulation-food",
+    "amivantamab-iv-sc"
   ],
   "locales": {
     "en": {
@@ -23,6 +25,10 @@
         {
           "q": "Does lower peak concentration mean lower bioavailability?",
           "a": "Slower absorption can lower the peak without changing the fraction reaching systemic circulation. Compare AUC under appropriate conditions."
+        },
+        {
+          "q": "Can absorption be complete when bioavailability is low?",
+          "a": "Yes. In a simple oral model the fraction absorbed is multiplied by the fractions escaping intestinal and hepatic loss. If all drug is absorbed and only half escapes those losses, absolute bioavailability is 50%."
         }
       ]
     },
@@ -43,6 +49,10 @@
         {
           "q": "ピークが低ければバイオアベイラビリティも低いか？",
           "a": "吸収が遅いと、全身循環に到達する割合が同じでもピークが低くなり得る。適切な条件を揃えてAUCを比較する。"
+        },
+        {
+          "q": "吸収率が高くてもバイオアベイラビリティは低くなりますか。",
+          "a": "経口投与の単純なモデルでは、吸収率に腸管と肝臓での消失を免れる割合を掛けます。全量が吸収されても、両方を通過して未変化体として全身循環に届く割合が半分なら、絶対バイオアベイラビリティは50%です。"
         }
       ]
     }

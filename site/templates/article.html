@@ -23,6 +23,6 @@
 </section>{% endif %}
 <p class="notice disclaimer">{% if lang == 'ja' %}個人の見解であり、所属組織を代表しません。公開情報とシミュレーションのみに基づき、医療上の助言ではありません。用量・用法に関する記述を臨床判断に使わないでください。記事内の「レビュー」はAIによる自己点検を含み、人間の査読ではありません。{% else %}Personal views; not those of any employer. Based only on public information and simulation, and not medical advice. Do not use statements about dose or regimen for clinical decisions. Any “review” mentioned includes AI-based self-checks and is not human peer review.{% endif %}</p>
 <p><a href="{{ root }}{{ writing_index }}">{{ '記事一覧へ' if lang == 'ja' else ui.back }}</a></p>
-<aside class="cite" lang="en" aria-labelledby="cite-this"><p id="cite-this">Cite this article</p>{% set citation_text, citation_url = cite.rsplit(' ', 1) %}<p>{{ citation_text }} <a href="{{ citation_url }}">{{ citation_url }}</a></p></aside>
+<aside class="cite" lang="{{ lang }}" aria-labelledby="cite-this"><p id="cite-this">{{ 'この記事の引用' if lang == 'ja' else 'Cite this article' }}</p>{% set citation_text, citation_url = cite.rsplit(' ', 1) %}<p>{{ citation_text }} <a href="{{ citation_url }}">{{ citation_url }}</a></p></aside>
 </article>
 {% endblock %}

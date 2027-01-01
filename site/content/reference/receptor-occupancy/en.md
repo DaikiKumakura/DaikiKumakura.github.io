@@ -13,3 +13,7 @@ Occupancy is a step between the concentration and the pharmacological effect. It
 ## On this site
 
 The [mosunetuzumab reimplementation](../writing/mosunetuzumab-public-pk-en.html) includes the CD20 binding equation with competitive binding and separates the steps from dose to PK, from PK to occupancy and from occupancy to cytokine release syndrome, reporting what public information supports at each step.
+
+## References
+
+- [100 years of modelling ligand–receptor binding and response.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/)

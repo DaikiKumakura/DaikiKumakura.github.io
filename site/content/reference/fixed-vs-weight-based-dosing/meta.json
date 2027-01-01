@@ -7,7 +7,10 @@
     "zongertinib-weight-dosing",
     "fixed-vs-weight-dosing",
     "tarlatamab-summary-pk",
-    "tcell-engager-regimen-design"
+    "tcell-engager-regimen-design",
+    "neonatal-phenobarbital-weight-dosing",
+    "rezetecan-weight-policy",
+    "sc-nivolumab-weight-based-comparator"
   ],
   "locales": {
     "en": {

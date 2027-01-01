@@ -436,6 +436,12 @@ class BuildTests(unittest.TestCase):
    self.assertIn('<meta name="citation_language" content="'+lang+'">',page);self.assertIn('<meta name="citation_abstract_html_url" content="'+build.SITE_URL+'writing/'+name+'">',page)
    self.assertIn('<meta name="DC.creator" content="Daiki Kumakura">',page)
    self.assertIn('href="../glossary/sample-term'+('' if lang=='en' else '-ja')+'.html">'+term_title+'<',page)
+   term='glossary/sample-term'+('' if lang=='en' else '-ja')+'.html'
+   for path in ('writing/'+name,term):
+    cite=self.text(path).split('<aside class="cite"',1)[1].split('</aside>',1)[0]
+    self.assertIn('lang="'+lang+'"',cite)
+    self.assertIn('href="'+build.SITE_URL+path+'"',cite)
+    if path==term:self.assertIn('<em>'+term_title+'</em>',cite)
    self.assertIn('"@type": "DefinedTerm"',page.replace('"@type":"DefinedTerm"','"@type": "DefinedTerm"'))
   # An article that no term lists has no glossary section.
   self.assertNotIn('related-terms',self.text('writing/japanese-note.html'))

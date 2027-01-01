@@ -5,7 +5,9 @@
   "related_articles": [
     "nimotuzumab-poppk",
     "warfarin-pkpd",
-    "mosunetuzumab-public-pk"
+    "mosunetuzumab-public-pk",
+    "poppk-sparse-nlme-recovery",
+    "neonatal-phenobarbital-weight-dosing"
   ],
   "locales": {
     "en": {
@@ -25,6 +27,10 @@
         {
           "q": "Can sparse data estimate every PK parameter?",
           "a": "The sampling times determine what is estimable. Many late samples can inform clearance but may leave absorption and early distribution weakly identified."
+        },
+        {
+          "q": "How does an individual estimate differ from a population prediction?",
+          "a": "A typical prediction uses the population parameters and recorded covariates. An individual prediction can also use the observed concentrations for that person. With sparse measurements, the estimate may remain close to the population prediction."
         }
       ]
     },
@@ -45,6 +51,10 @@
         {
           "q": "疎な採血で全PKパラメータを推定できるか？",
           "a": "何を推定できるかは採血時点で決まる。遅い時点の測定が多ければクリアランスの情報は得られても、吸収や早期分布は識別しにくい場合がある。"
+        },
+        {
+          "q": "集団の予測と個人の予測はどう違いますか。",
+          "a": "典型的な予測には集団パラメータと共変量を使います。個人の予測にはその人の濃度測定値も使えます。測定点が少ないと、個人の推定値が集団の予測に近くなることがあります。"
         }
       ]
     }

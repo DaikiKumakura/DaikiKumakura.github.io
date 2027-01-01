@@ -4,7 +4,9 @@
   "math": false,
   "related_articles": [
     "tcell-engager-regimen-design",
-    "tarlatamab-summary-pk"
+    "tarlatamab-summary-pk",
+    "enchant-half-life",
+    "pembrolizumab-sc-label-halflife"
   ],
   "locales": {
     "en": {
@@ -20,6 +22,10 @@
         {
           "q": "Does a longer half-life mean a longer dosing interval is possible?",
           "a": "It makes it possible to keep the trough within range with a longer interval, but whether a longer interval is acceptable depends on the peak, the trough and the exposure–response relationship."
+        },
+        {
+          "q": "Does a half-life specify the duration of an effect?",
+          "a": "A concentration can fall by half while remaining above a response threshold. In a simple exponential decline, a starting concentration four times the threshold reaches it after two half-lives. A delayed response may follow a different time course."
         }
       ]
     },
@@ -36,6 +42,10 @@
         {
           "q": "半減期が長ければ、投与間隔を長くできますか。",
           "a": "トラフを範囲内に保ったまま間隔を長くしやすくなります。ただし、間隔を長くしてよいかは、ピーク、トラフ、曝露反応の関係で決まります。"
+        },
+        {
+          "q": "半減期は効果の持続時間ですか。",
+          "a": "濃度が半分になっても作用の閾値を上回る場合があります。単純な指数減衰で初期濃度が閾値の4倍なら、閾値に達するのは半減期の2倍の時間が経過した時点です。反応が遅れて現れる場合は経過が異なります。"
         }
       ]
     }

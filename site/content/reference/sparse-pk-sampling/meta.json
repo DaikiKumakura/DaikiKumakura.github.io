@@ -1,9 +1,12 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
-    "nimotuzumab-poppk"
+    "nimotuzumab-poppk",
+    "poppk-sparse-nlme-recovery",
+    "dose-proportionality-sparse-sampling",
+    "theoph-sparse-thinning-real-data"
   ],
   "locales": {
     "en": {

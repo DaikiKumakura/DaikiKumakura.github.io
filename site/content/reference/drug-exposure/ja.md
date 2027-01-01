@@ -1,9 +1,9 @@
-薬物曝露（exposure）は、体内にある薬物の量を時間を通して表す尺度で、通常は濃度からAUC、Cmax、Ctrough、平均濃度として要約する。用量は投与した量で、曝露はその結果である。同じ用量でも、患者によって曝露は異なる。
+薬物曝露（exposure）は、血液や血漿中の薬物濃度の時間推移を表す尺度で、通常は濃度からAUC、Cmax、Ctrough、平均濃度として要約する。用量は投与した量で、曝露はその結果である。同じ用量でも、患者によって曝露は異なる。
 
 ## 定義
 
 - **用量：** 投与した量。たとえば200 mg、2 mg/kg。
-- **曝露：** 投与後の濃度–時間プロファイルと、それを要約する指標。累積の曝露は[AUC](auc-area-under-the-curve-ja.html)、ピークは[Cmax](cmax-peak-concentration-ja.html)、投与間隔内の最低濃度は[Ctrough](ctrough-trough-concentration-ja.html)、そして平均濃度である。
+- **曝露：** 投与後の濃度–時間プロファイルと、それを要約する指標。累積の曝露は[AUC](auc-area-under-the-curve-ja.html)、ピークは[Cmax](cmax-peak-concentration-ja.html)、次回投与直前の濃度は[Ctrough](ctrough-trough-concentration-ja.html)、そして平均濃度である。
 
 曝露は通常、血漿または血清で測る。作用部位の濃度や非結合型の割合は、それと異なることがある。[非結合型薬物濃度](unbound-drug-concentration-ja.html)を参照。
 
@@ -32,3 +32,4 @@
 ## 参照
 
 - [FDA. Exposure–Response Relationships. 2003.](https://www.fda.gov/media/71277/download)
+- [FDA. Bioavailability Studies Submitted in NDAs or INDs, PDF p. 30 (2022).](https://www.fda.gov/media/121311/download#page=30)

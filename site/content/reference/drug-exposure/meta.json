@@ -1,15 +1,19 @@
 {
   "kind": "term",
-  "updated": "2026-11-14",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
     "fixed-vs-weight-dosing",
-    "tarlatamab-summary-pk"
+    "tarlatamab-summary-pk",
+    "taletrectinib-food",
+    "dato-dxd-dose-intensity",
+    "amivantamab-iv-sc",
+    "zongertinib-weight-dosing"
   ],
   "locales": {
     "en": {
       "title": "Drug exposure (AUC, Cmax, Ctrough)",
-      "summary": "Drug exposure is how much drug is in the body over time, summarized by AUC, Cmax, Ctrough or an average concentration. The same dose gives different exposure in different patients.",
+      "summary": "Dose is the amount administered. Systemic exposure describes the resulting concentration over time. Two people can receive the same dose and have different AUC, Cmax or Ctrough.",
       "seo_title": "Drug exposure in PK: AUC, Cmax, Ctrough explained",
       "seo_description": "What drug exposure means in pharmacokinetics: how it differs from dose, how AUC, Cmax and Ctrough summarize it, and why it varies between patients.",
       "faq": [
@@ -29,7 +33,7 @@
     },
     "ja": {
       "title": "薬物曝露（AUC、Cmax、Ctrough）",
-      "summary": "薬物曝露は、体内の薬物の量を時間を通して表す尺度で、AUC、Cmax、Ctrough、平均濃度で要約する。同じ用量でも、患者によって曝露は異なる。",
+      "summary": "用量は投与した量で、全身曝露はその結果として生じる血中濃度の時間推移を表す。同じ用量でもAUC、Cmax、Ctroughは人によって異なりうる。",
       "seo_title": "薬物曝露とは：AUC・Cmax・Ctroughの違いと個人差",
       "seo_description": "薬物動態での曝露（exposure）の意味を説明する。用量との違い、AUC・Cmax・Ctroughでの要約、患者によって曝露が異なる理由、曝露反応解析での使い方。",
       "faq": [

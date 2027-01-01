@@ -1,0 +1,36 @@
+{
+  "kind": "term",
+  "updated": "2027-01-01",
+  "math": false,
+  "related_articles": [
+    "immune-outcome-validation",
+    "on-treatment-immune-change",
+    "sirna-response-selection"
+  ],
+  "locales": {
+    "en": {
+      "title": "TPM vs counts in RNA-seq",
+      "summary": "Counts describe assigned fragments. TPM measures relative abundance after correcting for transcript length. Equal counts can give different TPM values.",
+      "seo_title": "TPM vs counts in RNA-seq",
+      "seo_description": "Counts describe assigned fragments. TPM measures relative abundance after correcting for transcript length. Equal counts can give different TPM values.",
+      "faq": [
+        {
+          "q": "Can I recover counts from TPM alone?",
+          "a": "No. Multiplying every count by ten leaves TPM unchanged. Recovering the original scale requires additional information about the library and the lengths used."
+        }
+      ]
+    },
+    "ja": {
+      "title": "RNA-seqのTPMとカウントの違い",
+      "summary": "カウントは割り当てた断片数、TPMは転写産物の長さを補正した相対量を示す。同じカウントでもTPMは異なりうる。",
+      "seo_title": "RNA-seqのTPMとカウントの違い",
+      "seo_description": "カウントは割り当てた断片数、TPMは転写産物の長さを補正した相対量を示す。同じカウントでもTPMは異なりうる。",
+      "faq": [
+        {
+          "q": "TPMだけからカウントに戻せますか。",
+          "a": "戻せません。全カウントを10倍にしてもTPMは変わりません。元の尺度に戻すにはライブラリの規模や計算に使った長さなどの情報が必要です。"
+        }
+      ]
+    }
+  }
+}

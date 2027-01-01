@@ -1,9 +1,9 @@
-Drug exposure is a measure of how much drug is present in the body over time, usually summarized from concentrations as AUC, Cmax, Ctrough or an average concentration. The dose is the amount given; the exposure is what results, and it differs between patients who receive the same dose.
+Systemic exposure describes the drug concentration in blood or plasma over time, usually summarized from concentrations as AUC, Cmax, Ctrough or an average concentration. The dose is the amount given; the exposure is what results, and it differs between patients who receive the same dose.
 
 ## Definition
 
 - **Dose:** the amount administered, for example 200 mg or 2 mg/kg.
-- **Exposure:** the concentration–time profile that follows, and the metrics that summarize it: [AUC](auc-area-under-the-curve.html) for cumulative exposure, [Cmax](cmax-peak-concentration.html) for the peak, [Ctrough](ctrough-trough-concentration.html) for the lowest concentration within an interval, and the average concentration.
+- **Exposure:** the concentration–time profile that follows, and the metrics that summarize it: [AUC](auc-area-under-the-curve.html) for cumulative exposure, [Cmax](cmax-peak-concentration.html) for the peak, [Ctrough](ctrough-trough-concentration.html) for the concentration immediately before the next dose, and the average concentration.
 
 Exposure is usually measured in plasma or serum. The concentration at the site of action, and the unbound fraction, may differ from it; see [unbound drug concentration](unbound-drug-concentration.html).
 
@@ -32,3 +32,4 @@ With the same dose, exposure depends on clearance and volume of distribution, an
 ## References
 
 - [FDA. Exposure–Response Relationships. 2003.](https://www.fda.gov/media/71277/download)
+- [FDA. Bioavailability Studies Submitted in NDAs or INDs, PDF p. 30 (2022).](https://www.fda.gov/media/121311/download#page=30)

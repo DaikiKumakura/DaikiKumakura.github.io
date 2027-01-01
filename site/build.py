@@ -41,6 +41,10 @@ REFERENCE_TOPICS = (
     ('tox', 'Toxicokinetics and safety', '毒性動態と安全性',
      frozenset(('exposure-margin toxicokinetics '
                 'noael quantitative-systems-toxicology').split())),
+    ('rna', 'RNA sequencing and expression', 'RNAシーケンスと発現量',
+     frozenset(('tpm-vs-counts', 'pseudobulk'))),
+    ('models', 'Mathematical biology and model analysis', '数理生物学とモデル解析',
+     frozenset(('monod-vs-logistic-growth', 'sensitivity-vs-uncertainty'))),
     ('qsp', 'QSP and model-informed development', 'QSPとモデルに基づく開発',
      frozenset(('pharmacometrics qoi-cou qsp robust-mixture-prior t-cell-engager target-mediated-drug-disposition virtual-populations '
                 'model-informed-drug-development qsp-model-validation tumor-growth-inhibition').split())),
@@ -457,17 +461,12 @@ def build(project=BASE, preview=False, strict_translations=False):
         if slug in published
     ]
     def cite_text(m,title,file):
-        english=m['locales'].get('en') or m.get('english')
-        citation_title=english['title'] if english else title
-        citation_title=citation_title.rstrip('. ')
-        language_note=' [Article in Japanese]' if 'en' not in m['locales'] else ''
-        if 'en' in m['locales']:
-            file=file.removesuffix('-ja.html').removesuffix('-en.html').removesuffix('.html')+('' if m['source_language']=='en' else '-en')+'.html'
-        punctuation='' if not language_note and citation_title.endswith(('?', '!')) else '.'
+        citation_title=title.rstrip('. ')
+        punctuation='' if citation_title.endswith(('?', '!', '？', '！', '。')) else '.'
         # APA 7 blog post: Author. (Year, Month Day). *Title* [Description]. Site name. URL
         when=date.fromisoformat(m['date'][:10])
         dated=f"{when.year}, {when.strftime('%B')} {when.day}"
-        return Markup(f"Kumakura, D. ({dated}). <i>{escape(citation_title)}</i>{escape(language_note)}{punctuation} daikikumakura.github.io. {escape(SITE_URL)}writing/{escape(file)}")
+        return Markup(f"Kumakura, D. ({dated}). <i>{escape(citation_title)}</i>{punctuation} daikikumakura.github.io. {escape(SITE_URL)}writing/{escape(file)}")
     def glossary_terms(slug,language):
         """Glossary pages that list this article as related, in the article's language."""
         found=[]
@@ -573,7 +572,7 @@ def build(project=BASE, preview=False, strict_translations=False):
         for language in ('en','ja'):
             loc=m['locales'][language]
             body,toc=render_body(dict(folder=e['folder'],meta=m),language)
-            page=env.get_template('reference.html').render(site=site,lang=language,ui=ui,preview=preview,active='reference',root='../',alternatives=alternatives,title=loc['title'],description=loc['summary'],math=m.get('math',False),body=body,faq=loc.get('faq',[]),related=reference_links(m.get('related_articles',[]),language),kind=REFERENCE_HEADINGS[e['kind']],updated=m['updated'],cite_title=m['locales']['en']['title'],cite_url=SITE_URL+reference_file(e,'en'))
+            page=env.get_template('reference.html').render(site=site,lang=language,ui=ui,preview=preview,active='reference',root='../',alternatives=alternatives,title=loc['title'],description=loc['summary'],math=m.get('math',False),body=body,faq=loc.get('faq',[]),related=reference_links(m.get('related_articles',[]),language),kind=REFERENCE_HEADINGS[e['kind']],updated=m['updated'],cite_title=loc['title'],cite_url=SITE_URL+reference_file(e,language))
             output(reference_file(e,language),page,language,m)
     groups=[dict(heading=REFERENCE_HEADINGS[kind],items=[dict(en=e['meta']['locales']['en'],ja=e['meta']['locales']['ja'],en_href=reference_file(e,'en'),ja_href=reference_file(e,'ja')) for e in reference if e['kind']==kind]) for kind in REFERENCE_KINDS]
     groups=[g for g in groups if g['items']]

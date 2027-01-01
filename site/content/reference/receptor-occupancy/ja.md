@@ -13,3 +13,7 @@
 ## このサイトでは
 
 [mosunetuzumabの再実装](../writing/mosunetuzumab-public-pk.html)は、競合結合を含むCD20結合の式を使い、用量からPK、PKから占有率、占有率からサイトカイン放出症候群への段階を分けて、各段階を公開情報がどこまで支えるかを報告している。
+
+## 参考文献
+
+- [100 years of modelling ligand–receptor binding and response.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7060363/)

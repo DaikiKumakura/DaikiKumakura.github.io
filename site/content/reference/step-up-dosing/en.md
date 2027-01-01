@@ -13,3 +13,7 @@ A smaller initial dose lowers the first concentration peak, and a population PK 
 ## On this site
 
 The [mosunetuzumab analysis](../writing/mosunetuzumab-public-pk-en.html) reimplements the published model and separates these steps. The [tarlatamab analysis](../writing/tcell-engager-regimen-design-en.html) asks how far matching average exposure alone can set a dosing interval. Both are research and learning analyses, not dosing proposals.
+
+## References
+
+- [FDA. Lunsumio, US prescribing information, sections 2 and 12 (2026).](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761263s010lbl.pdf)

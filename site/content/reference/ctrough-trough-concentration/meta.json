@@ -5,22 +5,24 @@
   "related_articles": [
     "fixed-vs-weight-dosing",
     "tcell-engager-regimen-design",
-    "tarlatamab-summary-pk"
+    "tarlatamab-summary-pk",
+    "sc-pembrolizumab-trough-ratio",
+    "exposure-metric-schedule-identifiability"
   ],
   "locales": {
     "en": {
       "title": "Ctrough (trough concentration)",
-      "summary": "Ctrough is the drug concentration measured just before the next dose, the lowest level within a dosing interval at steady state. It is used to compare dosing regimens, but a trough alone does not describe the whole exposure.",
+      "summary": "Ctrough is the concentration just before the next dose. Cmin is the lowest concentration in the dosing interval. They coincide only if the minimum occurs at the end of the interval.",
       "seo_title": "Ctrough (trough concentration): definition and use",
-      "seo_description": "What Ctrough (trough concentration) means, how it differs from Cmin, Cavg and Cmax, and why longer dosing intervals lower it at the same average exposure.",
+      "seo_description": "Compare Ctrough, Cmin, Cavg and Cmax. A numerical example shows when a pre-dose measurement misses the minimum concentration.",
       "faq": [
         {
           "q": "Are Ctrough and Cmin the same?",
-          "a": "Usually nearly. Ctrough is the concentration measured just before the next dose, and Cmin is the lowest concentration in the interval. After an intravenous dose with a steadily falling concentration they coincide."
+          "a": "Not necessarily. If the measured concentrations during an interval are 4, 10 and 5 mg/L, with 5 mg/L just before the next dose, observed Cmin is 4 mg/L and Ctrough is 5 mg/L."
         },
         {
           "q": "Why does a longer dosing interval lower the trough at the same average exposure?",
-          "a": "The same total dose is spread over a longer time, so the concentration falls further before the next dose and rises higher after it. The average is unchanged, but the trough is lower and the peak is higher."
+          "a": "For repeated IV boluses in a linear one-compartment model at steady state, a longer interval at the same dose rate means larger individual doses and more time for elimination. The peak rises and the pre-dose concentration falls. Other inputs or nonlinear kinetics require a separate calculation."
         },
         {
           "q": "Is a low Ctrough always a problem?",
@@ -30,17 +32,17 @@
     },
     "ja": {
       "title": "Ctrough（トラフ濃度）とは",
-      "summary": "Ctroughは、次の投与の直前に測る薬物濃度で、定常状態での投与間隔の中で最も低い濃度である。投与方式の比較に使うが、トラフだけでは曝露の全体は分からない。",
+      "summary": "Ctrough（トラフ濃度）は次回投与直前の濃度、Cminは投与間隔内の最低濃度である。投与直前に最低となる場合に両者は一致する。",
       "seo_title": "Ctrough（トラフ濃度）とは：定義と使い方",
-      "seo_description": "Ctrough（トラフ濃度）の意味、Cmin・Cavg・Cmaxとの違い、平均曝露が同じでも投与間隔を延ばすとトラフが下がる理由を説明する。",
+      "seo_description": "CtroughとCmin、Cavg、Cmaxの違いを、投与直前の値が最低濃度と一致しない例から説明する。",
       "faq": [
         {
           "q": "CtroughとCminは同じですか。",
-          "a": "通常はほぼ同じです。Ctroughは次の投与の直前に測った濃度、Cminは投与間隔の中で最も低い濃度です。静注の後で濃度が一様に下がる場合は一致します。"
+          "a": "常に同じとは限りません。投与間隔内の測定値が順に4、10、5 mg/Lで、最後の5 mg/Lが次回投与直前の値なら、観測されたCminは4 mg/L、Ctroughは5 mg/Lです。"
         },
         {
           "q": "平均曝露が同じでも、投与間隔を延ばすとなぜトラフが下がるのですか。",
-          "a": "同じ総量を長い時間にまたいで投与するため、次の投与までに濃度がより下がり、投与後にはより高く上がります。平均は変わりませんが、トラフは下がり、ピークは上がります。"
+          "a": "線形1コンパートメントモデルで急速静注を繰り返した定常状態を考えます。単位時間あたりの投与量を保って間隔を延ばすと、1回量が増えて消失に使える時間も長くなり、ピークは上がり、投与直前の濃度は下がります。投与方法が異なる場合や非線形の場合には別途計算が必要です。"
         },
         {
           "q": "Ctroughが低いことは、いつも問題ですか。",

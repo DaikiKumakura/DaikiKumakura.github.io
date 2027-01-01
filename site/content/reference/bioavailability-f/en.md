@@ -13,3 +13,4 @@ The [warfarin PK/PD analysis](../writing/warfarin-pkpd.html) uses an oral one-co
 ## References
 
 - [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)
+- [Population-Based Mechanistic Prediction of Oral Drug Absorption.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2691459/)

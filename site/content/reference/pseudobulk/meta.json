@@ -1,0 +1,37 @@
+{
+  "kind": "term",
+  "updated": "2027-01-01",
+  "math": false,
+  "related_articles": [
+    "paired-single-cell-donor-resolution",
+    "single-cell-eqtl-design",
+    "scrna-zero-imputation",
+    "scbench-grading-identifiability"
+  ],
+  "locales": {
+    "en": {
+      "title": "Pseudobulk and single-cell differential expression",
+      "summary": "Pseudobulk sums counts within each sample and cell type. It preserves the biological replicate for inference but can hide changes within a cell population.",
+      "seo_title": "Pseudobulk and single-cell differential expression",
+      "seo_description": "Pseudobulk sums counts within each sample and cell type. It preserves the biological replicate for inference but can hide changes within a cell population.",
+      "faq": [
+        {
+          "q": "Are 2,000 cells from four donors 2,000 replicates?",
+          "a": "For a comparison between donors there are four independent donors, assuming they are unrelated. More cells improve measurement within donors."
+        }
+      ]
+    },
+    "ja": {
+      "title": "擬似バルクと単一細胞の発現比較",
+      "summary": "擬似バルクは試料と細胞型ごとにカウントを合計する。生物学的反復を保てる一方、集団内の応答のばらつきは見えにくくなる。",
+      "seo_title": "擬似バルクと単一細胞の発現比較",
+      "seo_description": "擬似バルクは試料と細胞型ごとにカウントを合計する。生物学的反復を保てる一方、集団内の応答のばらつきは見えにくくなる。",
+      "faq": [
+        {
+          "q": "4人から得た2,000細胞は2,000反復ですか。",
+          "a": "ドナー間の比較で、互いに独立な4人なら反復は4人です。細胞数を増やすと各ドナー内の測定精度が上がります。"
+        }
+      ]
+    }
+  }
+}

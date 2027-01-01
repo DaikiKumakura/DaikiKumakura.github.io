@@ -4,7 +4,9 @@
   "math": false,
   "related_articles": [
     "fixed-vs-weight-dosing",
-    "mosunetuzumab-public-pk"
+    "mosunetuzumab-public-pk",
+    "exposure-response-severity-clearance",
+    "poppk-sparse-nlme-recovery"
   ],
   "locales": {
     "en": {
@@ -20,6 +22,10 @@
         {
           "q": "Why can the clearance of an antibody change over time?",
           "a": "In the models used here the decrease is an empirical description that reproduces the observed time course; it is not a mechanistic model of disease or treatment response."
+        },
+        {
+          "q": "Is clearance an elimination rate constant?",
+          "a": "Clearance has units of volume per time. In a linear one-compartment model the elimination rate constant is clearance divided by volume. For 3 L/h and 30 L it is 0.1 per hour. Doubling the volume at the same clearance halves that rate constant."
         }
       ]
     },
@@ -36,6 +42,10 @@
         {
           "q": "抗体のクリアランスが時間で変わることがあるのはなぜですか。",
           "a": "ここで使ったモデルでは、観測された時間経過を再現する経験的な記述で、疾患や治療反応の機序のモデルではありません。"
+        },
+        {
+          "q": "クリアランスと消失速度定数は同じですか。",
+          "a": "クリアランスの単位は体積を時間で割ったものです。線形1コンパートメントモデルでは消失速度定数はクリアランスを分布容積で割った値です。3 L/hと30 Lなら毎時0.1で、クリアランスが同じまま分布容積が2倍になると速度定数は半分になります。"
         }
       ]
     }

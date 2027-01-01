@@ -6,7 +6,8 @@
     "zongertinib-weight-dosing",
     "tumor-dynamics-survival",
     "mosunetuzumab-public-pk",
-    "fixed-vs-weight-dosing"
+    "fixed-vs-weight-dosing",
+    "ich-m15-model-risk-dose-analyses"
   ],
   "locales": {
     "en": {

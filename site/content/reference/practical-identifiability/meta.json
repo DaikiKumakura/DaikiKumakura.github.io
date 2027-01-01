@@ -5,7 +5,9 @@
   "related_articles": [
     "psa-early-observation",
     "nimotuzumab-poppk",
-    "warfarin-pkpd"
+    "warfarin-pkpd",
+    "poppk-sparse-nlme-recovery",
+    "exposure-metric-schedule-identifiability"
   ],
   "locales": {
     "en": {

@@ -13,3 +13,7 @@
 ## このサイトでは
 
 [mosunetuzumabの解析](../writing/mosunetuzumab-public-pk.html)は、公表モデルを再実装し、これらの段階を分けて扱っている。[tarlatamabの解析](../writing/tcell-engager-regimen-design.html)は、平均曝露をそろえるだけで投与間隔をどこまで決められるかを問う。どちらも研究と学習のための解析であり、投与の提案ではない。
+
+## 参考文献
+
+- [FDA. Lunsumio, US prescribing information, sections 2 and 12 (2026).](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761263s010lbl.pdf)

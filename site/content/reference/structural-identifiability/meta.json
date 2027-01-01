@@ -6,7 +6,9 @@
     "psa-early-observation",
     "nimotuzumab-poppk",
     "tarlatamab-summary-pk",
-    "warfarin-pkpd"
+    "warfarin-pkpd",
+    "microbial-growth-concentration-scale",
+    "oral-pk-flip-flop-formulation"
   ],
   "locales": {
     "en": {

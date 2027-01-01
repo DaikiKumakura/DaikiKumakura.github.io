@@ -59,3 +59,9 @@ T細胞の強い活性化は[サイトカイン放出症候群](cytokine-release
 - [公開データで考えるT-cell engagerの投与設計と限界](../writing/tcell-engager-decision-framework-ja.html)
 
 出典：DailyMedの米国添付文書（Blincyto、Lunsumio、Columvi、Epkinly、Tecvayli、Elrexfio、Lynozyfic、Talvey、Imdelltra）。
+
+## 参考文献
+
+- [FDA. Lunsumio, US prescribing information, sections 2 and 12 (2026).](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761263s010lbl.pdf)
+- [FDA. Tecvayli, US prescribing information (2026).](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761291s019lbl.pdf)
+- [DailyMed. US prescribing information by product.](https://dailymed.nlm.nih.gov/dailymed/)

@@ -12,6 +12,19 @@
   function cleanUrl(value) {
     try { const url = new URL(value); return /^https?:$/.test(url.protocol) ? url.origin + url.pathname : ''; } catch (_) { return ''; }
   }
+  // Only fixed service names leave the browser. Ignore free-text campaign values.
+  function aiSource() {
+    const hosts = new Map([
+      ['chatgpt.com', 'chatgpt'], ['chat.openai.com', 'chatgpt'],
+      ['claude.ai', 'claude'], ['gemini.google.com', 'gemini'],
+      ['perplexity.ai', 'perplexity'], ['www.perplexity.ai', 'perplexity'],
+      ['copilot.microsoft.com', 'copilot'], ['grok.com', 'grok']
+    ]);
+    let host;
+    try { host = new URL(document.referrer).hostname; } catch (_) { /* no referrer */ }
+    if (host === location.hostname) return;
+    return hosts.get(host) || hosts.get(new URL(location.origin + (location.search || '')).searchParams.get('utm_source'));
+  }
   function enable() {
     if (loaded) return;
     loaded = true;
@@ -21,13 +34,15 @@
     window.gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
     window.gtag('consent', 'update', {analytics_storage: 'granted'});
     window.gtag('js', new Date());
+    const source = aiSource();
     window.gtag('config', id, {
       allow_google_signals: false,
       allow_ad_personalization_signals: false,
       cookie_expires: 60 * 60 * 24 * 90,
       page_location: location.origin + location.pathname,
-      page_referrer: cleanUrl(document.referrer)
+      page_referrer: source ? '' : cleanUrl(document.referrer)
     });
+    if (source) window.gtag('event', 'ai_referral_' + source, {page_path: location.pathname});
     const script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;

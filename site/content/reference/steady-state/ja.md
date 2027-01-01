@@ -9,8 +9,8 @@
 ## 定常状態の指標
 
 - **Cmax,ss：** 定常状態の投与間隔の中のピーク（[Cmax](cmax-peak-concentration-ja.html)）。
-- **Ctrough,ss（Cmin,ss）：** 最も低い濃度（[Ctrough](ctrough-trough-concentration-ja.html)）。
-- **Cavg,ss：** 平均濃度で、投与速度をクリアランスで割った値（[AUC](auc-area-under-the-curve-ja.html)）。
+- **Ctrough,ss：** 次回投与直前の濃度。この時点で最低となる場合にCmin,ssと一致する（[Ctrough](ctrough-trough-concentration-ja.html)）。
+- **Cavg,ss：** 定常状態の1投与間隔の[AUC](auc-area-under-the-curve-ja.html)を、その間隔の長さで割った平均濃度。
 
 ## このサイトでは
 
@@ -19,3 +19,4 @@
 ## 参照
 
 - [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)
+- [FDA. Bioavailability Studies Submitted in NDAs or INDs, PDF p. 30 (2022).](https://www.fda.gov/media/121311/download#page=30)

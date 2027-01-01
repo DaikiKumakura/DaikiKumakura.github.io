@@ -17,6 +17,9 @@ for n, s in text.items():
     if n.startswith('etc_files') or 'google' in n: continue
     c = re.findall(r'<link rel="canonical" href="([^"]+)"', s); me = U + (n[:-10] if n == 'index.html' or n.endswith('/index.html') else n)
     if n != '404.html' and c != [me]: bad.append(f'正規 URL が違う: {n} {c}')
+    if '<aside class="cite"' in s:
+        citation = re.search(r'<aside class="cite"[^>]*>.*?<a href="([^"]+)"', s, re.S)
+        if not citation or citation[1] != me: bad.append(f'引用先が表示中のページと違う: {n}')
     if n != '404.html' and 'noindex' in s: bad.append(f'検索除けが残っている: {n}')
     if s.count('<h1') != 1: bad.append(f'h1 が {s.count("<h1")} 個: {n}')
     for h in re.findall(r'\s(?:href|src)="([^"]+)"', s) + re.findall(r'url\((/[^)]+)\)', s):

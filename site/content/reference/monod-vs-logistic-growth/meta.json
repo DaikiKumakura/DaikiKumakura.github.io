@@ -1,0 +1,36 @@
+{
+  "kind": "term",
+  "updated": "2027-01-01",
+  "math": false,
+  "related_articles": [
+    "periodic-supply-monod-growth",
+    "microbial-growth-concentration-scale",
+    "monod-transporter-dilution"
+  ],
+  "locales": {
+    "en": {
+      "title": "Monod vs logistic growth",
+      "summary": "Monod kinetics link specific growth rate to substrate concentration. Logistic growth links it to population density. Biomass alone can mask the difference.",
+      "seo_title": "Monod vs logistic growth",
+      "seo_description": "Monod kinetics link specific growth rate to substrate concentration. Logistic growth links it to population density. Biomass alone can mask the difference.",
+      "faq": [
+        {
+          "q": "Does a plateau prove nutrient limitation?",
+          "a": "No. A plateau describes net growth. Resource exhaustion, inhibition and balancing losses can all give a flat curve."
+        }
+      ]
+    },
+    "ja": {
+      "title": "Monod式とロジスティック成長の違い",
+      "summary": "Monod式は比増殖速度を基質濃度で、ロジスティック式は集団密度で表す。菌体量だけを見ると両者を区別できないことがある。",
+      "seo_title": "Monod式とロジスティック成長の違い",
+      "seo_description": "Monod式は比増殖速度を基質濃度で、ロジスティック式は集団密度で表す。菌体量だけを見ると両者を区別できないことがある。",
+      "faq": [
+        {
+          "q": "増殖曲線が頭打ちなら栄養が不足していますか。",
+          "a": "頭打ちから分かるのは正味の増殖が止まったことです。資源の枯渇、阻害、増殖と損失の釣り合いでも同じ形になりえます。"
+        }
+      ]
+    }
+  }
+}

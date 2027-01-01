@@ -9,8 +9,8 @@ For linear PK it is reached after about four to five [half-lives](half-life.html
 ## Steady-state measures
 
 - **Cmax,ss:** the peak within a steady-state interval ([Cmax](cmax-peak-concentration.html)).
-- **Ctrough,ss (Cmin,ss):** the lowest concentration ([Ctrough](ctrough-trough-concentration.html)).
-- **Cavg,ss:** the average concentration, the dose rate divided by clearance ([AUC](auc-area-under-the-curve.html)).
+- **Ctrough,ss:** the concentration just before the next dose. It equals Cmin,ss if the minimum occurs then ([Ctrough](ctrough-trough-concentration.html)).
+- **Cavg,ss:** [AUC](auc-area-under-the-curve.html) over one steady-state interval divided by the interval length.
 
 ## On this site
 
@@ -19,3 +19,4 @@ The [anti-PD-1 analysis](../writing/fixed-vs-weight-dosing-en.html) evaluates th
 ## References
 
 - [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)
+- [FDA. Bioavailability Studies Submitted in NDAs or INDs, PDF p. 30 (2022).](https://www.fda.gov/media/121311/download#page=30)

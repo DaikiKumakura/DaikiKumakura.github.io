@@ -1,9 +1,12 @@
 {
   "kind": "term",
-  "updated": "2026-10-28",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
-    "mosunetuzumab-public-pk"
+    "mosunetuzumab-public-pk",
+    "ivonescimab-dose-evidence",
+    "ivonescimab-exposure-response-optimization",
+    "hidden-mediator-networks"
   ],
   "locales": {
     "en": {
@@ -19,6 +22,10 @@
         {
           "q": "Is high occupancy the same as a strong effect?",
           "a": "Not necessarily. The effect depends on what the occupancy triggers, and the relationship between occupancy and effect has to be established separately."
+        },
+        {
+          "q": "Does 50% occupancy mean half the maximal response?",
+          "a": "Only under additional assumptions. In a simple equilibrium model Kd gives half occupancy. EC50 describes half the maximal response in a specified assay. Signal amplification can separate the two concentrations."
         }
       ]
     },
@@ -35,6 +42,10 @@
         {
           "q": "占有率が高ければ、効果も強いのですか。",
           "a": "そうとは限りません。効果は、占有が何を引き起こすかによるので、占有率と効果の関係は、別に確かめる必要があります。"
+        },
+        {
+          "q": "占有率が50%なら反応も最大の半分ですか。",
+          "a": "必ずしもそうではありません。単純な平衡結合ではKdが半数の受容体を占有する濃度です。EC50は特定の測定系で最大反応の半分を与える濃度で、シグナル増幅などにより両者は異なりえます。"
         }
       ]
     }

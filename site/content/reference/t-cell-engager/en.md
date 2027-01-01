@@ -59,3 +59,9 @@ The ratio from the first dose to the full dose ranges from about 3-fold (blinatu
 - [Public T-cell engager evidence and the limits of regimen design](../writing/tcell-engager-decision-framework.html)
 
 Sources: US prescribing information on DailyMed for Blincyto, Lunsumio, Columvi, Epkinly, Tecvayli, Elrexfio, Lynozyfic, Talvey and Imdelltra.
+
+## References
+
+- [FDA. Lunsumio, US prescribing information, sections 2 and 12 (2026).](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761263s010lbl.pdf)
+- [FDA. Tecvayli, US prescribing information (2026).](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761291s019lbl.pdf)
+- [DailyMed. US prescribing information by product.](https://dailymed.nlm.nih.gov/dailymed/)

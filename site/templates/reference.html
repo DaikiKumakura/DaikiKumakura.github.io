@@ -10,6 +10,6 @@
 {{ body|safe }}
 {% if related %}<section class="related" aria-labelledby="related-analyses"><h2 id="related-analyses">{{ '関連する解析' if lang == 'ja' else 'Related analyses' }}</h2><ul>{% for r in related %}<li><a href="{{ root }}writing/{{ r.href }}" lang="{{ r.lang }}">{{ r.title }}</a></li>{% endfor %}</ul></section>{% endif %}
 <p><a href="{{ root }}reference.html">{{ 'ツールと用語集' if lang == 'ja' else 'All tools and reference pages' }}</a></p>
-<aside class="cite" lang="en" aria-labelledby="cite-this"><p id="cite-this">Cite this page</p><p>Kumakura, D. ({{ updated[:4] }}). <em>{{ cite_title }}</em>. daikikumakura.github.io. <a href="{{ cite_url }}">{{ cite_url }}</a></p></aside>
+<aside class="cite" lang="{{ lang }}" aria-labelledby="cite-this"><p id="cite-this">{{ 'このページの引用' if lang == 'ja' else 'Cite this page' }}</p><p>Kumakura, D. ({{ updated[:4] }}). <em>{{ cite_title }}</em>. daikikumakura.github.io. <a href="{{ cite_url }}">{{ cite_url }}</a></p></aside>
 </article>
 {% endblock %}
