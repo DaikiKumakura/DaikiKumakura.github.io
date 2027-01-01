@@ -65,9 +65,11 @@ Python 3.11 or newer:
 
 ```sh
 python -m pip install -r site/requirements.txt
+npm ci --prefix web
 python -m unittest discover -s site -q
-python site/build.py --strict-translations
-python -m http.server 8000 --directory site/dist
+bash web/build.sh --strict-translations
+python web/tools/check.py
+python -m http.server 8000 --bind 127.0.0.1 --directory site/dist
 ```
 
 Open `http://localhost:8000/`. To include drafts locally, use `python site/build.py --preview`; preview pages are marked noindex. Production deployment always rebuilds without drafts. No build tools run in the visitor's browser.
