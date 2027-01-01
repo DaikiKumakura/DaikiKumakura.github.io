@@ -99,7 +99,7 @@ Times use a 0.05-hour grid. PD assumptions alone change magnitude and timing; ob
 
 ### Interpretation and limits {#_3}
 
-Fit is only one consideration. Peak timing, recovery, repeated-dose accumulation and history dependence matter, as do concentration ranges supporting separate EC50/maximum-effect estimates and sampling times distinguishing delays. Different equations can fit similarly over narrow doses.
+Fit is only one consideration. Peak timing, recovery, repeated-dose accumulation and history dependence matter, as do concentration ranges supporting separate \(\mathrm{EC}_{50}\)/maximum-effect estimates and sampling times distinguishing delays. Different equations can fit similarly over narrow doses.
 
 Exposure association does not guarantee the causal effect of changing exposure. Disease may alter clearance and outcomes simultaneously; discontinuation, missingness and concomitant therapy also matter. Showing that a biomarker improves does not establish that patients benefit.
 
@@ -163,7 +163,7 @@ Model evaluation combines multiple diagnostics, rather than one attractive plot 
 | Covariate-related exposure change | Magnitude, uncertainty and observed covariate range | Association alone determines dose changes |
 | Residuals and predictions versus observations | Systematic discrepancies by time, concentration and group | Individual fit guarantees population prediction |
 | Visual predictive check, VPC | Compare observed distributions with simulations reproducing observation/dose design | Any band of simulated curves is a VPC |
-| Individual estimates and shrinkage | Pull toward the covariate-conditional typical value, η=0, when individual information is weak | Individual estimates are error-free observations |
+| Individual estimates and shrinkage | Pull toward the covariate-conditional typical value, \(\eta = 0\), when individual information is weak | Individual estimates are error-free observations |
 
 High shrinkage can distort diagnostics and correlations using individual estimates. Population prediction and simulation-based checks also matter when individual information is weak. More participants or timepoints do not always provide the same improvement.
 
@@ -203,7 +203,7 @@ Not every organ must be represented in detail. Models can retain only relevant c
 
 ### Interpretation and intended use {#_10}
 
-Relevant outputs include profiles, AUC, Cmax, interaction ratios and population distributions. Inhibition extrapolation requires appropriate metabolic and inhibitory mechanisms and verification conditions informative for the target application. One fold-error threshold should not be applied mechanically to every use.
+Relevant outputs include profiles, AUC, \(C_{\max}\), interaction ratios and population distributions. Inhibition extrapolation requires appropriate metabolic and inhibitory mechanisms and verification conditions informative for the target application. One fold-error threshold should not be applied mechanically to every use.
 
 Platform performance, individual drug-model performance and applicability to the current use differ. Matching blood concentrations does not uniquely identify unmeasured tissue exposure or pathway contributions. Sensitivity and uncertainty in influential unknowns require examination ([7](#ref-7)).
 

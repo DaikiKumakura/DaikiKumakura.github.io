@@ -14,7 +14,7 @@ Taletrectinib received FDA approval in 2025 for ROS1 fusion-positive non-small-c
 
 The FDA review considered the regimen generally acceptable but noted frequent ALT/AST elevations increasing with exposure. It also reported no clear exposure–efficacy relationship and considered the dose insufficiently optimized. Three observations supported further evaluation:
 
-- In healthy participants, a high-fat meal increased AUC and Cmax approximately 1.5-fold versus 10-hour fasting, while fewer gastrointestinal events were observed: diarrhea 10% versus 28%, nausea 0% versus 12%.
+- In healthy participants, a high-fat meal increased AUC and \(C_{\max}\) approximately 1.5-fold versus 10-hour fasting, while fewer gastrointestinal events were observed: diarrhea 10% versus 28%, nausea 0% versus 12%.
 - In a small randomized dose cohort, Study G208 cohort 5 with approximately 20 participants, ROS1-inhibitor-naive patients had similar response rates at 400 and 600 mg, with fewer grade ≥3 adverse events at 400 mg.
 - There was no clear exposure–efficacy relationship, while higher exposure was associated with more adverse events in the safety analysis.
 
@@ -26,8 +26,8 @@ Food-effect magnitude and real-world variation in administration are central. Th
 
 I used the applicant's final three-compartment PopPK model with first-order absorption and lag time from [Table 74 of the original NDA 219713 review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219713Orig1s000MultidisciplineR.pdf).
 
-- Apparent clearance CL/F is 94.24 L/h, scales with body weight to power 0.37, and is multiplied by exp(−0.18) = 0.84 for Asian participants.
-- Relative bioavailability Frel uses 10-hour fasting as 1. Two-hour fasting gives exp(0.44) = 1.55; fed administration gives exp(0.46) = 1.58.
+- Apparent clearance \(\mathrm{CL}/F\) is 94.24 L/h, scales with body weight to power 0.37, and is multiplied by \(\exp(-0.18) = 0.84\) for Asian participants.
+- Relative bioavailability Frel uses 10-hour fasting as 1. Two-hour fasting gives \(\exp(0.44) = 1.55\); fed administration gives \(\exp(0.46) = 1.58\).
 - Interindividual variances are 0.03 for CL and 0.08 for Frel.
 
 The two-hour fasting coefficient was estimated through comparison of patient trials with a 10-hour fasting healthy-participant trial. The fed coefficient came from a high-fat-meal study in healthy participants. The FDA stated that sparse regular-meal data did not support a robust estimate. In six patients measured under all three conditions, bioavailability increased sequentially from 10-hour fasting to two-hour fasting to a regular meal.
@@ -38,11 +38,11 @@ Under linear PK, steady-state average concentration is
 
 $$C_{\text{avg,ss}}=\frac{\bar F_{\text{rel}}\cdot \text{Dose}}{(CL/F)\cdot 24}$$
 
-With dose in mg and CL/F in L/h, the equation gives mg/L. Values in the tables are converted to ng/mL by multiplying by 1,000.
+With dose in mg and \(\mathrm{CL}/F\) in L/h, the equation gives mg/L. Values in the tables are converted to ng/mL by multiplying by 1,000.
 
 Here $\bar F_{\text{rel}}$ is the mean Frel weighted by the proportions of days in each food condition. This gives long-run average concentration for mixed food conditions, not the concentration time course on individual days. Individual Frel variability is assumed identical across food conditions; no additional day-to-day random variability is modeled.
 
-For hepatic toxicity, I used the updated analysis in [original Table 88](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219713Orig1s000MultidisciplineR.pdf). The Cox proportional-hazards model describes time to grade ≥3 ALT/AST elevation. Hazard ratio per 1 ng/mL of steady-state average concentration was 1.0018, with a 95% interval of 1.0005–1.0032. Baseline hazard was not published. Only relative hazards between regimens in the same simulated individuals can therefore be calculated. The association with response was statistically inconclusive (odds ratio 0.99896, p=0.31).
+For hepatic toxicity, I used the updated analysis in [original Table 88](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219713Orig1s000MultidisciplineR.pdf). The Cox proportional-hazards model describes time to grade ≥3 ALT/AST elevation. Hazard ratio per 1 ng/mL of steady-state average concentration was 1.0018, with a 95% interval of 1.0005–1.0032. Baseline hazard was not published. Only relative hazards between regimens in the same simulated individuals can therefore be calculated. The association with response was statistically inconclusive (odds ratio 0.99896, \(p = 0.31\)).
 
 Population settings approximate the 312-person exposure–response dataset: 77% Asian, mean weight 65 kg with standard deviation 13 kg.
 

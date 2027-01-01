@@ -31,7 +31,7 @@ A population-PK fitting plan was replaced with an aggregate-evidence audit becau
 | Wang et al. 2024 ([4](#ref-4)) | Phase Ib first-line, PD-L1-positive NSCLC monotherapy, 67 participants | Primary-text counts 7/21, 10/19, 9/15 and 9/12 |
 | Chen et al. 2025 ([5](#ref-5)) | Phase Ib etoposide/carboplatin combination in SCLC, 35 participants | Primary-text group sizes 3, 11 and 21; response counts determined by percentages |
 
-The seven monotherapy/SCLC group sizes were initially derived from reported percentages, totals of 67 and 35 participants, 28/35 responses, and the commentary's pooled 19/31=61.3%. On October 13, 2026, primary texts confirmed every derived denominator: monotherapy 7/21, 10/19, 9/15 and 9/12, totaling 35/67; SCLC n=3, 11 and 21. SCLC responses 2/3, 10/11 and 16/21 follow uniquely from those sizes and percentages. Analysis retained the planned derived inputs.
+The seven monotherapy/SCLC group sizes were initially derived from reported percentages, totals of 67 and 35 participants, 28/35 responses, and the commentary's pooled \(19/31 = 61.3\%\). On October 13, 2026, primary texts confirmed every derived denominator: monotherapy 7/21, 10/19, 9/15 and 9/12, totaling 35/67; SCLC \(n = 3\), 11 and 21. SCLC responses 2/3, 10/11 and 16/21 follow uniquely from those sizes and percentages. Analysis retained the planned derived inputs.
 
 ## Evidence and calculations {#article-results}
 
@@ -51,7 +51,7 @@ The two Q3W cohorts had trough discrepancies of 0% and −2%; all five Q2W cohor
 
 Mean steady-state trough occupancy was 86.4–95.9% across seven cohorts, despite trough concentrations of 10.3–183 µg/mL, a 17.8-fold range. The tested low-dose troughs already showed high occupancy.
 
-Lower-concentration transitions were not observed and no Emax model was fitted. The finding concerns limited discrimination by PD-1 occupancy within the tested range, not VEGF activity or intratumoral target access. Serum VEGF was not modeled because the paper itself found no dose response.
+Lower-concentration transitions were not observed and no \(E_{\max}\) model was fitted. The finding concerns limited discrimination by PD-1 occupancy within the tested range, not VEGF activity or intratumoral target access. Serum VEGF was not modeled because the paper itself found no dose response.
 
 ### Hierarchical ORR model {#5-orr}
 
@@ -62,15 +62,15 @@ $$
 \mathrm{logit}\,p = a_s + b_s\,x,\qquad b_s\sim\mathcal N(\mu_b,\tau^2)
 $$
 
-$x$ is log2 weekly dose intensity relative to 10 mg/kg Q3W: zero at 10 and one at 20 mg/kg Q3W. The model also includes unlisted groups: monotherapy 20 mg/kg Q2W and 30 mg/kg Q3W, and SCLC 3 mg/kg Q3W.
+$x$ is \(\log_2\) weekly dose intensity relative to 10 mg/kg Q3W: zero at 10 and one at 20 mg/kg Q3W. The model also includes unlisted groups: monotherapy 20 mg/kg Q2W and 30 mg/kg Q3W, and SCLC 3 mg/kg Q3W.
 
-Settings are assumed exchangeable. $\mu_b$ is the average slope and $\tau$ between-setting spread. With only five settings, τ is weakly informed: posterior median 0.31, 95% credible interval 0.02–0.93. Prediction for a new setting depends strongly on that spread.
+Settings are assumed exchangeable. $\mu_b$ is the average slope and $\tau$ between-setting spread. With only five settings, \(\tau\) is weakly informed: posterior median 0.31, 95% credible interval 0.02–0.93. Prediction for a new setting depends strongly on that spread.
 
 Priors are $a_s\sim\mathcal N(0,2^2)$, $\mu_b\sim\mathcal N(0,1)$ and $\tau\sim\text{HalfNormal}(0.5)$. Metropolis-within-Gibbs used four chains of 4,000 iterations, discarding the first 1,000 per chain. Maximum $\hat R$ was 1.009. ESS was 317 for $\mu_b$, 647 for $\log\tau$ and at least 317 overall. Probabilities such as 0.71 versus 0.73 should not be treated as precisely distinguished at the hundredth. Comparisons with `glmer` and separate numerical integration are reported below.
 
 ![Setting-specific response rates and a new-setting dose contrast](shared/ivonescimab-dose-evidence/figures/02-orr-dose-response.png)
 
-**Figure 2. Observed responses and model-based dose contrasts.** New-setting intervals depend on exchangeability, five settings and the τ prior; they are not intervals for future observed sample proportions.
+**Figure 2. Observed responses and model-based dose contrasts.** New-setting intervals depend on exchangeability, five settings and the \(\tau\) prior; they are not intervals for future observed sample proportions.
 
 **Table 2. Descriptive 10-versus-20 mg/kg Q3W contrasts**
 
@@ -90,7 +90,7 @@ Under the selected rule—support at probability at least 0.90, oppose at at mos
 
 #### Sensitivity and independent calculations {#article-checks}
 
-Five sensitivity families excluded monotherapy, excluded SCLC, widened the τ prior, changed the μb prior SD to 0.5 or 2, or retained only Q3W groups. The latter removes only monotherapy 20 mg/kg Q2W. All remained inconclusive. The two μb prior variants gave probabilities 0.705 and 0.722 and contrast intervals −23.7 to +23.8 and −25.0 to +25.9 points. Removing monotherapy made the slope median negative, with positive-slope probability 0.38.
+Five sensitivity families excluded monotherapy, excluded SCLC, widened the \(\tau\) prior, changed the μb prior SD to 0.5 or 2, or retained only Q3W groups. The latter removes only monotherapy 20 mg/kg Q2W. All remained inconclusive. The two μb prior variants gave probabilities 0.705 and 0.722 and contrast intervals −23.7 to +23.8 and −25.0 to +25.9 points. Removing monotherapy made the slope median negative, with positive-slope probability 0.38.
 
 A separate R `lme4::glmer` comparison, outside `analysis.py`, gave slope 0.215 (SE 0.233). A fixed-effect model gave 0.270 (95% interval −0.206 to 0.747). The mixed model was singular, with between-setting slope variance at zero.
 
@@ -122,7 +122,7 @@ ORR alone does not determine a recommended dose. Safety/tolerability, other E–
 
 All included trials were nonrandomized, with sequential dose assignment. Phase II gave 10 mg/kg earlier and 20 mg/kg later within cohorts, so period and dose effects cannot be separated.
 
-Primary texts confirmed the seven derived group sizes. Exhaustive integer searches found one SCLC combination matching n=35, 28 responses and percentages 66.7%, 90.9%, 76.2%: (3,2), (11,10), (21,16). Monotherapy totals and percentages alone allowed 19 combinations; adding commentary-table constraints n=21,15,31 and 19/31 left (21,7), (19,10), (15,9), (12,9), matching the text.
+Primary texts confirmed the seven derived group sizes. Exhaustive integer searches found one SCLC combination matching \(n = 35\), 28 responses and percentages 66.7%, 90.9%, 76.2%: (3,2), (11,10), (21,16). Monotherapy totals and percentages alone allowed 19 combinations; adding commentary-table constraints \(n = 21\),15,31 and 19/31 left (21,7), (19,10), (15,9), (12,9), matching the text.
 
 Only group summaries were available. Monotherapy/SCLC response results had been seen in abstracts and commentary before fixing the plan; later primary-text verification does not make this outcome-blinded analysis.
 

@@ -30,15 +30,15 @@ QDは1日1回、BIDは1日2回を指す。BIDと不均等分割は本解析の�
 
 | Input | Value or treatment | Source location (PDF page) |
 | --- | --- | --- |
-| CL/F, Vc/F | 53.8 L/h, 516 L | Table 59, page 242 |
-| Q/F, Vp/F | 26.1 L/h, 255 L | Same table |
-| ka, absorption lag | 0.735 /h, 0.305 h | Same table |
+| \(\mathrm{CL}/F\), \(V_c/F\) | 53.8 L/h, 516 L | Table 59, page 242 |
+| \(Q/F\), \(V_p/F\) | 26.1 L/h, 255 L | Same table |
+| \(k_a\), absorption lag | 0.735 /h, 0.305 h | Same table |
 | Maximum relative-F reduction, half-change time | 0.357, 5.90 days | Same table |
-| CL, Vc and ka η variances | 0.139, 0.168, 0.847 | Same table |
-| CL–Vc η covariance | 0.0949 | Same table |
-| Grade ≥3 TEAE Cmin slope | 0.013 /(ng/mL), 95% CI 0.007–0.020 | Table 65, page 260 |
-| Grade ≥3 TRAE Cmax slope | 0.00363 /(ng/mL), 95% CI 0.00204–0.00523 | Table 66, page 260 |
-| Dose-modifying TRAE log Cavg slope | 1.25, 95% CI 0.77–1.74 | Table 67, page 261 |
+| CL, \(V_c\) and \(k_a\) \(\eta\) variances | 0.139, 0.168, 0.847 | Same table |
+| CL–Vc \(\eta\) covariance | 0.0949 | Same table |
+| Grade ≥3 TEAE \(C_{\min}\) slope | 0.013 /(ng/mL), 95% CI 0.007–0.020 | Table 65, page 260 |
+| Grade ≥3 TRAE \(C_{\max}\) slope | 0.00363 /(ng/mL), 95% CI 0.00204–0.00523 | Table 66, page 260 |
+| Dose-modifying TRAE \(\log C_{\mathrm{avg}}\) slope | 1.25, 95% CI 0.77–1.74 | Table 67, page 261 |
 
 濃度は**全血中濃度**である。血液／血漿比には濃度依存性があり、血漿濃度や非結合濃度に読み替えない。腫瘍内濃度やRAS占有率も計算しない。
 
@@ -55,9 +55,9 @@ QDは1日1回、BIDは1日2回を指す。BIDと不均等分割は本解析の�
 \qquad C(t)=1000\frac{A_c(t)}{V_c}.
 \]
 
-時間はh、量はmg、濃度はng/mL。係数は見かけのCL/F、V/Fであり、入力には初回を1とする**相対F**だけを掛ける。絶対バイオアベイラビリティを別に掛けることはしない。
+時間はh、量はmg、濃度はng/mL。係数は見かけの\(\mathrm{CL}/F\)、\(V/F\)であり、入力には初回を1とする**相対F**だけを掛ける。絶対バイオアベイラビリティを別に掛けることはしない。
 
-定常状態では相対Fの極限\(F_{ss}=1-0.357=0.643\)を使う。線形モデルでは1日量\(D\)に対して、
+定常状態では相対\(F\)の極限\(F_{ss}=1-0.357=0.643\)を使う。線形モデルでは1日量\(D\)に対して、
 
 \[
 AUC_{24,ss}=\frac{1000F_{ss}D}{CL/F},\qquad
@@ -66,9 +66,9 @@ C_{avg,ss}=AUC_{24,ss}/24
 
 となる。同じ1日量でAUCが一致するのは、この仮定の帰結であり、新しく見つけた薬効維持の証拠ではない。
 
-元資料にある相対Fの時間変化は、最大低下量と半変化時間までは確認できるが、完全な関数形は確認できなかった。治療開始後の濃度推移だけは、\(F(t)=1-0.357t/(5.90+t)\)と、\(F(t)=1-0.357(1-2^{-t/5.90})\)の二つを仮定した。ここでtは初回からの日数で、各投与時刻のFを入力に使う。治療開始後の濃度推移は原モデルの完全再現とは呼ばず、主結果はこの形に依存しない定常状態に置く。
+元資料にある相対\(F\)の時間変化は、最大低下量と半変化時間までは確認できるが、完全な関数形は確認できなかった。治療開始後の濃度推移だけは、\(F(t)=1-0.357t/(5.90+t)\)と、\(F(t)=1-0.357(1-2^{-t/5.90})\)の二つを仮定した。ここで\(t\)は初回からの日数で、各投与時刻の\(F\)を入力に使う。治療開始後の濃度推移は原モデルの完全再現とは呼ばず、主結果はこの形に依存しない定常状態に置く。
 
-もう一つ重要なのが、160 mg以下での吸収速度である。公表モデルのカテゴリ効果1.49と一般式\(1+\theta X\)から、低用量側のkaを2.49倍とした。ただし元データはQDなので、BIDにした際の判定を「1回量」とするか「1日量」とするかは未検証である。主解析は1回量、別解析は1日量で分岐させる。**投与間隔の外挿には、用量カテゴリの外挿も伴う。**
+もう一つ重要なのが、160 mg以下での吸収速度である。公表モデルのカテゴリ効果1.49と一般式\(1+\theta X\)から、低用量側の\(k_a\)を2.49倍とした。ただし元データはQDなので、BIDにした際の判定を「1回量」とするか「1日量」とするかは未検証である。主解析は1回量、別解析は1日量で分岐させる。**投与間隔の外挿には、用量カテゴリの外挿も伴う。**
 
 仮想個体は65歳、70 kg、総ビリルビン8 µmol/L、既治療の膵癌という参照共変量に固定した。\(\eta_{CL},\eta_{Vc},\eta_{ka}\)を次の正規分布から同時生成し、各係数を\(\theta_i=\theta\exp(\eta_i)\)とする。
 
@@ -77,32 +77,32 @@ C_{avg,ss}=AUC_{24,ss}/24
 \begin{bmatrix}0.139&0.0949&0\\0.0949&0.168&0\\0&0&0.847\end{bmatrix}\right).
 \]
 
-報告されていない共分散は0とした。同じ仮想個体では全投与条件で同じηを使った。乱数シードは20261022とした。共変量の実患者分布、残差誤差、全固定効果の推定不確実性はこの分布には含まれない。5–95パーセンタイルは条件付き個体差の範囲であり、95%信頼区間ではない。
+報告されていない共分散は0とした。同じ仮想個体では全投与条件で同じ\(\eta\)を使った。乱数シードは20261022とした。共変量の実患者分布、残差誤差、全固定効果の推定不確実性はこの分布には含まれない。5–95パーセンタイルは条件付き個体差の範囲であり、95%信頼区間ではない。
 
 ## まず絶対曝露のずれを確認する {#_4}
 
-300 mg QDに関連するラベルの集計値を、本実装の定常曝露と並べた。ただしラベル本文ではCmaxの集計時点とAUCの積分区間が明記されていない。公表AUCをAUC24,ssと断定せず、厳密な同一指標の再現試験ではなく整合性の参考にする。([3](#ref-3); [処方情報12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf))
+300 mg QDに関連するラベルの集計値を、本実装の定常曝露と並べた。ただしラベル本文では\(C_{\max}\)の集計時点とAUCの積分区間が明記されていない。公表AUCを\(\mathrm{AUC}_{24,\mathrm{ss}}\)と断定せず、厳密な同一指標の再現試験ではなく整合性の参考にする。([3](#ref-3); [処方情報12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf))
 
 表3. 公表集計値と条件付き計算の絶対曝露の比較。
 
-| Metric | Published geometric mean | Reference covariates, η=0 | Geometric mean of 4,096 conditional individuals |
+| Metric | Published geometric mean | Reference covariates, \(\eta = 0\) | Geometric mean of 4,096 conditional individuals |
 | --- | ---: | ---: | ---: |
-| Cmax (ng/mL) | 365 | 296.7 | 292.5 |
+| \(C_{\max}\) (ng/mL) | 365 | 296.7 | 292.5 |
 | AUC (ng·h/mL; published interval unconfirmed, calculation uses 24-hour steady state) | 3,760 | 3,585.5 | 3,580.2 |
 
-条件付き集団のCmaxは公表値より約20%低い。実集団と参照共変量固定の違いも含み、理由を特定できていない。公表値に合わせて係数を調整しなかった。したがって、**本実装を絶対曝露の検証済みモデルとして扱わない。** 以下は公表係数に条件付けたレジメン間の感度解析である。
+条件付き集団の\(C_{\max}\)は公表値より約20%低い。実集団と参照共変量固定の違いも含み、理由を特定できていない。公表値に合わせて係数を調整しなかった。したがって、**本実装を絶対曝露の検証済みモデルとして扱わない。** 以下は公表係数に条件付けたレジメン間の感度解析である。
 
 単回投与時の解析解は別実装のODE解と照合し、反復投与は過去40日分の重ね合わせ、AUCは独立した数値積分と照合した。ピーク・最低濃度は0.02時間刻みと吸収開始時刻を含む格子で計算し、細かい格子との一致を確認した。これは実装検証であり、患者での予測検証とは異なる。
 
 ![参照共変量での全血PK。左は定常状態、右は二つの仮定したF関数による治療開始後の濃度推移。](shared/daraxonrasib-dose-fractionation/figures/whole-blood-profiles.png)
 
-図1：左は同一個体に与えた5条件。右は初期Fの関数形の構造感度であり、観測データへの適合線ではない。
+図1：左は同一個体に与えた5条件。右は初期\(F\)の関数形の構造感度であり、観測データへの適合線ではない。
 
 ## 分割はピークを下げ最低濃度を上げる {#_5}
 
 表4. 300QDに対する個体内曝露比。
 
-| Regimen | Cmax ratio | Minimum-concentration ratio | Cavg ratio |
+| Regimen | \(C_{\max}\) ratio | Minimum-concentration ratio | \(C_{\mathrm{avg}}\) ratio |
 | --- | ---: | ---: | ---: |
 | 150BID | 0.774 (0.662–0.908) | 1.49 (1.21–1.87) | 1.000 |
 | 200QD | 0.667 | 0.667 | 0.667 |
@@ -115,9 +115,9 @@ C_{avg,ss}=AUC_{24,ss}/24
 
 ![同じ仮想個体で比較したピーク、最低濃度、平均濃度の比。](shared/daraxonrasib-dose-fractionation/figures/paired-exposure.png)
 
-図2：点は中央値、線は条件付き個体差の5–95パーセンタイル。AUCとCavgの比で個体差が消えるのは線形収支のためで、臨床予測の精度が高いことを意味しない。
+図2：点は中央値、線は条件付き個体差の5–95パーセンタイル。AUCと\(C_{\mathrm{avg}}\)の比で個体差が消えるのは線形収支のためで、臨床予測の精度が高いことを意味しない。
 
-吸収分岐を1日量で判定すると150BIDの中央値はCmax比0.687、最低濃度比1.61となった。ピーク低下と最低濃度上昇という方向は保たれるが、効果量は変わる。50+250、100+200、150+150、200+100、250+50 mgも比較した。定常24時間では前後を入れ替えた条件は単なる時間移動となり、極値とAUCは同じになる。均等分割は比較した個体内比の中央値ではピークが最小だったが、全個体で不均等分割より低くなるわけではなく、安全性の最適条件とも言えない。
+吸収分岐を1日量で判定すると150BIDの中央値は\(C_{\max}\)比0.687、最低濃度比1.61となった。ピーク低下と最低濃度上昇という方向は保たれるが、効果量は変わる。50+250、100+200、150+150、200+100、250+50 mgも比較した。定常24時間では前後を入れ替えた条件は単なる時間移動となり、極値とAUCは同じになる。均等分割は比較した個体内比の中央値ではピークが最小だったが、全個体で不均等分割より低くなるわけではなく、安全性の最適条件とも言えない。
 
 ## なぜ安全性の結論が一つにならないのか {#_6}
 
@@ -146,15 +146,15 @@ OR_{modification}=\left(C_{avg,alt}/C_{avg,300QD}\right)^{1.25}.
 
 公表傾きの点推定値を移植した中央値（5–95パーセンタイル）。**QDで観察された関連をBIDへ仮に移した投影であり、BIDの臨床的な因果効果でも、検証済み安全性予測でもない。**
 
-150BIDでは、Cmaxを使うTRAE式の相対オッズは下がり、Cminを使うTEAE式では上がった。安全性を代表する一つのスコアに統合することはできない。曝露指標間の相関、病状、治療期間、選択されたE–R式の違いがあるため、ピークとトラフがそれぞれ原因だと確定したわけでもない。
+150BIDでは、\(C_{\max}\)を使うTRAE式の相対オッズは下がり、\(C_{\min}\)を使うTEAE式では上がった。安全性を代表する一つのスコアに統合することはできない。曝露指標間の相関、病状、治療期間、選択されたE–R式の違いがあるため、ピークとトラフがそれぞれ原因だと確定したわけでもない。
 
-また、切片が相殺されても、ORは絶対濃度の差に依存する。Cmaxの公表集計値との約20%のずれや、集計条件の不一致が解消されるわけではない。ORの大きさも校正済みとはせず、公表モデルを別の投与条件に適用した場合の変化の方向と仮定に対する感度を見るために示した。
+また、切片が相殺されても、ORは絶対濃度の差に依存する。\(C_{\max}\)の公表集計値との約20%のずれや、集計条件の不一致が解消されるわけではない。ORの大きさも校正済みとはせず、公表モデルを別の投与条件に適用した場合の変化の方向と仮定に対する感度を見るために示した。
 
 傾きの公表95% CIの下限・上限を使うと、150BIDの条件付きORの中央値はTEAEで1.21–1.74、TRAEで0.713–0.876となった。この範囲は傾きだけを変えたシナリオであり、表の個体差範囲や、BIDでの真の臨床効果の信頼区間とは異なる。
 
 ![公表QD安全性式を仮想BIDへ移した条件付き相対オッズ。](shared/daraxonrasib-dose-fractionation/figures/conditional-odds.png)
 
-図3：色付き点と線は1回量でkaを分岐した中央値・5–95パーセンタイル、黒い×は1日量で分岐した中央値。線はE–R係数の信頼区間ではない。
+図3：色付き点と線は1回量で\(k_a\)を分岐した中央値・5–95パーセンタイル、黒い×は1日量で分岐した中央値。線はE–R係数の信頼区間ではない。
 
 ## 不確実性を分けて見る {#_7}
 
@@ -162,16 +162,16 @@ OR_{modification}=\left(C_{avg,alt}/C_{avg,300QD}\right)^{1.25}.
 
 | Uncertainty | Check | Scope |
 | --- | --- | --- |
-| Individual variability | Paired 4,096 draws from published η covariance | Fixed reference-covariate distribution |
+| Individual variability | Paired 4,096 draws from published \(\eta\) covariance | Fixed reference-covariate distribution |
 | Absorption dose category | Classification by 1 dose versus 1 day | Structural extrapolation to BID |
-| PK fixed effects | Vary CL, Vc, Q, Vp, ka, EM and ET50 separately on a log scale by approximately ±1.96 times reported RSE | Not a joint confidence region |
+| PK fixed effects | Vary CL, \(V_c\), \(Q\), \(V_p\), \(k_a\), EM and ET50 separately on a log scale by approximately ±1.96 times reported RSE | Not a joint confidence region |
 | E–R slopes | Separate calculations at published 95% CI endpoints | Kept distinct from individual variability |
-| Cmin definition | Compare 24-hour minimum with minimum predose concentration | Sensitivity to an incompletely specified source extraction rule |
+| \(C_{\min}\) definition | Compare 24-hour minimum with minimum predose concentration | Sensitivity to an incompletely specified source extraction rule |
 | Initial relative F | Compare 14-day and 42-day AUC under two assumed functions | Not a reconstruction of the original time function |
 
 単独のPK係数変動や年齢・体重・ビリルビンの共変量シナリオでは、150BIDのピーク低下と最低濃度上昇は保たれた。ET50を変えても定常状態の結果は変わらない。これは定常極限を使ったためで、ET50が臨床的に重要でないという意味ではない。
 
-初期14日AUCの150BID/300QD比の中央値は仮定した二つのF関数で約0.987と0.986、42日では約0.995と0.994だった。分割では半量を12時間後に投与するため、有限期間の端での持ち越しと投与時刻のFが変わり、定常AUCの完全一致とは区別が必要になる。
+初期14日AUCの150BID/300QD比の中央値は仮定した二つの\(F\)関数で約0.987と0.986、42日では約0.995と0.994だった。分割では半量を12時間後に投与するため、有限期間の端での持ち越しと投与時刻の\(F\)が変わり、定常AUCの完全一致とは区別が必要になる。
 
 ## 安全性の指標によって分割の解釈が変わる {#_8}
 

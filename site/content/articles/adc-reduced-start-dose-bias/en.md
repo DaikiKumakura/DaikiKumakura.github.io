@@ -17,11 +17,11 @@ Table 1. Groups and progression-free survival in the original article (from its 
 | T-DXd | Reduced start | 29 | 11.2 (5.4–31.1) | 0/29 |
 | T-DXd | Standard start | 37 | 10.4 (7.0–14.5) | 5/37 |
 
-Note: Log-rank p values were 0.9 for SG (0.8 in the abstract) and 0.8 for T-DXd. For SG, the abstract gives a median of 3 months in both groups (95% CI 2–10 for standard dose and 2–8 for reduced start), rounded to whole months, whereas Table 3 gives 3.4 and 3.5 months with different intervals. For T-DXd the abstract and Table 3 agree. Later reductions are counted from cycle 1 day 8 for SG and from cycle 2 for T-DXd in the article.
+Note: Log-rank \(p\) values were 0.9 for SG (0.8 in the abstract) and 0.8 for T-DXd. For SG, the abstract gives a median of 3 months in both groups (95% CI 2–10 for standard dose and 2–8 for reduced start), rounded to whole months, whereas Table 3 gives 3.4 and 3.5 months with different intervals. For T-DXd the abstract and Table 3 agree. Later reductions are counted from cycle 1 day 8 for SG and from cycle 2 for T-DXd in the article.
 
 Groups were defined by starting dose. According to the text, patients who were reduced later continued at the reduced dose, with no re-escalation ([1](#ref-1)). The main comparison in this article is therefore not one that moves patients reduced during treatment into the reduced group. However, part of the standard-start group (13/24 for SG, 5/37 for T-DXd) was reduced later, so the standard-dose group is a group defined by a policy of "starting at the standard dose".
 
-How the starting dose was chosen is not described. For SG, the reduced-start group had more prior lines of therapy in the metastatic setting (median 3 versus 1, p = 0.002); for T-DXd, the reduced-start group was older (69 versus 67 years, p = 0.04) and had fewer brain metastases (13.8% versus 37.8%, p = 0.05) ([1](#ref-1)). Performance status (ECOG PS) was not reported. Depending on the drug, the imbalance in patient characteristics points towards a worse prognosis or a better one.
+How the starting dose was chosen is not described. For SG, the reduced-start group had more prior lines of therapy in the metastatic setting (median 3 versus 1, \(p = 0.002\)); for T-DXd, the reduced-start group was older (69 versus 67 years, \(p = 0.04\)) and had fewer brain metastases (13.8% versus 37.8%, \(p = 0.05\)) ([1](#ref-1)). Performance status (ECOG PS) was not reported. Depending on the drug, the imbalance in patient characteristics points towards a worse prognosis or a better one.
 
 ## Methods
 
@@ -60,7 +60,7 @@ The article split groups by starting dose, so by the calculation here its main a
 
 The starting-dose definition still leaves two problems. First, because many in the standard-dose group are reduced later, the comparison is not "which dose was given" but "which starting-dose policy was used", and the dose difference is diluted. For SG, more than half of the standard-dose group (13/24) was reduced later. Second, because physicians chose the starting dose after seeing the patient, confounding is unavoidable. The baseline differences in the article can be read as pointing towards more poor-prognosis patients in the SG reduced-start group, and towards fewer brain metastases and a better prognosis in the T-DXd reduced-start group. In the latter direction, a lower dose can look equivalent even when it is worse (right end of Figure 1). The article did not adjust and did not report performance status.
 
-Furthermore, with 24–37 patients per group, the probability of detecting a hazard ratio of 1.3 was 13% or less even under ideal conditions without selection or immortal time. The article's p values of 0.8–0.9 provide almost no evidence of no difference. Claiming equivalence would require prespecifying an acceptable difference and showing that the confidence interval falls within it.
+Furthermore, with 24–37 patients per group, the probability of detecting a hazard ratio of 1.3 was 13% or less even under ideal conditions without selection or immortal time. The article's \(p\) values of 0.8–0.9 provide almost no evidence of no difference. Claiming equivalence would require prespecifying an acceptable difference and showing that the confidence interval falls within it.
 
 ## Limitations
 

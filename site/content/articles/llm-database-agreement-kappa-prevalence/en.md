@@ -4,7 +4,7 @@ In clinical trial pre-screening, extracting a patient's history from free-text n
 
 One of the phenotypes was prior plasma cell leukemia (PCL). Among 325 evaluable patients, agreement between the LLM and the database was 97.2%, prevalence was 3.7%, and Cohen's kappa was 0.63. After a physician adjudicated the discordant cases, agreement rose to 99.4% ([1](#ref-1)). Agreement above 97% with a kappa of only 0.63 is often explained by the "kappa paradox": kappa falls when prevalence is low ([2](#ref-2), [3](#ref-3)).
 
-This note checks whether that explanation applies, using only the abstract's numbers. I reconstructed the 2×2 tables consistent with the abstract and calculated kappa and raw agreement across prevalences, together with the prevalence- and bias-adjusted kappa (PABAK). I then examined what a design that adjudicates only discordant cases cannot measure. As a comparison, I used abstract 2572 from the same meeting, which extracted Deauville scores ([4](#ref-4)).
+This note checks whether that explanation applies, using only the abstract's numbers. I reconstructed the \(2 \times 2\) tables consistent with the abstract and calculated kappa and raw agreement across prevalences, together with the prevalence- and bias-adjusted kappa (PABAK). I then examined what a design that adjudicates only discordant cases cannot measure. As a comparison, I used abstract 2572 from the same meeting, which extracted Deauville scores ([4](#ref-4)).
 
 ## Scope and sources
 
@@ -12,7 +12,7 @@ The subject is the text of ASH 2026 abstract 4333 ([1](#ref-1)). The comparator 
 
 The calculations are as follows (`kappa_tables.py` in the [companion archive](shared/llm-database-agreement-kappa-prevalence/llm-database-agreement-kappa-prevalence-companion.zip)).
 
-- Table reconstruction: among 325 patients, I searched for the integer positive counts that round to 3.7% and agreement counts that round to 97.2%, and calculated kappa for every consistent 2×2 table. Kappa is defined from the observed agreement $p_o$ and the chance agreement $p_e$, computed from the two raters' positive proportions $p_1, p_2$:
+- Table reconstruction: among 325 patients, I searched for the integer positive counts that round to 3.7% and agreement counts that round to 97.2%, and calculated kappa for every consistent \(2 \times 2\) table. Kappa is defined from the observed agreement $p_o$ and the chance agreement $p_e$, computed from the two raters' positive proportions $p_1, p_2$:
 
 $$
 \kappa=\frac{p_o-p_e}{1-p_e},\qquad p_e=p_1p_2+(1-p_1)(1-p_2) \tag{1}
@@ -25,7 +25,7 @@ $$
 
 Among 325 patients, the only positive count that rounds to 3.7% is 12, and the only agreement count that rounds to 97.2% is 316. There are therefore 9 discordant cases. Letting $b$ be the number of "database positive, LLM negative" cases among them, $b$ can take 10 values from 0 to 9, and kappa ranges from 0.391 to 0.714 (Figure 1A). Only the table with $b=4$ gives a kappa that rounds to 0.63.
 
-Table 1. The 2×2 table consistent with the PCL results of abstract 4333
+Table 1. The \(2 \times 2\) table consistent with the PCL results of abstract 4333
 
 | | LLM positive | LLM negative | Total |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ In an independently curated, blinded held-out cohort, the abstract reports agree
 
 ![Left: kappa, maximum kappa, and PABAK for the 10 2×2 tables consistent with 12 positives and 316 agreements for PCL in abstract 4333. Right: kappa and raw agreement across prevalence.](shared/llm-database-agreement-kappa-prevalence/figures/figure1.png)
 
-Figure 1. A: 2×2 tables consistent with 12/325 positives and 316/325 agreement. The horizontal axis is the number $b$ of database-positive, LLM-negative cases. Black circles: Cohen's kappa; white squares: maximum kappa given the marginals; dotted line: PABAK (0.945 for all tables); gray band: rounding range of the reported kappa 0.63. B: kappa with agreement fixed at 316/325 (dashed), and kappa (solid) and raw agreement (dotted) with sensitivity 8/12 and specificity 308/313 fixed. The vertical line marks 3.7% prevalence. The dashed curve falls below 0 at low prevalence and is cut at the bottom of the panel.
+Figure 1. A: \(2 \times 2\) tables consistent with 12/325 positives and 316/325 agreement. The horizontal axis is the number $b$ of database-positive, LLM-negative cases. Black circles: Cohen's kappa; white squares: maximum kappa given the marginals; dotted line: PABAK (0.945 for all tables); gray band: rounding range of the reported kappa 0.63. B: kappa with agreement fixed at 316/325 (dashed), and kappa (solid) and raw agreement (dotted) with sensitivity 8/12 and specificity 308/313 fixed. The vertical line marks 3.7% prevalence. The dashed curve falls below 0 at low prevalence and is cut at the bottom of the panel.
 
 
 ## Deauville scores as a comparison
@@ -89,7 +89,7 @@ This note uses only the abstracts' summary values, not patient-level data. Table
 
 ## Conclusion
 
-Only one 2×2 table, up to transposition, fits the PCL numbers of abstract 4333 (325 patients, agreement 97.2%, prevalence 3.7%, kappa 0.63): 8 cases positive by both and 9 discordant (4 and 5). The 3.7% prevalence explains the high agreement, not the low kappa. A kappa of 0.63 reflects that, of 12 to 13 positives, only 8 were agreed on by both. PABAK 0.945 hides this weakness. Agreement of 99.4% after adjudicating only the discordant cases cannot measure errors shared by both raters, so it can be read only as an upper bound on the LLM's accuracy.
+Only one \(2 \times 2\) table, up to transposition, fits the PCL numbers of abstract 4333 (325 patients, agreement 97.2%, prevalence 3.7%, kappa 0.63): 8 cases positive by both and 9 discordant (4 and 5). The 3.7% prevalence explains the high agreement, not the low kappa. A kappa of 0.63 reflects that, of 12 to 13 positives, only 8 were agreed on by both. PABAK 0.945 hides this weakness. Agreement of 99.4% after adjudicating only the discordant cases cannot measure errors shared by both raters, so it can be read only as an upper bound on the LLM's accuracy.
 
 ## Data and code availability
 

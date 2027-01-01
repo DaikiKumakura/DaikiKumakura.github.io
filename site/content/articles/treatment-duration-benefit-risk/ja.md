@@ -41,7 +41,7 @@ SCOTは高リスクstage IIまたはstage III大腸がんで、治療期間3か�
 
 ハザード比を引き算して絶対リスク差にはできない。Kaplan–Meier生存推定は無作為化人数を分母とする二項割合ではなく、安全性の一部集団の毒性割合へ有効性集団の分母を使うこともできない。
 
-神経障害について各群のWilson区間を計算し、各区間の上下限を使ってNewcombe法でリスク差の信頼区間を求めた。正の差d=p6−p3の下限は、dから(p6−L6)²+(U3−p3)²の平方根を引く。上限には(U6−p6)²+(p3−L3)²を使う。観測された安全性対象内の標本不確実性を表し、安全性集団への選択は考慮しない ([2](#ref-2))。
+神経障害について各群のWilson区間を計算し、各区間の上下限を使ってNewcombe法でリスク差の信頼区間を求めた。正の差\(d = p_{6} - p_{3}\)の下限は、\(d\)から\((p_{6} - L_{6})^{2} + (U_{3} - p_{3})^{2}\)の平方根を引く。上限には\((U_{6} - p_{6})^{2} + (p_{3} - L_{3})^{2}\)を使う。観測された安全性対象内の標本不確実性を表し、安全性集団への選択は考慮しない ([2](#ref-2))。
 
 ## 結果 {#article-results}
 
@@ -57,9 +57,9 @@ SCOTは高リスクstage IIまたはstage III大腸がんで、治療期間3か�
 
 | Quantity | Estimate | 95% interval | Interpretation |
 | --- | ---: | ---: | --- |
-| Three-year DFS difference, 3 − 6 months | −0.4 percentage points | −2.6 to +1.8 | Published survival estimate; both small loss and gain remain compatible |
-| Grade ≥2 neuropathy reduction, 6 − 3 months | 33.4 percentage points | 26.9 to 39.5 | Recomputed in participants with available grades |
-| Grade ≥3 neuropathy reduction, 6 − 3 months | 12.1 percentage points | 8.0 to 16.3 | Recomputed from the maximum-grade table |
+| Three-year DFS difference, \(3 - 6\) months | −0.4 percentage points | −2.6 to +1.8 | Published survival estimate; both small loss and gain remain compatible |
+| Grade ≥2 neuropathy reduction, \(6 - 3\) months | 33.4 percentage points | 26.9 to 39.5 | Recomputed in participants with available grades |
+| Grade ≥3 neuropathy reduction, \(6 - 3\) months | 12.1 percentage points | 8.0 to 16.3 | Recomputed from the maximum-grade table |
 
 再計算した毒性差は観測された有効性差と比べて大きいが、同じ患者にとって有効性と毒性がどう釣り合うかは、この比較では分からない。有効性と安全性の対象集団と時間尺度が異なる。
 
@@ -93,7 +93,7 @@ Grade ≥2リスク低下の限界は**27.6–36.6パーセントポイント**�
 
 2つの治療効果推定の共分散も不明である。正味の便益が正になる確率を求めるには、両推定値がどのように一緒に変動するかを仮定する必要がある。本解析はその確率を生成せず、最適投与期間も選ばない。
 
-純粋な仮想選好計算として、両方のリスク差が同じ1集団で成り立つと仮定し、便益をDFS確率とw倍のGrade ≥2神経障害回避の和とする。点推定では−0.004+w×0.3342の符号が**w=0.0120**で変わる。有効性の点推定低下を公表DFS区間の最大低下へ替えると算術的な閾値は**0.0778**になる。選好推定、効用の信頼限界、推奨値ではなく、どの程度の重み付けで結論が変わるかを、同一集団という仮定の下で示した計算である。
+純粋な仮想選好計算として、両方のリスク差が同じ1集団で成り立つと仮定し、便益をDFS確率と\(w\)倍のGrade ≥2神経障害回避の和とする。点推定では\(-0.004 + w \times 0.3342\)の符号が**\(w = 0.0120\)**で変わる。有効性の点推定低下を公表DFS区間の最大低下へ替えると算術的な閾値は**0.0778**になる。選好推定、効用の信頼限界、推奨値ではなく、どの程度の重み付けで結論が変わるかを、同一集団という仮定の下で示した計算である。
 
 公表された有効性・毒性の周辺値は患者内の結合分布を同定せず、有効性低下と累積毒性を患者がどう重くみるかも指定しない。単一の便益・害の数値には観測以上の仮定が要る。集約された期間比較と安全性集団内の毒性感度は示せるが、個人の便益・害、連続的な期間応答、未検討期間、PKに基づく投与規則は同定できない。
 

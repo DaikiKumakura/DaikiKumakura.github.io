@@ -35,7 +35,10 @@
     "summary": "Published arm-level data from a randomized dose comparison are used to show the decision regions as the weights on benefit and harm change. The difference in severe toxicity is robust, but differences in response rate and OS are uncertain, and the conclusion depends on how harm is defined. No clinical dose is recommended."
   },
   "reviewed": {
-    "en": "5473b7539b9ff4f3484c34b6442ae036d62cdb147cc6cb23b0f5514757c7a8fe"
+    "en": "0eb2586a2a1b216d722350d4cef874e13eaa2905253d2075d059c38aa7bab8ca"
   },
-  "updated": "2026-10-28"
+  "updated": "2026-10-28",
+  "tex": {
+    "w ≥ 0.95": "w \\ge 0.95"
+  }
 }

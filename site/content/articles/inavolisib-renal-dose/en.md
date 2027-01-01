@@ -12,13 +12,13 @@ The question is how far AUC, peak and trough align after renal dose adjustment, 
 
 ## Population model and dedicated study
 
-Two sources play different roles. The existing population PK model uses 336 participants and 3,863 observations. It has three compartments, first-order absorption and linear elimination. Renal function affects CL/F; weight and race affect Vc/F; formulation affects absorption rate. I reused estimated coefficients rather than acquiring and refitting individual concentrations ([4](#ref-4)).
+Two sources play different roles. The existing population PK model uses 336 participants and 3,863 observations. It has three compartments, first-order absorption and linear elimination. Renal function affects \(\mathrm{CL}/F\); weight and race affect \(V_c/F\); formulation affects absorption rate. I reused estimated coefficients rather than acquiring and refitting individual concentrations ([4](#ref-4)).
 
 The dedicated GP44944 study administered a single 6 mg dose to seven participants with moderate impairment, eight with severe impairment and 11 with normal renal function: 26 in total. Impaired groups were compared with matched normal controls. The controls in the two comparisons are not treated as independent populations ([5](#ref-5)).
 
 Table 1. Dedicated renal-impairment study summary ([5](#ref-5)).
 
-| Comparison | AUC₀–∞ geometric mean ratio (90% CI) | Cmax geometric mean ratio (90% CI) |
+| Comparison | \(\mathrm{AUC}_{0\text{–}\infty}\) geometric mean ratio (90% CI) | \(C_{\max}\) geometric mean ratio (90% CI) |
 |---|---:|---:|
 | Moderate / normal | 1.73 (1.49–2.02) | 1.11 (0.992–1.25) |
 | Severe / normal | 2.23 (1.59–3.12) | 1.33 (0.914–1.92) |
@@ -48,13 +48,13 @@ Table 2. Reused population PK coefficients ([4](#ref-4), [6](#ref-6)).
 
 | Coefficient | Value |
 |---|---:|
-| CL/F | 8.83 L/h |
-| Vc/F, Vp1/F, Vp2/F | 155, 68.1, 31.4 L |
+| \(\mathrm{CL}/F\) | 8.83 L/h |
+| \(V_c/F\), \(V_{p1}/F\), \(V_{p2}/F\) | 155, 68.1, 31.4 L |
 | Q1/F, Q2/F | 7.50, 0.142 L/h |
-| ka, phase III formulation | 0.917 h⁻¹ |
-| Renal effect on CL | (MDRD eGFR / 86)^0.441 |
-| Interindividual variances of log(CL), log(Vc), log(ka), log(Vp1) | 0.0822, 0.0671, 0.632, 1.85 |
-| Covariance of log(CL) and log(Vc) | 0.0608 |
+| \(k_a\), phase III formulation | 0.917 h⁻¹ |
+| Renal effect on CL | \((\text{MDRD eGFR}/86)^{0.441}\) |
+| Interindividual variances of \(\log(\mathrm{CL})\), \(\log(V_c)\), \(\log(k_a)\), \(\log(V_{p1})\) | 0.0822, 0.0671, 0.632, 1.85 |
+| Covariance of \(\log(\mathrm{CL})\) and \(\log(V_c)\) | 0.0608 |
 
 Inputs come from FDA Table 48 and EMA Table 6. Weight is fixed at 65 kg, with the non-Asian reference condition and phase III formulation. Other covariances are zero. This is not a reconstruction of the patient population's demographics. Reference MDRD eGFR 86 is not the dedicated study's normal-group mean.
 
@@ -66,23 +66,23 @@ x_{ss}(0^+)=(I-e^{K\tau})^{-1}bD
 
 I calculated one dosing interval from this expression rather than repeatedly simulating a long period with small time steps.
 
-At the reference 9 mg every 24 hours, typical AUC was 1,019 h·ng/mL and Cmax 66.46 ng/mL. The current US label reports population geometric means of 1,010 h·ng/mL and 69 ng/mL, respectively ([2](#ref-2), §12.3). Their similar magnitudes do not establish completed external validation: a fixed-reference typical value and a population geometric mean are different quantities.
+At the reference 9 mg every 24 hours, typical AUC was 1,019 h·ng/mL and \(C_{\max}\) 66.46 ng/mL. The current US label reports population geometric means of 1,010 h·ng/mL and 69 ng/mL, respectively ([2](#ref-2), §12.3). Their similar magnitudes do not establish completed external validation: a fixed-reference typical value and a population geometric mean are different quantities.
 
 ## Relative apparent clearance from the dedicated study
 
-At equal doses under linear PK, \(AUC=D/(CL/F)\). If \(R\) denotes the dedicated study's AUC ratio, assigning the entire renal effect to CL/F while holding absorption and distribution constant gives:
+At equal doses under linear PK, \(AUC=D/(CL/F)\). If \(R\) denotes the dedicated study's AUC ratio, assigning the entire renal effect to \(\mathrm{CL}/F\) while holding absorption and distribution constant gives:
 
 \[
 \frac{(CL/F)_{RI}}{(CL/F)_{N}}=\frac{1}{R}
 \]
 
-Relative CL/F is 0.578 (0.495–0.671) for moderate impairment and 0.448 (0.321–0.629) for severe impairment. Parentheses invert the reported AUC-ratio 90% CIs; they do not represent interindividual variability.
+Relative \(\mathrm{CL}/F\) is 0.578 (0.495–0.671) for moderate impairment and 0.448 (0.321–0.629) for severe impairment. Parentheses invert the reported AUC-ratio 90% CIs; they do not represent interindividual variability.
 
-Only CL/F was changed by these ratios. This is a conditional renal model calibrated to AUC, not a newly identified population PK or PBPK model of physiological, absorption and distribution changes. I did not apply the old eGFR power correction a second time.
+Only \(\mathrm{CL}/F\) was changed by these ratios. This is a conditional renal model calibrated to AUC, not a newly identified population PK or PBPK model of physiological, absorption and distribution changes. I did not apply the old eGFR power correction a second time.
 
 ![Observed renal AUC and Cmax ratios versus a clearance-only model](shared/inavolisib-renal-dose/figures/01-renal-ratios.png)
 
-Figure 1. Points and intervals are dedicated-study summaries and 90% CIs; crosses are typical Cmax ratios from a model calibrated only to AUC. Predicted ratios are 1.048 for moderate and 1.065 for severe impairment. Both fall within the reported CIs despite differing from their point estimates. Comparing conditional typical values with adjusted population ratios does not prove unchanged absorption or distribution. No additional parameter was fitted to Cmax.
+Figure 1. Points and intervals are dedicated-study summaries and 90% CIs; crosses are typical \(C_{\max}\) ratios from a model calibrated only to AUC. Predicted ratios are 1.048 for moderate and 1.065 for severe impairment. Both fall within the reported CIs despite differing from their point estimates. Comparing conditional typical values with adjusted population ratios does not prove unchanged absorption or distribution. No additional parameter was fitted to \(C_{\max}\).
 
 ## Dose adjustment does not align every concentration measure
 
@@ -92,7 +92,7 @@ The comparison is reference 9 mg QD, moderate impairment 6 mg QD and severe impa
 
 Table 3. Exposure in conditional virtual populations after dose adjustment; intervals are not confidence intervals.
 
-| Condition | Median AUC₂₄ [5th–95th percentile], h·ng/mL | Cmax, ng/mL | Cmin, ng/mL |
+| Condition | Median \(\mathrm{AUC}_{24}\) [5th–95th percentile], h·ng/mL | \(C_{\max}\), ng/mL | \(C_{\min}\), ng/mL |
 |---|---:|---:|---:|
 | Reference 9 mg QD | 1,015 [632–1,623] | 65.3 [40.6–103.3] | 24.4 [13.3–43.7] |
 | Moderate 6 mg QD | 1,171 [729–1,872] | 63.7 [40.1–100.2] | 35.5 [20.9–60.3] |
@@ -127,7 +127,7 @@ Steady-state daily AUC is:
 AUC_{24,ss}=1000\,\frac{24D}{\tau(CL/F)}
 \]
 
-With D in mg, CL/F in L/h and τ in hours, AUC₂₄ is in h·ng/mL. Linear PK gives identical AUC for the two schedules, but different peaks and troughs.
+With \(D\) in mg, \(\mathrm{CL}/F\) in L/h and \(\tau\) in hours, \(\mathrm{AUC}_{24}\) is in h·ng/mL. Linear PK gives identical AUC for the two schedules, but different peaks and troughs.
 
 ![Steady-state concentrations and paired ratios for once-daily versus divided dosing](shared/inavolisib-renal-dose/figures/03-equal-intensity.png)
 
@@ -137,9 +137,9 @@ Table 5. Equal-daily-dose comparison in the conditional moderate-impairment mode
 
 | Metric | Median 3 mg BID / 6 mg QD [5th–95th percentile] |
 |---|---:|
-| AUC₂₄ | 1.000 [1.000–1.000] |
-| Cmax | 0.854 [0.807–0.906] |
-| Cmin | 1.178 [1.124–1.264] |
+| \(\mathrm{AUC}_{24}\) | 1.000 [1.000–1.000] |
+| \(C_{\max}\) | 0.854 [0.807–0.906] |
+| \(C_{\min}\) | 1.178 [1.124–1.264] |
 
 Median peak fell by about 15% and trough rose by about 18%. Substituting the two limits of the renal AUC-ratio 90% CI gave median peak ratios of 0.835–0.871. This is renal-effect sensitivity, not a confidence interval for BID clinical effects. Distributed tables also vary the published CL 95% CI alone and the old eGFR power coefficient. Without coefficient covariance these are not full-parameter prediction intervals.
 
@@ -149,7 +149,7 @@ The public review reports an exposure association with grade ≥2 hyperglycemia 
 
 The reviewed documents do not provide the full final hyperglycemia equation with regression coefficients and covariates; they refer to tables in another report. I did not digitize unadjusted curves to calculate a BID event rate.
 
-Data in which QD Cmax and AUC are correlated do not readily separate their contributions to hyperglycemia. BID changes that relationship. Lower peak accompanies higher trough, so improved safety without loss of exposure does not follow. These simulations concern steady state, not first-week exposure or glucose trajectories, event timing, glucose-recovery time constants or duration of intratumoral action.
+Data in which QD \(C_{\max}\) and AUC are correlated do not readily separate their contributions to hyperglycemia. BID changes that relationship. Lower peak accompanies higher trough, so improved safety without loss of exposure does not follow. These simulations concern steady state, not first-week exposure or glucose trajectories, event timing, glucose-recovery time constants or duration of intratumoral action.
 
 ## Concentration differences remain after AUC adjustment
 
@@ -159,7 +159,7 @@ The severe-impairment 3 mg calculation transfers non-dialysis dedicated-study ag
 
 ## Data and code availability
 
-Calculations are in `analysis/run_analysis.py`; numerical results are in `outputs/results.json` and `outputs/tables/`. The random seed is 20261021, with 4,096 paired vectors. Coefficients are reused and relative CL/F is transformed from aggregate AUC ratios, without individual-level NLME estimation. Matrix solutions were compared with independent ODE calculations and numerical integration; checks covered dose proportionality, steady-state AUC and equal daily dosing. The package excludes original-document images and paper text.
+Calculations are in `analysis/run_analysis.py`; numerical results are in `outputs/results.json` and `outputs/tables/`. The random seed is 20261021, with 4,096 paired vectors. Coefficients are reused and relative \(\mathrm{CL}/F\) is transformed from aggregate AUC ratios, without individual-level NLME estimation. Matrix solutions were compared with independent ODE calculations and numerical integration; checks covered dose proportionality, steady-state AUC and equal daily dosing. The package excludes original-document images and paper text.
 
 Sources checked on October 21, 2026.
 

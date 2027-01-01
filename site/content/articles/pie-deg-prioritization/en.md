@@ -6,7 +6,7 @@ PIE, Perturbation is Everything, predicts population-level expression responses 
 
 ## Predicting population responses {#_1}
 
-PIE outputs per-gene DEG probabilities, log2 fold changes and mean-expression changes. It predicts a population-level response for a context–perturbation pair rather than matching the future of each individual cell ([2](#ref-2)).
+PIE outputs per-gene DEG probabilities, \(\log_2\) fold changes and mean-expression changes. It predicts a population-level response for a context–perturbation pair rather than matching the future of each individual cell ([2](#ref-2)).
 
 Inputs include gene descriptions, protein sequences and networks, dependency profiles, cell-line descriptions, control expression and observed perturbation responses from the training set. Using knowledge is not inherently leakage. What matters is which observations remain available when predicting an unseen context. Unseen here means the target context's perturbation responses are excluded from training, not that neither controls nor external knowledge are available ([3](#ref-3), [4](#ref-4)).
 
@@ -30,7 +30,7 @@ I also checked agreement between the 12 evaluation splits and the context and pe
 
 ## DEG prevalence changes the interpretation of AUPRC {#degauprc}
 
-The quantity called true LFC below is an empirically derived reference log2 fold change, not error-free biological truth. Positive labels require a released adjusted p value below 0.05, inclusion among tested genes and a non-NaN reference LFC. In the fixed processed dataset ([5](#ref-5)), the 5,459×6,642 arrays showed 6,642 tested genes in every row and no NaN reference LFC among them. This traces the processed DEG definition; it does not rerun differential-expression tests from raw counts.
+The quantity called true LFC below is an empirically derived reference \(\log_2\) fold change, not error-free biological truth. Positive labels require a released adjusted p value below 0.05, inclusion among tested genes and a non-NaN reference LFC. In the fixed processed dataset ([5](#ref-5)), the \(5{,}459 \times 6{,}642\) arrays showed 6,642 tested genes in every row and no NaN reference LFC among them. This traces the processed DEG definition; it does not rerun differential-expression tests from raw counts.
 
 For each pair, define DEG prevalence as:
 
@@ -59,7 +59,7 @@ RPE1 has a higher mean AP than K562 but also higher DEG prevalence. The median p
 
 AP/prevalence is descriptive, not a multiplier of independent follow-up success or a measure of statistical significance. With only one DEG, the small denominator makes the ratio sensitive to a small rank change. The distribution also includes summaries stratifying DEG counts into 0, 1–20, 21–100, 101–500 and above 500.
 
-Zero-DEG rows numbered 48/3,712 for unseen context, 74/4,876 for unseen perturbation and 28/1,747 when both were unseen. The public implementation assigns these rows AP=0 and includes them in means. With no positive labels, AP=0 does not necessarily indicate false-positive predictions. Assessing whether a model can refrain from nominating genes requires false-positive counts or predicted probabilities separately.
+Zero-DEG rows numbered 48/3,712 for unseen context, 74/4,876 for unseen perturbation and 28/1,747 when both were unseen. The public implementation assigns these rows \(\mathrm{AP} = 0\) and includes them in means. With no positive labels, \(\mathrm{AP} = 0\) does not necessarily indicate false-positive predictions. Assessing whether a model can refrain from nominating genes requires false-positive counts or predicted probabilities separately.
 
 ## Pairing the same unseen perturbations across contexts {#_3}
 
@@ -82,7 +82,7 @@ A budget of 50 genes calls for precision@50, recall@50 and an explicit account o
 
 ![An artificial example with equal AP but different top-three precision.](shared/pie-deg-prioritization/figures/02-same-ap-different-budget.png)
 
-**Figure 2.** An artificial example, not PIE predictions: eight genes with two positives. Ranking A has positives at positions 3 and 8; ranking B at 4 and 6. Without score ties, both have AP=7/24, approximately 0.2917, but precision among the top three is 1/3 versus 0/3. Their prevalence is also equal.
+**Figure 2.** An artificial example, not PIE predictions: eight genes with two positives. Ranking A has positives at positions 3 and 8; ranking B at 4 and 6. Without score ties, both have \(\mathrm{AP} = 7/24\), approximately 0.2917, but precision among the top three is 1/3 versus 0/3. Their prevalence is also equal.
 
 The pinned model-file inventory contained perturbation-level and context-level evaluation CSVs but no parquet files of per-gene prediction scores. The implementation supports saving predictions, but I did not run checkpoint inference. I therefore did not independently reevaluate PIE precision@50 or source-specific top candidates. Released Jaccard values cannot be converted to precision@50 either.
 

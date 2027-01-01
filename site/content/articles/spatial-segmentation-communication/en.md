@@ -20,9 +20,9 @@ Suppose a small amount of receptor RNA is assigned to the wrong cell type. Stron
 
 ## Moving transcripts to the neighbor
 
-To isolate this effect, I defined two neighboring cell types, A and B. A has a mean of 50 ligand L transcripts and no receptor R transcripts; B has no L and a mean of 50 R transcripts. These are hypothetical per-cell RNA counts, not observations.
+To isolate this effect, I defined two neighboring cell types, A and B. A has a mean of 50 ligand \(L\) transcripts and no receptor \(R\) transcripts; B has no \(L\) and a mean of 50 \(R\) transcripts. These are hypothetical per-cell RNA counts, not observations.
 
-Cell identities are assumed to be known from separate information and remain fixed. A and B have equal cell numbers and one-to-one adjacency. Cell numbers, adjacency and total tissue amounts of L and R also remain fixed. A fraction \(\alpha\) of each transcript population is then symmetrically assigned to the neighboring type. The model isolates mixing from segmentation; it does not represent ambient RNA or biological transcriptional changes.
+Cell identities are assumed to be known from separate information and remain fixed. A and B have equal cell numbers and one-to-one adjacency. Cell numbers, adjacency and total tissue amounts of \(L\) and \(R\) also remain fixed. A fraction \(\alpha\) of each transcript population is then symmetrically assigned to the neighboring type. The model isolates mixing from segmentation; it does not represent ambient RNA or biological transcriptional changes.
 
 The assigned means are
 

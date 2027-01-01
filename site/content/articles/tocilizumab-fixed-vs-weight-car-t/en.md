@@ -14,7 +14,7 @@ The source is ASH 2026 Paper 2401; I read the abstract text only ([1](#ref-1)). 
 
 Concentrations were measured in a predefined subset from two centers (fixed, 30 patients; weight-based, 26). All 30/30 fixed-dose patients stayed above 5 μg/mL for at least 25 days. All 26/26 weight-based patients were also above it during the first 25 days, and 23/26 (88%) stayed above it for more than 50 days. Soluble IL-6 receptor pharmacodynamics were comparable. The abstract does not state how many fixed-dose patients exceeded 50 days. The abstract's conclusion says "for up to 50 days" for the weight-based cohort, which does not match the results section's "more than 50 days"; this article follows the results section.
 
-Clinically, grade ≥3 CRS (fixed 5% vs weight-based 8%, p = 0.52) and grade ≥3 immune effector cell-associated neurotoxicity syndrome (ICANS; 37% vs 31%, p = 0.35) did not differ. Grade ≥3 late N-ICAHT was 46% with weight-based vs 31% with fixed dosing (p < 0.05), granulocyte colony-stimulating factor (G-CSF) use 67% vs 20%, and the proportion of infections that were grade ≥3 56% vs 37%. In multivariable analysis the odds ratio was 1.98 (p = 0.07) for late N-ICAHT and 3.2 (p = 0.02) for grade ≥3 infections. At baseline, ≥3 extranodal sites were more common in the fixed-dose cohort (33% vs 13%) and primary refractory disease in the weight-based cohort (61% vs 38%).
+Clinically, grade ≥3 CRS (fixed 5% vs weight-based 8%, \(p = 0.52\)) and grade ≥3 immune effector cell-associated neurotoxicity syndrome (ICANS; 37% vs 31%, \(p = 0.35\)) did not differ. Grade ≥3 late N-ICAHT was 46% with weight-based vs 31% with fixed dosing (\(p < 0.05\)), granulocyte colony-stimulating factor (G-CSF) use 67% vs 20%, and the proportion of infections that were grade ≥3 56% vs 37%. In multivariable analysis the odds ratio was 1.98 (\(p = 0.07\)) for late N-ICAHT and 3.2 (\(p = 0.02\)) for grade ≥3 infections. At baseline, ≥3 extranodal sites were more common in the fixed-dose cohort (33% vs 13%) and primary refractory disease in the weight-based cohort (61% vs 38%).
 
 ### The PK model used
 
@@ -24,15 +24,15 @@ $$
 \frac{dC}{dt}=-\frac{CL}{V}\,C-\frac{V_{\max}}{V}\cdot\frac{C}{K_m+C} \tag{1}
 $$
 
-$C$ is serum concentration (mg/L, equal to μg/mL) and $t$ is days from the first dose. The final-model estimates (Table 3 of the original) are $CL$ = 0.725 L/day, $V$ = 4.34 L, $V_{\max}$ = 4.19 mg/day, $K_m$ = 0.22 mg/L, with interindividual variability of 18.9% on $CL$ and 21% on $V$ ([2](#ref-2)). The final model has no covariates; the body-weight exponent on $CL$ was estimated at 0.002. In this model, body weight therefore affects concentration only through the dose.
+$C$ is serum concentration (mg/L, equal to μg/mL) and $t$ is days from the first dose. The final-model estimates (Table 3 of the original) are \(CL = 0.725\) L/day, \(V = 4.34\) L, \(V_{\max} = 4.19\) mg/day, \(K_m = 0.22\) mg/L, with interindividual variability of 18.9% on $CL$ and 21% on $V$ ([2](#ref-2)). The final model has no covariates; the body-weight exponent on $CL$ was estimated at 0.002. In this model, body weight therefore affects concentration only through the dose.
 
-The regimens were fixed 600 mg and 600 mg + 400 mg, and weight-based 8 mg/kg (maximum 800 mg) given once or twice. The second dose was assumed 1 day after the first. Body weight ranged from 50 to 120 kg in 10 kg steps. The abstract does not report the weight distribution, so results are shown per weight rather than over a distribution. In addition to a typical patient (no interindividual variability), 1000 patients with interindividual variability were generated at 60, 80, 100 and 120 kg (random seed 20261206). Time above the threshold was the last time the concentration was at or above 5 μg/mL.
+The regimens were fixed 600 mg and \(600\ \mathrm{mg} + 400\ \mathrm{mg}\), and weight-based 8 mg/kg (maximum 800 mg) given once or twice. The second dose was assumed 1 day after the first. Body weight ranged from 50 to 120 kg in 10 kg steps. The abstract does not report the weight distribution, so results are shown per weight rather than over a distribution. In addition to a typical patient (no interindividual variability), 1000 patients with interindividual variability were generated at 60, 80, 100 and 120 kg (random seed 20261206). Time above the threshold was the last time the concentration was at or above 5 μg/mL.
 
 ## Results
 
 ### The published model as is
 
-For a typical patient, time above 5 μg/mL was 15.6 days with fixed 600 mg and 18.9 days with 600 mg + 400 mg. With one weight-based dose it was 13.3 days at 50 kg (400 mg) and 17.2 days at 100 kg or more (800 mg); with two doses, 17.7 days at 50 kg and 21.8 days at 100 kg or more (Table 1). Fixed 1000 mg and two weight-based doses at 60 kg (960 mg), which have similar cumulative doses, gave almost the same result: 18.9 and 18.8 days.
+For a typical patient, time above 5 μg/mL was 15.6 days with fixed 600 mg and 18.9 days with \(600\ \mathrm{mg} + 400\ \mathrm{mg}\). With one weight-based dose it was 13.3 days at 50 kg (400 mg) and 17.2 days at 100 kg or more (800 mg); with two doses, 17.7 days at 50 kg and 21.8 days at 100 kg or more (Table 1). Fixed 1000 mg and two weight-based doses at 60 kg (960 mg), which have similar cumulative doses, gave almost the same result: 18.9 and 18.8 days.
 
 Table 1. Time above 5 μg/mL for a typical patient (published model, days)
 
@@ -48,7 +48,7 @@ Note: 8 mg/kg is capped at 800 mg per dose. The second dose is assumed 1 day aft
 
 Doubling the dose extends time above the threshold by only a few days. At high concentrations most elimination is linear, so the extension is proportional to the logarithm of the dose ratio. Near the threshold, nonlinear elimination exceeds linear elimination (4.01 vs 3.62 mg/day at 5 μg/mL). The concentration drops steeply there instead of tailing off (Figure 1A).
 
-With interindividual variability, the published model still did not reproduce the abstract. With 600 mg + 400 mg, 9.2% of virtual patients stayed above the threshold for 25 days or more, far from the observed 30/30. With two weight-based doses, the figure was 26.8% even at 120 kg. No virtual patient exceeded 50 days at any weight or regimen.
+With interindividual variability, the published model still did not reproduce the abstract. With \(600\ \mathrm{mg} + 400\ \mathrm{mg}\), 9.2% of virtual patients stayed above the threshold for 25 days or more, far from the observed 30/30. With two weight-based doses, the figure was 26.8% even at 120 kg. No virtual patient exceeded 50 days at any weight or regimen.
 
 ### Clearance needed to match the observations
 
@@ -60,7 +60,7 @@ The abstract's observations themselves (at least 25 days with fixed dosing, more
 
 ![Typical-patient concentration profiles with the published model (left) and with lowered linear clearance (right). Fixed 600 mg + 400 mg (solid), two weight-based doses at 60 kg (dashed) and 100 kg (dotted) on a log axis, with horizontal lines at 5 and 1 μg/mL and vertical lines at days 25 and 50.](shared/tocilizumab-fixed-vs-weight-car-t/figures/figure1.png)
 
-Figure 1. Typical-patient tocilizumab concentration profiles (log axis). A: the published model of Moes et al. ([2](#ref-2)). B: the same model with linear clearance alone lowered to 0.223 L/day (the value at which weight-based 1222 mg exceeds 50 days). Solid line, fixed 600 mg + 400 mg; dashed, 8 mg/kg twice at 60 kg (960 mg); dotted, at 100 kg (1600 mg). Grey horizontal lines mark 5 and 1 μg/mL; dash-dot lines mark days 25 and 50. The second dose is assumed 1 day after the first. Interindividual variability is not included.
+Figure 1. Typical-patient tocilizumab concentration profiles (log axis). A: the published model of Moes et al. ([2](#ref-2)). B: the same model with linear clearance alone lowered to 0.223 L/day (the value at which weight-based 1222 mg exceeds 50 days). Solid line, fixed \(600\ \mathrm{mg} + 400\ \mathrm{mg}\); dashed, 8 mg/kg twice at 60 kg (960 mg); dotted, at 100 kg (1600 mg). Grey horizontal lines mark 5 and 1 μg/mL; dash-dot lines mark days 25 and 50. The second dose is assumed 1 day after the first. Interindividual variability is not included.
 
 ## Discussion
 
@@ -68,7 +68,7 @@ The abstract's concentration comparison sets "at least 25 days" in the fixed-dos
 
 That the published model fell well short of the post-CAR-T concentrations is informative in itself. Taking the abstract's measurements and this model structure as given, the linear clearance of tocilizumab after CAR-T therapy may be lower than in ICU patients with COVID-19, although differences in volume or nonlinear elimination could produce a difference in the same direction. If linear clearance is lower, the 600 mg chosen with the COVID-19 model saturates the receptor for longer than intended after CAR-T therapy. This calculation suggests that the speed of elimination in post-CRS patients matters more for time above the threshold than whether the dose is fixed or weight-based.
 
-The link to blood count recovery needs even more caution. Late N-ICAHT differed, 46% vs 31%, but the multivariable odds ratio of 1.98 had p = 0.07 and is not statistically clear ([1](#ref-1)). The odds ratio of 3.2 refers to grade ≥3 infections. Dosing policy was set by hospital, so period, supportive care, G-CSF practice and baseline imbalances can confound. The large difference in G-CSF use (67% vs 20%) may reflect differences in center practice as well as in the frequency of neutropenia. A mechanism in which longer IL-6 receptor blockade prolongs neutropenia is plausible, but the abstract's data relate dosing policy to outcomes; they do not show a per-patient relationship between concentration and outcome.
+The link to blood count recovery needs even more caution. Late N-ICAHT differed, 46% vs 31%, but the multivariable odds ratio of 1.98 had \(p = 0.07\) and is not statistically clear ([1](#ref-1)). The odds ratio of 3.2 refers to grade ≥3 infections. Dosing policy was set by hospital, so period, supportive care, G-CSF practice and baseline imbalances can confound. The large difference in G-CSF use (67% vs 20%) may reflect differences in center practice as well as in the frequency of neutropenia. A mechanism in which longer IL-6 receptor blockade prolongs neutropenia is plausible, but the abstract's data relate dosing policy to outcomes; they do not show a per-patient relationship between concentration and outcome.
 
 ## Limitations
 
@@ -76,7 +76,7 @@ The PK parameters come from 29 ICU patients with COVID-19 and were not fitted to
 
 ## Conclusion
 
-In the published population PK model, the difference between fixed and weight-based dosing in time above 5 μg/mL was almost nil at similar cumulative doses and a few days at most. The abstract's statement, "fixed dosing at least 25 days, weight-based dosing more than 50 days in 88%", can itself be explained by a single slow clearance, but if the fixed-dose cohort is read as staying at around 25 days, the difference cannot be reproduced by dose alone. The proportion of fixed-dose patients beyond 50 days is not reported. The long persistence of concentrations after CAR-T therapy points to slow elimination rather than to the dosing rule. The excess grade ≥3 late N-ICAHT (46% vs 31%; multivariable odds ratio 1.98, p = 0.07) and infections in the weight-based cohort are associations from a hospital-level observational study; the abstract cannot establish that differing concentrations delayed blood count recovery.
+In the published population PK model, the difference between fixed and weight-based dosing in time above 5 μg/mL was almost nil at similar cumulative doses and a few days at most. The abstract's statement, "fixed dosing at least 25 days, weight-based dosing more than 50 days in 88%", can itself be explained by a single slow clearance, but if the fixed-dose cohort is read as staying at around 25 days, the difference cannot be reproduced by dose alone. The proportion of fixed-dose patients beyond 50 days is not reported. The long persistence of concentrations after CAR-T therapy points to slow elimination rather than to the dosing rule. The excess grade ≥3 late N-ICAHT (46% vs 31%; multivariable odds ratio 1.98, \(p = 0.07\)) and infections in the weight-based cohort are associations from a hospital-level observational study; the abstract cannot establish that differing concentrations delayed blood count recovery.
 
 ## Data and code availability
 

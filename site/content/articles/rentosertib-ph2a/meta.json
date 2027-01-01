@@ -31,6 +31,9 @@
   },
   "publish_at": "2026-11-03T13:00:00+09:00",
   "reviewed": {
-    "en": "c877a955c474599a19fefe3a965f301980a6e6f6cc4de169977da73b1cc88ac8"
+    "en": "258fd023d2d0352c084cc2edd41b4d9b4517f2b0a7a5cd818ddb39c157106f09"
+  },
+  "tex": {
+    "δ=100": "\\delta = 100"
   }
 }

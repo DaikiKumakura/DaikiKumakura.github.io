@@ -24,6 +24,9 @@
     "summary": "Aggregate AUC ratios estimate relative bioavailability. Public PopPK coefficients compare paired schedules in 4096 conditional virtual patients. Unresolved peak reconstruction and the limits of AUC-only E-R are explicit."
   },
   "reviewed": {
-    "en": "a81178b985a74ecfb292cef73ef79458a556ca68575e49ec796ffd8f1eefcf93"
+    "en": "10c0850faa82c1d9d764348b174a64f638edb6f5eb06d40b9f102944744f6afa"
+  },
+  "tex": {
+    "F": "F"
   }
 }

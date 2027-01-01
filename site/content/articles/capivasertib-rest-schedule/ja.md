@@ -44,10 +44,10 @@
 
 | Parameter | Value | Unit or role |
 |---|---|---|
-| Initial CL/F | 59.6 | L/h |
-| Central V/F | 49.0 | L |
-| Peripheral V/F | 113, 103 | L |
-| Intercompartmental Q/F | 2.52, 23.4 | L/h |
+| Initial \(\mathrm{CL}/F\) | 59.6 | L/h |
+| Central \(V/F\) | 49.0 | L |
+| Peripheral \(V/F\) | 113, 103 | L |
+| Intercompartmental \(Q/F\) | 2.52, 23.4 | L/h |
 | First-order absorption rate | 0.441 | h⁻¹ |
 | Logit of first-order absorption fraction | 1.6 | Dimensionless |
 | First-order absorption lag | 0.287 | h |

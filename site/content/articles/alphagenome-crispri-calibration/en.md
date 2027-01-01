@@ -29,7 +29,7 @@ $$
 y_i=1-\frac{RNA_{\mathrm{perturbed},i}}{RNA_{\mathrm{control},i}}.
 $$
 
-The exported y_delta column already represents this decrease. It must not be subtracted from one again. The prediction p is the difference between the original-sequence prediction and the mean enhancer-shuffled prediction, divided by the original prediction. It is not an absolute RNA count difference.
+The exported y_delta column already represents this decrease. It must not be subtracted from one again. The prediction \(p\) is the difference between the original-sequence prediction and the mean enhancer-shuffled prediction, divided by the original prediction. It is not an absolute RNA count difference.
 
 I measured error using
 
@@ -57,7 +57,7 @@ $$
 
 Several enhancers can target the same gene. A random pair split could put measurements for that gene in both training and evaluation. Instead, I excluded all pairs belonging to one gene, estimated a and b by ordinary least squares on the other genes, predicted the excluded gene, and repeated this for every gene. All reported calibrated errors use these leave-one-gene-out predictions, without clipping to zero or one.
 
-The mean baseline also excludes the evaluation gene. A distance-only baseline fits an affine function of log10 distance with the same splits. Calibration requires experimental labels: its improvement is supervised and is not an improvement in the original model's zero-shot performance. A held-out gene here is excluded from fitting the correction; it is not established to have been absent from AlphaGenome pretraining.
+The mean baseline also excludes the evaluation gene. A distance-only baseline fits an affine function of \(\log_{10}\) distance with the same splits. Calibration requires experimental labels: its improvement is supervised and is not an improvement in the original model's zero-shot performance. A held-out gene here is excluded from fitting the correction; it is not established to have been absent from AlphaGenome pretraining.
 
 Table 2. Uncalibrated and calibrated errors. pp denotes percentage points.
 
@@ -78,7 +78,7 @@ Calibration reduced error for the other models too. Calibrated Fulco RMSE was 14
 
 ## Why this correction cannot be exported to candidate discovery
 
-For interpretation, fitting the affine model to all pairs gives approximately a=0.138 and b=0.848 for Fulco, and a=0.254 and b=0.351 for Gasperini. These are descriptive full-data coefficients; evaluation above used a separately trained equation for every excluded gene.
+For interpretation, fitting the affine model to all pairs gives approximately \(a = 0.138\) and \(b = 0.848\) for Fulco, and \(a = 0.254\) and \(b = 0.351\) for Gasperini. These are descriptive full-data coefficients; evaluation above used a separately trained equation for every excluded gene.
 
 The correction does not simply enlarge predictions. It adds a positive intercept and compresses their variation. In the descriptive Gasperini fit, an original prediction of zero becomes about a 25% decrease. Among pairs selected for confirmed positive effects, that can reduce average error. Its behavior in a candidate pool containing inactive enhancers has not been measured here.
 

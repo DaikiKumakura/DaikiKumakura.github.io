@@ -31,7 +31,7 @@ The question is how the 60 mg FVC signal changes under MAR, worsening after disc
 
 ## What the headline confidence interval describes {#3}
 
-The +98.4 mL interval, 10.9–185.9, concerns **change from baseline within the 60 mg group**, not the treatment–placebo difference. The placebo interval is wide. The paper describes an increasing trend in FVC and does not report a p value for this placebo contrast.
+The +98.4 mL interval, 10.9–185.9, concerns **change from baseline within the 60 mg group**, not the treatment–placebo difference. The placebo interval is wide. The paper describes an increasing trend in FVC and does not report a \(p\) value for this placebo contrast.
 
 The reported interval is reproduced by a normal calculation. The [paper's source data for Figure 4 and supplementary figures](https://doi.org/10.1038/s41591-025-03743-2) include ten individual week-12 changes in the 60 mg group ([2](#ref-2)). Their mean is +98.4 mL, SD 141.1 and SE 44.6. Applying $98.4\pm1.96\times44.6$ yields 10.9–185.9. Using a t distribution with nine degrees of freedom and a critical value of 2.26 instead gives −2.6–+199.4 mL. Both methods are used in practice, but the t approach is conventional when a small-sample mean's variance is estimated. Individual values are not redistributed; a checking script is included.
 

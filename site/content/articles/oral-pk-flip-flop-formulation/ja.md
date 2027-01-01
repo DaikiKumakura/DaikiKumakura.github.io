@@ -14,7 +14,7 @@ $a$ と $k$ を入れ替え、同時に $v$ を $vk/a$ にすると、係数と�
 
 **表1.** 100 mg単回投与の計算値。
 
-| Scenario | Tmax (h) | Cmax (mg/L) | Concentration at 8 h (mg/L) | AUC to infinity (mg·h/L) |
+| Scenario | \(T_{\max}\) (h) | \(C_{\max}\) (mg/L) | Concentration at 8 h (mg/L) | AUC to infinity (mg·h/L) |
 | --- | ---: | ---: | ---: | ---: |
 | Original A or B | 2.012 | 1.672 | 0.630 | 12.500 |
 | Faster absorption A | 1.792 | 1.747 | 0.605 | 12.500 |

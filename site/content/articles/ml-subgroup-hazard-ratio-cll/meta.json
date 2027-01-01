@@ -22,6 +22,9 @@
   "publish_at": "2027-02-05T13:00:00+09:00",
   "draft": false,
   "reviewed": {
-    "en": "e844966a9d6955f7752f99b5e476d6aa68dd048b6fc6a2edab5773da31402f47"
+    "en": "8c476dbd4fa62c73b5185cc39773eb2576cfb2f5e3ce8567cadd1f1bbc92cdac"
+  },
+  "tex": {
+    "p = 0.0064": "p = 0.0064"
   }
 }

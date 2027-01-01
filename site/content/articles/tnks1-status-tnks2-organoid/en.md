@@ -4,7 +4,7 @@ Does TNKS1 status shift the concentration response to the selective TNKS2 inhibi
 
 The reported EC50s were 59.1 nM for Tnks1 knockout, 199.6 nM for heterozygous loss, and 1.1 µM for the group retaining both alleles. Converting 1.1 µM to 1,100 nM gives ratios of 18.6 for retained alleles versus knockout, 5.5 for retained alleles versus heterozygous loss, and 3.4 for heterozygous loss versus knockout. The first two agree with the authors’ reported values of about 19 and 5.5. The inputs are rounded, so the ratios carry no additional precision.
 
-Pooling both loss genotypes would hide the intermediate response of the heterozygous group. The concentration responses apply to this model and assay. EC50 does not describe the maximum effect or the intracellular free concentration. Equating low expression in a human tumor with these genotypes, or estimating a clinical therapeutic window, requires additional evidence.
+Pooling both loss genotypes would hide the intermediate response of the heterozygous group. The concentration responses apply to this model and assay. \(\mathrm{EC}_{50}\) does not describe the maximum effect or the intracellular free concentration. Equating low expression in a human tumor with these genotypes, or estimating a clinical therapeutic window, requires additional evidence.
 
 ## Data and code availability
 

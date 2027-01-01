@@ -30,14 +30,14 @@ FDAの初回審査では、低曝露群のORRと高体重患者の曝露低下�
 
 | Quantity | Published value | Treatment in this calculation |
 | --- | ---: | --- |
-| CL/F | 7.22 L/h | Fixed-effect coefficient |
-| Vc/F, Vp/F | 82.6, 48.2 L | Fixed-effect coefficients |
-| Q/F | 3.55 L/h | Fixed-effect coefficient |
-| Zero-order duration D1, first-order ka | 1.03 h, 1.22 h⁻¹ | Auxiliary concentration reconstruction |
+| \(\mathrm{CL}/F\) | 7.22 L/h | Fixed-effect coefficient |
+| \(V_c/F\), \(V_p/F\) | 82.6, 48.2 L | Fixed-effect coefficients |
+| \(Q/F\) | 3.55 L/h | Fixed-effect coefficient |
+| Zero-order duration D1, first-order \(k_a\) | 1.03 h, 1.22 h⁻¹ | Auxiliary concentration reconstruction |
 | MAT, MATfr | 1.85 h, 0.443 | Published absorption parameters; variability implementation described below |
-| Weight exponent for CL and Q | 0.75 | Fixed in the original model |
-| Weight exponent for Vc and Vp | 1.0 | Fixed in the original model |
-| IIV CV for CL, Vc and MAT | 0.244, 0.285, 0.415 | Converted from CV to log variance |
+| Weight exponent for CL and \(Q\) | 0.75 | Fixed in the original model |
+| Weight exponent for \(V_c\) and \(V_p\) | 1.0 | Fixed in the original model |
+| IIV CV for CL, \(V_c\) and MAT | 0.244, 0.285, 0.415 | Converted from CV to log variance |
 | CL–Vc correlation | 0.601 | Retained in virtual-individual generation |
 
 定常状態の1日AUCは、同じ製剤・背景条件なら、
@@ -53,7 +53,7 @@ r(w,D)=\frac{AUC(w,D)}{AUC(70,120)}
 =\frac{D}{120}\left(\frac{w}{70}\right)^{-0.75}.
 \]
 
-この比には、共通のCL基準値、製剤F、吸収速度は残らない。AUCを調べる主な問いは、この簡潔な式で扱える。[FDA審査資料のFigure 19](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219042Orig1s000MultidisciplineR.pdf)の共変量比較では、70 kg・62歳・non-Asian・SDDまたはSDD iCF製剤が基準とされている。本稿のAUC比では共通の背景効果が消える一方、後述の補助的な波形計算では、それらの共変量の効果を表す倍率を1に固定し、CL/F=7.22を70 kgの基準係数に置く。原資料の背景補正まで再現した絶対濃度とはしない。
+この比には、共通のCL基準値、製剤\(F\)、吸収速度は残らない。AUCを調べる主な問いは、この簡潔な式で扱える。[FDA審査資料のFigure 19](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219042Orig1s000MultidisciplineR.pdf)の共変量比較では、70 kg・62歳・non-Asian・SDDまたはSDD iCF製剤が基準とされている。本稿のAUC比では共通の背景効果が消える一方、後述の補助的な波形計算では、それらの共変量の効果を表す倍率を1に固定し、\(\mathrm{CL}/F = 7.22\)を70 kgの基準係数に置く。原資料の背景補正まで再現した絶対濃度とはしない。
 
 FDA Table 89には、体重33.6–122 kgでの120 mgの比13点と、75–122 kgでの180 mgの比8点が、整数%で掲載されている。120 mgの行だけを用いて、
 
@@ -135,7 +135,7 @@ CL_i=CL_{70}\left(\frac{w}{70}\right)^{0.75}e^{\eta_{CL,i}},
 
 連続補正でも、第5–95パーセンタイルの範囲は約0.67–1.49残った。体重の寄与を消しても、同じ体重内にあるCLの個体差は消えないからである。上表の5–95%は**仮想患者間の幅であり、推定値の信頼区間ではない**。
 
-IOVについては、公表モデルにMATの変動と、Box–Cox変換を使う相対Fの変動が含まれている。しかし元の実行実装をそのまま使っていないため、適当な正規乱数で置き換えず、両方を0に固定した。上表は患者・投与機会・背景をすべて合わせた臨床曝露分布ではなく、限定した条件での幅である。
+IOVについては、公表モデルにMATの変動と、Box–Cox変換を使う相対\(F\)の変動が含まれている。しかし元の実行実装をそのまま使っていないため、適当な正規乱数で置き換えず、両方を0に固定した。上表は患者・投与機会・背景をすべて合わせた臨床曝露分布ではなく、限定した条件での幅である。
 
 ## 90 kgに近い切替点を数学だけで作ると {#90-kg_1}
 
@@ -170,7 +170,7 @@ u(t)=\begin{cases}D/D_1 & 0\le t<D_1,\\0 & D_1\le t<24,\end{cases}
 \quad C=\frac{A_c}{V_c}.
 \]
 
-CL・Qには体重の0.75乗、両容積には1乗を使い、基準の見かけの係数を表の値に置いた。見かけのCL/F等を使うので、絶対F=0.76を投与量へもう一度掛けない。MAT個体差についてはD1を同じ倍率で伸ばし、kaを逆倍率で変える再構成とした。
+CL・\(Q\)には体重の0.75乗、両容積には1乗を使い、基準の見かけの係数を表の値に置いた。見かけの\(\mathrm{CL}/F\)等を使うので、絶対\(F = 0.76\)を投与量へもう一度掛けない。MAT個体差についてはD1を同じ倍率で伸ばし、\(k_a\)を逆倍率で変える再構成とした。
 
 **吸収時間の解釈には、未解決の差がある。** この実装では零次入力が続いている間も一次吸収が進むため、入力時間の1次モーメントは \(D_1/2+1/k_a=1.335\) hとなる。一方、公表MATは1.85 hで、数値としては \(D_1+1/k_a\) に近い。元の実行コードと命名規約を確認できていないため、両者を同じ平均吸収時間とは扱わない。図3は補助的な独自再構成であり、公表モデルの吸収形状を検証済みの濃度予測ではない。AUCの主な結論はこの差に依存しないが、ピーク濃度とピークに達する時刻の解釈は制限される。
 
@@ -178,7 +178,7 @@ CL・Qには体重の0.75乗、両容積には1乗を使い、基準の見かけ
 
 **図3．** 左は個体差0での補助的な再構成例。公表MATとの時間モーメントの差は未解消。縦軸は70 kg・120 mgの平均濃度で規格化。右は対数AUC距離だけを最小化する切替点で、承認用法変更の提案ではない。
 
-計算上の基準個体のAUCは31.0 µmol·h/L、Cmaxは2.56 µmol/Lだった。ラベルの集団幾何平均34、3.0とは同一ではない。基準共変量の扱い、患者・投与機会の集約、吸収実装も異なるため、この照合を独立した外部検証とは扱わない。([4](#ref-4))
+計算上の基準個体のAUCは31.0 µmol·h/L、\(C_{\max}\)は2.56 µmol/Lだった。ラベルの集団幾何平均34、3.0とは同一ではない。基準共変量の扱い、患者・投与機会の集約、吸収実装も異なるため、この照合を独立した外部検証とは扱わない。([4](#ref-4))
 
 ## 考察 {#_5}
 

@@ -16,7 +16,7 @@ My calculations were as follows (`stats.py`).
 
 - I expressed percent change in BMI at weeks 68 and 104 as both a between-group difference and a ratio, and split the change from week 68 to 104 by group.
 - I checked whether the BMI category percentages can be produced from integer counts divided by the randomized numbers (112 and 55), and compared a crude odds ratio from the percentages with the abstract's odds ratio.
-- From BMI = weight / height², I calculated what percent change in weight corresponds to the percent change in BMI when height growth is assumed to be 0–10%. Height growth is not given in the abstract, and this calculation is an illustrative assumption.
+- From \(\mathrm{BMI} = \text{weight}/\text{height}^2\), I calculated what percent change in weight corresponds to the percent change in BMI when height growth is assumed to be 0–10%. Height growth is not given in the abstract, and this calculation is an illustrative assumption.
 
 ## Differences by observation window
 
@@ -28,11 +28,11 @@ Expressed as a ratio instead of a difference (the ratio of BMI at week 68 or 104
 
 ![Left: percent change in BMI at weeks 68 and 104 by group. Right: percent change in weight under assumed height growth.](shared/step-young-semaglutide-metrics/figures/figure1.png)
 
-Figure 1. A: mean percent change in BMI reported in the abstract (semaglutide 112, placebo 55) and between-group differences (95% CI). Lines only connect the reported time points and do not represent the course in between. B: illustrative calculation. Assuming height growth from baseline of 0–10%, the percent change in weight corresponding to each group's mean percent change in BMI was obtained from BMI = weight / height². This converts means and does not equal the mean of individual changes.
+Figure 1. A: mean percent change in BMI reported in the abstract (semaglutide 112, placebo 55) and between-group differences (95% CI). Lines only connect the reported time points and do not represent the course in between. B: illustrative calculation. Assuming height growth from baseline of 0–10%, the percent change in weight corresponding to each group's mean percent change in BMI was obtained from \(\mathrm{BMI} = \text{weight}/\text{height}^2\). This converts means and does not equal the mean of individual changes.
 
 ## Percent change in BMI and percent change in weight
 
-In growing children, weight increases with height even at constant BMI. The percent change in weight is (1 + percent change in BMI) × (1 + height growth)² − 1. Assuming 5% height growth by week 68, the semaglutide group's BMI change of −13.5% corresponds to a weight change of −4.6%, and the placebo group's +2.7% to +13.2%. If height grew by 8% by week 104, the semaglutide group's BMI change of −9.4% corresponds to a weight change of +5.7% (Figure 1B).
+In growing children, weight increases with height even at constant BMI. The percent change in weight is \((1 + \text{percent change in BMI}) \times (1 + \text{height growth})^2 - 1\). Assuming 5% height growth by week 68, the semaglutide group's BMI change of −13.5% corresponds to a weight change of −4.6%, and the placebo group's +2.7% to +13.2%. If height grew by 8% by week 104, the semaglutide group's BMI change of −9.4% corresponds to a weight change of +5.7% (Figure 1B).
 
 This conversion shows that height growth strongly affects the interpretation of percent change in BMI. Children aged 6 to 12 followed for 68 or 104 weeks would be expected to grow considerably, but the actual growth is not in the abstract, so my numbers depend on the assumption. A large fall in BMI does not necessarily mean weight loss. Conversely, the rise in BMI in the placebo group may include both progression of obesity and BMI changes that accompany growth. BMI SDS and BMI as a percentage of the 95th percentile are used in children to standardize the natural change in BMI with age and sex. The abstract does not give these values.
 

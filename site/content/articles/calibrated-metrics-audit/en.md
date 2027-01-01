@@ -33,7 +33,7 @@ I implemented the calculations from the journal article's description without us
 - The paper defines one dataset-level mean by averaging training-perturbation means with equal perturbation weights. I exclude the evaluated perturbation.
 - The paper refers to differential-expression weights used previously. I calculate weights from all cells in this dataset.
 - The paper includes metrics restricted to the top 100 differentially expressed genes in its [Extended Data Fig. 5](https://doi.org/10.1038/s41587-026-03307-w). I use the top 50.
-- For normalized inverse rank (NIR), I use squared error between expression changes, Δ, as the distance.
+- For normalized inverse rank (NIR), I use squared error between expression changes, \(\Delta\), as the distance.
 - The paper uses an interpolated duplicate as a more stable positive control and also defines a technical duplicate. I use only the latter. The dynamic range fraction (DRF) has the paper's definition.
 - The paper excludes perturbations with fewer than 12 cells and caps cell counts. I require at least 50 cells and impose no cap.
 - I found no numerical win-rate threshold defining calibration in the paper. The 0.90 threshold is my own prespecified convention, not a biological criterion.
@@ -59,8 +59,8 @@ Here $s$ is oriented so that a larger value is better; the ideal is 0 for MSE an
 | Metric | Win rate (95% interval) | Median DRF | Win rate with a mean excluding perturbations sharing a targeted gene |
 | --- | --- | --- | --- |
 | MSE | **0.804** (0.748–0.858) | 0.26 | 0.843 |
-| Pearson (all-gene Δ) | 0.906 (0.870–0.939) | 0.33 | 0.942 |
-| Pearson (top-50-gene Δ) | 1.000 (1.000–1.000) | 0.97 | 1.000 |
+| Pearson (all-gene \(\Delta\)) | 0.906 (0.870–0.939) | 0.33 | 0.942 |
+| Pearson (top-50-gene \(\Delta\)) | 1.000 (1.000–1.000) | 0.97 | 1.000 |
 | Weighted MSE | 1.000 (1.000–1.000) | 0.93 | 1.000 |
 | Rank (NIR) | 0.995 (0.989–0.999) | 1.00 | 0.997 |
 
@@ -72,7 +72,7 @@ All point estimates except MSE met the prespecified 0.90 threshold. The all-gene
 
 **Figure 2.** Win rates by tertile of perturbation effect size.
 
-Effect size was the L2 norm of Δ estimated from all cells. MSE win rates increased from 0.733 in the lowest tertile to 0.796 in the middle and 0.883 in the highest. Even the highest tertile remained below 0.90. Weighted MSE, top-gene Pearson and rank were close to 1 in each group.
+Effect size was the L2 norm of \(\Delta\) estimated from all cells. MSE win rates increased from 0.733 in the lowest tertile to 0.796 in the middle and 0.883 in the highest. Even the highest tertile remained below 0.90. Weighted MSE, top-gene Pearson and rank were close to 1 in each group.
 
 ![Distribution of the dynamic range fraction.](shared/calibrated-metrics-audit/figures/03-dynamic-range.png)
 
@@ -107,13 +107,13 @@ I extended the audit according to an analysis-plan addendum fixed before these c
 
 **Table 2. Win rates across datasets. Intervals are shown for MSE.**
 
-| Dataset | Perturbations | Median differentially expressed genes per perturbation | MSE | Pearson (all-gene Δ) | Top 50 genes | Weighted MSE | Rank |
+| Dataset | Perturbations | Median differentially expressed genes per perturbation | MSE | Pearson (all-gene \(\Delta\)) | Top 50 genes | Weighted MSE | Rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Replogle essential | 1832 | 29 | **0.262** (0.243–0.282) | 0.764 | 0.997 | 0.917 | 0.984 |
 | Wessels | 161 | 256 | **0.804** (0.748–0.858) | 0.906 | 1.000 | 1.000 | 0.995 |
 | Norman | 236 | 756 | **0.933** (0.904–0.958) | 0.919 | 0.995 | 0.989 | 0.996 |
 
-A gene was counted as differentially expressed when its Welch-test p value was below 0.05 after Bonferroni correction over the analyzed genes.
+A gene was counted as differentially expressed when its Welch-test \(p\) value was below 0.05 after Bonferroni correction over the analyzed genes.
 
 MSE win rates differed substantially: 0.26 in Replogle, 0.80 in Wessels and 0.93 in Norman. Their ordering matched the median differential-expression counts, 29, 256 and 756, although no test was performed across only three datasets. Replogle essential's result is directionally consistent with the paper's report that duplicates lose in approximately 95% of perturbations in the larger genome-wide dataset. I did not analyze that genome-wide dataset.
 

@@ -14,7 +14,7 @@ I retrieved both registry records through the ClinicalTrials.gov API on 6 Decemb
 
 - Responses are independent, and each dose has a fixed true response rate $p$ with a binomial count.
 - Final dose choice (assumed): in the CTX-471 design, if both doses go to Stage 2, the dose with more responses out of 29 is chosen, and a tie goes to the lower dose. If only one dose continues, it is chosen (the registry does not state the added numbers when only one dose continues, which does not affect the selection probabilities); if both stop, none is chosen. The registry says safety and exposure are also aggregated, so this is a simplification that approximates the most a response-only choice can do. Splitting ties 50/50 is also reported.
-- SMP-656 interim analysis (assumed): it uses response rate only, and if a two-sided Fisher exact test on 15 versus 15 gives p < 0.05, the arm with fewer responses is closed. If no arm is closed, the arm with more responses out of 30 versus 30 is chosen, and a tie goes to the lower dose. Closure for safety differences is not modeled. In the registry the SRC weighs safety and efficacy together, so this is the behavior of a response-only simplification.
+- SMP-656 interim analysis (assumed): it uses response rate only, and if a two-sided Fisher exact test on 15 versus 15 gives \(p < 0.05\), the arm with fewer responses is closed. If no arm is closed, the arm with more responses out of 30 versus 30 is chosen, and a tie goes to the lower dose. Closure for safety differences is not modeled. In the registry the SRC weighs safety and efficacy together, so this is the behavior of a response-only simplification.
 
 All results are exact binomial probabilities; no random numbers were used. True response rate pairs were chosen between 0.05 and 0.40 for CTX-471 and between 0.30 and 0.60 for SMP-656. They are illustrations, not estimates for either drug.
 
@@ -47,7 +47,7 @@ Equal response rates show how the design treats the absence of a difference. If 
 
 ## Differences the SMP-656 interim analysis can detect
 
-A two-sided Fisher exact test on 15 versus 15 needs a large difference to reach p < 0.05. If the lower dose has no responses, the higher dose needs 5 or more (33%); with 3 (20%), it needs 10 or more (67%); with 5 (33%), it needs 12 or more (80%). Across 0 to 10 responses in the lower dose, the required difference is 5 to 7 responses, that is 33 to 47 points (`smp_min_difference_for_fisher_sig` in `oc.json`).
+A two-sided Fisher exact test on 15 versus 15 needs a large difference to reach \(p < 0.05\). If the lower dose has no responses, the higher dose needs 5 or more (33%); with 3 (20%), it needs 10 or more (67%); with 5 (33%), it needs 12 or more (80%). Across 0 to 10 responses in the lower dose, the required difference is 5 to 7 responses, that is 33 to 47 points (`smp_min_difference_for_fisher_sig` in `oc.json`).
 
 Table 2. Operating characteristics of the SMP-656 design (assumed Fisher interim analysis)
 

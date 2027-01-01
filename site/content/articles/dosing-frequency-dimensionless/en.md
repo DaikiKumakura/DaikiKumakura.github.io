@@ -1,4 +1,4 @@
-At the same total daily dose, splitting a dose into two halves (twice daily, bid) instead of giving it once daily (qd) changes a pharmacodynamic (PD) proxy mainly when elimination is fast relative to the dosing interval. I define two dimensionless coordinates for a one-compartment drug given by intravenous bolus, derive the steady-state mean effect for a direct Emax relation, and compare qd and bid in 8,192 virtual drugs for each of four PD mechanisms. The mean steady-state effect differed by at least 5% (relative) in 40.4% of direct-Emax drugs, 21.7% of effect-compartment drugs, 40.7% of indirect-response drugs and 7.2% of persistent-binding drugs, almost entirely where the elimination half-life was shorter than about 5.5 h for a 24 h interval. The time above an effect threshold differed by at least 0.10 of the window in 1.9% to 10.3% of virtual drugs. Half-lives of 1,994 real drugs put 44.5% of them in that fast-elimination region, but their PD coordinate is unknown, so the analysis does not say for which real drug frequency matters.
+At the same total daily dose, splitting a dose into two halves (twice daily, bid) instead of giving it once daily (qd) changes a pharmacodynamic (PD) proxy mainly when elimination is fast relative to the dosing interval. I define two dimensionless coordinates for a one-compartment drug given by intravenous bolus, derive the steady-state mean effect for a direct \(E_{\max}\) relation, and compare qd and bid in 8,192 virtual drugs for each of four PD mechanisms. The mean steady-state effect differed by at least 5% (relative) in 40.4% of direct-\(E_{\max}\) drugs, 21.7% of effect-compartment drugs, 40.7% of indirect-response drugs and 7.2% of persistent-binding drugs, almost entirely where the elimination half-life was shorter than about 5.5 h for a 24 h interval. The time above an effect threshold differed by at least 0.10 of the window in 1.9% to 10.3% of virtual drugs. Half-lives of 1,994 real drugs put 44.5% of them in that fast-elimination region, but their PD coordinate is unknown, so the analysis does not say for which real drug frequency matters.
 
 ## Introduction
 
@@ -10,17 +10,17 @@ The context of use is hypothesis formation in early development: deciding whethe
 
 ### Assumptions and definitions
 
-The PK is one-compartment with linear elimination, rate constant $k = CL/V$ (1/h), given by intravenous bolus of dose $D$ (mg) at interval $\tau$ (h). Daily dose is equal: $\tau = 24$ h for qd and $12$ h for bid. The dimensionless coordinates are $\alpha = k\tau$ and $\beta = D/(V\,C_{ref})$, where $C_{ref}$ is EC50 for the Emax-type mechanisms and the dissociation constant $k_{off}/k_{on}$ for persistent binding. For a direct Emax relation with Hill coefficient 1, the steady-state mean effect over one interval, as a fraction of Emax, is
+The PK is one-compartment with linear elimination, rate constant $k = CL/V$ (1/h), given by intravenous bolus of dose $D$ (mg) at interval $\tau$ (h). Daily dose is equal: $\tau = 24$ h for qd and $12$ h for bid. The dimensionless coordinates are $\alpha = k\tau$ and $\beta = D/(V\,C_{ref})$, where $C_{ref}$ is \(\mathrm{EC}_{50}\) for the \(E_{\max}\)-type mechanisms and the dissociation constant $k_{off}/k_{on}$ for persistent binding. For a direct \(E_{\max}\) relation with Hill coefficient 1, the steady-state mean effect over one interval, as a fraction of \(E_{\max}\), is
 
 $$\bar{\varepsilon} = \frac{1}{\alpha}\ln\frac{1+\beta/(1-e^{-\alpha})}{1+\beta e^{-\alpha}/(1-e^{-\alpha})}\qquad\text{Equation (1)}$$
 
-with $\alpha$ and $\beta$ taken for the regimen in question (bid has $\alpha/2$ and $\beta/2$). Equation (1) agrees with the closed-form steady state implemented in the companion code to the printed precision (for example 0.4488198 at CL = 2 L/h, V = 20 L, EC50 = 0.5 mg/L, D = 24 mg, $\tau$ = 24 h). The effect is concave in concentration when the Hill coefficient is at most 1, so the regimen with the smaller concentration fluctuation has the larger mean effect; for Hill coefficients above 1 the relation is not concave over the whole range and no sign is implied.
+with $\alpha$ and $\beta$ taken for the regimen in question (bid has $\alpha/2$ and $\beta/2$). Equation (1) agrees with the closed-form steady state implemented in the companion code to the printed precision (for example 0.4488198 at \(\mathrm{CL} = 2\) L/h, \(V = 20\) L, \(\mathrm{EC}_{50} = 0.5\) mg/L, \(D = 24\) mg, \(\tau = 24\) h). The effect is concave in concentration when the Hill coefficient is at most 1, so the regimen with the smaller concentration fluctuation has the larger mean effect; for Hill coefficients above 1 the relation is not concave over the whole range and no sign is implied.
 
-The estimand for each virtual drug is the difference between bid and qd in a PD metric (mean effect, relative to qd; time above threshold, absolute) at equal total dose; results are summarized as shares above fixed thresholds and as medians by coordinate bin. The base model is the direct Emax relation with the closed form of Equation (1); the other three mechanisms are added only to test whether the conclusion about where the schedules differ changes.
+The estimand for each virtual drug is the difference between bid and qd in a PD metric (mean effect, relative to qd; time above threshold, absolute) at equal total dose; results are summarized as shares above fixed thresholds and as medians by coordinate bin. The base model is the direct \(E_{\max}\) relation with the closed form of Equation (1); the other three mechanisms are added only to test whether the conclusion about where the schedules differ changes.
 
 ### Virtual drugs and simulation
 
-For each of four mechanisms (direct Emax, effect compartment, indirect response of the inhibition-of-production type, and persistent reversible binding) I drew 8,192 virtual drugs with a randomly shifted Sobol design (seed 20261201). The ranges were: $k\cdot 24$ h from 0.01 to 100, reference concentrations from 0.01 to 100 times a reference concentration, Hill coefficient 0.5 to 4, and PD rate constants from 0.01 to 100 per 24 h (the full list is in the configuration file). Volume was fixed at 10 L and the dose rate at 1 mg/h (qd 24 mg, bid 12 mg, for 14 days). Equations were solved numerically (`rxode2`); features were computed over the last 7 days of dosing: mean effect, the fraction of time with effect at or above 0.5 of Emax (time above threshold), Cmax and AUC. These ranges are a stress-test design, not a distribution of real drugs.
+For each of four mechanisms (direct \(E_{\max}\), effect compartment, indirect response of the inhibition-of-production type, and persistent reversible binding) I drew 8,192 virtual drugs with a randomly shifted Sobol design (seed 20261201). The ranges were: $k\cdot 24$ h from 0.01 to 100, reference concentrations from 0.01 to 100 times a reference concentration, Hill coefficient 0.5 to 4, and PD rate constants from 0.01 to 100 per 24 h (the full list is in the configuration file). Volume was fixed at 10 L and the dose rate at 1 mg/h (qd 24 mg, bid 12 mg, for 14 days). Equations were solved numerically (`rxode2`); features were computed over the last 7 days of dosing: mean effect, the fraction of time with effect at or above 0.5 of \(E_{\max}\) (time above threshold), \(C_{\max}\) and AUC. These ranges are a stress-test design, not a distribution of real drugs.
 
 ### Thresholds and real-drug half-lives
 
@@ -36,16 +36,16 @@ Table 1. Share of virtual drugs for which qd and bid differ at equal total dose.
 
 | Mechanism | n | Time above threshold, difference >= 0.10 | Mean effect, relative difference >= 5% | Either |
 | --- | --- | --- | --- | --- |
-| Direct Emax | 8,186 | 10.3% | 40.4% | 41.6% |
+| Direct \(E_{\max}\) | 8,186 | 10.3% | 40.4% | 41.6% |
 | Effect compartment | 8,192 | 6.3% | 21.7% | 22.9% |
 | Indirect response | 8,191 | 1.9% | 40.7% | 41.0% |
 | Persistent binding | 8,192 | 3.2% | 7.2% | 8.3% |
 
-The median relative difference of the mean effect rose with $\alpha_{qd}$ (Table 2). For $\alpha_{qd}\le 1$ it was at most 0.20% in every mechanism. The median absolute difference in time above threshold was zero in every bin except direct Emax at $\alpha_{qd}$ above 3 (0.8 and 1.6 percentage points of the window).
+The median relative difference of the mean effect rose with $\alpha_{qd}$ (Table 2). For $\alpha_{qd}\le 1$ it was at most 0.20% in every mechanism. The median absolute difference in time above threshold was zero in every bin except direct \(E_{\max}\) at $\alpha_{qd}$ above 3 (0.8 and 1.6 percentage points of the window).
 
 Table 2. Median absolute relative difference of the mean steady-state effect, bid versus qd, by $\alpha_{qd}$ bin.
 
-| $\alpha_{qd}$ | Direct Emax | Effect compartment | Indirect response | Persistent binding |
+| $\alpha_{qd}$ | Direct \(E_{\max}\) | Effect compartment | Indirect response | Persistent binding |
 | --- | --- | --- | --- | --- |
 | 0 to 0.1 | 0.05% | 0.07% | 0.20% | 0.12% |
 | 0.1 to 0.3 | 0.03% | 0.06% | 0.15% | 0.08% |
@@ -62,7 +62,7 @@ Figure 1. Median absolute bid-qd difference in time above threshold on the $\log
 
 Figure 2. Median absolute relative difference of the mean effect on the same grid.
 
-For direct Emax drugs the median relative difference grew with the Hill coefficient (0.81%, 0.94%, 1.4% and 3.3% in the bins 0.5 to 0.8, 0.8 to 1.2, 1.2 to 2 and 2 to 4, pooled over $\alpha$).
+For direct \(E_{\max}\) drugs the median relative difference grew with the Hill coefficient (0.81%, 0.94%, 1.4% and 3.3% in the bins 0.5 to 0.8, 0.8 to 1.2, 1.2 to 2 and 2 to 4, pooled over $\alpha$).
 
 ### Real-drug elimination coordinates
 
@@ -70,7 +70,7 @@ The 5th, 25th, 50th, 75th and 95th percentiles of $\alpha_{qd}$ across the 1,994
 
 ## Discussion
 
-The differences are confined to fast elimination relative to the interval. Where $\alpha_{qd}$ is at most 1 (half-life of about 17 h or longer for a 24 h interval), splitting the daily dose changed the mean effect by at most 0.20% in the median, whichever of the four mechanisms was assumed. In that region the simplest model (direct Emax, Equation (1)) gives the same answer as the three more detailed mechanisms, so adding mechanism does not change the conclusion there. Where elimination is fast, the mechanisms differ: direct and indirect response show large changes in mean effect, the effect compartment shows smaller ones, and persistent binding the smallest. A plausible reading, not tested here, is that the effect compartment and the binding step average concentration over time. The time above threshold changed in a small share of virtual drugs; one possible reason, also untested, is that most drugs sit well above or below the threshold at both schedules, which would make this measure depend strongly on $\beta$.
+The differences are confined to fast elimination relative to the interval. Where $\alpha_{qd}$ is at most 1 (half-life of about 17 h or longer for a 24 h interval), splitting the daily dose changed the mean effect by at most 0.20% in the median, whichever of the four mechanisms was assumed. In that region the simplest model (direct \(E_{\max}\), Equation (1)) gives the same answer as the three more detailed mechanisms, so adding mechanism does not change the conclusion there. Where elimination is fast, the mechanisms differ: direct and indirect response show large changes in mean effect, the effect compartment shows smaller ones, and persistent binding the smallest. A plausible reading, not tested here, is that the effect compartment and the binding step average concentration over time. The time above threshold changed in a small share of virtual drugs; one possible reason, also untested, is that most drugs sit well above or below the threshold at both schedules, which would make this measure depend strongly on $\beta$.
 
 Half-lives of real drugs lie on both sides of $\alpha_{qd} = 3$, so the elimination coordinate alone does not settle the question; the potency coordinate $\beta$ and the PD mechanism decide. A PD measurement for a specific drug would be needed to place it on the map.
 

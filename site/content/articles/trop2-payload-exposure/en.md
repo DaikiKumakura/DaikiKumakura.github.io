@@ -20,7 +20,7 @@ I checked label histories, papers and 2026 assessment documents, then calculated
 
 ### SG concentration definitions {#sg}
 
-The 2024 SG PopPK paper measures total and free SN-38 by LC–MS/MS and total antibody separately. SG concentration is derived from conjugated SN-38 under DAR=8. **Measured total antibody and this derived SG concentration are different quantities** ([1](#ref-1)).
+The 2024 SG PopPK paper measures total and free SN-38 by LC–MS/MS and total antibody separately. SG concentration is derived from conjugated SN-38 under \(\mathrm{DAR} = 8\). **Measured total antibody and this derived SG concentration are different quantities** ([1](#ref-1)).
 
 The 2026 EMA assessment describes an integrated model of total antibody, free SN-38 and total SN-38, deriving SG concentration from a time-varying DAR. It identifies incorporation of DAR as a major contributor to changes in AUC and half-life. It also notes that derived SG concentration is model-dependent and lacks confirmatory data. This is not described as a change in the assays themselves ([2](#ref-2), printed pp. 18–20, 34).
 
@@ -28,9 +28,9 @@ The 2026 EMA assessment describes an integrated model of total antibody, free SN
 
 | Reported SG label quantity | Older version 18 | 2026 version 20 | Calculated reporting difference |
 | --- | ---: | ---: | ---: |
-| ADC AUC0–168 (ng·h/mL) | 5,640,000 | 12,049,500 | 2.136-fold |
-| Free SN-38 AUC0–168 (ng·h/mL) | 3,696 | 3,510 | −5.0% |
-| Free SN-38 Cmax (ng/mL) | 98.0 | 108 | +10.2% |
+| ADC \(\mathrm{AUC}_{0\text{–}168}\) (ng·h/mL) | 5,640,000 | 12,049,500 | 2.136-fold |
+| Free SN-38 \(\mathrm{AUC}_{0\text{–}168}\) (ng·h/mL) | 3,696 | 3,510 | −5.0% |
+| Free SN-38 \(C_{\max}\) (ng/mL) | 98.0 | 108 | +10.2% |
 
 In Table 1, the older version summarizes monotherapy; the current version includes monotherapy and pembrolizumab-combination populations. Models and patient composition also differ ([3](#ref-3), [4](#ref-4)). **The entire 2.136-fold difference cannot be causally attributed to DAR alone.** This is not a paired recalculation of identical patient concentration histories under both definitions, and no confidence interval was attached to reporting differences.
 
@@ -60,7 +60,7 @@ This is a molar-concentration identity, not a cross-drug potency conversion. Mov
 
 **Figure 2.** Algebraic $8/DAR$ for fixed conjugated payload; no patient data or estimated DAR trajectory is plotted.
 
-If half the integrated conjugated payload lies at DAR=8 and half at DAR=2, the ratio is 2.5. Fixing DAR to the equally weighted mean of 5 instead gives 1.6. **The same mean DAR does not produce the same AUC conversion.** This verifies a nonlinear transformation; it is not a patient model reproducing the label's 2.136-fold difference.
+If half the integrated conjugated payload lies at \(\mathrm{DAR} = 8\) and half at \(\mathrm{DAR} = 2\), the ratio is 2.5. Fixing DAR to the equally weighted mean of 5 instead gives 1.6. **The same mean DAR does not produce the same AUC conversion.** This verifies a nonlinear transformation; it is not a patient model reproducing the label's 2.136-fold difference.
 
 ### Analytes and integration windows across drugs {#2}
 

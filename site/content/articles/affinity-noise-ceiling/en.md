@@ -1,20 +1,20 @@
-In October 2026, Bindwell announced Atomwell, trained on 76 million measurements extracted from papers and patents using an LLM. Its [announcement](https://bindwell.com/posts/the-bitter-lesson-for-biology) compares three models on 1,885 IC50 values from held-out documents ([1](#ref-1)): Atomwell R² 0.434; Nesso-1, released by Valence Labs, R² 0.237 ([2](#ref-2)); and the structure-based Boltz-2 model R² 0.034. These are reported scores, not model runs performed for this article.
+In October 2026, Bindwell announced Atomwell, trained on 76 million measurements extracted from papers and patents using an LLM. Its [announcement](https://bindwell.com/posts/the-bitter-lesson-for-biology) compares three models on 1,885 \(\mathrm{IC}_{50}\) values from held-out documents ([1](#ref-1)): Atomwell \(R^{2}\) 0.434; Nesso-1, released by Valence Labs, \(R^{2}\) 0.237 ([2](#ref-2)); and the structure-based Boltz-2 model \(R^{2}\) 0.034. These are reported scores, not model runs performed for this article.
 
-Here R² is one minus mean squared error divided by the measured total variance. It can be negative; one indicates perfect predictions and zero is equivalent to predicting the observed mean. Unobserved independent measurement error prevents even perfect latent-value predictions from attaining an expected R² of one.
+Here \(R^{2}\) is one minus mean squared error divided by the measured total variance. It can be negative; one indicates perfect predictions and zero is equivalent to predicting the observed mean. Unobserved independent measurement error prevents even perfect latent-value predictions from attaining an expected \(R^{2}\) of one.
 
-To interpret 0.434, I collected cross-document IC50 reports for the same compounds and targets in ChEMBL. I then calculated conditional noise-ceiling scenarios. These require both an independent-error model and transport of variance from ChEMBL to the unpublished benchmark. “Noise floor” below denotes the error component under those assumptions, not a universal irreducible limit. Atomwell’s evaluation data are unavailable, so this is not an independent validation of its performance.
+To interpret 0.434, I collected cross-document \(\mathrm{IC}_{50}\) reports for the same compounds and targets in ChEMBL. I then calculated conditional noise-ceiling scenarios. These require both an independent-error model and transport of variance from ChEMBL to the unpublished benchmark. “Noise floor” below denotes the error component under those assumptions, not a universal irreducible limit. Atomwell’s evaluation data are unavailable, so this is not an independent validation of its performance.
 
 ## Question and scope
 
-The question is how closely one document’s IC50 predicts another document’s value for the same compound and target, and how that variability translates into hypothetical R² ceilings for held-out-document evaluation. The intended use is interpreting R², MSE and fraction of variance unexplained (FVU), not ranking models.
+The question is how closely one document’s \(\mathrm{IC}_{50}\) predicts another document’s value for the same compound and target, and how that variability translates into hypothetical \(R^{2}\) ceilings for held-out-document evaluation. The intended use is interpreting \(R^{2}\), MSE and fraction of variance unexplained (FVU), not ranking models.
 
 ## Methods
 
-ChEMBL 37, released in May 2026, was accessed through its REST API ([3](#ref-3)). The dataset contains 123,300 IC50 records with pChEMBL values for 15 human single-protein targets. Here pIC50 is minus the base-ten logarithm of molar IC50, so a one-unit difference represents a tenfold concentration difference. Targets include eight kinases (EGFR, HER2, ABL1, JAK2, CDK2, BRAF, VEGFR2 and PI3Kα), four proteases (BACE1, thrombin, factor Xa and DPP4), plus HDAC1, PARP1 and hERG.
+ChEMBL 37, released in May 2026, was accessed through its REST API ([3](#ref-3)). The dataset contains 123,300 \(\mathrm{IC}_{50}\) records with pChEMBL values for 15 human single-protein targets. Here pIC50 is minus the base-ten logarithm of molar \(\mathrm{IC}_{50}\), so a one-unit difference represents a tenfold concentration difference. Targets include eight kinases (EGFR, HER2, ABL1, JAK2, CDK2, BRAF, VEGFR2 and PI3Kα), four proteases (BACE1, thrombin, factor Xa and DPP4), plus HDAC1, PARP1 and hERG.
 
 Within each document, repeated compound–target values were reduced to medians, leaving 104,759 records. There were 10,580 compound–target combinations reported in at least two documents, approximately 12% of combinations. For each combination, two documents were randomly selected to provide one difference with equal weight. This avoids disproportionate influence from frequently measured reference compounds. All 165,494 possible document pairs were additionally analyzed for sensitivity. Because pChEMBL values have two decimal places, differences were rounded accordingly: zero denotes exact agreement and an absolute difference of at least one denotes at least tenfold disagreement.
 
-For the ceiling calculation, assume each report equals the same latent value plus independent, zero-mean error with equal variance. Half the variance of cross-document differences then estimates a single measurement’s error variance. The reported Atomwell MSE and R² imply total benchmark variance 0.885/(1−0.434)=1.56, assuming the stated SSE-based R² definition. Nesso-1 and Boltz-2 reports imply the same variance. A hypothetical ceiling is then 1 minus noise variance divided by 1.56.
+For the ceiling calculation, assume each report equals the same latent value plus independent, zero-mean error with equal variance. Half the variance of cross-document differences then estimates a single measurement’s error variance. The reported Atomwell MSE and \(R^{2}\) imply total benchmark variance \(0.885/(1 - 0.434) = 1.56\), assuming the stated SSE-based \(R^{2}\) definition. Nesso-1 and Boltz-2 reports imply the same variance. A hypothetical ceiling is then 1 minus noise variance divided by 1.56.
 
 Applying the ChEMBL error variance to the unpublished benchmark is an additional assumption. Cross-assay systematic differences may be predictable when assay conditions are inputs; they are not necessarily irreducible noise. The 95% intervals use 2,000 compound-level bootstrap replicates and do not encompass all uncertainty in the transport assumption.
 
@@ -28,9 +28,9 @@ Figure 1. Differences for 10,580 document pairs. The vertical scale is logarithm
 
 Exact agreement occurs in 70.2% of pairs. Requotation is one explanation, but rounding and genuinely equal experimental results are also possible. Equality alone does not identify reuse. ChEMBL flags 15,396 of the 123,300 original records, or 12.5%, as potential duplicates.
 
-Table 1. Conditional R² ceilings under alternative duplicate handling.
+Table 1. Conditional \(R^{2}\) ceilings under alternative duplicate handling.
 
-| Handling | Pairs | Difference SD (log units) | At least tenfold disagreement | R² ceiling scenario (95% interval) |
+| Handling | Pairs | Difference SD (log units) | At least tenfold disagreement | \(R^{2}\) ceiling scenario (95% interval) |
 | --- | ---: | ---: | ---: | ---: |
 | Include exact matches (planned primary analysis) | 10,580 | 0.53 | 6.2% | 0.91 (0.90–0.92) |
 | Exclude exact matches | 3,151 | 0.97 | 20.9% | 0.70 (0.67–0.72) |
@@ -38,7 +38,7 @@ Table 1. Conditional R² ceilings under alternative duplicate handling.
 
 Reused measurements create apparent agreement without independent replication. After exclusions, difference SD is around one log unit and 20–30% of retained pairs differ at least tenfold. However, removing exact matches also selects for disagreement and removes genuinely matching experiments, potentially inflating variability. Duplicate flags provide another imperfect filter. Thus 0.59–0.91 is a range of scenarios, not guaranteed bounds on the actual benchmark ceiling, and 0.59–0.70 does not certify independent-measurement limits.
 
-Kramer and colleagues identified substantial reuse among apparent repeat public Ki measurements ([4](#ref-4)). Landrum and Riniker likewise documented noise when combining IC50 and Ki values across sources ([5](#ref-5)).
+Kramer and colleagues identified substantial reuse among apparent repeat public \(K_i\) measurements ([4](#ref-4)). Landrum and Riniker likewise documented noise when combining \(\mathrm{IC}_{50}\) and \(K_i\) values across sources ([5](#ref-5)).
 
 ## Peaks near tenfold and thousandfold differences
 
@@ -62,7 +62,7 @@ Bindwell also describes thousandfold unit errors in licensed CRO data. Of 10,972
 
 For pairs excluding exact matches, I calculated ceilings using either benchmark variance 1.56 or the target’s own pIC50 variance. The latter changes with the chemical range represented within each target and remains conditional on the error assumptions.
 
-Table 3. Target-specific R² ceiling scenarios.
+Table 3. Target-specific \(R^{2}\) ceiling scenarios.
 
 | Target | Pairs | Benchmark-scaled ceiling (95% interval) | Within-target ceiling |
 | --- | ---: | ---: | ---: |
@@ -79,25 +79,25 @@ All 15 targets are provided in the downloadable CSV. JAK2 has the largest discre
 
 ![Reported model scores and conditional noise-ceiling scenarios](shared/affinity-noise-ceiling/figures/02-benchmark-vs-ceiling.png)
 
-Figure 2. Reported R² (dark blue), squared Pearson correlations (light blue), and three ceiling scenarios from alternative duplicate handling (vertical lines).
+Figure 2. Reported \(R^{2}\) (dark blue), squared Pearson correlations (light blue), and three ceiling scenarios from alternative duplicate handling (vertical lines).
 
 Dividing Atomwell’s 0.434 by 0.59–0.70 gives 62–74%. This is a scenario-dependent ratio, not a measurement of its actual fraction of attainable performance.
 
-For Boltz-2, Pearson r=0.429 gives r²=0.184. This equals R² after fitting an affine calibration with an intercept on the evaluation set itself. Differences between r² and reported R² are approximately 0.15 for Boltz-2, 0.07 for Nesso-1 and 0.03 for Atomwell. Part of the low Boltz-2 score is therefore scale mismatch, but calibration on the same evaluation data is optimistic and is not external validation. Pearson correlation describes linear association, not rank correlation. Comparisons must specify whether recalibration is allowed.
+For Boltz-2, Pearson \(r = 0.429\) gives \(r^{2} = 0.184\). This equals \(R^{2}\) after fitting an affine calibration with an intercept on the evaluation set itself. Differences between \(r^{2}\) and reported \(R^{2}\) are approximately 0.15 for Boltz-2, 0.07 for Nesso-1 and 0.03 for Atomwell. Part of the low Boltz-2 score is therefore scale mismatch, but calibration on the same evaluation data is optimistic and is not external validation. Pearson correlation describes linear association, not rank correlation. Comparisons must specify whether recalibration is allowed.
 
-Bindwell fits out-of-distribution FVU as E+A/N^α+B/D^β, reporting E=0.104 and FVU=0.272 for the 9B model. The ChEMBL scenarios expressed as floors are 0.09 with exact matches, 0.30 without exact matches and 0.41 after duplicate flags. The 9B score lies below the latter two but above 0.09. E is a fitted scaling parameter, not a direct estimate of measurement noise.
+Bindwell fits out-of-distribution FVU as \(E + A/N^{\alpha} + B/D^{\beta}\), reporting \(E = 0.104\) and \(\mathrm{FVU} = 0.272\) for the 9B model. The ChEMBL scenarios expressed as floors are 0.09 with exact matches, 0.30 without exact matches and 0.41 after duplicate flags. The 9B score lies below the latter two but above 0.09. \(E\) is a fitted scaling parameter, not a direct estimate of measurement noise.
 
-These quantities concern different datasets. The blog’s FVU uses a 540,000-measurement validation set with undisclosed total variance and noise, while training includes 13 measurement types, including IC50. Lower validation variability, nonindependent reporting, or prediction of systematic assay effects could explain differences. The blog states that compounds do not overlap across its out-of-distribution split, so a reuse hypothesis would need a mechanism beyond compound overlap. The unpublished validation set prevents distinguishing these explanations.
+These quantities concern different datasets. The blog’s FVU uses a 540,000-measurement validation set with undisclosed total variance and noise, while training includes 13 measurement types, including \(\mathrm{IC}_{50}\). Lower validation variability, nonindependent reporting, or prediction of systematic assay effects could explain differences. The blog states that compounds do not overlap across its out-of-distribution split, so a reuse hypothesis would need a mechanism beyond compound overlap. The unpublished validation set prevents distinguishing these explanations.
 
 ## Scope of the ceiling scenarios
 
-Cross-document IC50 variability depends strongly on duplicate handling. Different assays may not measure the same latent quantity, violating a simple independent-error model. The 0.59–0.91 scenarios cannot be generalized to all affinity prediction or Atomwell’s actual limit.
+Cross-document \(\mathrm{IC}_{50}\) variability depends strongly on duplicate handling. Different assays may not measure the same latent quantity, violating a simple independent-error model. The 0.59–0.91 scenarios cannot be generalized to all affinity prediction or Atomwell’s actual limit.
 
-It is unknown whether the 1,885 labels are individual measurements or document means, how noisy they are, or whether reuse or leakage occurs. The 15 well-studied targets are a selected sample and only IC50 is analyzed. Models receiving assay conditions may predict systematic differences such as substrate-concentration effects. Reporting dataset-specific replication information alongside scores would improve interpretation of 0.434; the present analysis demonstrates that need without establishing the hidden benchmark’s true ceiling.
+It is unknown whether the 1,885 labels are individual measurements or document means, how noisy they are, or whether reuse or leakage occurs. The 15 well-studied targets are a selected sample and only \(\mathrm{IC}_{50}\) is analyzed. Models receiving assay conditions may predict systematic differences such as substrate-concentration effects. Reporting dataset-specific replication information alongside scores would improve interpretation of 0.434; the present analysis demonstrates that need without establishing the hidden benchmark’s true ceiling.
 
 ## Implementation checks
 
-An independent base-R implementation reproduced the all-pairs count of 165,494, noise variance, tenfold-disagreement fraction and exact-match fraction within 1×10⁻⁶. Six synthetic-data tests cover noise-variance recovery and thousandfold-error detection. Repeated runs on SHA-256-fixed inputs produce byte-identical result files.
+An independent base-R implementation reproduced the all-pairs count of 165,494, noise variance, tenfold-disagreement fraction and exact-match fraction within \(1 \times 10^{-6}\). Six synthetic-data tests cover noise-variance recovery and thousandfold-error detection. Repeated runs on SHA-256-fixed inputs produce byte-identical result files.
 
 ## Data and code availability
 

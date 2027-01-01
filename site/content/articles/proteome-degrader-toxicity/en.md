@@ -10,7 +10,7 @@ An AR degrader links an AR-binding group to an E3 ubiquitin-ligase recruiter. Br
 
 The study measured drug-treated proteomes in AR-negative HepG2 cells. Changes in this system principally describe off-target responses rather than AR degradation efficacy. Changes in respiratory-chain proteins, especially those related to complex I, were associated with the toxicity phenotype ([1](#ref-1)).
 
-The classification target was whether ATP-based IC50 in galactose-grown HepG2 cells was below 10 µM. Galactose increases reliance on oxidative phosphorylation relative to glucose, making mitochondrial effects easier to detect. A toxicity score refers to this experimental classification; it is not a patient's probability of liver injury.
+The classification target was whether ATP-based \(\mathrm{IC}_{50}\) in galactose-grown HepG2 cells was below 10 µM. Galactose increases reliance on oxidative phosphorylation relative to glucose, making mitochondrial effects easier to detect. A toxicity score refers to this experimental classification; it is not a patient's probability of liver injury.
 
 SHAP importance for complex-I proteins does not establish direct binding to those proteins. Abundance may change as a cellular response. The authors therefore used separate functional experiments to investigate effects that a proteomic association alone cannot establish.
 
@@ -48,13 +48,13 @@ The NADH-dependent assay measures respiratory function through complexes I, III 
 
 ## Target degradation remains but potency changes
 
-Reducing off-target effects would defeat the purpose if AR degradation were lost. [Source Data Figure 5C](https://www.nature.com/articles/s41589-026-02347-2) permits a comparison of AR-degradation EC50 and model score.
+Reducing off-target effects would defeat the purpose if AR degradation were lost. [Source Data Figure 5C](https://www.nature.com/articles/s41589-026-02347-2) permits a comparison of AR-degradation \(\mathrm{EC}_{50}\) and model score.
 
 ![AR degradation EC50 and saved model score for five published candidates](shared/proteome-degrader-toxicity/figures/02-potency-score.png)
 
-Figure 2. Summary values for five selected candidates. The horizontal axis is AR-degradation EC50 in nM on a logarithmic scale; the vertical axis is the saved score multiplied by 100. The measures come from different experimental systems. These examples do not establish a library-wide correlation.
+Figure 2. Summary values for five selected candidates. The horizontal axis is AR-degradation \(\mathrm{EC}_{50}\) in nM on a logarithmic scale; the vertical axis is the saved score multiplied by 100. The measures come from different experimental systems. These examples do not establish a library-wide correlation.
 
-AR-degradation EC50 was approximately 9.50 nM for compound 1 and 27.3 nM for compound 3, a ratio of about 2.88. Compound 3 retains nanomolar degradation activity, but the point estimates do not establish equivalent potency. Both the higher EC50 and the weaker respiratory effect belong in the assessment.
+AR-degradation \(\mathrm{EC}_{50}\) was approximately 9.50 nM for compound 1 and 27.3 nM for compound 3, a ratio of about 2.88. Compound 3 retains nanomolar degradation activity, but the point estimates do not establish equivalent potency. Both the higher \(\mathrm{EC}_{50}\) and the weaker respiratory effect belong in the assessment.
 
 Respiratory activity, HepG2 ATP content and AR degradation are distinct measurements. Dividing results from different cells and conditions does not produce a clinical therapeutic window. The paper includes further experiments in primary human hepatocytes, AR-positive cells and animals; the values reaggregated here remain preclinical measurements ([original Figures 5–6 and source data](https://www.nature.com/articles/s41589-026-02347-2)).
 
@@ -68,7 +68,7 @@ Table 3. Audit of saved scores and public split metadata. AP is not an independe
 
 | Reaggregated item | Result |
 |---|---:|
-| Test rows with IC50 <10 µM | 24 / 43 |
+| Test rows with \(\mathrm{IC}_{50} < 10\) µM | 24 / 43 |
 | Test positive fraction | 0.558 |
 | Base identifiers present in both training and test sets | 5 |
 | Chemical series in the test set | 12 |
@@ -81,11 +81,11 @@ Nor does it reproduce the paper's individual-model AUPRC values of 0.79 for narr
 
 The split unit also limits interpretation. Base identifiers were created by removing suffixes, following the official score aggregation; I did not independently verify molecular identity. Five base identifiers occur on both sides, and all 12 test chemical series appear in training. The split evaluates measurements within known series rather than directly demonstrating generalization to new series. A new-series use case calls for series-based separation, with distinct calibration and final evaluation sets.
 
-One training metadata row reports IC50 as “>0.032 µM”. That lower bound cannot determine whether the value is below 10 µM, so the audit records it as unknown. None of the 43 test rows is ambiguous at this threshold. The audit does not establish how that training row was ultimately handled during model fitting.
+One training metadata row reports \(\mathrm{IC}_{50}\) as “>0.032 µM”. That lower bound cannot determine whether the value is below 10 µM, so the audit records it as unknown. None of the 43 test rows is ambiguous at this threshold. The audit does not establish how that training row was ultimately handled during model fitting.
 
 ## Changes in respiratory function and AR degradation potency
 
-The reaggregation confirms lower saved scores, improved respiratory activity at 0.1–1 µM and a changed AR-degradation EC50. The study's strength lies in connecting off-target proteomic changes to functional assays and molecular redesign.
+The reaggregation confirms lower saved scores, improved respiratory activity at 0.1–1 µM and a changed AR-degradation \(\mathrm{EC}_{50}\). The study's strength lies in connecting off-target proteomic changes to functional assays and molecular redesign.
 
 Weaker respiratory impairment does not mean unchanged AR potency. Results from different cells and conditions cannot define a clinical therapeutic window, and a low toxicity score does not establish candidate safety.
 

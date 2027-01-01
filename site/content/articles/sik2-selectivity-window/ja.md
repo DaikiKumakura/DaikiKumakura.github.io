@@ -6,7 +6,7 @@
 
 SIK2を90%以上阻害する下限は $9^{1/h}K_2$。SIK1とSIK3を両方10%以下に抑える上限は $\min(K_1,K_3)/9^{1/h}$ になる。したがって、余裕がなくなる臨界点は、オフターゲットとSIK2の定数の比が $9^{2/h}$ に等しいところである。$h=1$ なら少なくとも81倍の比が要る。
 
-| Compound | SIK2 potency parameter (nM) | Limiting off-target parameter (nM) | Model interval at h = 1 (nM) | Critical h |
+| Compound | SIK2 potency parameter (nM) | Limiting off-target parameter (nM) | Model interval at \(h = 1\) (nM) | Critical h |
 |---|---:|---:|---:|---:|
 | NTX-147 | 2 | 240 (SIK3) | 18.0–26.7 | 0.918 |
 | NTX-856 | 3 | 320 (SIK1) | 27.0–35.6 | 0.941 |

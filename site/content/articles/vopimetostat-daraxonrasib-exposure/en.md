@@ -8,19 +8,19 @@ The question is how hypothetical combination daraxonrasib 50, 75, 100 and 150 mg
 
 ## What does 4,106 represent?
 
-The June 8 presentation reports daraxonrasib AUC 4,106 ng·h/mL, n=13 and CV 40.5% for dose level 1, vopimetostat 200 mg plus daraxonrasib 100 mg, both QD. Its heading includes pancreatic and lung cancer. This is not a separate 250 mg vopimetostat PK summary ([slides 13, 19 and 20](https://www.sec.gov/Archives/edgar/data/1819133/000119312526260679/d158334dex992.htm)).
+The June 8 presentation reports daraxonrasib AUC 4,106 ng·h/mL, \(n = 13\) and CV 40.5% for dose level 1, vopimetostat 200 mg plus daraxonrasib 100 mg, both QD. Its heading includes pancreatic and lung cancer. This is not a separate 250 mg vopimetostat PK summary ([slides 13, 19 and 20](https://www.sec.gov/Archives/edgar/data/1819133/000119312526260679/d158334dex992.htm)).
 
 Table 1. Reported combination PK definitions and missing information.
 
 | Item | Publicly established | Unconfirmed |
 | --- | --- | --- |
 | Combination | Vopimetostat 200 mg + daraxonrasib 100 mg QD | Separate AUC at 250 mg |
-| PK summary | AUC 4,106, n=13, CV40.5% | Arithmetic/geometric mean and CV definition |
+| PK summary | AUC 4,106, \(n = 13\), CV40.5% | Arithmetic/geometric mean and CV definition |
 | Measurement | Data extracted 2026-05-28 | AUC interval, sampling day, steady-state definition, whole blood/plasma or other matrix |
 | Population | Pancreatic and lung cancer in the relevant section | Composition and individual covariates of 13 PK participants |
 | Monotherapy comparison | Described as comparable to 300 mg alone | Individual comparison with a matched control group |
 
-The US label reports geometric-mean Cmax 365 ng/mL and AUC 3,760 ng·h/mL, without explicitly specifying the AUC interval or exact assessment time in that paragraph. I therefore do not divide 4,106 by 3,760 and dose-normalize the result as an established DDI multiplier ([section 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf)) ([2](#ref-2)).
+The US label reports geometric-mean \(C_{\max}\) 365 ng/mL and AUC 3,760 ng·h/mL, without explicitly specifying the AUC interval or exact assessment time in that paragraph. I therefore do not divide 4,106 by 3,760 and dose-normalize the result as an established DDI multiplier ([section 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf)) ([2](#ref-2)).
 
 At the fixed source-check time, the morning of October 23, 2026 in Japan, a 7:30 AM US Eastern briefing that day and an October 25 ESMO presentation had been announced. Their then-unreleased results are excluded ([October 16 announcement](https://tangotx.gcs-web.com/news-releases/news-release-details/tango-therapeutics-present-updated-vopimetostat-rason)) ([3](#ref-3)).
 
@@ -35,7 +35,7 @@ GM=\frac{AM}{\sqrt{1+CV^2}}
 
 and geometric mean 3,805.7 ng·h/mL. This is sensitivity to an unreported definition, not identification of the true aggregation.
 
-The reference uses FDA human PopPK coefficients for age 65 years, 70 kg, bilirubin 8 µmol/L and previously treated pancreatic cancer: CL/F 53.8 L/h and limiting relative F=1−0.357=0.643 ([Table 59, PDF p. 242](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf)) ([4](#ref-4)). Reference 100 mg QD steady-state AUC is
+The reference uses FDA human PopPK coefficients for age 65 years, 70 kg, bilirubin 8 µmol/L and previously treated pancreatic cancer: \(\mathrm{CL}/F\) 53.8 L/h and limiting relative \(F = 1 - 0.357 = 0.643\) ([Table 59, PDF p. 242](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf)) ([4](#ref-4)). Reference 100 mg QD steady-state AUC is
 
 \[
 AUC_{100,ss}=\frac{1000\times100\times0.643}{53.8}
@@ -47,11 +47,11 @@ The conditional scale matching the aggregate value is
 K=\frac{GM_{combo}}{AUC_{100,ss}}
 \]
 
-This assumes the same whole-blood analyte as the model, also unconfirmed by the slides. K can incorporate population, matrix, condition and definitional differences. It is not a clinical interaction estimate.
+This assumes the same whole-blood analyte as the model, also unconfirmed by the slides. \(K\) can incorporate population, matrix, condition and definitional differences. It is not a clinical interaction estimate.
 
 Table 2. Conditional exposure scales under alternative aggregation assumptions.
 
-| Assumption | Assumed combination AUC GM | Conditional K | Calculated dose matching monotherapy 300 mg AUC |
+| Assumption | Assumed combination AUC GM | Conditional \(K\) | Calculated dose matching monotherapy 300 mg AUC |
 | --- | ---: | ---: | ---: |
 | GM + geometric CV | 4,106.0 | 3.44 (2.71–4.35) | 87.3 mg (69.0–110.5) |
 | AM + SD/mean CV | 3,805.7 | 3.18 (2.52–4.03) | 94.2 mg (74.4–119.2) |
@@ -60,7 +60,7 @@ Parentheses are approximate location-sensitivity ranges from \(\log GM\pm t_{12,
 
 ![Conditional scale under alternative mean definitions](shared/vopimetostat-daraxonrasib-exposure/figures/conditional-scale.png)
 
-Figure 1. Conditional K and approximate location-sensitivity ranges, assuming comparable steady-state 24-hour AUC. They do not encompass unconfirmed definitions or establish equivalence.
+Figure 1. Conditional \(K\) and approximate location-sensitivity ranges, assuming comparable steady-state 24-hour AUC. They do not encompass unconfirmed definitions or establish equivalence.
 
 ## Two structures with the same AUC
 
@@ -76,23 +76,23 @@ Gut, central and peripheral amounts are \(A_g,A_c,A_p\), with a 0.305-hour absor
 C(t)=1000A_c/V_c.
 \]
 
-Time is hours, amounts mg and concentrations whole-blood ng/mL. No plasma, unbound or tumor conversion is made. Relative steady-state F multiplies input once alongside apparent PK parameters.
+Time is hours, amounts mg and concentrations whole-blood ng/mL. No plasma, unbound or tumor conversion is made. Relative steady-state \(F\) multiplies input once alongside apparent PK parameters.
 
 Table 3. Reused PK coefficients and conditional-individual settings.
 
 | Parameter or setting | Value or treatment |
 | --- | --- |
-| CL/F, Vc/F, Q/F, Vp/F | 53.8 L/h, 516 L, 26.1 L/h, 255 L |
-| ka, Tlag | 0.735 /h, 0.305 h |
-| ka effect at ≤160 mg | 2.49-fold from the published categorical equation; no-effect scenario also calculated |
-| η variances, CL, Vc, ka | 0.139, 0.168, 0.847 |
-| CL–Vc η covariance | 0.0949; others assumed 0 |
+| \(\mathrm{CL}/F\), \(V_c/F\), \(Q/F\), \(V_p/F\) | 53.8 L/h, 516 L, 26.1 L/h, 255 L |
+| \(k_a\), Tlag | 0.735 /h, 0.305 h |
+| \(k_a\) effect at ≤160 mg | 2.49-fold from the published categorical equation; no-effect scenario also calculated |
+| \(\eta\) variances, CL, \(V_c\), \(k_a\) | 0.139, 0.168, 0.847 |
+| CL–Vc \(\eta\) covariance | 0.0949; others assumed 0 |
 | Draws and seed | 4,096 paired draws, 20261023 |
 | Covariates and error | Fixed reference covariates, no residual error |
 
-Inputs come from the same Table 59. Because the complete initial relative-F function is unconfirmed, only steady state is examined. Individual coefficients are \(\theta_i=\theta\exp(\eta_i)\), with multivariate-normal η and the stated covariance. Identical η values are paired across conditions; this does not reconstruct the actual combination population.
+Inputs come from the same Table 59. Because the complete initial relative-F function is unconfirmed, only steady state is examined. Individual coefficients are \(\theta_i=\theta\exp(\eta_i)\), with multivariate-normal \(\eta\) and the stated covariance. Identical \(\eta\) values are paired across conditions; this does not reconstruct the actual combination population.
 
-The input-scale structure multiplies relative input by K while retaining elimination and distribution. The clearance-scale structure divides CL/F by K while retaining input and distribution. Both multiply AUC by K, but only the latter changes elimination timescales. One AUC cannot identify which structure applies. These hypothetical structures explore profile ambiguity; they identify neither true F changes nor CYP inhibition, and relative input scale is not absolute F.
+The input-scale structure multiplies relative input by \(K\) while retaining elimination and distribution. The clearance-scale structure divides \(\mathrm{CL}/F\) by \(K\) while retaining input and distribution. Both multiply AUC by \(K\), but only the latter changes elimination timescales. One AUC cannot identify which structure applies. These hypothetical structures explore profile ambiguity; they identify neither true \(F\) changes nor CYP inhibition, and relative input scale is not absolute \(F\).
 
 Public nonclinical TNG462 material predicts low CYP/transporter DDI risk at therapeutic concentrations. That does not prove absence of clinical DDI, but neither does this AUC justify asserting strong CYP3A inhibition ([PDF p. 15](https://www.tangotx.com/wp-content/uploads/TNG462-First-time-disclosure-ACS-August-2023.pdf)) ([5](#ref-5)).
 
@@ -102,20 +102,20 @@ The central scenario treats 4,106 as a GM. Denominators are the same individuals
 
 Table 4. Paired exposure ratios under two AUC-matched structures.
 
-| Combination daraxonrasib | AUC24 ratio | Input-scale Cmax ratio | CL-scale Cmax ratio | Input-scale minimum ratio | CL-scale minimum ratio |
+| Combination daraxonrasib | \(\mathrm{AUC}_{24}\) ratio | Input-scale \(C_{\max}\) ratio | CL-scale \(C_{\max}\) ratio | Input-scale minimum ratio | CL-scale minimum ratio |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 50 mg QD | 0.573 | 0.668 | 0.397 | 0.545 | 1.07 |
 | 75 mg QD | 0.859 | 1.00 | 0.596 | 0.818 | 1.61 |
 | 100 mg QD | 1.15 | 1.34 | 0.794 | 1.09 | 2.14 |
 | 150 mg QD | 1.72 | 2.00 | 1.19 | 1.64 | 3.22 |
 
-Values are medians of within-individual ratios. Constant AUC ratios follow from common K and linear balance, not precise clinical prediction. Minimum concentration is the minimum within 24 hours and need not occur immediately before dosing because of lag.
+Values are medians of within-individual ratios. Constant AUC ratios follow from common \(K\) and linear balance, not precise clinical prediction. Minimum concentration is the minimum within 24 hours and need not occur immediately before dosing because of lag.
 
-At 100 mg, AUC ratio is 1.15 in both structures, but Cmax ratios are 1.34 versus 0.794 and minimum ratios 1.09 versus 2.14. Cmax 5th–95th percentiles are 1.21–1.50 for input scaling and 0.616–1.03 for CL scaling. Matching AUC does not guarantee matching peaks or minimum concentrations.
+At 100 mg, AUC ratio is 1.15 in both structures, but \(C_{\max}\) ratios are 1.34 versus 0.794 and minimum ratios 1.09 versus 2.14. \(C_{\max}\) 5th–95th percentiles are 1.21–1.50 for input scaling and 0.616–1.03 for CL scaling. Matching AUC does not guarantee matching peaks or minimum concentrations.
 
 ![Paired exposure ratios under two structural scenarios](shared/vopimetostat-daraxonrasib-exposure/figures/paired-exposure.png)
 
-Figure 2. Medians and conditional between-individual 5th–95th percentiles. K location uncertainty and mean-definition sensitivity are kept separate. The structures are examples, not guaranteed bounds on true profiles.
+Figure 2. Medians and conditional between-individual 5th–95th percentiles. \(K\) location uncertainty and mean-definition sensitivity are kept separate. The structures are examples, not guaranteed bounds on true profiles.
 
 ## Distribution tails distinguish hypothetical doses
 
@@ -134,7 +134,7 @@ These empirical fractions in 4,096 draws imply neither inefficacy below nor dang
 
 ![Different same-AUC profiles and fractions outside reference tails](shared/vopimetostat-daraxonrasib-exposure/figures/shape-and-tails.png)
 
-Figure 3. Left: reference-covariate, η=0 steady profiles. Equal AUC refers to the two 100 mg combination structures, not to monotherapy 300 mg. Right: AUC distributions under different mean assumptions, not therapeutic ranges or adverse-event rates.
+Figure 3. Left: reference-covariate, \(\eta = 0\) steady profiles. Equal AUC refers to the two 100 mg combination structures, not to monotherapy 300 mg. Right: AUC distributions under different mean assumptions, not therapeutic ranges or adverse-event rates.
 
 Under these assumptions, 50 mg shifts many individuals toward lower exposure and 150 mg toward higher exposure. The intermediate 75 and 100 mg conditions merit comparison within this calculation, but no efficacy–safety optimum is estimated.
 
@@ -145,17 +145,17 @@ Table 6. Sensitivity analyses and remaining constraints.
 | Uncertainty | Calculation | Constraint |
 | --- | --- | --- |
 | Mean/CV definitions | Separate GM/GCV and AM/CV scenarios | Source definitions remain unconfirmed |
-| Small-sample location | Approximate ranges from n=13 | Individual data, missingness and selection unknown |
-| Individual variability | Paired published η distribution | No combination covariate distribution or individual K variation |
+| Small-sample location | Approximate ranges from \(n = 13\) | Individual data, missingness and selection unknown |
+| Individual variability | Paired published \(\eta\) distribution | No combination covariate distribution or individual \(K\) variation |
 | Structural profiles | Input versus CL scaling | Does not cover every possible structure |
-| Low-dose absorption | With and without ka effect | Transferability to combination unknown |
+| Low-dose absorption | With and without \(k_a\) effect | Transferability to combination unknown |
 | Dose–AUC relationship | At 100 mg, anchored exponents 0.8, 1 and 1.2 | Not measured combination exponents |
 
-Central K is constant over 50–150 mg. In particular, 50 mg lies outside the label's approximately dose-proportional 80–300 mg range. Exponent sensitivity does not validate that extrapolation.
+Central \(K\) is constant over 50–150 mg. In particular, 50 mg lies outside the label's approximately dose-proportional 80–300 mg range. Exponent sensitivity does not validate that extrapolation.
 
-Even location uncertainty alone gives a 75 mg AUC ratio of 0.679–1.087 under the GM assumption, precluding precise interpretation of 87.3 mg. Removing the low-dose ka effect changes input-scale 100 mg Cmax ratio from 1.34 to 1.15. Absorption assumptions matter alongside AUC.
+Even location uncertainty alone gives a 75 mg AUC ratio of 0.679–1.087 under the GM assumption, precluding precise interpretation of 87.3 mg. Removing the low-dose \(k_a\) effect changes input-scale 100 mg \(C_{\max}\) ratio from 1.34 to 1.15. Absorption assumptions matter alongside AUC.
 
-The reconstructed reference 300 mg Cmax is 296.7 ng/mL versus label geometric mean 365 ng/mL, with unmatched populations and assessment times. These profiles are not validated absolute-concentration forecasts. Broadening K or individual variability does not resolve definitions or structure.
+The reconstructed reference 300 mg \(C_{\max}\) is 296.7 ng/mL versus label geometric mean 365 ng/mL, with unmatched populations and assessment times. These profiles are not validated absolute-concentration forecasts. Broadening \(K\) or individual variability does not resolve definitions or structure.
 
 Independent ODE solutions checked single-dose responses, numerical integration checked AUC, lognormal analytic results checked distribution tails, and finer grids checked extrema. These validate implementation rather than combination-patient predictions.
 

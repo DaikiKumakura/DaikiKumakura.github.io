@@ -32,9 +32,9 @@ OpenADMETのPXR誘導の盲検チャレンジ（2026年3月17日〜7月1日）�
 
 | Rank | Entry | MAE (reported ± width) |
 |---|---|---|
-| 1 | matcha-croissant | 0.4061 ± 0.0280 |
-| 2 | AIDD-LiLab | 0.4092 ± 0.0281 |
-| 3 | AIDD-LiLab-Aggressive | 0.4104 ± 0.0282 |
+| 1 | matcha-croissant | \(0.4061 \pm 0.0280\) |
+| 2 | AIDD-LiLab | \(0.4092 \pm 0.0281\) |
+| 3 | AIDD-LiLab-Aggressive | \(0.4104 \pm 0.0282\) |
 
 「±」の定義は、私が読んだ投稿には書かれていなかった（ブートストラップの幅と表示されている）。
 

@@ -4,11 +4,11 @@
 {% if alternatives|length > 1 %}<nav class="languages" aria-label="Article language">{% for code,href in alternatives.items() %}<a href="{{ href }}" lang="{{ code }}">{{ "日本語" if code == "ja" else "English" }}</a>{% endfor %}</nav>{% endif %}
 {% set writing_index = 'writing-ja.html' if lang == 'ja' else 'writing.html' %}
 <nav class="crumbs meta" aria-label="Breadcrumb"><a href="{{ root or './' }}">Home</a> › <a href="{{ root }}{{ writing_index }}">{{ '記事一覧' if lang == 'ja' else 'Writing' }}</a></nav>
-<h1>{{ title }}</h1>
+<h1>{{ heading }}</h1>
 <p class="meta">{{ author }} · {{ date }} · {{ ui.categories[category] }}{% if version %} · {{ version }}{% endif %}</p>
-{% if not has_abstract %}<p class="lead">{{ description }}</p>{% endif %}
+{% if not has_abstract %}<p class="lead">{{ lead }}</p>{% endif %}
 {% if key_findings and not has_abstract %}<section class="key-findings" aria-labelledby="key-findings"><h2 id="key-findings">{{ '要点' if lang == 'ja' else 'Key findings' }}</h2><ul>{% for k in key_findings %}<li>{{ k }}</li>{% endfor %}</ul></section>{% endif %}
-{% if english %}<section class="abstract" lang="en" aria-labelledby="english-summary"><h2 id="english-summary">Summary in English</h2><p><strong>{{ english.title }}</strong></p><p>{{ english.summary }}</p><p class="meta">The full article is in Japanese.</p></section>{% endif %}
+{% if english %}<section class="abstract" lang="en" aria-labelledby="english-summary"><h2 id="english-summary">Summary in English</h2><p><strong>{{ english.title }}</strong></p><p>{{ english_summary }}</p><p class="meta">The full article is in Japanese.</p></section>{% endif %}
 {% if draft %}<p class="notice">{{ ui.draft_notice }}</p>{% endif %}
 {% if category == 'paper' %}<p class="notice">{{ ui.unreviewed }}</p>{% endif %}
 {% if method %}<p class="meta method-badge">{{ ('作り方: ' if lang == 'ja' else 'How this was made: ') ~ ({'self-fit':('データへの当てはめ' if lang == 'ja' else 'model fitted to data'),'published-model':('公表モデルのシミュレーション' if lang == 'ja' else 'simulation of a published model'),'audit':('公開情報の検証' if lang == 'ja' else 'audit of public reports'),'simulation':('仮定値によるシミュレーション・数値例' if lang == 'ja' else 'simulation or worked example with assumed values'),'ai-assisted':('AI支援による下書き・解析' if lang == 'ja' else 'AI-assisted drafting and analysis')}.get(method, method)) }}</p>{% endif %}

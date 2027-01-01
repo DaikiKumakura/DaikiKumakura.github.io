@@ -23,14 +23,14 @@ Sotorasib inputs came from the public sponsor briefing document. Ifinatamab deru
 | sotorasib 240 / 960 mg | 26/105, 20/104 | 34/104, 37/104 | Low dose |
 | ifinatamab deruxtecan 8 / 12 mg/kg | 12/46, 20/46 | 23/42, 21/42 | High dose |
 
-Severe adverse events are Grade ≥3 treatment-related adverse events for sotorasib and Grade ≥3 adverse events for ifinatamab deruxtecan. The better dose is the one with the larger utility U = response rate − rate of severe adverse events (one response and one severe adverse event are weighted equally, as in the main analysis of the sotorasib dose-comparison article ([5](#ref-5))).
+Severe adverse events are Grade ≥3 treatment-related adverse events for sotorasib and Grade ≥3 adverse events for ifinatamab deruxtecan. The better dose is the one with the larger utility \(U = \text{response rate} - \text{rate of severe adverse events}\) (one response and one severe adverse event are weighted equally, as in the main analysis of the sotorasib dose-comparison article ([5](#ref-5))).
 
 ### Hypothetical trial and prior {#trial-and-prior}
 
  40 patients per arm are randomized to a low and a high dose.
 - The response rate and the adverse-event rate in each arm were given the following mixture prior:
-  ω × Beta(a_H, b_H) + (1 − ω) × Beta(1, 1), with a_H=x_H+1 and b_H=n_H−x_H+1 for historical count x_H and total n_H in each arm and endpoint.
-- ω is the borrowing weight, from 0 (no borrowing) to 1 (full borrowing).
+  \(\omega \times \mathrm{Beta}(a_H,\ b_H) + (1 - \omega) \times \mathrm{Beta}(1,\ 1)\), with \(a_H = x_H + 1\) and \(b_H = n_H - x_H + 1\) for historical count \(x_H\) and total \(n_H\) in each arm and endpoint.
+- \(\omega\) is the borrowing weight, from 0 (no borrowing) to 1 (full borrowing).
 - When the data disagree with the existing drug, the mixture prior can lower the posterior weight of the existing-drug component (a robust prior).
 - The dose with the larger posterior mean utility is selected. Each condition was simulated with 5,000 trials.
 
@@ -76,7 +76,7 @@ Figure 1 shows the change in expected regret (the difference in utility between 
 
 ### Posterior mixture weights and disagreement {#posterior-mixture-weight}
 
- With a robust mixture prior, the weight of the existing-drug component should fall when the data of the new drug differ from the existing drug. At ω = 0.5, however, the posterior weight of the existing-drug component was:
+ With a robust mixture prior, the weight of the existing-drug component should fall when the data of the new drug differ from the existing drug. At \(\omega = 0.5\), however, the posterior weight of the existing-drug component was:
 - Equivalent scenarios: 0.70 to 0.74.
 - Opposite-direction scenarios: 0.58 to 0.67.
 
@@ -84,7 +84,7 @@ With 40 patients per arm in the tested conditions, weight adjustment was insuffi
 
 ### Borrowing under a loss-tolerance criterion {#how-much-can-be-borrowed}
 
-Table 3 applies a rule fixed in advance (improvement when equivalent, and no more than 1 point of deterioration in any scenario) to determine acceptable ω.
+Table 3 applies a rule fixed in advance (improvement when equivalent, and no more than 1 point of deterioration in any scenario) to determine acceptable \(\omega\).
 
 **Table 3. Maximum acceptable borrowing weight in each sensitivity condition**
 
@@ -96,7 +96,7 @@ Table 3 applies a rule fixed in advance (improvement when equivalent, and no mor
 | Effective sample size of the existing drug reduced to 50 | up to 0.75 | up to 0.5 |
 | Weight on harm doubled | up to 0.25 | up to 0.5 |
 
-Full borrowing (ω = 1) was not acceptable under any condition. Only ω = 0.25 was acceptable under all conditions.
+Full borrowing (\(\omega = 1\)) was not acceptable under any condition. Only \(\omega = 0.25\) was acceptable under all conditions.
 
 ### Implementation checks {#checking-the-implementation}
 

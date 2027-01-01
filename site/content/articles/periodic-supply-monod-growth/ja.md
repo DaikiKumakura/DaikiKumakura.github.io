@@ -142,18 +142,18 @@ $$\Bigl|\frac1T\int_0^Tu\,dt-\bar u^*\Bigr|\le\frac{MV_0/m_0+M\omega}{T}$$
 
 表1. 同じ平均の供給（矩形波と正弦波、$b/M=0.5$、$\bar s=1$、相対振幅 $\alpha=0.8$）の下の周期解。$u_c=0.5000$。
 
-| Input | Period (1/M) | Mean u* | Relative loss (%) | Var(u*) | Bound on u_c − mean u* (Equation 5) | Floquet multiplier |
+| Input | Period (1/M) | Mean $u^*$ | Relative loss (%) | $\mathrm{Var}(u^*)$ | Bound on $u_c-\bar u^*$ (Equation 5) | Floquet multiplier |
 |---|---|---|---|---|---|---|
-| Square | 0.1 | 0.49992 | 0.016 | 3.33e-05 | 7.17e-05 to 8.90e-05 | 0.779 |
-| Square | 1 | 0.49302 | 1.40 | 2.96e-03 | 2.74e-03 to 1.88e-02 | 0.0832 |
-| Square | 10 | 0.43555 | 12.9 | 3.09e-02 | 1.05e-02 to 5.66e-01 | 5.0e-11 |
-| Square | 100 | 0.41929 | 16.1 | 3.90e-02 | 1.32e-02 to 7.17e-01 | 2.7e-102 |
-| Sine | 0.1 | 0.49995 | 0.0097 | 2.02e-05 | 4.53e-05 to 5.20e-05 | 0.779 |
-| Sine | 1 | 0.49578 | 0.84 | 1.78e-03 | 2.26e-03 to 8.12e-03 | 0.0828 |
-| Sine | 10 | 0.46625 | 6.75 | 1.59e-02 | 6.29e-03 to 2.47e-01 | 2.7e-11 |
-| Sine | 100 | 0.46205 | 7.59 | 1.85e-02 | 6.29e-03 to 3.38e-01 | 5.3e-106 |
+| Square | 0.1 | 0.49992 | 0.016 | \(3.33 \times 10^{-5}\) | \(7.17 \times 10^{-5}\) to \(8.90 \times 10^{-5}\) | 0.779 |
+| Square | 1 | 0.49302 | 1.40 | \(2.96 \times 10^{-3}\) | \(2.74 \times 10^{-3}\) to \(1.88 \times 10^{-2}\) | 0.0832 |
+| Square | 10 | 0.43555 | 12.9 | \(3.09 \times 10^{-2}\) | \(1.05 \times 10^{-2}\) to \(5.66 \times 10^{-1}\) | \(5.0 \times 10^{-11}\) |
+| Square | 100 | 0.41929 | 16.1 | \(3.90 \times 10^{-2}\) | \(1.32 \times 10^{-2}\) to \(7.17 \times 10^{-1}\) | \(2.7 \times 10^{-102}\) |
+| Sine | 0.1 | 0.49995 | 0.0097 | \(2.02 \times 10^{-5}\) | \(4.53 \times 10^{-5}\) to \(5.20 \times 10^{-5}\) | 0.779 |
+| Sine | 1 | 0.49578 | 0.84 | \(1.78 \times 10^{-3}\) | \(2.26 \times 10^{-3}\) to \(8.12 \times 10^{-3}\) | 0.0828 |
+| Sine | 10 | 0.46625 | 6.75 | \(1.59 \times 10^{-2}\) | \(6.29 \times 10^{-3}\) to \(2.47 \times 10^{-1}\) | \(2.7 \times 10^{-11}\) |
+| Sine | 100 | 0.46205 | 7.59 | \(1.85 \times 10^{-2}\) | \(6.29 \times 10^{-3}\) to \(3.38 \times 10^{-1}\) | \(5.3 \times 10^{-106}\) |
 
-注：Relative loss は $(u_c-\bar u^*)/u_c$。Var(u*) は周期解の分散。Bound は式 (5) の下限と上限（$u_c-\bar u^*$ の絶対値）。Floquet multiplier は $\exp(-\int G')$ で、周期写像の傾き。$\omega$ は周期、$m$ は $G'$ の最小値。表中の 5.0e-11 は $5.0\times10^{-11}$ を表す。
+注：Relative loss は $(u_c-\bar u^*)/u_c$。$\mathrm{Var}(u^*)$ は周期解の分散。Bound は式 (5) の下限と上限（$u_c-\bar u^*$ の絶対値）。Floquet multiplier は $\exp(-\int G')$ で、周期写像の傾き。$\omega$ は周期、$m$ は $G'$ の最小値。表中の \(5.0 \times 10^{-11}\) は $5.0\times10^{-11}$ を表す。
 
 周期が短いほど（供給の変動が増殖率に伝わる前に平均される）損失は小さく、長いほど大きく、矩形波は切替が遅い極限 $\tfrac12(\varphi(s_1)+\varphi(s_2))=0.41748$ に近づく（相対損失 16.5%）。計算した7つの周期の2種類の入力すべてで、損失は非負で、式 (5) の範囲に入った。シューティング法と長時間積分の平均増殖率の差は最大 $1.3\times10^{-13}$、式 (3) の残差は最大 $1.0\times10^{-12}$、式 (6) の厳密な $D$ と直接計算の差は最大 $1.2\times10^{-15}$ だった。フロケ乗数は、周期が 3 以下では2通りの方法の相対差が $7\times10^{-7}$ 以下で一致した。周期が 10 以上では、積分による値は $5.1\times10^{-11}$ 以下だったが、有限差分の値は丸め誤差に埋もれ（絶対値は最大 $2.9\times10^{-8}$ で、負の値も出た）、比較できなかった。乗数が常に 1 より小さいことは、積分による値で確かめた。
 
@@ -173,15 +173,15 @@ $b/M$ を 0.05〜3 の対数一様、周期を 0.05〜50 の対数一様に引�
 
 | Check | Result |
 |---|---|
-| (a) Identity, Equation (3): max residual | 1.7e-12 |
-| (b) Jensen, Theorem 3: draws with loss < 0 | 0 of 300 (smallest loss 2.2e-09) |
-| (c) Exact gap, Equation (6): max difference to direct computation | 5.8e-15 |
+| (a) Identity, Equation (3): max residual | \(1.7 \times 10^{-12}\) |
+| (b) Jensen, Theorem 3: draws with loss < 0 | 0 of 300 (smallest loss \(2.2 \times 10^{-9}\)) |
+| (c) Exact gap, Equation (6): max difference to direct computation | \(5.8 \times 10^{-15}\) |
 | (d) Two-sided bound, Equation (5): violations | 0 of 300 |
-| (e) Contraction of the period map, Proposition 1: draws with excess over the bound above 1e-10 | 0 of 300 (2 draws have an excess above 1e-12, maximum 4.5e-12; largest ratio to the bound, where the bound is above 1e-8: 0.96) |
+| (e) Contraction of the period map, Proposition 1: draws with excess over the bound above \(10^{-10}\) | 0 of 300 (2 draws have an excess above \(10^{-12}\), maximum \(4.5 \times 10^{-12}\); largest ratio to the bound, where the bound is above \(10^{-8}\): 0.96) |
 | (f) Floquet multiplier ≤ exp(−mω) | 0 violations of 300 |
-| Relative growth loss (u_c − mean u*)/u_c | median 0.46%; 75th percentile 2.6%; maximum 44%; above 1% in 40% of draws |
+| Relative growth loss $(u_c-\bar u^*)/u_c$ | median 0.46%; 75th percentile 2.6%; maximum 44%; above 1% in 40% of draws |
 
-注：(e) の超過は ODE の許容誤差（$10^{-11}$）の範囲で、違反として数えなかった。(e)(f) の $m$ は $G'$ の最小値、$\omega$ は周期。表中の 1.7e-12 は $1.7\times10^{-12}$ を表す。絶対差 $u_c-\bar u^*$ と分散 $\mathrm{Var}(u^*)$ の比は、この乱数設計の300通りで 1.25〜4.42 だった。この範囲は設計に依存する経験値で、式 (5) が与える定数ではない。
+注：(e) の超過は ODE の許容誤差（$10^{-11}$）の範囲で、違反として数えなかった。(e)(f) の $m$ は $G'$ の最小値、$\omega$ は周期。表中の \(1.7 \times 10^{-12}\) は $1.7\times10^{-12}$ を表す。絶対差 $u_c-\bar u^*$ と分散 $\mathrm{Var}(u^*)$ の比は、この乱数設計の300通りで 1.25〜4.42 だった。この範囲は設計に依存する経験値で、式 (5) が与える定数ではない。
 
 ![乱数300通りの、増殖率の損失と式 (5) の範囲。](shared/periodic-supply-monod-growth/figures/fig3_jensen_gap_bound.png)
 
@@ -195,7 +195,7 @@ $g(u)=cu/(1+u/k)+Bu^2/(M-u)$（$c=1$、$k=0.2$、$B=1$、$M=1$）は $g(0)=0$、
 
 表3. 2水準の供給（0.005 と 0.08、等時間）の下の平均増殖率の、一定供給に対する相対的な変化（%）。
 
-| Period (1/M) | Non-convex g | Convex transport g (b/M = 0.5) |
+| Period (1/M) | Non-convex g | Convex transport g (\(b/M = 0.5\)) |
 |---|---|---|
 | 0.3 | +0.0089 | −0.0083 |
 | 1 | +0.098 | −0.092 |
@@ -220,7 +220,7 @@ $g(u)=cu/(1+u/k)+Bu^2/(M-u)$（$c=1$、$k=0.2$、$B=1$、$M=1$）は $g(0)=0$、
 
 ## 応答曲線への類比
 
-増殖の例とは別に、同じ曲率の議論は、曝露 $C(t)$ に瞬時に応答する効果 $E(C)$ の平均にも使える。$E$ が凹なら、同じ平均曝露で曝露が変動すると平均効果は下がり、凸なら上がる。Emax モデル（最大効果に飽和する式）$E(C)=C^h/(\mathrm{EC}_{50}^h+C^h)$ で計算した。$\mathrm{EC}_{50}$ は効果が最大の半分になる曝露、$h$ は Hill 係数（曲線の傾きの急さ）で、曝露は $\mathrm{EC}_{50}$ の単位で表す（表4）。
+増殖の例とは別に、同じ曲率の議論は、曝露 $C(t)$ に瞬時に応答する効果 $E(C)$ の平均にも使える。$E$ が凹なら、同じ平均曝露で曝露が変動すると平均効果は下がり、凸なら上がる。\(E_{\max}\) モデル（最大効果に飽和する式）$E(C)=C^h/(\mathrm{EC}_{50}^h+C^h)$ で計算した。$\mathrm{EC}_{50}$ は効果が最大の半分になる曝露、$h$ は Hill 係数（曲線の傾きの急さ）で、曝露は $\mathrm{EC}_{50}$ の単位で表す（表4）。
 
 表4. 瞬時応答 $E(C)=C^h/(1+C^h)$ の下で、一定の曝露と、同じ平均の2水準（等時間）の曝露の平均効果。
 

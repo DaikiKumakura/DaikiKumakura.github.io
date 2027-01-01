@@ -51,13 +51,13 @@ Table 2. Descriptive summaries of author-defined panels in 12 paired participant
 | Participants with a decrease | 8/12 | 10/12 |
 | Mean-change range leaving out 1 participant at a time | −0.621–−0.469 | −0.922–−0.679 |
 
-The correlation between within-participant changes is r=0.735. This compares how much each participant changes, not the correlation of all pretreatment and on-treatment specimens pooled together. Not every participant showed a decrease in both scores.
+The correlation between within-participant changes is \(r = 0.735\). This compares how much each participant changes, not the correlation of all pretreatment and on-treatment specimens pooled together. Not every participant showed a decrease in both scores.
 
 ![Relationship between within-participant panel changes](shared/zz-first-repair-function/figures/paired-panel-changes.png)
 
 Figure 2. Independent additional analysis, distinguishing the participant whose biopsy site changes. The correlation does not identify causal direction or repair function.
 
-One participant’s biopsy site changes from prostate to lymph node. Excluding that participant gives mean changes of −0.489 for repair and −0.685 for cell cycle, with r=0.689. Leaving out one participant at a time gives correlations of 0.653–0.832; removing one gene at a time from either panel gives 0.609–0.780. Mean changes remain negative for both panels. Standardization remains fixed to the original 24 specimens; these ranges are not confidence intervals.
+One participant’s biopsy site changes from prostate to lymph node. Excluding that participant gives mean changes of −0.489 for repair and −0.685 for cell cycle, with \(r = 0.689\). Leaving out one participant at a time gives correlations of 0.653–0.832; removing one gene at a time from either panel gives 0.609–0.780. Mean changes remain negative for both panels. Standardization remains fixed to the original 24 specimens; these ranges are not confidence intervals.
 
 The calculation shows coordinated repair- and cycle-related changes even with nonoverlapping panels. Shared-gene double counting is not the whole explanation. It does not estimate what fraction of change is explained by growth arrest. The original paper already examines cell-cycle dependence and shared-gene sensitivity. This is a descriptive check using another panel definition and confirmed pairs, not a new mechanistic discovery. Author-provided normalization, batch correction and tumor-region selection are reused rather than repeated.
 
@@ -73,7 +73,7 @@ This does not prove completely preserved repair function. Few post-treatment spe
 
 ## Combination benefit requires a treatment comparison
 
-Confirmed PSA below 0.2 ng/mL at 12 months after randomization occurs in 27/37 participants receiving talazoparib and 11/17 controls. The paper reports meeting its primary endpoint, but its primary test compares the combination-arm response rate against a prespecified threshold, not against the control arm for superiority. An exploratory between-arm Fisher test gives p=0.54 ([original Results and Statistical analysis](https://www.nature.com/articles/s41591-026-04671-5)).
+Confirmed PSA below 0.2 ng/mL at 12 months after randomization occurs in 27/37 participants receiving talazoparib and 11/17 controls. The paper reports meeting its primary endpoint, but its primary test compares the combination-arm response rate against a prespecified threshold, not against the control arm for superiority. An exploratory between-arm Fisher test gives \(p = 0.54\) ([original Results and Statistical analysis](https://www.nature.com/articles/s41591-026-04671-5)).
 
 Table 3. Trial response and severe treatment-emergent adverse events by group.
 

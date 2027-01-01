@@ -141,7 +141,7 @@ CL_i=CL_{70}\left(\frac{WT_i}{70\ \mathrm{kg}}\right)^\theta\exp(\eta_i),\qquad 
 
 ![体重50、70、100 kgという固定した条件ごとに、仮定したクリアランスの個人差から生じる濃度の中央値と10–90パーセンタイルを示す。](shared/pkpd-pbpk-qsp/figures/population-variability.png)
 
-**図3．典型値と集団内のばらつき。** 線は体重を条件とした濃度の中央値、帯は条件付き分布の中央80%。対数正規のクリアランス分布から解析的に計算した。推定したパラメータの信頼区間でも、観測を含むVPCでもない。残差誤差、体重によるVの変化、パラメータ推定の不確実性は入れていない。実測患者数はなく、実薬の体重補正を支持する例でもない。
+**図3．典型値と集団内のばらつき。** 線は体重を条件とした濃度の中央値、帯は条件付き分布の中央80%。対数正規のクリアランス分布から解析的に計算した。推定したパラメータの信頼区間でも、観測を含むVPCでもない。残差誤差、体重による\(V\)の変化、パラメータ推定の不確実性は入れていない。実測患者数はなく、実薬の体重補正を支持する例でもない。
 
 **表5　仮定したCL分布による濃度分布**
 
@@ -165,7 +165,7 @@ Nguyenらのモデル評価総説 ([4](#ref-4))を踏まえると、次の観点
 | Covariate-related exposure change | Magnitude, uncertainty and observed covariate range | Association alone determines dose changes |
 | Residuals and predictions versus observations | Systematic discrepancies by time, concentration and group | Individual fit guarantees population prediction |
 | Visual predictive check, VPC | Compare observed distributions with simulations reproducing observation/dose design | Any band of simulated curves is a VPC |
-| Individual estimates and shrinkage | Pull toward the covariate-conditional typical value, η=0, when individual information is weak | Individual estimates are error-free observations |
+| Individual estimates and shrinkage | Pull toward the covariate-conditional typical value, \(\eta = 0\), when individual information is weak | Individual estimates are error-free observations |
 
 個人推定値が集団の典型値へ強く引き寄せられる場合（shrinkageが大きい場合）は、個人推定値を使った相関や診断が歪み得る。個人情報が乏しいことを踏まえ、集団予測やシミュレーションによる評価なども見る。患者や時点を増やせば常に同じ改善が得られるわけではない。
 

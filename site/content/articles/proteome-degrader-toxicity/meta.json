@@ -4,7 +4,7 @@
   "date": "2026-11-07",
   "publish_at": "2026-11-07T13:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -25,6 +25,6 @@
     "summary": "Published AR-degrader data connect protein signatures, respiratory-chain assays and target degradation. A descriptive recalculation distinguishes retained activity from equivalence and audits test-set calibration and shared chemical series."
   },
   "reviewed": {
-    "en": "9bae708b8333b5ee25e02b003f48750113097a4af039e96d6aa89dca0f855346"
+    "en": "4bae068896f4808c732841273674a4ff5918fa1d0838e65e50d122ccf25a86e9"
   }
 }

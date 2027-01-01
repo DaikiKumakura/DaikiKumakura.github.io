@@ -37,7 +37,7 @@ The repository also contains distinct RF_Morgan and RF_Mordred results. I could 
 
 ### Aggregate errors in the right order
 
-The metric is root mean squared error (RMSE), using activity on the logarithmic scale in the released CSVs. Reconstructing overall error from cliff and noncliff errors requires averaging squared errors, not RMSE itself. For subgroup counts n and subgroup RMSE values R, each run's overall value is
+The metric is root mean squared error (RMSE), using activity on the logarithmic scale in the released CSVs. Reconstructing overall error from cliff and noncliff errors requires averaging squared errors, not RMSE itself. For subgroup counts \(n\) and subgroup RMSE values \(R\), each run's overall value is
 
 $$
 R_{\mathrm{total}}=\sqrt{\frac{n_{\mathrm{cliff}}R_{\mathrm{cliff}}^2+n_{\mathrm{noncliff}}R_{\mathrm{noncliff}}^2}{n_{\mathrm{cliff}}+n_{\mathrm{noncliff}}}}.
@@ -45,13 +45,13 @@ $$
 
 This matched the overall RMSE displayed in the released Markdown within rounding precision. Subgroup scores also matched the authors' plot-input CSV.
 
-I then averaged the five runs' RMSE for model m on task t, denoting it by \(\bar R_{m,t}\), and formed the CheMeleon/RF ratio. The summary G is the geometric mean of these task ratios:
+I then averaged the five runs' RMSE for model m on task \(t\), denoting it by \(\bar R_{m,t}\), and formed the CheMeleon/RF ratio. The summary \(G\) is the geometric mean of these task ratios:
 
 $$
 G=\exp\left[\frac{1}{30}\sum_{t=1}^{30}\log\left(\frac{\bar R_{\mathrm{CheMeleon},t}}{\bar R_{\mathrm{RF},t}}\right)\right].
 $$
 
-G below one favors CheMeleon. Each task receives equal weight rather than allowing the largest datasets to dominate. Relative reduction is 100(1−G)%. It is not a pooled molecule-level error reduction or an experimental success rate.
+\(G\) below one favors CheMeleon. Each task receives equal weight rather than allowing the largest datasets to dominate. Relative reduction is 100(\(1 - G\))%. It is not a pooled molecule-level error reduction or an experimental success rate.
 
 Intervals use 10,000 task-bootstrap draws and the 2.5th and 97.5th percentiles. A task's models, subgroups and runs remain together, with the same draws for paired comparisons. This is an exploratory assessment of variation across released benchmark tasks, not validation on a random sample of future drug-discovery projects.
 

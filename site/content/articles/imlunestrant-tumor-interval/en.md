@@ -24,11 +24,11 @@ I distinguish a small aggregate-data regression, reconstruction of published Pop
 
 ## Aggregate dose–exposure regression {#_3}
 
-Observed Day-15 summaries come from [EMA Table 8](https://www.ema.europa.eu/en/documents/assessment-report/inluriyo-epar-public-assessment-report_en.pdf). AUC and Cmax have different sample counts.
+Observed Day-15 summaries come from [EMA Table 8](https://www.ema.europa.eu/en/documents/assessment-report/inluriyo-epar-public-assessment-report_en.pdf). AUC and \(C_{\max}\) have different sample counts.
 
 **Table 2. Observed aggregate Day-15 PK.**
 
-| Daily dose | Geometric mean AUC0–24 (ng·h/mL), n | Geometric mean Cmax (ng/mL), n |
+| Daily dose | Geometric mean \(\mathrm{AUC}_{0\text{–}24}\) (ng·h/mL), \(n\) | Geometric mean \(C_{\max}\) (ng/mL), \(n\) |
 | --- | ---: | ---: |
 | 200 mg | 894, 14 | 62.3, 19 |
 | 400 mg | 2,480, 19 | 164, 21 |
@@ -41,11 +41,11 @@ Observed Day-15 summaries come from [EMA Table 8](https://www.ema.europa.eu/en/d
 
 I fitted each endpoint separately, with \(E_D\) its group geometric mean. Working standard errors were \(s=\sqrt{\log(1+CV^2)/n}\), with CV as a fraction, minimizing squared log residuals divided by \(s^2\). This approximates log-normal within-group endpoints and between-group independence.
 
-Estimated dose exponents were 1.039 for AUC and 1.009 for Cmax, descriptively consistent with approximate proportionality. Four-group weighted regression is neither individual NLME nor a nonlinearity test and does not clinically validate 800 mg alternate-day administration. Cohort differences and small samples remain; no clinical confidence interval is assigned to this descriptive fit.
+Estimated dose exponents were 1.039 for AUC and 1.009 for \(C_{\max}\), descriptively consistent with approximate proportionality. Four-group weighted regression is neither individual NLME nor a nonlinearity test and does not clinically validate 800 mg alternate-day administration. Cohort differences and small samples remain; no clinical confidence interval is assigned to this descriptive fit.
 
 ## Reconstructing public PopPK {#poppk}
 
-The published structure is two-compartment disposition with transit absorption. The FDA's Vc/F of 8,120 L must be adjusted for the advanced/metastatic breast-cancer population. At fixed weight 68.2 kg:
+The published structure is two-compartment disposition with transit absorption. The FDA's \(V_c/F\) of 8,120 L must be adjusted for the advanced/metastatic breast-cancer population. At fixed weight 68.2 kg:
 
 \[
 (V_c/F)_{\mathrm{mBC}}=8120(1-0.469)=4311.72\ \mathrm{L}
@@ -57,10 +57,10 @@ EMA likewise reports approximately 4,310 L in this population.
 
 | Parameter | Value |
 | --- | ---: |
-| CL/F | 166 L/h |
-| Q/F | 256 L/h |
-| Vc/F, mBC | 4,311.72 L |
-| Vp/F | 2,280 L |
+| \(\mathrm{CL}/F\) | 166 L/h |
+| \(Q/F\) | 256 L/h |
+| \(V_c/F\), mBC | 4,311.72 L |
+| \(V_p/F\) | 2,280 L |
 | Mean transit time, MTT | 1.84 h |
 
 The main implementation uses three serial input states \(B_1,B_2,B_3\), with \(k_{tr}=3/MTT\):
@@ -80,13 +80,13 @@ The main implementation uses three serial input states \(B_1,B_2,B_3\), with \(k
 \qquad C_p=\frac{1000A_c}{V_c/F}.
 \]
 
-Dose in mg enters \(B_1\); time is hours, volume liters and concentration ng/mL. Apparent parameters already incorporate bioavailability, so the label's approximately 10% absolute F is not applied again. Amount states are computational quantities in this oral parameterization.
+Dose in mg enters \(B_1\); time is hours, volume liters and concentration ng/mL. Apparent parameters already incorporate bioavailability, so the label's approximately 10% absolute \(F\) is not applied again. Amount states are computational quantities in this oral parameterization.
 
-This reconstructs descriptions and coefficients, not the original NONMEM code. MTT is explicitly the total mean residence time across input states. With the same MTT and one, three or four states, 400 mg QD Cmax was 130.6, 138.4 and 140.5 ng/mL; alternate-day/daily peak ratios were 1.361, 1.395 and 1.402. Direction persisted without clinical validation of the absorption implementation.
+This reconstructs descriptions and coefficients, not the original NONMEM code. MTT is explicitly the total mean residence time across input states. With the same MTT and one, three or four states, 400 mg QD \(C_{\max}\) was 130.6, 138.4 and 140.5 ng/mL; alternate-day/daily peak ratios were 1.361, 1.395 and 1.402. Direction persisted without clinical validation of the absorption implementation.
 
 ### Checking absolute values {#_4}
 
-Reconstructed terminal half-life was 29.99 h, close to the reported 30 h. At 400 mg QD, AUC0–24 was 2,409.6 ng·h/mL and Cmax 138.4 ng/mL, respectively 0.972 and 0.844 times the observed summaries of 2,480 and 164.
+Reconstructed terminal half-life was 29.99 h, close to the reported 30 h. At 400 mg QD, \(\mathrm{AUC}_{0\text{–}24}\) was 2,409.6 ng·h/mL and \(C_{\max}\) 138.4 ng/mL, respectively 0.972 and 0.844 times the observed summaries of 2,480 and 164.
 
 ![Observed dose-level PK, descriptive regression and reconstructed PopPK.](shared/imlunestrant-tumor-interval/figures/01-exposure-check.png)
 
@@ -106,7 +106,7 @@ Equal \(D/\tau\) gives equal AUC under linear time-invariant PK, a model propert
 
 **Table 4. Periodic steady-state schedules with equal average dose.**
 
-| Hypothetical schedule | Plasma Cmax (ng/mL) | Plasma predose (ng/mL) | AUC48 (ng·h/mL) |
+| Hypothetical schedule | Plasma \(C_{\max}\) (ng/mL) | Plasma predose (ng/mL) | \(\mathrm{AUC}_{48}\) (ng·h/mL) |
 | --- | ---: | ---: | ---: |
 | 200 mg Q12h | 114.3 | 86.0 | 4,819.3 |
 | 400 mg Q24h | 138.4 | 71.7 | 4,819.3 |
@@ -128,7 +128,7 @@ Tumor values in the corresponding figure use µg/kg and plasma µg/L. This is a 
 | 400 mg | 27 | −82% (−91 to −60) | −71% |
 | 800 mg | 26 | −70% (−78 to −59) | −72% |
 
-ER reductions were not monotonic by dose, and 200 mg was a subsequently added nonrandomized cohort. These summaries establish neither low-dose superiority nor concentration–effect EC50. Participants had untreated early breast cancer and approximately two weeks of preoperative treatment, a different population from approved advanced disease ([5](#ref-5), [original Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11609621/)).
+ER reductions were not monotonic by dose, and 200 mg was a subsequently added nonrandomized cohort. These summaries establish neither low-dose superiority nor concentration–effect \(\mathrm{EC}_{50}\). Participants had untreated early breast cancer and approximately two weeks of preoperative treatment, a different population from approved advanced disease ([5](#ref-5), [original Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11609621/)).
 
 The measurements support drug arrival in human tumors and biological changes. They do not measure the rate of ER or proliferation-marker recovery after extending an interval.
 
@@ -150,15 +150,15 @@ I assumed 2, 12 or 48 h to compare buffering. These were neither estimated from 
 
 ### Conditional individual variability {#_7}
 
-Published IIV CV values for CL/F, Vc/F and MTT were 50.5%, 69.1% and 47.7%. I converted these using \(\omega^2=\log(1+CV^2)\), retained a CL–Vc log-effect correlation of 0.618 and generated 1,024 paired virtual individuals.
+Published IIV CV values for \(\mathrm{CL}/F\), \(V_c/F\) and MTT were 50.5%, 69.1% and 47.7%. I converted these using \(\omega^2=\log(1+CV^2)\), retained a CL–Vc log-effect correlation of 0.618 and generated 1,024 paired virtual individuals.
 
-Weight is fixed at 68.2 kg and the population effect at mBC. F interoccasion variability of 35.4%, residual error and fixed-effect estimation uncertainty are omitted. MTT random effects are independent of the others. This conditional distribution does not represent the full patient population.
+Weight is fixed at 68.2 kg and the population effect at mBC. \(F\) interoccasion variability of 35.4%, residual error and fixed-effect estimation uncertainty are omitted. MTT random effects are independent of the others. This conditional distribution does not represent the full patient population.
 
 **Table 6. Paired ratios: 800 mg Q48h versus the same individual's 400 mg Q24h.**
 
 | Endpoint | Median | Virtual-individual 5th–95th percentiles |
 | --- | ---: | ---: |
-| Plasma Cmax | 1.392 | 1.191–1.652 |
+| Plasma \(C_{\max}\) | 1.392 | 1.191–1.652 |
 | Plasma predose | 0.730 | 0.553–0.847 |
 | Minimum hypothetical index: equilibration half-time 2 h | 0.728 | 0.546–0.847 |
 | Same: 12 h | 0.821 | 0.695–0.905 |

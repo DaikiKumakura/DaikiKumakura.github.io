@@ -36,9 +36,9 @@ Group means are least-squares (LS) means, adjusted for baseline and other factor
 
 ### Analysis
 
-- Dose difference: I computed the difference between the LS means of two groups within FirstLight and combined the standard errors assuming independence, as sqrt(SE1^2 + SE2^2) (independence approximation). The covariance used in the trial analysis is not posted, so this interval is an approximation. As a sensitivity analysis, I back-calculated standard errors from the posted 95% intervals for each dose versus placebo (z = 1.96) and also computed an interval that accounts for the shared placebo variance, with the standard error of the difference sqrt(SE_A^2 + SE_B^2 - 2 Var_placebo) (shared-placebo approximation, `results/increment-sensitivity-shared-placebo.csv`). Because the latter uses the difference between the placebo contrasts rather than the difference between LS means, its point estimate differs by 0.01 minutes (3.37 vs 3.36; a rounding difference). Neither interval is the trial's own analysis interval.
+- Dose difference: I computed the difference between the LS means of two groups within FirstLight and combined the standard errors assuming independence, as \(\sqrt{\mathrm{SE1}^{2} + \mathrm{SE2}^{2}}\) (independence approximation). The covariance used in the trial analysis is not posted, so this interval is an approximation. As a sensitivity analysis, I back-calculated standard errors from the posted 95% intervals for each dose versus placebo (\(z = 1.96\)) and also computed an interval that accounts for the shared placebo variance, with the standard error of the difference \(\sqrt{\mathrm{SE}_A^2 + \mathrm{SE}_B^2 - 2\,\mathrm{Var}_{\text{placebo}}}\) (shared-placebo approximation, `results/increment-sensitivity-shared-placebo.csv`). Because the latter uses the difference between the placebo contrasts rather than the difference between LS means, its point estimate differs by 0.01 minutes (3.37 vs 3.36; a rounding difference). Neither interval is the trial's own analysis interval.
 - Adverse events: proportions are shown with Wilson confidence intervals, and intervals for differences in proportions use the Wald method.
-- Between-trial differences: I lined up the LS means for the same 2 mg twice-daily regimen across the three trials and computed a fixed-effect homogeneity Q test with weights 1/SE^2 and I², a measure of the share of variability due to between-trial differences. The groups differ in population, duration (8 versus 12 weeks) and the MWT outcome definition (in the registry, average sleep latency in phase 2b and the mean of four MWT wake trials in phase 3). They do not satisfy the premise of a meta-analysis (that the same effect is being measured), so this test is a reference value.
+- Between-trial differences: I lined up the LS means for the same 2 mg twice-daily regimen across the three trials and computed a fixed-effect homogeneity \(Q\) test with weights \(1/\mathrm{SE}^{2}\) and \(I^{2}\), a measure of the share of variability due to between-trial differences. The groups differ in population, duration (8 versus 12 weeks) and the MWT outcome definition (in the registry, average sleep latency in phase 2b and the mean of four MWT wake trials in phase 3). They do not satisfy the premise of a meta-analysis (that the same effect is being measured), so this test is a reference value.
 - Dosing frequency: for phase 2b, I computed the difference in LS-mean MWT change between 7 mg once daily and 2 mg twice daily, with an independence-approximation interval.
 
 The analysis plan was not fixed before computation. I determined the scope while examining the structure of the registered results, and points decided after seeing the results are labelled post hoc. The post hoc decisions are the dosing-frequency comparison (phase 2b, 7 mg once daily versus 2 mg twice daily) and the restriction of the intervals for differences in proportions to four adverse events: insomnia, pollakiuria, micturition urgency and salivary hypersecretion. The analysis plan records that these four were chosen to match the labelling description; I did not re-check the labelling for this article. The frequencies of all eight events are shown in Table 2.
@@ -51,13 +51,13 @@ Table 1. The 1 mg and 2 mg twice-daily groups in FirstLight (12 weeks).
 
 | Item | Placebo | 1 mg twice daily | 2 mg twice daily | 2 mg minus 1 mg (95% CI, independence approximation) |
 |---|---|---|---|---|
-| n (MWT and ESS analyses) | 41 | 61 | 66 | |
+| \(n\) (MWT and ESS analyses) | 41 | 61 | 66 | |
 | MWT change (minutes, LS mean) | −1.32 | 12.51 | 15.87 | 3.36 (−0.09 to 6.81) |
 | ESS change (points, LS mean) | −1.42 | −9.42 | −11.17 | −1.75 (−3.55 to 0.05) |
 | Cataplexy attacks per week (arithmetic mean, observed) | 34.04 | 11.50 | 12.80 | |
 | IRR versus placebo (95% CI) | | 0.34 (0.20 to 0.57) | 0.38 (0.23 to 0.61) | |
 
-Note: n is the efficacy analysis set. The registry lists 60 participants in the 1 mg group for adverse events; the reason for the difference in denominators from the efficacy analysis could not be confirmed from the registry.
+Note: \(n\) is the efficacy analysis set. The registry lists 60 participants in the 1 mg group for adverse events; the reason for the difference in denominators from the efficacy analysis could not be confirmed from the registry.
 
 The differences from placebo were 13.83 minutes (10.23 to 17.44) for 1 mg and 17.20 minutes (13.66 to 20.73) for 2 mg in MWT. The additional effect of 2 mg is about 3 minutes in MWT and about 2 points in ESS. The interval for the MWT difference was −0.1 to 6.8 minutes under the independence approximation and 0.5 to 6.2 minutes under the shared-placebo approximation. The interval for the ESS difference was −3.55 to 0.05 points under the independence approximation and −3.18 to −0.32 points under the shared-placebo approximation. The lower bound for MWT and the upper bound for ESS are near 0, and whether the interval includes 0 depends on the approximation. For cataplexy, the IRR intervals of the 2 mg and 1 mg groups overlap substantially, and no tendency for 2 mg to be better than 1 mg was seen.
 
@@ -65,7 +65,7 @@ The difference from placebo in the 1 mg group, 13.83 minutes, is about 80% of th
 
 Table 2. Frequency of the eight adverse events posted for FirstLight (reporting threshold 5% or more).
 
-| Event | Placebo (n = 41) | 1 mg twice daily (n = 60) | 2 mg twice daily (n = 66) |
+| Event | Placebo (\(n = 41\)) | 1 mg twice daily (\(n = 60\)) | 2 mg twice daily (\(n = 66\)) |
 |---|---|---|---|
 | Insomnia | 0/41 (0%) | 32/60 (53%) | 38/66 (58%) |
 | Pollakiuria | 3/41 (7%) | 32/60 (53%) | 36/66 (55%) |
@@ -88,13 +88,13 @@ Figure 1. Change in MWT sleep latency as a difference from placebo (minutes) wit
 
 Table 3. MWT change (LS mean) in the 2 mg twice-daily group in three trials.
 
-| Trial | n (2 mg group) | MWT change (minutes) | Standard error (minutes) | Placebo-group change (minutes) |
+| Trial | \(n\) (2 mg group) | MWT change (minutes) | Standard error (minutes) | Placebo-group change (minutes) |
 |---|---|---|---|---|
 | Phase 2b (8 weeks) | 21 | 23.50 | 2.042 | −1.16 |
 | FirstLight (12 weeks) | 66 | 15.87 | 1.205 | −1.32 |
 | RadiantLight (12 weeks) | 70 | 19.09 | 1.254 | −1.01 |
 
-The difference between the largest and smallest values was 7.6 minutes. The homogeneity Q test gave Q = 10.9 (2 degrees of freedom), p = 0.004 and I² = 82%. For ESS, Q = 5.0 (2 degrees of freedom), p = 0.08 and I² = 60%. With only three trials, I² is unstable. The placebo-group changes were similar across the three trials, from −1.0 to −1.3 minutes. The posted summaries cannot establish which of patient severity, baseline values, test conditions, trial duration (8 versus 12 weeks) or chance in the small phase 2b trial produced the difference.
+The difference between the largest and smallest values was 7.6 minutes. The homogeneity \(Q\) test gave \(Q = 10.9\) (2 degrees of freedom), \(p = 0.004\) and \(I^{2} = 82\%\). For ESS, \(Q = 5.0\) (2 degrees of freedom), \(p = 0.08\) and \(I^{2} = 60\%\). With only three trials, \(I^{2}\) is unstable. The placebo-group changes were similar across the three trials, from −1.0 to −1.3 minutes. The posted summaries cannot establish which of patient severity, baseline values, test conditions, trial duration (8 versus 12 weeks) or chance in the small phase 2b trial produced the difference.
 
 ![Frequencies of insomnia and pollakiuria by trial and group](shared/oveporexton-orexin-dose/figures/02-adverse-events.png)
 
@@ -121,7 +121,7 @@ The MWT difference between 1 mg and 2 mg was about 3 minutes; the difference fro
 
 For insomnia, pollakiuria, micturition urgency and salivary hypersecretion, point estimates were similar at the two doses; headache, nasopharyngitis and weight increased were higher with 2 mg. The intervals are wide and exclude neither small nor large differences. Serious adverse events were one case at each dose; discontinuations and severity were not examined, so whether safety is equivalent at the two doses cannot be judged from these data.
 
-The MWT change under the same 2 mg twice-daily regimen differed by 7.6 minutes between trials, and the Q test (p = 0.004) indicates that chance variation alone does not readily explain it. This Q test, however, lines up group means from different populations, durations and outcome definitions, and is weak grounds for quantifying differences between trials. The placebo-group changes are similar across the three trials, but the cause of the difference in the drug groups cannot be identified. The numbers for a dose in the trials where it was used therefore cannot, on their own, describe the magnitude of effect at the approved dose.
+The MWT change under the same 2 mg twice-daily regimen differed by 7.6 minutes between trials, and the \(Q\) test (\(p = 0.004\)) indicates that chance variation alone does not readily explain it. This \(Q\) test, however, lines up group means from different populations, durations and outcome definitions, and is weak grounds for quantifying differences between trials. The placebo-group changes are similar across the three trials, but the cause of the difference in the drug groups cannot be identified. The numbers for a dose in the trials where it was used therefore cannot, on their own, describe the magnitude of effect at the approved dose.
 
 The dosing-frequency comparison is limited to the observation that the once-daily group had the smaller effect, and the mechanism is not examined. The timing of MWT measurement relative to drug exposure may confound the comparison, but this was not examined because blood concentration data are unavailable.
 
@@ -133,7 +133,7 @@ The dosing-frequency comparison is limited to the observation that the once-dail
 - Adverse events are limited to events at or above the 5% reporting threshold and the serious adverse events posted in the registry (0 to 1 case per group). Frequencies by severity and reasons for discontinuation were not examined. Intervals for differences in proportions were computed for four events only, and that selection was post hoc.
 - The dosing-frequency comparison is post hoc and exploratory, with about 20 participants per group and no blood concentration data.
 - The approved contents of the Japanese labelling rely on the company announcement ([1](#ref-1)). The review report could not be examined.
-- The check of the calculations is a reimplementation in R by the same author (`validate.R`), not third-party confirmation. Its scope is limited to the 2 mg versus 1 mg MWT difference (independence approximation) and the between-trial Q test; ESS, Wilson intervals, differences in proportions, the dosing-frequency comparison and I² were not cross-checked by the reimplementation.
+- The check of the calculations is a reimplementation in R by the same author (`validate.R`), not third-party confirmation. Its scope is limited to the 2 mg versus 1 mg MWT difference (independence approximation) and the between-trial \(Q\) test; ESS, Wilson intervals, differences in proportions, the dosing-frequency comparison and \(I^{2}\) were not cross-checked by the reimplementation.
 
 ## Conclusion
 
@@ -147,7 +147,7 @@ The inputs (JSON files of the registered ClinicalTrials.gov results), analysis c
 python -m pytest -q test_analysis.py && python analysis.py && python figures.py && Rscript validate.R
 ```
 
-`analysis.py` produces the tables (`results/`), `test_analysis.py` (4 tests) checks them, and `figures.py` produces the figures. `validate.R` recomputes the MWT increment and the Q test and records agreement in `results/validation.json`.
+`analysis.py` produces the tables (`results/`), `test_analysis.py` (4 tests) checks them, and `figures.py` produces the figures. `validate.R` recomputes the MWT increment and the \(Q\) test and records agreement in `results/validation.json`.
 
 The full re-run materials are in the [companion archive](shared/oveporexton-orexin-dose/oveporexton-orexin-dose-companion.zip).
 

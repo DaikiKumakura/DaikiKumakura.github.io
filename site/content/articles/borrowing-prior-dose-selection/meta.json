@@ -4,7 +4,7 @@
   "date": "2026-10-17",
   "publish_at": "2026-10-17T09:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -36,7 +36,7 @@
     "summary": "Existing-drug dose comparisons inform priors for hypothetical new drugs. Under the defined utility and deterioration tolerance, weight 0.5 was acceptable in the main condition and 0.25 across all sensitivity conditions; these are not general borrowing rules."
   },
   "reviewed": {
-    "en": "566d61475f0c3298bbd02912f66de12e06246639dcba50d7e4c24247de327212"
+    "en": "e416adb92d14fb422da3b95339c188cbebd6e8616fad9ccf39b15db612a3ff7b"
   },
   "updated": "2026-10-28"
 }

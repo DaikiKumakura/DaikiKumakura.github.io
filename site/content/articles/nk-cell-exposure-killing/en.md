@@ -2,7 +2,7 @@ Fiore et al. reported about 20-fold and 16-fold expansion from baseline for engi
 
 ## Two calculations produce the same target loss
 
-For illustration, correct for target growth using a control and express the corrected surviving fraction as exp(−kA). A is the time integral of the viable NK-cell count during the observation window. k is the killing coefficient per unit of that exposure. Let A=1 and k=0.4 in a reference case. The surviving fraction is 67.0%. Doubling either A alone or k alone gives a surviving fraction of 44.9%.
+For illustration, correct for target growth using a control and express the corrected surviving fraction as \(\exp(-kA)\). A is the time integral of the viable NK-cell count during the observation window. \(k\) is the killing coefficient per unit of that exposure. Let \(A = 1\) and \(k = 0.4\) in a reference case. The surviving fraction is 67.0%. Doubling either A alone or k alone gives a surviving fraction of 44.9%.
 
 These numbers are illustrative. Under the model, target loss determines only the product kA. Identical final cell counts can still give different values of A if their earlier trajectories differ. Separating the two contributions requires viable NK-cell counts over time and target measurements matched by donor, target and observation window.
 

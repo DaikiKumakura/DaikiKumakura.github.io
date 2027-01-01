@@ -36,7 +36,7 @@ Selection is biased. I collected the deals mainly from those for which both the 
 - **Upfront share:** Upfront ÷ headline total. The upfront payment in the main definition is the amount the source calls the "upfront payment."
 - **Alternative definition:** Some sources include near-term payments or early milestones in the upfront payment. For the four deals where such a value was found (Generate–Zealand, Gilead–Vir, BMS–Hengrui, Roche–Hansoh), I also recorded the alternative value.
 - **Group comparisons:** I calculated medians and IQRs for AI discovery, seller country (Chinese companies) and headline total of $5 billion or more. The 95% interval of the median was obtained by bootstrap (2,000 resamples, seed 20261030). I used the two-sided Mann–Whitney U test for the difference between AI-discovery deals and the others, and Spearman rank correlation for the relation between headline total (logarithm) and share.
-- **Crude risk adjustment:** I multiplied the full milestone amount by the Phase I-to-approval probability of 7.9% (all areas, 2011–2020) and calculated the upfront share as upfront ÷ (upfront + 0.079 × milestones). The 7.9% is the all-indications value in the report by the Biotechnology Innovation Organization, Informa Pharma Intelligence and QLS Advisors ([9](#ref-9), p. 10).
+- **Crude risk adjustment:** I multiplied the full milestone amount by the Phase I-to-approval probability of 7.9% (all areas, 2011–2020) and calculated the upfront share as \(\dfrac{\text{upfront}}{\text{upfront} + 0.079 \times \text{milestones}}\). The 7.9% is the all-indications value in the report by the Biotechnology Innovation Organization, Informa Pharma Intelligence and QLS Advisors ([9](#ref-9), p. 10).
 
 The analysis plan was not fixed before the calculations. I decided on the metric (upfront ÷ headline total) before collecting the deals, but I added the AI-discovery comparison, the sensitivity analysis on the definition of upfront, and the crude correction by approval probability after looking at the data (post hoc). The scope is recorded in `analysis-plan.md`.
 
@@ -48,11 +48,11 @@ Figure 1 shows the share for the 15 deals with a disclosed upfront payment.
 
 ![Upfront share for 15 deals with disclosed upfront payments, sorted from low to high. Orange marks AI-discovery deals and blue the others. Open circles show values under the alternative definition and the dotted line the median of the 15 deals.](shared/biobucks-upfront-ratio/figures/01-upfront-share.png)
 
-Figure 1. Upfront share (upfront ÷ headline total). The vertical axis lists deal names (headline total in $ million in parentheses) and the horizontal axis the upfront share (%). Filled circles use the main definition, open circles the alternative definition (four deals), and the dotted line the median of the 15 deals (4.1%). Orange: AI discovery; blue: others. n = 15. Source: `deals.csv`; drawn with `figures.py`.
+Figure 1. Upfront share (upfront ÷ headline total). The vertical axis lists deal names (headline total in $ million in parentheses) and the horizontal axis the upfront share (%). Filled circles use the main definition, open circles the alternative definition (four deals), and the dotted line the median of the 15 deals (4.1%). Orange: AI discovery; blue: others. \(n = 15\). Source: `deals.csv`; drawn with `figures.py`.
 
 Table 1. Summary of the upfront share by group.
 
-| Group | n | Median (95% interval) | IQR | Range |
+| Group | \(n\) | Median (95% interval) | IQR | Range |
 | --- | ---: | ---: | ---: | ---: |
 | All deals with a disclosed upfront | 15 | 4.1% (3.6–7.9%) | 3.3–7.6% | 2.5–18.8% |
 | AI-discovery deals | 5 | 3.0% (2.5–4.2%) | 2.6–3.6% | 2.5–4.2% |
@@ -66,17 +66,17 @@ Note: The 95% interval is the bootstrap interval of the median (2,000 resamples)
 
 The lowest share was Generate–Zealand (2.5%; upfront $30 million, headline about $1.2 billion), followed by Isomorphic–Lilly (2.6%) and Roche–Hansoh (2.6%). The highest was Merck–SciBrunch (18.8%; upfront $400 million, headline $2.13 billion), followed by Novo–Hengrui (11.5%).
 
-All five AI-discovery deals were at or below 4.2%. The difference between the AI-discovery deals and the other ten was p = 0.02 (0.0193) by the two-sided Mann–Whitney U test (no ties, exact method). This comparison was decided post hoc and no multiplicity correction was applied. The groupings in Table 1 (AI discovery, seller country, headline total) were also tried post hoc; the only tests run were the one above and the Spearman correlation. The five AI-discovery deals include platform-type collaborations and two deals from 2024. Period, development stage and counterparty could not be separated.
+All five AI-discovery deals were at or below 4.2%. The difference between the AI-discovery deals and the other ten was \(p = 0.02\) (0.0193) by the two-sided Mann–Whitney U test (no ties, exact method). This comparison was decided post hoc and no multiplicity correction was applied. The groupings in Table 1 (AI discovery, seller country, headline total) were also tried post hoc; the only tests run were the one above and the Spearman correlation. The five AI-discovery deals include platform-type collaborations and two deals from 2024. Period, development stage and counterparty could not be separated.
 
 Deals with a Chinese seller had a higher median, 7.4%. The shares in this group are pushed up by Merck–SciBrunch (18.8%), Novo–Hengrui (11.5%) and Sanofi–Sino Biopharm (8.8%). Another Hengrui deal, BMS–Hengrui, is at the low end with 3.9%.
 
-The Spearman rank correlation between the headline total (logarithm) and the share was 0.14 (p = 0.63); no relation could be detected in these 15 deals. The sample is small, and this is not evidence of no relation (power is insufficient).
+The Spearman rank correlation between the headline total (logarithm) and the share was 0.14 (\(p = 0.63\)); no relation could be detected in these 15 deals. The sample is small, and this is not evidence of no relation (power is insufficient).
 
 Figure 2 plots the headline total on the horizontal axis and the upfront payment on the vertical axis, both on logarithmic scales.
 
 ![Log–log scatter plot of headline total against upfront payment. Dashed lines mark 2%, 5%, 10% and 20% of the headline total; 13 of the 15 deals fall between the 2% and 10% lines.](shared/biobucks-upfront-ratio/figures/02-upfront-vs-total.png)
 
-Figure 2. Headline total and upfront payment. The horizontal axis is the headline total ($ million, logarithmic) and the vertical axis the upfront payment ($ million, logarithmic). Dashed lines mark upfront payments equal to 2%, 5%, 10% and 20% of the headline total. Orange: AI discovery; blue: others. n = 15. 13 of the 15 deals fall between the 2% and 10% lines. Source: `deals.csv`.
+Figure 2. Headline total and upfront payment. The horizontal axis is the headline total ($ million, logarithmic) and the vertical axis the upfront payment ($ million, logarithmic). Dashed lines mark upfront payments equal to 2%, 5%, 10% and 20% of the headline total. Orange: AI discovery; blue: others. \(n = 15\). 13 of the 15 deals fall between the 2% and 10% lines. Source: `deals.csv`.
 
 ### The definition of upfront moves the share by up to 2.2-fold
 
@@ -97,7 +97,7 @@ Under the alternative definitions, the median of all 15 deals rose from 4.1% to 
 
 Inconsistency in definition also remains on the main-definition side. The announcement for Insilico–Servier states "up to $32 million in upfront and near-term R&D payments" ([7](#ref-7)). The upfront payment alone is not disclosed. I treated the $32 million as the upfront payment in the main definition, although it is of the same nature as the values "including near-term payments" that I assigned to the alternative definition for other deals. The treatment is asymmetric, and the main-definition share for Servier (3.6%) overestimates the share of the upfront payment alone. The $45 million for Menarini–Georgiamune has the same nature: the company wording quoted in press reports is "$45 million in upfront and near-term payments," and I treated it as the main-definition upfront payment (share 4.1%). I did not correct this in the calculations. Because the upfront payment alone is unknown, I made an ad hoc check of the extreme case in which both upfront payments are set to zero. The median of the AI-discovery group fell from 3.0% to 2.6% and the median of the other group stayed at 6.1%, so the direction of AI discovery being lower did not change, but the p-value of the Mann–Whitney U test rose from 0.02 to 0.057. This check is not saved in the result files or the companion archive.
 
-The treatment of equity also varies. For Gilead–Vir, part of the $90 million upfront payment ($25 million) is equity ([6](#ref-6)). Few announcements separate cash and equity. The definition of the headline total also differs between sources: some say "milestones only," some "including the upfront," and some do not state that royalties are excluded. I aligned all of them to the total including the upfront payment, but some deals with ambiguous source wording remain. For Gilead–Vir, summing the terms in the announcement gives 90 + 45 + 1,740 = $1,875 million. I used $1,870 million from a news report; the shares do not change at one decimal place (4.8% and 7.2%).
+The treatment of equity also varies. For Gilead–Vir, part of the $90 million upfront payment ($25 million) is equity ([6](#ref-6)). Few announcements separate cash and equity. The definition of the headline total also differs between sources: some say "milestones only," some "including the upfront," and some do not state that royalties are excluded. I aligned all of them to the total including the upfront payment, but some deals with ambiguous source wording remain. For Gilead–Vir, summing the terms in the announcement gives \(90 + 45 + 1{,}740 = 1{,}875\) million dollars. I used $1,870 million from a news report; the shares do not change at one decimal place (4.8% and 7.2%).
 
 ### The probability that the full milestone amount is paid is low
 
@@ -117,7 +117,7 @@ Because these factors act in different directions, I cannot say whether the calc
 
 In this sample, the upfront payment was a few percent of the headline total. The median was 4.1% and the pooled share 5.0%, and 13 of the 15 deals fell within 2–10% (Figure 2). In the pooled data, about 95% of the headline total is not fixed at signing. A headline figure such as "$15 billion" states the upper limit if all conditions are met ([1](#ref-1)).
 
-The low share in AI-discovery deals (all five at or below 4.2%) is an exploratory observation. Period, development stage and counterparty are mixed, and the result of p = 0.02 for five versus ten deals is an uncorrected post hoc comparison. It cannot be said that being an AI-discovery deal lowered the share.
+The low share in AI-discovery deals (all five at or below 4.2%) is an exploratory observation. Period, development stage and counterparty are mixed, and the result of \(p = 0.02\) for five versus ten deals is an uncorrected post hoc comparison. It cannot be said that being an AI-discovery deal lowered the share.
 
 Differences in definition directly affected the comparison of shares. Changing the definition moved the median of the 15 deals from 4.1% to 5.4% and individual deals by up to about 2.2-fold (Table 2). The same word "upfront" sometimes means only the payment at signing and sometimes includes early milestones or near-term payments. To compare shares, the definition of the upfront payment would have to be aligned across deals. The main definition in this article also retains inconsistency, as in the Servier and Menarini–Georgiamune cases.
 
@@ -130,7 +130,7 @@ No relation between the headline total and the share could be detected in 15 dea
 - **Dates:** The dates in `deals.csv` are those of reports, filings or announcement documents and may differ from the announcement date by about a day. For Sanofi–Sino Biopharm the date is that of the filing (March 3); some reports give the company release as March 4 local time. The analysis does not use dates.
 - **Meaning of the headline total:** The headline total is the upper limit if all milestones are achieved. It is not the amount an individual deal will actually pay, the probability of success, or an estimate of value.
 - **Risk adjustment:** The 7.9% is an average over all areas and drugs, and the 35% is a crude reference value.
-- **Verification:** The recalculation in R is a separate implementation by the same author and is not third-party confirmation. It checked the counts, medians, IQRs, group medians, the pooled share and the median after risk adjustment, with a maximum difference of 3.0 × 10⁻⁶. The bootstrap intervals and the p-values of the Mann–Whitney U test and Spearman correlation were not verified in R.
+- **Verification:** The recalculation in R is a separate implementation by the same author and is not third-party confirmation. It checked the counts, medians, IQRs, group medians, the pooled share and the median after risk adjustment, with a maximum difference of \(3.0 \times 10^{-6}\). The bootstrap intervals and the p-values of the Mann–Whitney U test and Spearman correlation were not verified in R.
 
 ## Conclusion
 

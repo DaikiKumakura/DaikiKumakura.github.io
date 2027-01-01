@@ -8,7 +8,7 @@ All numbers are transcribed from the label; no patient-level reanalysis was perf
 
 Section 5.1 of the label reports, for three populations, the percentage of patients with CRS after each Cycle 1 dose. Denominators are the safety population of each group.
 
-| Dose (Cycle 1) | LBCL monotherapy, 2-step (N=157) | FL monotherapy, 3-step (N=86) | FL + lenalidomide and rituximab (N=131) |
+| Dose (Cycle 1) | LBCL monotherapy, 2-step (\(N = 157\)) | FL monotherapy, 3-step (\(N = 86\)) | FL + lenalidomide and rituximab (\(N = 131\)) |
 |---|---|---|---|
 | Day 1, 0.16 mg | 6% | 12% | 5% |
 | Day 8, 0.8 mg | 12% | 6% | 3.8% |
@@ -50,7 +50,7 @@ In FL monotherapy, the three-step cohort had a lower rate after the first 48 mg 
 ## Limitations {#_5}
 
 - The figures are label summaries; per-dose denominators (patients who received each dose) are not given. I read the percentages as using each whole population as denominator.
-- FL monotherapy figures are from the three-step cohort (N=86); per-dose data for the earlier two-step FL cohort are not covered here.
+- FL monotherapy figures are from the three-step cohort (\(N = 86\)); per-dose data for the earlier two-step FL cohort are not covered here.
 - Per-dose data in the EPCORE NHL-1 journal papers were not re-read for this article.
 - Comparisons across populations do not adjust for differences in disease, concomitant drugs or premedication.
 

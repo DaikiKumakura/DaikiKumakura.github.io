@@ -137,18 +137,18 @@ For a constant supply $u_c=0.5000$ ($g(0.5)=1$). Computations were run for seven
 
 Table 1. Periodic solutions under supplies with the same mean (square wave and sinusoid, $b/M=0.5$, $\bar s=1$, relative amplitude $\alpha=0.8$). $u_c=0.5000$.
 
-| Input | Period (1/M) | Mean u* | Relative loss (%) | Var(u*) | Bound on u_c − mean u* (Equation 5) | Floquet multiplier |
+| Input | Period (1/M) | Mean $u^*$ | Relative loss (%) | $\mathrm{Var}(u^*)$ | Bound on $u_c-\bar u^*$ (Equation 5) | Floquet multiplier |
 |---|---|---|---|---|---|---|
-| Square | 0.1 | 0.49992 | 0.016 | 3.33e-05 | 7.17e-05 to 8.90e-05 | 0.779 |
-| Square | 1 | 0.49302 | 1.40 | 2.96e-03 | 2.74e-03 to 1.88e-02 | 0.0832 |
-| Square | 10 | 0.43555 | 12.9 | 3.09e-02 | 1.05e-02 to 5.66e-01 | 5.0e-11 |
-| Square | 100 | 0.41929 | 16.1 | 3.90e-02 | 1.32e-02 to 7.17e-01 | 2.7e-102 |
-| Sine | 0.1 | 0.49995 | 0.0097 | 2.02e-05 | 4.53e-05 to 5.20e-05 | 0.779 |
-| Sine | 1 | 0.49578 | 0.84 | 1.78e-03 | 2.26e-03 to 8.12e-03 | 0.0828 |
-| Sine | 10 | 0.46625 | 6.75 | 1.59e-02 | 6.29e-03 to 2.47e-01 | 2.7e-11 |
-| Sine | 100 | 0.46205 | 7.59 | 1.85e-02 | 6.29e-03 to 3.38e-01 | 5.3e-106 |
+| Square | 0.1 | 0.49992 | 0.016 | \(3.33 \times 10^{-5}\) | \(7.17 \times 10^{-5}\) to \(8.90 \times 10^{-5}\) | 0.779 |
+| Square | 1 | 0.49302 | 1.40 | \(2.96 \times 10^{-3}\) | \(2.74 \times 10^{-3}\) to \(1.88 \times 10^{-2}\) | 0.0832 |
+| Square | 10 | 0.43555 | 12.9 | \(3.09 \times 10^{-2}\) | \(1.05 \times 10^{-2}\) to \(5.66 \times 10^{-1}\) | \(5.0 \times 10^{-11}\) |
+| Square | 100 | 0.41929 | 16.1 | \(3.90 \times 10^{-2}\) | \(1.32 \times 10^{-2}\) to \(7.17 \times 10^{-1}\) | \(2.7 \times 10^{-102}\) |
+| Sine | 0.1 | 0.49995 | 0.0097 | \(2.02 \times 10^{-5}\) | \(4.53 \times 10^{-5}\) to \(5.20 \times 10^{-5}\) | 0.779 |
+| Sine | 1 | 0.49578 | 0.84 | \(1.78 \times 10^{-3}\) | \(2.26 \times 10^{-3}\) to \(8.12 \times 10^{-3}\) | 0.0828 |
+| Sine | 10 | 0.46625 | 6.75 | \(1.59 \times 10^{-2}\) | \(6.29 \times 10^{-3}\) to \(2.47 \times 10^{-1}\) | \(2.7 \times 10^{-11}\) |
+| Sine | 100 | 0.46205 | 7.59 | \(1.85 \times 10^{-2}\) | \(6.29 \times 10^{-3}\) to \(3.38 \times 10^{-1}\) | \(5.3 \times 10^{-106}\) |
 
-Notes: Relative loss is $(u_c-\bar u^*)/u_c$. Var(u*) is the variance along the periodic solution. Bound gives the lower and upper limits of $u_c-\bar u^*$ from Equation (5). The Floquet multiplier is $\exp(-\int G')$, the slope of the period map. $\omega$ is the period and $m$ is the minimum of $G'$. An entry such as 5.0e-11 means $5.0\times10^{-11}$.
+Notes: Relative loss is $(u_c-\bar u^*)/u_c$. $\mathrm{Var}(u^*)$ is the variance along the periodic solution. Bound gives the lower and upper limits of $u_c-\bar u^*$ from Equation (5). The Floquet multiplier is $\exp(-\int G')$, the slope of the period map. $\omega$ is the period and $m$ is the minimum of $G'$. An entry such as \(5.0 \times 10^{-11}\) means $5.0\times10^{-11}$.
 
 The shorter the period, the smaller the loss (the variation is averaged out before it reaches the growth rate), and the longer the period, the larger the loss; the square wave approaches the slow-switching limit $\tfrac12(\varphi(s_1)+\varphi(s_2))=0.41748$ (relative loss 16.5%). Over all seven computed periods and both input types, the loss was non-negative and lay within the range of Equation (5). The difference between the mean growth rate from shooting and from long integration was at most $1.3\times10^{-13}$, the residual of Equation (3) at most $1.0\times10^{-12}$, and the difference between the exact $D$ of Equation (6) and the direct computation at most $1.2\times10^{-15}$. For periods up to 3 the two Floquet methods agreed to a relative difference of at most $7\times10^{-7}$. For periods of 10 and above, the values from integration were at most $5.1\times10^{-11}$, but the finite-difference values were lost in round-off (absolute value up to $2.9\times10^{-8}$, with negative values) and could not be compared. That the multiplier is always below 1 was checked with the integration values.
 
@@ -168,15 +168,15 @@ Table 2. Checks over 300 random draws (240 piecewise constant, 60 sinusoidal), t
 
 | Check | Result |
 |---|---|
-| (a) Identity, Equation (3): max residual | 1.7e-12 |
-| (b) Jensen, Theorem 3: draws with loss < 0 | 0 of 300 (smallest loss 2.2e-09) |
-| (c) Exact gap, Equation (6): max difference to direct computation | 5.8e-15 |
+| (a) Identity, Equation (3): max residual | \(1.7 \times 10^{-12}\) |
+| (b) Jensen, Theorem 3: draws with loss < 0 | 0 of 300 (smallest loss \(2.2 \times 10^{-9}\)) |
+| (c) Exact gap, Equation (6): max difference to direct computation | \(5.8 \times 10^{-15}\) |
 | (d) Two-sided bound, Equation (5): violations | 0 of 300 |
-| (e) Contraction of the period map, Proposition 1: draws with excess over the bound above 1e-10 | 0 of 300 (2 draws have an excess above 1e-12, maximum 4.5e-12; largest ratio to the bound, where the bound is above 1e-8: 0.96) |
+| (e) Contraction of the period map, Proposition 1: draws with excess over the bound above \(10^{-10}\) | 0 of 300 (2 draws have an excess above \(10^{-12}\), maximum \(4.5 \times 10^{-12}\); largest ratio to the bound, where the bound is above \(10^{-8}\): 0.96) |
 | (f) Floquet multiplier ≤ exp(−mω) | 0 violations of 300 |
-| Relative growth loss (u_c − mean u*)/u_c | median 0.46%; 75th percentile 2.6%; maximum 44%; above 1% in 40% of draws |
+| Relative growth loss $(u_c-\bar u^*)/u_c$ | median 0.46%; 75th percentile 2.6%; maximum 44%; above 1% in 40% of draws |
 
-Notes: The excess in (e) is within the ODE tolerance ($10^{-11}$) and was not counted as a violation. In (e) and (f), $m$ is the minimum of $G'$ and $\omega$ is the period. An entry such as 1.7e-12 means $1.7\times10^{-12}$. The ratio of the absolute difference $u_c-\bar u^*$ to the variance $\mathrm{Var}(u^*)$ ranged from 1.25 to 4.42 over the 300 draws of this random design; the range depends on the design and is not a constant given by Equation (5).
+Notes: The excess in (e) is within the ODE tolerance ($10^{-11}$) and was not counted as a violation. In (e) and (f), $m$ is the minimum of $G'$ and $\omega$ is the period. An entry such as \(1.7 \times 10^{-12}\) means $1.7\times10^{-12}$. The ratio of the absolute difference $u_c-\bar u^*$ to the variance $\mathrm{Var}(u^*)$ ranged from 1.25 to 4.42 over the 300 draws of this random design; the range depends on the design and is not a constant given by Equation (5).
 
 ![Growth-rate loss and the range of Equation (5) for 300 random draws.](shared/periodic-supply-monod-growth/figures/fig3_jensen_gap_bound.png)
 
@@ -190,7 +190,7 @@ $g(u)=cu/(1+u/k)+Bu^2/(M-u)$ ($c=1$, $k=0.2$, $B=1$, $M=1$) satisfies $g(0)=0$ a
 
 Table 3. Relative change (%) in mean growth rate against constant supply under a two-level supply (0.005 and 0.08, equal times).
 
-| Period (1/M) | Non-convex g | Convex transport g (b/M = 0.5) |
+| Period (1/M) | Non-convex \(g\) | Convex transport \(g\) (\(b/M = 0.5\)) |
 |---|---|---|
 | 0.3 | +0.0089 | −0.0083 |
 | 1 | +0.098 | −0.092 |
@@ -215,7 +215,7 @@ Proposition 8 was checked in the transporter model ($b/M=0.5$, square wave of pe
 
 ## An analogy with response curves
 
-Apart from growth, the same curvature argument applies to the average of an effect $E(C)$ that responds instantaneously to an exposure $C(t)$. If $E$ is concave, then at the same mean exposure a varying exposure lowers the mean effect, and if convex it raises it. This was computed with an Emax model (a saturating curve with a maximum effect) $E(C)=C^h/(\mathrm{EC}_{50}^h+C^h)$, where $\mathrm{EC}_{50}$ is the exposure giving half the maximum effect and $h$ is the Hill coefficient (the steepness of the curve); exposure is in units of $\mathrm{EC}_{50}$ (Table 4).
+Apart from growth, the same curvature argument applies to the average of an effect $E(C)$ that responds instantaneously to an exposure $C(t)$. If $E$ is concave, then at the same mean exposure a varying exposure lowers the mean effect, and if convex it raises it. This was computed with an \(E_{\max}\) model (a saturating curve with a maximum effect) $E(C)=C^h/(\mathrm{EC}_{50}^h+C^h)$, where $\mathrm{EC}_{50}$ is the exposure giving half the maximum effect and $h$ is the Hill coefficient (the steepness of the curve); exposure is in units of $\mathrm{EC}_{50}$ (Table 4).
 
 Table 4. Mean effect of a constant exposure and of a two-level exposure (equal times) with the same mean, under the instantaneous response $E(C)=C^h/(1+C^h)$.
 

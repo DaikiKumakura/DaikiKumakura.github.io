@@ -28,15 +28,15 @@ Table 2. Model information transcribed from the FDA review.
 
 | Input | Value or treatment | Source location (PDF page) |
 | --- | --- | --- |
-| CL/F, Vc/F | 53.8 L/h, 516 L | Table 59, page 242 |
-| Q/F, Vp/F | 26.1 L/h, 255 L | Same table |
-| ka, absorption lag | 0.735 /h, 0.305 h | Same table |
+| \(\mathrm{CL}/F\), \(V_c/F\) | 53.8 L/h, 516 L | Table 59, page 242 |
+| \(Q/F\), \(V_p/F\) | 26.1 L/h, 255 L | Same table |
+| \(k_a\), absorption lag | 0.735 /h, 0.305 h | Same table |
 | Maximum relative-F reduction, half-change time | 0.357, 5.90 days | Same table |
-| CL, Vc and ka η variances | 0.139, 0.168, 0.847 | Same table |
-| CL–Vc η covariance | 0.0949 | Same table |
-| Grade ≥3 TEAE Cmin slope | 0.013 /(ng/mL), 95% CI 0.007–0.020 | Table 65, page 260 |
-| Grade ≥3 TRAE Cmax slope | 0.00363 /(ng/mL), 95% CI 0.00204–0.00523 | Table 66, page 260 |
-| Dose-modifying TRAE log Cavg slope | 1.25, 95% CI 0.77–1.74 | Table 67, page 261 |
+| CL, \(V_c\) and \(k_a\) \(\eta\) variances | 0.139, 0.168, 0.847 | Same table |
+| CL–Vc \(\eta\) covariance | 0.0949 | Same table |
+| Grade ≥3 TEAE \(C_{\min}\) slope | 0.013 /(ng/mL), 95% CI 0.007–0.020 | Table 65, page 260 |
+| Grade ≥3 TRAE \(C_{\max}\) slope | 0.00363 /(ng/mL), 95% CI 0.00204–0.00523 | Table 66, page 260 |
+| Dose-modifying TRAE \(\log C_{\mathrm{avg}}\) slope | 1.25, 95% CI 0.77–1.74 | Table 67, page 261 |
 
 These are whole-blood concentrations. Concentration-dependent blood-to-plasma partitioning prevents substitution of plasma or unbound concentrations. Tumor concentrations and RAS occupancy are not calculated.
 
@@ -53,9 +53,9 @@ A two-compartment model receives oral input after a lag. Gut, central and periph
 \qquad C(t)=1000\frac{A_c(t)}{V_c}.
 \]
 
-Time is hours, amount mg and concentration ng/mL. Coefficients are apparent CL/F and V/F. Only relative F, normalized to one initially, multiplies input; absolute bioavailability is not additionally applied.
+Time is hours, amount mg and concentration ng/mL. Coefficients are apparent \(\mathrm{CL}/F\) and \(V/F\). Only relative \(F\), normalized to one initially, multiplies input; absolute bioavailability is not additionally applied.
 
-At steady state, relative F approaches \(F_{ss}=1-0.357=0.643\). For daily dose \(D\), linear mass balance gives
+At steady state, relative \(F\) approaches \(F_{ss}=1-0.357=0.643\). For daily dose \(D\), linear mass balance gives
 
 \[
 AUC_{24,ss}=\frac{1000F_{ss}D}{CL/F},\qquad
@@ -64,9 +64,9 @@ C_{avg,ss}=AUC_{24,ss}/24
 
 Equal daily AUC follows from these assumptions and does not independently demonstrate preserved efficacy.
 
-The source provides maximum F reduction and half-change time, but the complete time function could not be confirmed. Initial profiles therefore use two assumed forms: \(F(t)=1-0.357t/(5.90+t)\) and \(F(t)=1-0.357(1-2^{-t/5.90})\), where t is days after initiation and each dose uses its administration-time F. These initial profiles are not full reproductions of the original model. Principal results concern steady state and do not depend on that choice.
+The source provides maximum \(F\) reduction and half-change time, but the complete time function could not be confirmed. Initial profiles therefore use two assumed forms: \(F(t)=1-0.357t/(5.90+t)\) and \(F(t)=1-0.357(1-2^{-t/5.90})\), where \(t\) is days after initiation and each dose uses its administration-time F. These initial profiles are not full reproductions of the original model. Principal results concern steady state and do not depend on that choice.
 
-The published low-dose absorption category also matters. A category effect of 1.49 with the general form \(1+\theta X\) gives a 2.49-fold ka increase at doses of 160 mg or less. Because original data are QD, it is unverified whether a BID category should use per-dose or daily amount. The primary analysis uses per-dose amount, with daily amount as sensitivity. Interval extrapolation thus also extrapolates the dose category.
+The published low-dose absorption category also matters. A category effect of 1.49 with the general form \(1+\theta X\) gives a 2.49-fold \(k_a\) increase at doses of 160 mg or less. Because original data are QD, it is unverified whether a BID category should use per-dose or daily amount. The primary analysis uses per-dose amount, with daily amount as sensitivity. Interval extrapolation thus also extrapolates the dose category.
 
 Conditional individuals have fixed reference covariates: age 65 years, weight 70 kg, total bilirubin 8 µmol/L and previously treated pancreatic cancer. Jointly sampled random effects use
 
@@ -75,20 +75,20 @@ Conditional individuals have fixed reference covariates: age 65 years, weight 70
 \begin{bmatrix}0.139&0.0949&0\\0.0949&0.168&0\\0&0&0.847\end{bmatrix}\right).
 \]
 
-with coefficients \(\theta_i=\theta\exp(\eta_i)\). Unreported covariances are zero. The same η values are used for all regimens; the seed is 20261022. Real covariate distributions, residual error and joint fixed-effect uncertainty are excluded. Reported 5th–95th percentiles describe conditional individual variability, not 95% confidence intervals.
+with coefficients \(\theta_i=\theta\exp(\eta_i)\). Unreported covariances are zero. The same \(\eta\) values are used for all regimens; the seed is 20261022. Real covariate distributions, residual error and joint fixed-effect uncertainty are excluded. Reported 5th–95th percentiles describe conditional individual variability, not 95% confidence intervals.
 
 ## Absolute exposure does not fully match the label
 
-Label summaries associated with 300 mg QD provide a consistency reference. Their Cmax aggregation time and AUC integration interval are not explicitly established here. The published AUC is therefore not asserted to be AUC24,ss, and this is not a strict validation against identical estimands ([3](#ref-3); [prescribing information section 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf)).
+Label summaries associated with 300 mg QD provide a consistency reference. Their \(C_{\max}\) aggregation time and AUC integration interval are not explicitly established here. The published AUC is therefore not asserted to be \(\mathrm{AUC}_{24,\mathrm{ss}}\), and this is not a strict validation against identical estimands ([3](#ref-3); [prescribing information section 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf)).
 
 Table 3. Published summaries and conditional calculated absolute exposure.
 
-| Metric | Published geometric mean | Reference covariates, η=0 | Geometric mean of 4,096 conditional individuals |
+| Metric | Published geometric mean | Reference covariates, \(\eta = 0\) | Geometric mean of 4,096 conditional individuals |
 | --- | ---: | ---: | ---: |
-| Cmax (ng/mL) | 365 | 296.7 | 292.5 |
+| \(C_{\max}\) (ng/mL) | 365 | 296.7 | 292.5 |
 | AUC (ng·h/mL; published interval unconfirmed, calculation uses 24-hour steady state) | 3,760 | 3,585.5 | 3,580.2 |
 
-Conditional Cmax is approximately 20% below the published value. Population composition and fixed reference covariates may contribute, but the cause is unresolved. Coefficients were not adjusted to match the label. This implementation is not a validated absolute-exposure model; subsequent results are coefficient-conditional regimen sensitivity analyses.
+Conditional \(C_{\max}\) is approximately 20% below the published value. Population composition and fixed reference covariates may contribute, but the cause is unresolved. Coefficients were not adjusted to match the label. This implementation is not a validated absolute-exposure model; subsequent results are coefficient-conditional regimen sensitivity analyses.
 
 Closed-form single-dose responses were checked against an independently implemented ODE solution. Repeated doses use 40 preceding days of superposition; AUC was checked by independent numerical integration. Extrema use a 0.02-hour grid including absorption-start times and were compared with a finer grid. These validate implementation, not predictions in patients.
 
@@ -100,7 +100,7 @@ Figure 1. Left: five regimens in the same reference individual at steady state. 
 
 Table 4. Within-person exposure ratios relative to 300QD.
 
-| Regimen | Cmax ratio | Minimum-concentration ratio | Cavg ratio |
+| Regimen | \(C_{\max}\) ratio | Minimum-concentration ratio | \(C_{\mathrm{avg}}\) ratio |
 | --- | ---: | ---: | ---: |
 | 150BID | 0.774 (0.662–0.908) | 1.49 (1.21–1.87) | 1.000 |
 | 200QD | 0.667 | 0.667 | 0.667 |
@@ -113,9 +113,9 @@ Values are medians (5th–95th percentiles); unrounded results are in CSV files.
 
 ![Paired ratios of peak, minimum and average concentrations](shared/daraxonrasib-dose-fractionation/figures/paired-exposure.png)
 
-Figure 2. Points are medians; lines are conditional 5th–95th percentiles. The absence of variability in paired AUC and Cavg ratios follows from linear mass balance and does not imply high clinical predictive accuracy.
+Figure 2. Points are medians; lines are conditional 5th–95th percentiles. The absence of variability in paired AUC and \(C_{\mathrm{avg}}\) ratios follows from linear mass balance and does not imply high clinical predictive accuracy.
 
-Classifying absorption by daily amount instead gives median 150BID ratios of 0.687 for Cmax and 1.61 for minimum concentration. Directions persist, but magnitudes change. Splits of 50+250, 100+200, 150+150, 200+100 and 250+50 mg were also compared. At 24-hour steady state, reversing dose order is a time shift with identical extrema and AUC. Equal splitting minimizes the median peak ratio among these comparisons, but not necessarily every individual’s peak, and does not identify a safety optimum.
+Classifying absorption by daily amount instead gives median 150BID ratios of 0.687 for \(C_{\max}\) and 1.61 for minimum concentration. Directions persist, but magnitudes change. Splits of 50+250, 100+200, 150+150, 200+100 and 250+50 mg were also compared. At 24-hour steady state, reversing dose order is a time shift with identical extrema and AUC. Equal splitting minimizes the median peak ratio among these comparisons, but not necessarily every individual’s peak, and does not identify a safety optimum.
 
 ## Safety associations point in different directions
 
@@ -142,7 +142,7 @@ Table 5. Conditional odds ratios projecting published QD associations onto hypot
 | 100BID | 0.993 (0.723–1.07) | 0.599 (0.349–0.788) | 0.602 |
 | 200+100 | 1.30 (1.16–1.50) | 0.796 (0.615–0.925) | 1.000 |
 
-Medians and 5th–95th percentiles use point-estimate slopes. These calculations apply associations from QD data to hypothetical regimens, not causal BID effects or validated safety predictions. For 150BID, the Cmax-based TRAE association decreases while the Cmin-based TEAE association increases. They cannot be combined into one safety score. Correlated exposure metrics, disease, treatment duration and selected model forms also prevent identifying peak and trough as separate causes.
+Medians and 5th–95th percentiles use point-estimate slopes. These calculations apply associations from QD data to hypothetical regimens, not causal BID effects or validated safety predictions. For 150BID, the \(C_{\max}\)-based TRAE association decreases while the \(C_{\min}\)-based TEAE association increases. They cannot be combined into one safety score. Correlated exposure metrics, disease, treatment duration and selected model forms also prevent identifying peak and trough as separate causes.
 
 Canceling an intercept does not eliminate dependence on absolute concentration differences. The approximately 20% discrepancy from the label and unequal aggregation conditions still affect OR magnitudes. These values illustrate direction and sensitivity rather than calibrated effect sizes.
 
@@ -150,7 +150,7 @@ Using lower and upper published slope confidence limits gives median 150BID OR s
 
 ![Conditional relative odds from transporting QD safety associations](shared/daraxonrasib-dose-fractionation/figures/conditional-odds.png)
 
-Figure 3. Colored points and lines show medians and 5th–95th percentiles with per-dose ka categories. Black crosses use daily-dose categories. Lines do not represent E–R coefficient confidence intervals.
+Figure 3. Colored points and lines show medians and 5th–95th percentiles with per-dose \(k_a\) categories. Black crosses use daily-dose categories. Lines do not represent E–R coefficient confidence intervals.
 
 ## Separate sources of uncertainty
 
@@ -158,14 +158,14 @@ Table 6. Sensitivity checks and their interpretation.
 
 | Uncertainty | Check | Scope |
 | --- | --- | --- |
-| Individual variability | Paired 4,096 draws from published η covariance | Fixed reference-covariate distribution |
+| Individual variability | Paired 4,096 draws from published \(\eta\) covariance | Fixed reference-covariate distribution |
 | Absorption dose category | Classification by 1 dose versus 1 day | Structural extrapolation to BID |
-| PK fixed effects | Vary CL, Vc, Q, Vp, ka, EM and ET50 separately on a log scale by approximately ±1.96 times reported RSE | Not a joint confidence region |
+| PK fixed effects | Vary CL, \(V_c\), \(Q\), \(V_p\), \(k_a\), EM and ET50 separately on a log scale by approximately ±1.96 times reported RSE | Not a joint confidence region |
 | E–R slopes | Separate calculations at published 95% CI endpoints | Kept distinct from individual variability |
-| Cmin definition | Compare 24-hour minimum with minimum predose concentration | Sensitivity to an incompletely specified source extraction rule |
-| Initial relative F | Compare 14-day and 42-day AUC under two assumed functions | Not a reconstruction of the original time function |
+| \(C_{\min}\) definition | Compare 24-hour minimum with minimum predose concentration | Sensitivity to an incompletely specified source extraction rule |
+| Initial relative \(F\) | Compare 14-day and 42-day AUC under two assumed functions | Not a reconstruction of the original time function |
 
-Peak reduction and minimum-concentration elevation persist under single-parameter changes and age, weight and bilirubin scenarios. ET50 does not change steady-state results because the calculation uses the limiting F value, not because ET50 is clinically unimportant.
+Peak reduction and minimum-concentration elevation persist under single-parameter changes and age, weight and bilirubin scenarios. ET50 does not change steady-state results because the calculation uses the limiting \(F\) value, not because ET50 is clinically unimportant.
 
 For the two initial-F functions, median 150BID/300QD AUC ratios are approximately 0.987 and 0.986 over 14 days, and 0.995 and 0.994 over 42 days. Delaying half the daily dose by 12 hours changes carryover at finite-window boundaries and dose-time F. These finite-window ratios differ from exact steady-state equality.
 

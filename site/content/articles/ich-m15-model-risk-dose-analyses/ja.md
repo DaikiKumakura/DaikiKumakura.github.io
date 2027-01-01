@@ -25,9 +25,9 @@ M15は、問いごとに別の評価表を用いることを勧める ([1](#ref-
 | 1. Exposure–response | Which of two doses (relative 1 and 2) to take forward after a randomized trial with 20 to 100 patients per arm | Pooled logistic exposure–response model predicts response and toxicity at each dose; the arm contrasts of the same trial are also available | High (the model-based rule decides; the arm contrasts of the same trial are available, so medium to high would also be defensible) | High (in the near-plateau setting the high dose adds about 0.03 response and raises toxicity from 0.10 to 0.16, with the likelihood of the wrong choice shown below) | High |
 | 2a. Tumour growth, potency | Which concentration gives half of the maximal kill rate | Growth inhibition model fitted to a 14- to 28-day xenograft study; used to rank compounds | Medium (other assay evidence is expected) | Low (a ranking, revisited with later data) | Low |
 | 2b. Tumour growth, projection | What treated-to-vehicle volume ratio a concentration inside the tested range gives at day 28 | Same model, used to project beyond the study window | High (the study does not observe day 28 when it lasts 14 or 21 days) | Medium (a compound may be advanced or dropped on the projection) | High (follows the model influence, which is the more influential element) |
-| 3. Population PK | Do typical CL, V and ka and their variability, from 20 to 80 subjects with 2 to 6 samples each, support dosing simulation | nlme fit with random effects on CL, V and ka (or CL and V) | Medium (later studies or dense data would normally be available) | Medium (an exposure miss that a later dose adjustment can correct) | Medium |
+| 3. Population PK | Do typical CL, V and \(k_a\) and their variability, from 20 to 80 subjects with 2 to 6 samples each, support dosing simulation | nlme fit with random effects on CL, V and \(k_a\) (or CL and V) | Medium (later studies or dense data would normally be available) | Medium (an exposure miss that a later dose adjustment can correct) | Medium |
 
-CL、クリアランス。V、分布容積。ka、吸収速度定数。PK、薬物動態。
+CL、クリアランス。V、分布容積。\(k_a\)、吸収速度定数。PK、薬物動態。
 
 ## ケース1 プールした曝露反応モデルと無作為化した群間の差 {#article-case1}
 
@@ -72,20 +72,20 @@ AIC、赤池情報量規準。
 
 ## ケース3 省いたランダム効果を重要な場面で見ない尤度比較 {#article-case3}
 
-40例の1コンパートメント経口モデルにnlmeを当てはめたとき、典型的な吸収速度定数は、1人2点で29.4%、6点で6.9%過小に推定され、VのランダムSDがゼロと推定された割合は41.0%と1.8%だった ([5](#ref-5))。推定に関する2つの警告が使えた。nlmeは、2点の97.5%の試験で当てはめを返したが、収束の警告のない当てはめは46.3%だけだった。警告のない当てはめに限っても、偏りは残り（典型的なkaは2点で−29.3%、6点で−7.3%）（表4）、収束の警告は、信頼できない当てはめを示すが、偏りのある当てはめを特定しない。M15は、検証を、コード・式・計算が正しいことの確認と定義する ([1](#ref-1), Section 3)。実装が正しくても、小標本では偏りのある推定量が得られうるが、検証はそれを扱わない。収束の警告と曝露の傾きの有意性は、この意味の検証ではなく、推定と当てはめの診断である。
+40例の1コンパートメント経口モデルにnlmeを当てはめたとき、典型的な吸収速度定数は、1人2点で29.4%、6点で6.9%過小に推定され、VのランダムSDがゼロと推定された割合は41.0%と1.8%だった ([5](#ref-5))。推定に関する2つの警告が使えた。nlmeは、2点の97.5%の試験で当てはめを返したが、収束の警告のない当てはめは46.3%だけだった。警告のない当てはめに限っても、偏りは残り（典型的な\(k_a\)は2点で−29.3%、6点で−7.3%）（表4）、収束の警告は、信頼できない当てはめを示すが、偏りのある当てはめを特定しない。M15は、検証を、コード・式・計算が正しいことの確認と定義する ([1](#ref-1), Section 3)。実装が正しくても、小標本では偏りのある推定量が得られうるが、検証はそれを扱わない。収束の警告と曝露の傾きの有意性は、この意味の検証ではなく、推定と当てはめの診断である。
 
-その解析で調べた構造の誤指定は、データ生成モデルが含んでいたkaのランダム効果を省くことだった。その簡略モデルでは、典型値は悪化せず、残差SDが23.5%〜31.0%、VのランダムSDが18.8%〜29.0%過大に、40例で推定された ([5](#ref-5))。そのため、典型値だけを見る読者は、気づかない。完全モデルと簡略モデルの尤度比較（AIC）が、データ生成の構造を持つ完全モデルを選んだのは、1人2点の200試験の30.6%、3点で82.0%、4点で99.5%、6点で100%だった（表4）。2点では、比較は、正しいモデルより誤ったモデルを選ぶことの方が多く、両方の当てはめが収束警告なしだった試験は26.5%にすぎなかった（その53試験のうち完全モデルを選んだのは30.2%）。1人2点では、3つのランダム効果が1人あたりの観測数を上回り、完全モデルのSDが境界に潰れることが多く、AIC差の中央値は−2.0にとどまったため、そこでの比較は成立していない。省いたことを検出する確認には、1人3〜4点が必要で、典型値の偏りは、3点ですでに大きかった（典型的なka −20.1%）。
+その解析で調べた構造の誤指定は、データ生成モデルが含んでいた\(k_a\)のランダム効果を省くことだった。その簡略モデルでは、典型値は悪化せず、残差SDが23.5%〜31.0%、VのランダムSDが18.8%〜29.0%過大に、40例で推定された ([5](#ref-5))。そのため、典型値だけを見る読者は、気づかない。完全モデルと簡略モデルの尤度比較（AIC）が、データ生成の構造を持つ完全モデルを選んだのは、1人2点の200試験の30.6%、3点で82.0%、4点で99.5%、6点で100%だった（表4）。2点では、比較は、正しいモデルより誤ったモデルを選ぶことの方が多く、両方の当てはめが収束警告なしだった試験は26.5%にすぎなかった（その53試験のうち完全モデルを選んだのは30.2%）。1人2点では、3つのランダム効果が1人あたりの観測数を上回り、完全モデルのSDが境界に潰れることが多く、AIC差の中央値は−2.0にとどまったため、そこでの比較は成立していない。省いたことを検出する確認には、1人3〜4点が必要で、典型値の偏りは、3点ですでに大きかった（典型的な\(k_a\) −20.1%）。
 
 **表4.** 40例の母集団PKモデル。2列目から6列目は、nlmeの解析 ([5](#ref-5)) から、1行あたり400試験。7列目と8列目は、本稿から、1行あたり200試験。
 
-| Samples per subject | nlme returned a fit | Fit without a convergence warning | Typical ka, median error | Typical ka, median error, fits without a warning | SD of the random effect on V estimated at zero | AIC prefers the full model | Both fits free of warnings |
+| Samples per subject | nlme returned a fit | Fit without a convergence warning | Typical \(k_a\), median error | Typical \(k_a\), median error, fits without a warning | SD of the random effect on V estimated at zero | AIC prefers the full model | Both fits free of warnings |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 | 97.5% | 46.3% | −29.4% | −29.3% | 41.0% | 30.6% | 26.5% |
 | 3 | 100.0% | 55.7% | −20.1% | −20.3% | 19.2% | 82.0% | 54.0% |
 | 4 | 100.0% | 84.5% | −11.7% | −11.5% | 5.5% | 99.5% | 81.0% |
 | 6 | 100.0% | 92.2% | −6.9% | −7.3% | 1.8% | 100.0% | 94.5% |
 
-ka、吸収速度定数。SD、標準偏差。AIC、赤池情報量規準。
+\(k_a\)、吸収速度定数。SD、標準偏差。AIC、赤池情報量規準。
 
 ![独立した情報やより豊かな構造との確認が問題を警告した、模擬した試験の割合](shared/ich-m15-model-risk-dose-analyses/figures/figure-1-checks.png)
 
@@ -97,7 +97,7 @@ ka、吸収速度定数。SD、標準偏差。AIC、赤池情報量規準。
 
 M15の2つの特徴が、この結果に直接関わる。第1に、技術的基準とモデルの評価は、モデル解析計画で事前に定められるべきで、「事前に定める」とは、データにアクセスする前、または解析を行う前に文書化することを意味する ([1](#ref-1), Section 4.1 and footnote 10)。「モデルによる増分が群間差と標準誤差の1.96倍以内で一致しなければならない」という基準は、事前にしか設定できず、1群40例では、交絡のある試験の89.5%で満たされたはずで、そこでモデルが正しい用量を選んだのは25.4%だった。第2に、ガイドラインは、モデルリスクを、特定の問いに対するモデルの結果の性質とし、方法に固有のものとは見ない ([1](#ref-1), Section 2.1.5)。腫瘍増殖モデルの2行がそれを示す。同じ当てはめが、効力の順位づけでは低いリスク、予測では高いリスクを持ち、前者に合う評価は、後者を明らかにしない。
 
-ケースは、評価が誤解を招きうる場面も示す。母集団PKモデルの中程度の評価（表1）は、後のデータや用量調整が曝露の外れを補えるという仮定に基づくが、1人2〜3点で得られた典型的なkaの20%〜29%の誤差を、後の用量調整が補うかは検証していない。ケース1の帰結の評価は、仮定した反応率と毒性率から判断したもので、毒性の重さが異なれば変わる。
+ケースは、評価が誤解を招きうる場面も示す。母集団PKモデルの中程度の評価（表1）は、後のデータや用量調整が曝露の外れを補えるという仮定に基づくが、1人2〜3点で得られた典型的な\(k_a\)の20%〜29%の誤差を、後の用量調整が補うかは検証していない。ケース1の帰結の評価は、仮定した反応率と毒性率から判断したもので、毒性の重さが異なれば変わる。
 
 ### 限界
 

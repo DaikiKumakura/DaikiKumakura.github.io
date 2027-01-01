@@ -66,7 +66,7 @@ $$
 \Delta_D>\frac{q}{1-q}|\Delta_A|\approx3.56|\Delta_A|.
 $$
 
-The 3.56 is the ratio of weights calculated from the reported counts, not an estimate of an actual model-error difference. This does not establish that a reversal occurs. It shows that the agreement-only result does not identify the overall ranking while disagreement-group error remains unmeasured. The decomposition is for the specified mean squared error. It is not a formula for averaging group-specific R² values, whose variance denominators can differ.
+The 3.56 is the ratio of weights calculated from the reported counts, not an estimate of an actual model-error difference. This does not establish that a reversal occurs. It shows that the agreement-only result does not identify the overall ranking while disagreement-group error remains unmeasured. The decomposition is for the specified mean squared error. It is not a formula for averaging group-specific \(R^{2}\) values, whose variance denominators can differ.
 
 The limitation becomes stronger when the population is expanded to include records extracted by only one source. The 78.1% is a within-matched-set weight, not coverage of all measurements in all source documents.
 

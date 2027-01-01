@@ -4,7 +4,7 @@ GEMS, released as a preprint on October 16, 2026, links candidate variants from 
 
 ## Reinterpreting sequence predictions through disease association
 
-GEMS uses Borzoi ([2](#ref-2)) predictions of ATAC-seq (chromatin accessibility) and RNA-seq (gene expression) signals. Features are z-standardized absolute log2 fold changes between reference and alternate sequences. A trait-specific random forest ([3](#ref-3)) distinguishes fine-mapped candidates (fine-mapping with SuSiE ([4](#ref-4))) with posterior inclusion probability, PIP, above 0.1 from control variants with PIP below 0.01, five per candidate, sampled within ±500 kb on the same chromosome ([1](#ref-1)). Because signs are discarded before classification, feature contributions do not identify expression increases or decreases. PIP itself depends on fine-mapping assumptions; exceeding 0.1 does not establish causality.
+GEMS uses Borzoi ([2](#ref-2)) predictions of ATAC-seq (chromatin accessibility) and RNA-seq (gene expression) signals. Features are z-standardized absolute \(\log_2\) fold changes between reference and alternate sequences. A trait-specific random forest ([3](#ref-3)) distinguishes fine-mapped candidates (fine-mapping with SuSiE ([4](#ref-4))) with posterior inclusion probability, PIP, above 0.1 from control variants with PIP below 0.01, five per candidate, sampled within ±500 kb on the same chromosome ([1](#ref-1)). Because signs are discarded before classification, feature contributions do not identify expression increases or decreases. PIP itself depends on fine-mapping assumptions; exceeding 0.1 does not establish causality.
 
 The discriminative power of this classifier is modest. Across the four traits and three input types (ATAC, RNA, both), the median AUROC was 0.63 (range 0.58–0.68), and AUPRC relative to the random baseline ranged from 1.2 (T2D) to 1.6 (MS) ([1](#ref-1)). The authors themselves note that Borzoi outputs are highly correlated across cell types and that the signal separating candidates from controls is small ([1](#ref-1)). The later “assignments” derive from the feature contributions of this weak classifier.
 
@@ -24,7 +24,7 @@ The abstract reports median candidate-annotation fractions across four traits of
 
 **Table 1.** Candidate variants and denominators for the most frequent multimodal cell combination.
 
-| Trait | All candidates N | Significant associations in both modalities B | Largest combination K | K / B | K / N |
+| Trait | All candidates \(N\) | Significant associations in both modalities B | Largest combination K | \(K/B\) | \(K/N\) |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Asthma | 547 | 167 | 100 | 59.9% | 18.3% |
 | LDL | 985 | 191 | 149 | 78.0% | 15.1% |
@@ -33,15 +33,15 @@ The abstract reports median candidate-annotation fractions across four traits of
 
 B counts variants with at least one significant association in each modality, excluding RNA mononuclear-cell features as specified in the original table. This alone does not mean both modalities indicate the same biological cells. K is the largest shared-variant count among RNA-tissue/ATAC-cell-type combinations. Variants are not necessarily assigned uniquely.
 
-For LDL, the leading combination is liver RNA and hepatocyte ATAC: 149/191=78.0% among dual-associated variants, but 149/985=15.1% among all candidates.
+For LDL, the leading combination is liver RNA and hepatocyte ATAC: \(149/191 = 78.0\%\) among dual-associated variants, but \(149/985 = 15.1\%\) among all candidates.
 
 $$
 \frac{K}{N}=\frac{B}{N}\times\frac{K}{B}
 $$
 
-Here 19.4% × 78.0% = 15.1%. Concentration within the selected subset and coverage of all candidates answer different questions. The latter is neither accuracy nor a success probability: it describes the fraction of the reported candidate set captured by the most frequent combination.
+Here \(19.4\% \times 78.0\% = 15.1\%\). Concentration within the selected subset and coverage of all candidates answer different questions. The latter is neither accuracy nor a success probability: it describes the fraction of the reported candidate set captured by the most frequent combination.
 
-A further caution applies to 78.0%. Original Table 2 also lists the expected number of shared variants if ATAC and RNA associations were assigned independently. For LDL the expectation is 87.0 variants against 149 observed, 1.71 times the expected count. Dividing the expectation by the observed B=191 gives 87.0/191=45.5%. This merely rescales an expected overlap count by an observed denominator; it is not the expected conditional K/B under independent reassignment. Reassignment can also change B, the number receiving at least one association in each modality. Asthma has 45.8 expected against 100 observed (fold 2.18), and MS has 17.7 expected against 50 observed (fold 2.82) ([1](#ref-1), Table 2). In three traits the observed counts exceed expectation, ranging from 1.71 to 2.82 times the expected counts. The size of the excess should be read through the fold, however; comparing K/B alone as a measure of concentration is not appropriate.
+A further caution applies to 78.0%. Original Table 2 also lists the expected number of shared variants if ATAC and RNA associations were assigned independently. For LDL the expectation is 87.0 variants against 149 observed, 1.71 times the expected count. Dividing the expectation by the observed \(B = 191\) gives \(87.0/191 = 45.5\%\). This merely rescales an expected overlap count by an observed denominator; it is not the expected conditional K/B under independent reassignment. Reassignment can also change B, the number receiving at least one association in each modality. Asthma has 45.8 expected against 100 observed (fold 2.18), and MS has 17.7 expected against 50 observed (fold 2.82) ([1](#ref-1), Table 2). In three traits the observed counts exceed expectation, ranging from 1.71 to 2.82 times the expected counts. The size of the excess should be read through the fold, however; comparing K/B alone as a measure of concentration is not appropriate.
 
 ![Denominator-standardized aggregation of original Table 2](shared/gems-cell-context-selection/figures/denominators.png)
 
@@ -49,7 +49,7 @@ A further caution applies to 78.0%. Original Table 2 also lists the expected num
 
 ## The 2% for T2D is not automatically failure
 
-Only 10/497=2.0% of T2D candidates have associations in both modalities. The largest combination contains three variants. Original Table 2 gives an expected count of 4.8 and a fold of 0.63, not nominally significant in the original hypergeometric test. Nonsignificance does not establish independence. Pancreas RNA with delta+gamma-cell ATAC is shown as the leading combination, but the table note states that colon and colonic-mucosa RNA are tied at three variants each ([1](#ref-1), Table 2). The note alone does not show which ATAC cell type pairs with those tissues. Overlaps are unknown, so the counts cannot be added as 3+3+3. A ranking built on three of ten variants does not make the leading cell name stable.
+Only \(10/497 = 2.0\%\) of T2D candidates have associations in both modalities. The largest combination contains three variants. Original Table 2 gives an expected count of 4.8 and a fold of 0.63, not nominally significant in the original hypergeometric test. Nonsignificance does not establish independence. Pancreas RNA with delta+gamma-cell ATAC is shown as the leading combination, but the table note states that colon and colonic-mucosa RNA are tied at three variants each ([1](#ref-1), Table 2). The note alone does not show which ATAC cell type pairs with those tissues. Overlaps are unknown, so the counts cannot be added as 3+3+3. A ranking built on three of ten variants does not make the leading cell name stable.
 
 The single-modality islet-ATAC annotation rate of 26.0% and pancreas-RNA rate of 51.5% cannot turn 2.0% into a disagreement rate: models and selection conditions differ. In the multimodal T2D model, only 21/497 variants (4.2%) have significant ATAC associations, whereas the reported RNA fraction is 63.4%. In the other three traits the ATAC fraction is 31.0–41.0% ([1](#ref-1)). The ATAC-only T2D model also showed the weakest improvement over baseline, with an AUPRC fold of 1.1 ([1](#ref-1)). The scarcity of ATAC associations and the near-baseline performance of the ATAC-only classifier are observed together. Low classifier discrimination may contribute to fewer assignments, but these two observations alone do not identify the cause.
 

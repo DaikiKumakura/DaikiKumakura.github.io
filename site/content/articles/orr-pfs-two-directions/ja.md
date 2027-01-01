@@ -13,7 +13,7 @@ OptiTROP-Lung06は、New England Journal of Medicineの論文の抄録（Europe 
 | Design | Phase 3, open label, 455 patients (229 vs 226) [1] | Randomized phase 2, 145 patients in the PFS analysis (75 vs 70) [2] |
 | Disease | PD-L1-negative nonsquamous NSCLC, first line [1] | FRα-high platinum-eligible recurrent ovarian cancer [2] |
 | Experimental vs control | Sacituzumab tirumotecan + pembrolizumab vs chemotherapy + pembrolizumab [1] | Carboplatin + mirvetuximab (6 mg/kg adjusted ideal body weight) vs carboplatin + chemotherapy (pegylated liposomal doxorubicin, gemcitabine or paclitaxel) [2] |
-| ORR | 50.2% vs 47.3% [1] | 66.2% (n = 71) vs 32.8% (n = 61), evaluable patients [2] |
+| ORR | 50.2% vs 47.3% [1] | 66.2% (\(n = 71\)) vs 32.8% (\(n = 61\)), evaluable patients [2] |
 | Median PFS | 15.0 vs 5.7 months, HR 0.49 (95% CI 0.36 to 0.65) [1], [3] | 9.53 vs 9.79 months, HR 1.0 (95% CI 0.68 to 1.46) [2] |
 | Median follow-up | 9.7 months [3] | 9.2 vs 8.9 months [2] |
 | 12-month PFS; median DoR; deep response | 51.1% vs 22.8%; 13.6 vs 6.8 months (HR 0.47); 28.8% vs 17.3% (definition not stated) [3] | Not applicable |
@@ -28,7 +28,7 @@ OptiTROP-Lung06は、New England Journal of Medicineの論文の抄録（Europe 
 
 OptiTROP-Lung06の奏効率は、奏効者が229人中約115人、226人中約107人と推定でき（割合からの推定で、実際の人数と異なりうる）、差は2.9ポイント（95%区間−6.3〜+12.0）で、区間は0を含む（本記事の計算）。この区間は、差がないことを示すものではなく、小さな不利から約12ポイントの有利までを含む。奏効の深さ（腫瘍の縮小が大きい奏効）の割合は、28.8%対17.3%で、差は11.6ポイント（3.8〜19.1）、奏効期間の中央値は、13.6か月対6.8か月（ハザード比0.47）である ([3](#ref-3))。深い奏効の定義は、読んだ報道には書かれていない。奏効率の差は小さいが、深い奏効の割合と奏効期間には差があり、奏効率の1つの値には、奏効の質は含まれない。
 
-PFSのハザード比0.49は、他の指標と整合する。12か月のPFS率（51.1%対22.8%）から、比例ハザードの下でハザード比を逆算すると0.45である（本記事の計算）。PFSの中央値の比（15.0÷5.7＝2.6）は、指数分布を仮定すると、ハザード比0.38に相当するが、これは別の量で、観察期間が9.7か月と短く、sacituzumab tirumotecan群の中央値の区間は9.9か月から推定不能である ([3](#ref-3))。PFSの差が、奏効の深さと期間、奏効しなかった患者の進行までの時間、中止のどれに由来するかは、公表された数値からは分けられず、これらは仮説である。
+PFSのハザード比0.49は、他の指標と整合する。12か月のPFS率（51.1%対22.8%）から、比例ハザードの下でハザード比を逆算すると0.45である（本記事の計算）。PFSの中央値の比（\(15.0 \div 5.7 = 2.6\)）は、指数分布を仮定すると、ハザード比0.38に相当するが、これは別の量で、観察期間が9.7か月と短く、sacituzumab tirumotecan群の中央値の区間は9.9か月から推定不能である ([3](#ref-3))。PFSの差が、奏効の深さと期間、奏効しなかった患者の進行までの時間、中止のどれに由来するかは、公表された数値からは分けられず、これらは仮説である。
 
 ![図1　2つの試験の奏効率。実験群（青）と対照群（橙）。OptiTROP-Lung06は差が小さく、MIROVAは約2倍（公表数値、本記事の作図）。](shared/orr-pfs-two-directions/figures/01-response-rates.png)
 

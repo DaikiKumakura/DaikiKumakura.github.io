@@ -2,17 +2,17 @@ Can patients with advanced or metastatic cancer who had a complete or partial re
 
 ## The interim and final analyses used different criteria
 
-The slides specify that at the final analysis, the upper bound of the 90% confidence interval for HR had to be 1.30 or lower in both the modified intention-to-treat population and the randomized-and-treated population. The first interim analysis considered early stopping if the one-sided P value for a PFS HR above one was below 0.0192 ([2](#ref-2)).
+The slides specify that at the final analysis, the upper bound of the 90% confidence interval for HR had to be 1.30 or lower in both the modified intention-to-treat population and the randomized-and-treated population. The first interim analysis considered early stopping if the one-sided \(P\) value for a PFS HR above one was below 0.0192 ([2](#ref-2)).
 
-Among the 308 patients in the modified intention-to-treat population, the PFS HR for the 12-week group versus the standard group was 1.35 (96.16% confidence interval 0.90–2.04), with a one-sided P value of 0.0635. The HR among 339 randomized and treated patients was 1.28 (96.16% confidence interval 0.86–1.90). The prespecified interim PFS stopping boundary was not crossed. For the secondary endpoint of overall survival (OS), there were 16 deaths among 152 patients with standard dosing and 31 among 156 with 12-week dosing in the modified intention-to-treat population. The OS HR was 2.04 (95% confidence interval 1.08–3.85). The trial team reported that the independent data monitoring committee recommended stopping enrollment after the interim OS imbalance favored standard dosing ([2](#ref-2), [3](#ref-3)).
+Among the 308 patients in the modified intention-to-treat population, the PFS HR for the 12-week group versus the standard group was 1.35 (96.16% confidence interval 0.90–2.04), with a one-sided \(P\) value of 0.0635. The HR among 339 randomized and treated patients was 1.28 (96.16% confidence interval 0.86–1.90). The prespecified interim PFS stopping boundary was not crossed. For the secondary endpoint of overall survival (OS), there were 16 deaths among 152 patients with standard dosing and 31 among 156 with 12-week dosing in the modified intention-to-treat population. The OS HR was 2.04 (95% confidence interval 1.08–3.85). The trial team reported that the independent data monitoring committee recommended stopping enrollment after the interim OS imbalance favored standard dosing ([2](#ref-2), [3](#ref-3)).
 
 ## Approximating the distance from the margin
 
-I assumed a normal approximation for log HR centered on the reported estimate and recovered its standard error from the width of the 96.16% interval on the log scale. Table 1 gives the upper bound after converting to an approximate 90% interval. It also gives the probability that HR is below 1.30 under an improper prior flat on log HR.
+I assumed a normal approximation for \(\log \mathrm{HR}\) centered on the reported estimate and recovered its standard error from the width of the 96.16% interval on the log scale. Table 1 gives the upper bound after converting to an approximate 90% interval. It also gives the probability that HR is below 1.30 under an improper prior flat on \(\log \mathrm{HR}\).
 
 **Table 1. Approximation from the published first interim PFS estimates.**
 
-| Analysis population | Reported PFS HR | Upper bound of approximate two-sided 90% interval | Approximate posterior P(HR < 1.30), flat log-HR prior |
+| Analysis population | Reported PFS HR | Upper bound of approximate two-sided 90% interval | Approximate posterior \(P(\mathrm{HR} < 1.30)\), flat log-HR prior |
 | --- | ---: | ---: | ---: |
 | Modified intention-to-treat | 1.35 | 1.87 | 42.4% |
 | Randomized and treated | 1.28 | 1.75 | 53.2% |

@@ -30,7 +30,7 @@ Half-life was divided into six bins (under 3, 3–6, 6–12, 12–24, 24–48 an
 
 ### Prediction models and evaluation
 
-The outcome is binary (more than once daily or not), and logistic regression was used. M0 is the base rate (the share in the training data), M1 uses only the base-2 logarithm of half-life, and M2 adds four terms to M1: FIC, orphan, oncology indication and presence of an active metabolite. No further model search was done. A weak L2 penalty (inverse strength C = 100) was used for all models.
+The outcome is binary (more than once daily or not), and logistic regression was used. M0 is the base rate (the share in the training data), M1 uses only the base-2 logarithm of half-life, and M2 adds four terms to M1: FIC, orphan, oncology indication and presence of an active metabolite. No further model search was done. A weak L2 penalty (inverse strength \(C = 100\)) was used for all models.
 
 Evaluation used leave-one-out (LOO; each entry is a separate drug, so no ingredient is split between training and evaluation) and leave-one-disease-group-out (LOGO; six groups: oncology, neuroscience, metabolic/renal/cardiovascular, infection, immunology/gastroenterology and other). The metrics were the Brier score (the mean squared difference between predicted probability and outcome; lower is better) ([4](#ref-4)), log loss (the mean negative log-likelihood of the predicted probabilities, in nats; lower is better) ([5](#ref-5)), AUC (area under the receiver operating characteristic curve, a measure of how well predictions rank the drugs), and the calibration intercept and slope ([6](#ref-6)), all computed on pooled out-of-sample predictions. Intervals are percentile intervals from 2,000 bootstrap resamples of the entries ([7](#ref-7)) with the out-of-sample predictions held fixed (an approximation: the model is not refitted within each resample). This approximation leaves out the variation due to the training data, so the intervals are biased toward being too narrow. The random seed was 20261114.
 
@@ -67,7 +67,7 @@ Table 1. Values recounted from the workbook and values in Brown's text. The pare
 | Labelled "QD or BID" | 1 (maralixibat) | not stated |
 | BID or TID among FIC / non-FIC entries | 21/42 (50.0%) / 12/61 (19.7%) | 50% / 19% (Abstract; section 1 text) |
 | BID or TID among orphan / non-orphan entries | 24/58 (41.4%) / 9/45 (20.0%) | 41% / 20% (Abstract; section 1 text) |
-| Half-life, median (quartiles) | 15.0 h (5.7–32.0 h), n = 93 single-ingredient entries | 14.8 h (6–30.8 h), n = 104 (original Table 3) |
+| Half-life, median (quartiles) | 15.0 h (5.7–32.0 h), \(n = 93\) single-ingredient entries | 14.8 h (6–30.8 h), \(n = 104\) (original Table 3) |
 
 Note: QD, BID, TID and FIC are defined at the start of the article. The denominator of the frequency shares is 104. The FIC and orphan shares use the 103 entries without maralixibat. If maralixibat (`Sheet1`: QD, not FIC, orphan) is counted as QD, QD is 70/104 (67.3%), BID or TID among non-FIC entries is 12/62 (19.4%) and among orphan entries 24/59 (40.7%), matching Brown's 67%, 19% and 41%. With combinations included at the shortest component half-life, the median of 102 entries was 13.0 h; at the longest component, 14.0 h. The frequency labels in `Sheet1` and `Dose_and_Class` agree for the 103 entries other than maralixibat; the FIC flag differs between two columns for 6 entries (`Dose_and_Class` was used). The orphan flag did not differ. The locations in the original article are the text before [original Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12670434/#tbl1), the text of section 1, and [original Table 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12670434/#tbl3) ([1](#ref-1)).
 
@@ -79,7 +79,7 @@ Figure 1. Data flow. Grey boxes are entries left out of the primary analysis; th
 
 ### Half-life and dosing frequency
 
-Figure 2 and Table 2 give the share dosed BID or TID by half-life bin. The share went up and down by bin and was not monotone. The under-3 h bin was low at 20% (2 of 10 drugs), the 3–6 h bin was highest (8 of 14 drugs, 57%) and the 48 h or more bin was lowest (2 of 15, 13%). The 24–48 h bin was 32% (6 of 19), higher than the 12–24 h bin (18%). The Spearman rank correlation between half-life and the outcome was −0.20 (n = 93, p = 0.051), a borderline exploratory reference value.
+Figure 2 and Table 2 give the share dosed BID or TID by half-life bin. The share went up and down by bin and was not monotone. The under-3 h bin was low at 20% (2 of 10 drugs), the 3–6 h bin was highest (8 of 14 drugs, 57%) and the 48 h or more bin was lowest (2 of 15, 13%). The 24–48 h bin was 32% (6 of 19), higher than the 12–24 h bin (18%). The Spearman rank correlation between half-life and the outcome was −0.20 (\(n = 93\), \(p = 0.051\)), a borderline exploratory reference value.
 
 ![Share dosed BID or TID by half-life bin with Wilson 95% intervals, overlaid with the logistic fit, the base rate and the reference curve for the fraction of peak concentration left at 24 h.](shared/oral-drug-halflife-dosing-frequency/figures/fig2_halflife_vs_multi_daily.png)
 
@@ -110,15 +110,15 @@ For M2 (half-life plus four terms) the Brier score was 0.202 (0.158–0.247), a 
 
 Figure 3. Out-of-sample Brier score (left) and log loss (right, in nats); lower is better. Circles are LOO (leave-one-out) and squares LOGO (leave-one-disease-group-out). M0 is the base rate, M1 uses half-life only, and M2 adds FIC, orphan, oncology indication and presence of an active metabolite to half-life. Intervals are percentile 95% intervals from resampling the entries, with the out-of-sample predictions held fixed.
 
-Table 3. Out-of-sample performance (n = 93, 29 entries BID or TID, `analysis/02_models.py`).
+Table 3. Out-of-sample performance (\(n = 93\), 29 entries BID or TID, `analysis/02_models.py`).
 
 | Evaluation | Model | Brier score (95% interval) | Log loss, nats (95% interval) | AUC (95% interval) |
 |---|---|---|---|---|
 | Leave-one-out | M0 base rate | 0.219 (0.182–0.256) | 0.632 (0.553–0.710) | not defined |
-| Leave-one-out | M1 log2 half-life | 0.216 (0.179–0.253) | 0.623 (0.541–0.705) | 0.575 (0.456–0.698) |
+| Leave-one-out | M1 \(\log_2\) half-life | 0.216 (0.179–0.253) | 0.623 (0.541–0.705) | 0.575 (0.456–0.698) |
 | Leave-one-out | M2 M1 + FIC, orphan, oncology, active metabolite | 0.202 (0.158–0.247) | 0.584 (0.483–0.694) | 0.693 (0.578–0.799) |
 | Leave-one-disease-group-out | M0 base rate | 0.218 (0.182–0.255) | 0.628 (0.553–0.706) | not defined |
-| Leave-one-disease-group-out | M1 log2 half-life | 0.218 (0.180–0.256) | 0.627 (0.544–0.711) | 0.578 (0.460–0.701) |
+| Leave-one-disease-group-out | M1 \(\log_2\) half-life | 0.218 (0.180–0.256) | 0.627 (0.544–0.711) | 0.578 (0.460–0.701) |
 | Leave-one-disease-group-out | M2 M1 + FIC, orphan, oncology, active metabolite | 0.197 (0.154–0.243) | 0.576 (0.469–0.691) | 0.709 (0.595–0.812) |
 
 Note: M0 is a constant prediction (the share in the training data), so no AUC is computed for it. Lower is better for Brier score and log loss; higher is better for AUC. AUC is the area under the ROC curve.
@@ -133,7 +133,7 @@ Figure 4. LOO calibration. Points are quartile groups of predicted probability (
 
 Table 4 gives the performance of rules that predict "more than once daily" when the half-life is below a threshold. At no threshold could accuracy be distinguished from the 68.8% (64/93) of the rule that predicts fewer than two daily doses for every drug (the interval for the 6 h rule, 54.4–73.5%, contains 68.8%). Because only 31% of the sample is dosed more than once daily, predicting the majority class alone can yield high accuracy. With the 6 h threshold, specificity was 78.1% but sensitivity was 34.5%, missing 19 of the 29 drugs dosed more than once daily. The PPV was 41.7% (24.5–61.2%), somewhat above the base rate of 31.2%, and LR+ was 1.58. There is a weak signal above the base rate, but the interval is wide.
 
-Table 4. Performance of threshold rules (n = 93, `analysis/02_models.py`).
+Table 4. Performance of threshold rules (\(n = 93\), `analysis/02_models.py`).
 
 | Rule: predict BID or TID if half-life is below | Sensitivity (Wilson 95% interval) | Specificity (Wilson 95% interval) | Accuracy (Wilson 95% interval) | PPV (Wilson 95% interval) | LR+ |
 |---|---|---|---|---|---|
@@ -147,7 +147,7 @@ Note: The positive class is BID or TID. PPV, positive predictive value (the shar
 
 Table 5 gives, for each regimen, the half-life, the dosing interval divided by the half-life, and the fraction of the peak remaining at the end of the dosing interval (the reference curve). The median half-life was 18.0 h for QD, 9.4 h for BID and 3.5 h for TID, decreasing in that order, but the interquartile ranges overlap widely. The median of the dosing interval divided by half-life was close for QD (1.33) and BID (1.28) and larger only for TID (2.36; 4 drugs). The interquartile ranges, however, overlap widely: 0.67–3.21 for QD and 0.48–2.45 for BID. The median fraction of the peak remaining at the end of the interval was 0.40 for QD, 0.41 for BID and 0.20 for TID. That QD and BID are close is nearly an arithmetical consequence of the median half-life being about twice as long when the interval is twice as long, and it is an exploratory observation found after the fact. The calculation assumes one compartment, instantaneous absorption and first-order elimination.
 
-Table 5. Half-life and the ratio of dosing interval to half-life by regimen (`analysis/02_models.py`, n = 93).
+Table 5. Half-life and the ratio of dosing interval to half-life by regimen (`analysis/02_models.py`, \(n = 93\)).
 
 | Regimen | Entries | Half-life, median (quartiles), h | Dosing interval divided by half-life, median (quartiles) | Median fraction of peak left at the end of its own dosing interval (reference calculation) |
 |---|---|---|---|---|
@@ -207,7 +207,7 @@ The four terms added in M2 had point estimates that favoured out-of-sample predi
 - **The sample is small, and dependence between drugs is not modelled.** Of 93 drugs, 29 are BID or TID, and each half-life bin or disease group has 10–20 drugs. Drugs of the same class, the same developer or the same approval period tend to have similar regimen designs; no clustering was modelled, and because the intervals assume independence they may be too narrow. The intervals are an approximation from a bootstrap with the out-of-sample predictions held fixed, biased toward being too narrow. The LOGO groups "other" and "infection" have 6 drugs each, so a lack of difference there cannot be confirmed and the result is undetermined.
 - **The exclusions may weaken the slope.** The excluded combinations lean toward more frequent dosing (4 of 9 entries), so the exclusion may have pulled the slope toward 0 (included in the sensitivity analyses).
 - **The effect of the four M2 terms was not identified.** FIC, orphan and disease area overlap, so no causal claim can be made. No intervals were computed for the M2 coefficients.
-- **No correction for multiplicity.** The bins, the three thresholds, the nine sensitivity settings and the Spearman correlation are exploratory, with no correction of p values or intervals. The Spearman p = 0.051 and the upper end of the slope interval at −0.020 are borderline.
+- **No correction for multiplicity.** The bins, the three thresholds, the nine sensitivity settings and the Spearman correlation are exploratory, with no correction of \(p\) values or intervals. The Spearman \(p = 0.051\) and the upper end of the slope interval at −0.020 are borderline.
 - **The reference curve depends on assumptions.** It assumes one compartment, first-order elimination, instantaneous absorption and linear pharmacokinetics. Many of the half-life values come from drugs for which these assumptions do not hold (multiphasic elimination, target-mediated elimination, active metabolites).
 - **Inconsistencies in the workbook were not corrected.** The per-year counts that differ from the text by one, the FIC column that disagrees for 6 entries, and the missing half-life of maralixibat were reported as found. The `Dose_and_Class` column was used for FIC.
 - **The label check covers only 10 entries.** The other 94 entries were not compared with labels. The 10 entries are not a representative sample; the half-life agreed for 8, differed for 1 and was missing for 1, which cannot be applied as an overall error rate.

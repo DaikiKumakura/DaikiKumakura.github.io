@@ -10,20 +10,20 @@ The question is whether a dose suppressing ADC's weight-related AUC slope also e
 
 **Table 1. Dose comparisons.**
 
-| Design | Dose D(W), mg | Status |
+| Design | Dose \(D(W)\), mg | Status |
 | --- | --- | --- |
 | Weight-proportional | \(4.8W\) | Published comparison regimen |
 | Fixed | \(290.88\) | Hypothetical |
 | Power adjustment | \(290.88(W/60.6)^{0.526}\) | Hypothetical, derived below |
 | Capped | \(4.8\min(W,70)\) | Hypothetical 70 kg cap |
 
-W is kg. These alternatives are neither approved nor recommended schedules; rounding and preparation constraints are omitted.
+\(W\) is kg. These alternatives are neither approved nor recommended schedules; rounding and preparation constraints are omitted.
 
 ## Reading supplementary code as well as the paper {#_2}
 
 The PopPK study used 18,671 concentrations from 645 people, estimating ADC first and fixing it when estimating payload. I reuse final coefficients and random-effect variances, without individual data or new NLME estimation ([2](#ref-2)).
 
-Supplementary NONMEM code defines payload input as empirical release rate times ADC central amount. It does not multiply that term again by ADC clearance or drug–antibody ratio. Let A1 and A2 be ADC amounts and Z an ADC-mg-equivalent computational payload state, not physical free-payload mass:
+Supplementary NONMEM code defines payload input as empirical release rate times ADC central amount. It does not multiply that term again by ADC clearance or drug–antibody ratio. Let \(A_1\) and \(A_2\) be ADC amounts and Z an ADC-mg-equivalent computational payload state, not physical free-payload mass:
 
 \[
 \begin{aligned}
@@ -41,19 +41,19 @@ Payload input does not subtract additional ADC mass. This is an empirical input 
 
 | Quantity | Value |
 | --- | ---: |
-| ADC CL, Q | 0.360, 0.162 L/day |
-| ADC V1, V2 | 2.86, 2.88 L |
+| ADC CL, \(Q\) | 0.360, 0.162 L/day |
+| ADC \(V_1\), \(V_2\) | 2.86, 2.88 L |
 | RAT, ALPHA | 0.814 day⁻¹, 0.693 |
-| Payload CL3, V3 | 392 L/day, 30 L, typical V3 fixed |
-| Weight exponents: CL, V1, RAT | 0.525, 0.544, −0.546 |
-| Log variances: CL, V1, Q, V2 | 0.0591, 0.0408, 0.0798, 0.546 |
-| Log variances: RAT, ALPHA, CL3, V3 | 0.0419, 0.0692, 0.140, 0.146 |
+| Payload \(\mathrm{CL}_3\), \(V_3\) | 392 L/day, 30 L, typical \(V_3\) fixed |
+| Weight exponents: CL, \(V_1\), RAT | 0.525, 0.544, −0.546 |
+| Log variances: CL, \(V_1\), \(Q\), \(V_2\) | 0.0591, 0.0408, 0.0798, 0.546 |
+| Log variances: RAT, ALPHA, \(\mathrm{CL}_3\), \(V_3\) | 0.0419, 0.0692, 0.140, 0.146 |
 
-These are final [Table 1](https://doi.org/10.1002/psp4.70259) values, not supplementary `$THETA` starting values. Variances use table omega-squared, not relative standard errors. Fixed typical V3 still has random variation in the model.
+These are final [Table 1](https://doi.org/10.1002/psp4.70259) values, not supplementary `$THETA` starting values. Variances use table omega-squared, not relative standard errors. Fixed typical \(V_3\) still has random variation in the model.
 
 Other covariates are age 56, albumin 42.5 g/L, sum of target-lesion diameters, SOD, 52 mm, AST 25 U/L and NSCLC. Infusion is 90 minutes, with 30- and 180-minute sensitivities; this standardizes input rather than reproducing every clinical procedure.
 
-Supplementary scales are `S1=V1/151000` and `S3=V3/533560`. With ADC input in mg and ADC concentration A1/V1 in µg/mL, the reconstructed payload concentration is:
+Supplementary scales are `S1=V1/151000` and `S3=V3/533560`. With ADC input in mg and ADC concentration \(A_1/V_1\) in µg/mL, the reconstructed payload concentration is:
 
 \[
 C_{payload}=\frac{533560}{151000}\frac{Z}{V_3}\quad\mathrm{ng/mL}
@@ -71,7 +71,7 @@ AUC_{payload}=s\frac{k_{rel}V_1D}{CL\,CL_3},\qquad
 s=533560/151000
 \]
 
-ADC AUC is µg·day/mL and payload AUC ng·day/mL. Payload AUC depends on V1 and release rate as well as ADC clearance. With dose proportional to weight to power a and other covariates fixed:
+ADC AUC is µg·day/mL and payload AUC ng·day/mL. Payload AUC depends on \(V_1\) and release rate as well as ADC clearance. With dose proportional to weight to power a and other covariates fixed:
 
 \[
 AUC_{ADC}\propto W^{a-0.525}
@@ -82,13 +82,13 @@ AUC_{payload}\propto W^{a+0.544-0.546-0.525}
 =W^{a-0.527}
 \]
 
-Negative release-rate and positive V1 weight effects nearly cancel. Minimizing the larger absolute AUC slope:
+Negative release-rate and positive \(V_1\) weight effects nearly cancel. Minimizing the larger absolute AUC slope:
 
 \[
 \min_a\max\{|a-0.525|,|a-0.527|\}
 \]
 
-gives a=0.526. This is an algebraic design against point estimates, not a clinically optimal dose estimate or evidence that 0.526 can clinically be distinguished from 0.525.
+gives \(a = 0.526\). This is an algebraic design against point estimates, not a clinically optimal dose estimate or evidence that 0.526 can clinically be distinguished from 0.525.
 
 ![ADC and payload steady-state AUC ratios under four designs.](shared/rezetecan-weight-policy/figures/01-weight-policies.png)
 
@@ -116,14 +116,14 @@ Following the supplementary diagonal Omega, I generated eight log-normal effects
 | Endpoint | ADC median [5th–95th percentile] | Payload median [5th–95th percentile] |
 | --- | ---: | ---: |
 | Interval AUC | 805 [536–1,203] µg·day/mL | 11.82 [4.53–30.85] ng·day/mL |
-| Cmax | 116.1 [87.5–153.5] µg/mL | 1.60 [0.72–3.57] ng/mL |
-| Cmin | 13.10 [5.18–28.55] µg/mL | 0.190 [0.051–0.635] ng/mL |
+| \(C_{\max}\) | 116.1 [87.5–153.5] µg/mL | 1.60 [0.72–3.57] ng/mL |
+| \(C_{\min}\) | 13.10 [5.18–28.55] µg/mL | 0.190 [0.051–0.635] ng/mL |
 
 These are simulated individual percentiles, not confidence intervals. Payload absolute values depend on the scale reconstruction. The paper reports underprediction of high payload concentrations, further limiting translation of upper peaks to safety thresholds. Shared random terms cancel in paired weight ratios; A flat curve does not imply that actual patients have similar exposures.
 
 ## Coefficient uncertainty and other covariates {#_4}
 
-Published bootstrap 95% intervals for weight exponents were CL 0.400–0.661, V1 0.460–0.652 and RAT −0.710 to −0.398. Eight combinations of endpoints plus point estimates give nine sensitivity conditions, not a joint confidence region or probability distribution. The comparison metric is maximum absolute log AUC ratio across two AUCs, endpoint weights and reference weight.
+Published bootstrap 95% intervals for weight exponents were CL 0.400–0.661, \(V_1\) 0.460–0.652 and RAT −0.710 to −0.398. Eight combinations of endpoints plus point estimates give nine sensitivity conditions, not a joint confidence region or probability distribution. The comparison metric is maximum absolute \(\log \mathrm{AUC}\) ratio across two AUCs, endpoint weights and reference weight.
 
 ![Exponent sensitivity and one-at-a-time albumin, AST and SOD changes.](shared/rezetecan-weight-policy/figures/02-uncertainty-covariates.png)
 
@@ -137,11 +137,11 @@ Published bootstrap 95% intervals for weight exponents were CL 0.400–0.661, V1
 | AST 25 to 75 U/L | 1.000 | 1.201 |
 | SOD 52 to 149 mm | 0.930 | 1.034 |
 
-AST enters payload clearance and albumin affects V1 and other terms. Payload AUC can change without ADC AUC; SOD shifts them oppositely. These are equation substitutions, not within-patient observations or AST-based dosing recommendations.
+AST enters payload clearance and albumin affects \(V_1\) and other terms. Payload AUC can change without ADC AUC; SOD shifts them oppositely. These are equation substitutions, not within-patient observations or AST-based dosing recommendations.
 
 ## First and later cycles have different release terms {#_5}
 
-Later release is multiplied by ALPHA=0.693. Comparing steady states with fixed release rates yields that payload-AUC ratio, but actual Cycle 1 and Cycle 2 AUCs need not differ by 0.693 because prior drug remains and ADC accumulates.
+Later release is multiplied by \(\mathrm{ALPHA} = 0.693\). Comparing steady states with fixed release rates yields that payload-AUC ratio, but actual Cycle 1 and Cycle 2 AUCs need not differ by 0.693 because prior drug remains and ADC accumulates.
 
 ![Three initial cycles with and without later release-rate change.](shared/rezetecan-weight-policy/figures/03-cycle-release.png)
 

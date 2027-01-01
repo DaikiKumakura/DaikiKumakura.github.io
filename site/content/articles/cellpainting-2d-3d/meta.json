@@ -4,7 +4,7 @@
   "date": "2026-11-25",
   "publish_at": "2026-11-25T13:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -22,6 +22,6 @@
     }
   },
   "reviewed": {
-    "en": "b3ebbeee6801b037cc6438742189183e20e6231147f44b56abda272c3a347455"
+    "en": "d207a6662c75ec25b901871ba2b32c72fd870fa52bd97dbe8cf9a622d2ecf7b5"
   }
 }

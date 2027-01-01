@@ -4,7 +4,7 @@
   "date": "2026-11-10",
   "publish_at": "2026-11-10T13:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -25,6 +25,6 @@
     "summary": "A Japanese technical note in which an AI agent ran four population PK/PD analyses of public warfarin data, with and without a public PK/PD skill, compared against the author's own analysis, showing what agreed, which errors only code inspection revealed, and what a human still has to check."
   },
   "reviewed": {
-    "en": "eef896a06bbd55393b0a1eecce883efdbe4076dc89851a0fafa826c2ddc68227"
+    "en": "c2304653a593698e100d70c5ec02ebc5bf5ae6f44355c8e9a1a69b50b990bd45"
   }
 }

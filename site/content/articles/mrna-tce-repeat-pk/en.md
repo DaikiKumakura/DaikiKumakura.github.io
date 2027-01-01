@@ -97,7 +97,7 @@ Every forecast is scored against all 90 fourth-occasion records. Large individua
 
 ## Group accumulation differs from individual reproducibility
 
-The source reports sex-stratified Day-22/Day-1 AUC and Cmax ratios mostly within 0.5–2.0 and no significant accumulation. Here the distribution instead divides individual trapezoidal integrals of recorded values. A ratio of means, a mean of individual ratios and their median need not agree. This distribution therefore does not by itself refute the original group summary ([1](#ref-1)).
+The source reports sex-stratified Day-22/Day-1 AUC and \(C_{\max}\) ratios mostly within 0.5–2.0 and no significant accumulation. Here the distribution instead divides individual trapezoidal integrals of recorded values. A ratio of means, a mean of individual ratios and their median need not agree. This distribution therefore does not by itself refute the original group summary ([1](#ref-1)).
 
 Conversely, little group-level accumulation does not guarantee accurate next-occasion predictions for the same individual. The finding here is individual prediction error. The comparison is also restricted to serum protein concentrations; fitting it does not establish stable liver production, functional TCE abundance or tumor activity across occasions.
 

@@ -20,7 +20,7 @@ Epcoritamab was developed with two step-up doses, 0.16/0.8/48 mg. A three-step i
 
 PK and B-cell depletion are similar between the two-step group, with 127–128 evaluable participants depending on the assessment, and the three-step group, with 81. Any-grade CRS is 49.4% versus 70.0%, and grade 2 or higher CRS is 9.9% versus 26.9%, favoring the three-step cohort. Tocilizumab, an IL-6 receptor antibody used to treat CRS, is required in 11.1% versus 24.4%.
 
-Median IL-6 remains low after each three-step dose, whereas it rises after the first full dose on day 15 in the two-step regimen. The authors caution that sparse sampling may miss peaks. Within the three-step regimen, neither interval Cmax nor AUC has a consistent relationship with CRS.
+Median IL-6 remains low after each three-step dose, whereas it rises after the first full dose on day 15 in the two-step regimen. The authors caution that sparse sampling may miss peaks. Within the three-step regimen, neither interval \(C_{\max}\) nor AUC has a consistent relationship with CRS.
 
 The three-step regimen is described together with adequate cycle-1 hydration and dexamethasone prophylaxis. This article has not verified the detailed two-step premedication protocol. The cohorts were enrolled at different times rather than randomized. The effect of the additional step cannot be separated from prophylaxis and other procedural changes. The findings concern follicular lymphoma and do not evaluate regimen design in other disease subtypes.
 

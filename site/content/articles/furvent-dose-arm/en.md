@@ -13,18 +13,18 @@ Table 1. Company-reported FURVENT topline results ([1](#ref-1)).
 | | 240 mg | 160 mg | Chemotherapy |
 |---|---|---|---|
 | Median PFS, BICR | 11.0 months | 8.4 months | 9.5 months |
-| HR vs chemotherapy, BICR (95% CI) | 0.75 (0.55–1.02), p=0.0654 | 0.91 (0.67–1.25) | — |
+| HR vs chemotherapy, BICR (95% CI) | 0.75 (0.55–1.02), \(p = 0.0654\) | 0.91 (0.67–1.25) | — |
 | Median PFS, investigator assessment | 11.1 months | 8.3 months | 7.1 months |
 | HR vs chemotherapy, investigator assessment | 0.61 (0.46–0.81) | 0.86 (0.65–1.14) | — |
 | Confirmed response rate, BICR | 60% | 35% | 33% |
 | Grade ≥3 adverse events, any causality | 52% | 53% | 55% |
 | Grade ≥3 treatment-related adverse events | 26% | 22% | 40% |
 
-Overall survival was immature and no numerical result was given. Alpha allocation across comparisons, the assumed effect and planned event count were not public. These omissions limit every calculation below. The reported p=0.0654 exceeds 0.05 even without splitting alpha between the two doses.
+Overall survival was immature and no numerical result was given. Alpha allocation across comparisons, the assumed effect and planned event count were not public. These omissions limit every calculation below. The reported \(p = 0.0654\) exceeds 0.05 even without splitting alpha between the two doses.
 
 ## Inferring the event count
 
-A conventional 95% HR interval is the log estimate plus or minus 1.96 standard errors. The interval 0.55–1.02 for 240 mg versus chemotherapy gives a log-HR standard error of approximately 0.158. Inverting p=0.0654 gives approximately 0.156, a similar value.
+A conventional 95% HR interval is the log estimate plus or minus 1.96 standard errors. The interval 0.55–1.02 for 240 mg versus chemotherapy gives a log-HR standard error of approximately 0.158. Inverting \(p = 0.0654\) gives approximately 0.156, a similar value.
 
 For a balanced comparison, Schoenfeld's approximation gives log-HR variance of approximately \(4/D\), where \(D\) is the event count ([3](#ref-3)). This implies approximately 161 events for 240 mg versus chemotherapy. Rounding the interval limits to two decimal places alone permits roughly 154–169 events. The 160 mg comparison gives approximately 158.
 
@@ -54,11 +54,11 @@ Outputs: `results/summary.json` and `results/power_curves.csv`.
 
 For true HRs of 0.65–0.75, the three-arm design costs approximately 14–17 percentage points of power under these assumptions. Thus, the direction of the criticism is reasonable when enrollment is fixed.
 
-The observed HR of 0.75 is not the true HR. Power computed at the observed estimate is largely a mechanical restatement of the p value and does not prove that two arms would have succeeded. Estimates vary around the true effect in a two-arm trial too. The table is a prospective comparison under assumed effects, not a retrospective verdict.
+The observed HR of 0.75 is not the true HR. Power computed at the observed estimate is largely a mechanical restatement of the \(p\) value and does not prove that two arms would have succeeded. Estimates vary around the true effect in a two-arm trial too. The table is a prospective comparison under assumed effects, not a retrospective verdict.
 
 ## Other trials in the same population
 
-In May 2026, WU-KONG28 reported a first-line comparison of sunvozertinib with chemotherapy in EGFR exon 20 insertion NSCLC ([4](#ref-4)). It randomized 324 patients 1:1. Median BICR PFS was 10.3 versus 7.5 months, HR 0.65 (95% CI 0.50–0.85). The conference/media p value was 0.0008; the paper reports P<0.001. The primary endpoint was met.
+In May 2026, WU-KONG28 reported a first-line comparison of sunvozertinib with chemotherapy in EGFR exon 20 insertion NSCLC ([4](#ref-4)). It randomized 324 patients 1:1. Median BICR PFS was 10.3 versus 7.5 months, HR 0.65 (95% CI 0.50–0.85). The conference/media \(p\) value was 0.0008; the paper reports \(P < 0.001\). The primary endpoint was met.
 
 The same inversion implies approximately 218–242 events, depending on whether the CI or p value is used. That resembles the hypothetical two-arm FURVENT comparison's approximately 242 events.
 
@@ -81,7 +81,7 @@ The FDA's August 2024 final guidance recommends identifying an optimized oncolog
 
 In phase 1b FAVOUR, only 240 mg was evaluated first line, with confirmed response of 78.6% among 28 patients. Previously treated patients received 160 or 240 mg, with response rates of 38.5% and 46.2%, respectively, in 26 patients each ([8](#ref-8)). FURVENT therefore supplied a randomized first-line comparison involving 160 mg.
 
-Because both dose arms share chemotherapy as control, their reported HR ratio approximates 240 versus 160 mg: 0.75/0.91 ≈0.82 by BICR. Assuming equal event allocation gives an approximate 95% CI of 0.60–1.12. The PFS dose difference is inconclusive.
+Because both dose arms share chemotherapy as control, their reported HR ratio approximates 240 versus 160 mg: \(0.75/0.91 \approx 0.82\) by BICR. Assuming equal event allocation gives an approximate 95% CI of 0.60–1.12. The PFS dose difference is inconclusive.
 
 Confirmed BICR response was 60% versus 35%. Assuming approximately 133 patients per arm gives a 25-percentage-point difference, with an approximate 95% CI of 13–37 points. Response favored 240 mg.
 

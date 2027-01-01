@@ -16,9 +16,9 @@
   "category": "essay",
   "author": "Daiki Kumakura",
   "date": "2027-01-25",
-  "math": false,
+  "math": true,
   "publish_at": "2027-01-25T13:00:00+09:00",
   "reviewed": {
-    "en": "e59314a5b530e4c0bc4cda06694b73e7451f3e50820585647110f44e1230b442"
+    "en": "9bf421fe67f95a136427737bc67e2ca1dd291c1431f49f1b987fbe00c22e0436"
   }
 }

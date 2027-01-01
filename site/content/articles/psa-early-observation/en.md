@@ -125,7 +125,7 @@ Figure 3 and Table 3 show the interval trade-off. For scale, a radius of 1.742 a
 
 **Table 4. Local information diagnostics in eligible test patients**
 
-| Landmark | Eligible test patients | Data rank <4 | Data condition >10⁶ | Median g SD ratio |
+| Landmark | Eligible test patients | Data rank <4 | Data condition \(> 10^{6}\) | Median \(g\) SD ratio |
 | --- | --- | --- | --- | --- |
 | 6 weeks | 70 | 70 | 70 | 0.999999 |
 | 12 weeks | 72 | 18 | 72 | 1.000000 |
@@ -146,7 +146,7 @@ I therefore do not publish individually definitive growth/decline estimates or c
 
 **Table 5. Two-component MAE under prior and target-window sensitivities**
 
-| Landmark | Prior SD ×0.5 | Primary | Prior SD ×2 | Including post-treatment targets |
+| Landmark | Prior \(\mathrm{SD} \times 0.5\) | Primary | Prior \(\mathrm{SD} \times 2\) | Including post-treatment targets |
 | --- | --- | --- | --- | --- |
 | 6 weeks | 0.504 | 0.429 | 0.388 | 0.451 |
 | 12 weeks | 0.392 | 0.365 | 0.359 | 0.399 |

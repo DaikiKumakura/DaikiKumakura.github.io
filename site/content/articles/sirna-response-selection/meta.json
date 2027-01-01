@@ -4,7 +4,7 @@
   "date": "2026-11-13",
   "publish_at": "2026-11-13T13:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -25,6 +25,6 @@
     "summary": "A Japanese technical essay audits an OTS poster on 80 siRNAs, distinguishes transcriptional effects from off-target liability, and explores conditional candidate selection using approximate coordinates from ten plotted points."
   },
   "reviewed": {
-    "en": "4b5150761023052490276a20e0feef2adb70242a705eeee4a3bc12a649406057"
+    "en": "3e447d1d0033068da48512214a6c435beb7e62a5f1130bc18b0c7db89f543bb1"
   }
 }

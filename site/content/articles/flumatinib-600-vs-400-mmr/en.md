@@ -14,13 +14,13 @@ The calculations are as follows.
 - Confidence intervals for differences: Newcombe (combined Wilson score) 95% and 90% intervals and Fisher's exact test. Differences are 600 mg minus 400 mg.
 - Size of difference ruled out: non-inferiority of 400 mg was assessed as a one-sided 2.5% test using the upper bound of the 95% CI; any disadvantage of 400 mg larger than that bound is ruled out. Equivalence was assessed as two one-sided 5% tests (TOST) using the larger absolute bound of the 90% CI.
 - Required sample size: normal approximation per arm, using the pooled 12-month MMR rate of 68.9%. Power at the trial's size was checked with 20,000 simulations (random seed 20261206).
-- Safety: every 600 mg percentage in the abstract equals k/102, whereas 26.5%, 8.8%, 17.6% and 5.9% cannot be obtained as k/103 (for example, 26.5% = 27/102). The safety population was therefore inferred as 102 (600 mg) and 106 (400 mg). These denominators are an inference, not stated in the abstract.
+- Safety: every 600 mg percentage in the abstract equals k/102, whereas 26.5%, 8.8%, 17.6% and 5.9% cannot be obtained as k/103 (for example, \(26.5\% = 27/102\)). The safety population was therefore inferred as 102 (600 mg) and 106 (400 mg). These denominators are an inference, not stated in the abstract.
 
 ## What 103 and 106 patients could rule out
 
-The 12-month MMR difference was 3.9 points (95% CI −8.6 to 16.2; Fisher's exact p = 0.55), and the 24-month MMR difference (75/103 vs 73/106) was also 3.9 points (−8.3 to 16.0) (Table 1, Figure 1). From the standpoint of choosing 400 mg, the result rules out only the possibility that the 400 mg MMR rate is more than 16.2 points below 600 mg. A disadvantage of 10 or 15 points for 400 mg is still consistent with the data.
+The 12-month MMR difference was 3.9 points (95% CI −8.6 to 16.2; Fisher's exact \(p = 0.55\)), and the 24-month MMR difference (75/103 vs 73/106) was also 3.9 points (−8.3 to 16.0) (Table 1, Figure 1). From the standpoint of choosing 400 mg, the result rules out only the possibility that the 400 mg MMR rate is more than 16.2 points below 600 mg. A disadvantage of 10 or 15 points for 400 mg is still consistent with the data.
 
-Table 1. Efficacy differences (600 mg − 400 mg) and the size of difference ruled out
+Table 1. Efficacy differences (\(600\ \mathrm{mg} - 400\ \mathrm{mg}\)) and the size of difference ruled out
 
 | Endpoint | 600 mg | 400 mg | Difference, pp (95% CI) | NI margin ruled out, pp | Equivalence margin ruled out, pp |
 | --- | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Equivalence gives the same picture. The 90% CI for 12-month MMR was −6.6 to 14
 
 ![Differences, 600 mg minus 400 mg, for five efficacy and six safety measures including 12-month MMR, shown as points with 95% CIs as thin lines and 90% CIs for efficacy as thick lines; vertical lines at ±10 and ±15 points.](shared/flumatinib-600-vs-400-mmr/figures/figure1.png)
 
-Figure 1. Differences between 600 mg and 400 mg (percentage points). Points, differences; thin lines, 95% CIs (Newcombe); thick lines, 90% CIs for efficacy. Dashed lines, ±10 points; dotted lines, ±15 points. Efficacy denominators are the randomized numbers (103 and 106); safety denominators are inferred (102 and 106). TEAE, treatment-emergent adverse event; G≥3, grade 3 or higher.
+Figure 1. Differences between 600 mg and 400 mg (percentage points). Points, differences; thin lines, 95% CIs (Newcombe); thick lines, 90% CIs for efficacy. Dashed lines, ±10 points; dotted lines, ±15 points. Efficacy denominators are the randomized numbers (103 and 106); safety denominators are inferred (102 and 106). TEAE, treatment-emergent adverse event; \(G \ge 3\), grade 3 or higher.
 
 ## Sample size needed to decide
 
@@ -52,7 +52,7 @@ The abstract states that the gap between arms widened in patients aged 60 or you
 
 The abstract's safety reporting consists of TEAEs leading to dose interruption and reduction, grade ≥3 TEAEs occurring in at least 5%, grade ≥3 renal impairment, and a statement that no unexpected adverse events occurred ([1](#ref-1)). Any-grade adverse events, discontinuations, deaths and progression are not reported.
 
-With the inferred denominators, dose interruption was 27/102 vs 35/106 (difference −6.5 points, 95% CI −18.6 to 5.9) and dose reduction 9/102 vs 12/106 (−2.5, −11.0 to 6.0), both lower with 600 mg. Grade ≥3 thrombocytopenia was 18/102 vs 19/106 (−0.3, −10.7 to 10.2) and neutropenia 8/102 vs 15/106 (−6.3, −15.1 to 2.4; p = 0.19). More frequent with 600 mg were grade ≥3 liver enzyme elevation, 6/102 vs 1/106 (4.9 points, −0.3 to 11.3; p = 0.061), and grade ≥3 renal impairment, 1/102 vs 0/106 (Figure 1).
+With the inferred denominators, dose interruption was 27/102 vs 35/106 (difference −6.5 points, 95% CI −18.6 to 5.9) and dose reduction 9/102 vs 12/106 (−2.5, −11.0 to 6.0), both lower with 600 mg. Grade ≥3 thrombocytopenia was 18/102 vs 19/106 (−0.3, −10.7 to 10.2) and neutropenia 8/102 vs 15/106 (−6.3, −15.1 to 2.4; \(p = 0.19\)). More frequent with 600 mg were grade ≥3 liver enzyme elevation, 6/102 vs 1/106 (4.9 points, −0.3 to 11.3; \(p = 0.061\)), and grade ≥3 renal impairment, 1/102 vs 0/106 (Figure 1).
 
 Fewer interruptions, reductions and neutropenia events in the higher-dose arm run opposite to what a dose-toxicity relationship would predict, and every interval includes 0. Reading them as chance variation is the natural interpretation. For liver enzyme elevation, the lower bound is close to 0; a dose-dependent hepatotoxicity cannot be excluded, but 7 events cannot confirm it. The abstract's conclusion that overall adverse event incidence was similar cannot be checked from its numbers, because any-grade counts are not shown.
 
@@ -60,7 +60,7 @@ Fewer interruptions, reductions and neutropenia events in the higher-dose arm ru
 
 Abstract 5514 from the same meeting is a prospective multicenter real-world study in China of first-line flumatinib (NCT04591197) ([2](#ref-2)). Of 451 patients with dose data, 415 received 600 mg and 36 received 400 mg, the latter chosen because of intolerance or comorbidities. The reported 12-month MMR rates were 73.3% with 600 mg and 70.0% with 400 mg, and switching to second-line therapy was more frequent in the 400 mg group (reported as 19.4% vs 11.1%).
 
-This comparison does not reduce the uncertainty of the randomized trial. The 400 mg group is 36 patients selected by their condition, and 12-month denominators are not given, so no interval can be calculated and the data cannot be combined with the trial. What abstract 5514 adds is renal information. Mean serum creatinine rose by 12.8% at 12 months with 600 mg; among 122 patients with 24 months of follow-up, 72.1% had annualized changes within ±5 μmol/L, and creatinine doubling occurred in 1.6%. The between-dose difference in the rise (+12.4% vs +6.8% at 12 months, p = 0.52) was not significant ([2](#ref-2)). This is consistent with the single grade ≥3 renal impairment event, in the 600 mg arm only, in the randomized trial, but neither dataset can determine the size of any dose dependence.
+This comparison does not reduce the uncertainty of the randomized trial. The 400 mg group is 36 patients selected by their condition, and 12-month denominators are not given, so no interval can be calculated and the data cannot be combined with the trial. What abstract 5514 adds is renal information. Mean serum creatinine rose by 12.8% at 12 months with 600 mg; among 122 patients with 24 months of follow-up, 72.1% had annualized changes within ±5 μmol/L, and creatinine doubling occurred in 1.6%. The between-dose difference in the rise (+12.4% vs +6.8% at 12 months, \(p = 0.52\)) was not significant ([2](#ref-2)). This is consistent with the single grade ≥3 renal impairment event, in the 600 mg arm only, in the randomized trial, but neither dataset can determine the size of any dose dependence.
 
 ## Limitations
 

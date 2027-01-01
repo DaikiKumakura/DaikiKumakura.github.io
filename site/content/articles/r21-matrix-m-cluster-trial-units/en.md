@@ -10,11 +10,11 @@ I checked the abstract text indexed in PubMed ([1](#ref-1)). The abstract states
 
 All calculations here are derived from the abstract numbers and stated assumptions.
 
-- Standard error from the confidence interval: the standard error of the log odds ratio was obtained as (ln upper − ln lower)/(2 × 1.96).
-- Equivalent independent sample size: the number of independent people per arm needed to obtain that standard error in a simple two-group comparison without village correlation or covariate adjustment, for an assumed control-arm prevalence p₀ of 5–60%. The variance of the log odds ratio was approximated as 1/(n p₀(1−p₀)) + 1/(n p₁(1−p₁)), with p₁ obtained from the aOR and p₀.
-- Design effect: if m people are surveyed per village and the ICC is ρ, the design effect is DE = 1 + (m − 1)ρ and the effective sample size is (number of villages × m)/DE. Both m and ρ are assumptions.
+- Standard error from the confidence interval: the standard error of the log odds ratio was obtained as (ln upper − ln lower)/(\(2 \times 1.96\)).
+- Equivalent independent sample size: the number of independent people per arm needed to obtain that standard error in a simple two-group comparison without village correlation or covariate adjustment, for an assumed control-arm prevalence \(p_{0}\) of 5–60%. The variance of the log odds ratio was approximated as \(1/(n\,p_{0}(1 - p_{0})) + 1/(n\,p_{1}(1 - p_{1}))\), with \(p_{1}\) obtained from the aOR and \(p_{0}\).
+- Design effect: if \(m\) people are surveyed per village and the ICC is \(\rho\), the design effect is \(\mathrm{DE} = 1 + (m - 1)\rho\) and the effective sample size is \((\text{number of villages} \times m)/\mathrm{DE}\). Both \(m\) and \(\rho\) are assumptions.
 - Village-level analysis: with villages as the unit of observation, the degrees of freedom are the number of villages minus 2. I calculated the interval obtained by replacing the normal quantile 1.96 with the t quantile while keeping the same standard error.
-- From odds ratio to prevalence ratio: for an assumed p₀, I obtained p₁ and calculated the prevalence ratio and difference.
+- From odds ratio to prevalence ratio: for an assumed \(p_{0}\), I obtained \(p_{1}\) and calculated the prevalence ratio and difference.
 
 The calculations are deterministic and use no random numbers.
 
@@ -24,17 +24,17 @@ The standard error of the log odds ratio was 0.201 in The Gambia and 0.134 in Bu
 
 Obtaining this standard error from a simple comparison of independent people would need 535 people per arm (The Gambia) and 769 (Burkina Faso) if control-arm prevalence were 20%, and 281 and 484 if it were 40% (horizontal lines in Figure 1). The lower the prevalence, the more people are needed: 2136 and 2705 at 5%. Because the abstract does not give the number surveyed, these numbers cannot be compared with the actual sample. They can, however, be read as the amount of independent information the trial's intervals correspond to.
 
-Village correlation puts a ceiling on this number. However many people are surveyed per village, the effective sample size cannot exceed (number of villages)/ρ. With 15 villages per arm as in The Gambia and ρ = 0.05, the effective sample size never exceeds 300. Conversely, the largest ρ compatible with the abstract's intervals is 0.028 in The Gambia and 0.016 in Burkina Faso if control prevalence is 20%, and 0.053 and 0.025 if it is 40%. These bounds are meaningful only if the abstract's standard errors come from an analysis that accounted for village correlation. If the analysis ignored correlation, the intervals are too narrow to begin with and the bounds do not hold. The bounds also ignore the reduction in standard error from covariate adjustment of the aOR, so with a correlation-aware analysis the ρ actually allowed may be somewhat larger.
+Village correlation puts a ceiling on this number. However many people are surveyed per village, the effective sample size cannot exceed (number of villages)/\(\rho\). With 15 villages per arm as in The Gambia and \(\rho = 0.05\), the effective sample size never exceeds 300. Conversely, the largest \(\rho\) compatible with the abstract's intervals is 0.028 in The Gambia and 0.016 in Burkina Faso if control prevalence is 20%, and 0.053 and 0.025 if it is 40%. These bounds are meaningful only if the abstract's standard errors come from an analysis that accounted for village correlation. If the analysis ignored correlation, the intervals are too narrow to begin with and the bounds do not hold. The bounds also ignore the reduction in standard error from covariate adjustment of the aOR, so with a correlation-aware analysis the \(\rho\) actually allowed may be somewhat larger.
 
 ![For The Gambia and Burkina Faso, the effective sample size per arm (vertical axis, log) against the number surveyed per village (horizontal axis), for ICC 0.01, 0.02, 0.05 and 0.10, with horizontal lines for the independent sample size equivalent to the abstract's confidence interval at control prevalence of 20% and 40%.](shared/r21-matrix-m-cluster-trial-units/figures/figure1.png)
 
-Figure 1. Effective sample size per arm (villages × persons / design effect) for an assumed number surveyed per village. Black lines show assumed ICC values (solid 0.01, dashed 0.02, dash-dot 0.05, dotted 0.10). Coloured horizontal lines show the number of independent people per arm needed to obtain, in a simple comparison, the standard error back-calculated from the abstract's 95% confidence interval (blue assumes control prevalence 20%, red 40%; the numbers are given in the legend). The vertical axis is logarithmic.
+Figure 1. Effective sample size per arm (\(\text{villages} \times \text{persons} / \text{design effect}\)) for an assumed number surveyed per village. Black lines show assumed ICC values (solid 0.01, dashed 0.02, dash-dot 0.05, dotted 0.10). Coloured horizontal lines show the number of independent people per arm needed to obtain, in a simple comparison, the standard error back-calculated from the abstract's 95% confidence interval (blue assumes control prevalence 20%, red 40%; the numbers are given in the legend). The vertical axis is logarithmic.
 
-Table 1 shows how the design effect changes the effective sample size and the width of the confidence interval with 15 villages per arm, as in The Gambia. The interval width scales by √DE.
+Table 1 shows how the design effect changes the effective sample size and the width of the confidence interval with 15 villages per arm, as in The Gambia. The interval width scales by \(\sqrt{\mathrm{DE}}\).
 
 Table 1. Design effect (DE), effective sample size and ratio of confidence-interval width to that assuming independence, with 15 villages per arm
 
-| ICC | Persons per village | DE | Effective n per arm | CI width ratio |
+| ICC | Persons per village | DE | Effective \(n\) per arm | CI width ratio |
 | --- | --- | --- | --- | --- |
 | 0.01 | 50 | 1.49 | 503 | 1.22 |
 | 0.01 | 100 | 1.99 | 754 | 1.41 |
@@ -42,9 +42,9 @@ Table 1. Design effect (DE), effective sample size and ratio of confidence-inter
 | 0.05 | 100 | 5.95 | 252 | 2.44 |
 | 0.10 | 100 | 10.9 | 138 | 3.30 |
 
-Note: ICC, intracluster correlation coefficient. The ICC and persons per village are assumptions, not values from the abstract. CI width ratio is √DE.
+Note: ICC, intracluster correlation coefficient. The ICC and persons per village are assumptions, not values from the abstract. CI width ratio is \(\sqrt{\mathrm{DE}}\).
 
-If 100 people are surveyed per village and the ICC is 0.05, a survey of 1500 people carries the information of only 252 independent people, and an interval that counts people as independent comes out 2.4 times too narrow. The abstract states that the trial was cluster-randomised; I could not confirm whether the analysis accounted for village correlation. If it did not, the correct interval would be wider by a factor of √DE on the log scale. In The Gambia the upper limit stays below 1 only if √DE is below about 3.05 (DE below about 9.3). Doubling the interval gives an upper limit of ln 0.30 + 2 × 1.96 × 0.201 ≈ −0.42 on the log scale, an aOR of 0.66, but DE exceeds the threshold with about 170 or more people per village at ICC 0.05, or about 85 or more at ICC 0.10. In Burkina Faso the threshold is √DE of about 1.10 (DE about 1.20), exceeded even at ICC 0.01 once more than about 21 people per village are surveyed. Doubling the interval there gives an upper limit of 1.27.
+If 100 people are surveyed per village and the ICC is 0.05, a survey of 1500 people carries the information of only 252 independent people, and an interval that counts people as independent comes out 2.4 times too narrow. The abstract states that the trial was cluster-randomised; I could not confirm whether the analysis accounted for village correlation. If it did not, the correct interval would be wider by a factor of \(\sqrt{\mathrm{DE}}\) on the log scale. In The Gambia the upper limit stays below 1 only if \(\sqrt{\mathrm{DE}}\) is below about 3.05 (DE below about 9.3). Doubling the interval gives an upper limit of ln \(0.30 + 2 \times 1.96 \times 0.201 \approx -0.42\) on the log scale, an aOR of 0.66, but DE exceeds the threshold with about 170 or more people per village at ICC 0.05, or about 85 or more at ICC 0.10. In Burkina Faso the threshold is \(\sqrt{\mathrm{DE}}\) of about 1.10 (DE about 1.20), exceeded even at ICC 0.01 once more than about 21 people per village are surveyed. Doubling the interval there gives an upper limit of 1.27.
 
 ## Analysing at the village level
 

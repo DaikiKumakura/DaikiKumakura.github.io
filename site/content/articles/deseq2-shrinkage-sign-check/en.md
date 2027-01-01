@@ -1,4 +1,4 @@
-When DESeq2 replaces outliers, it refits affected genes on replacement counts and retains the original counts. Issue #136 reports that `lfcShrink(type="normal")` uses the original counts, so a shrunken log2 fold change (LFC) can have the opposite sign from the maximum likelihood estimate (MLE) from the replacement-count refit. The maintainer retained and documented the behavior ([1](#ref-1), [2](#ref-2)).
+When DESeq2 replaces outliers, it refits affected genes on replacement counts and retains the original counts. Issue #136 reports that `lfcShrink(type="normal")` uses the original counts, so a shrunken \(\log_2\) fold change (LFC) can have the opposite sign from the maximum likelihood estimate (MLE) from the replacement-count refit. The maintainer retained and documented the behavior ([1](#ref-1), [2](#ref-2)).
 
 ## Isolating the input difference on synthetic counts
 

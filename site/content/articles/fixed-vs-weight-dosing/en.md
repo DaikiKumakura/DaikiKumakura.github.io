@@ -31,8 +31,8 @@ All of these are comparisons over the whole trial population. This article adds 
 
 **Definition of the range:** It was fixed before the calculation as follows.
 
-- **Lower limit:** The 5th percentile of the steady-state trough (Cmin,ss) when the reference weight-based regimens (pembrolizumab 2 mg/kg Q3W, nivolumab 3 mg/kg Q2W) are given to the same population.
-- **Upper limit:** The median of the steady-state peak concentration (Cmax,ss) at the highest dose tested (10 mg/kg Q2W).
+- **Lower limit:** The 5th percentile of the steady-state trough (\(C_{\min,\mathrm{ss}}\)) when the reference weight-based regimens (pembrolizumab 2 mg/kg Q3W, nivolumab 3 mg/kg Q2W) are given to the same population.
+- **Upper limit:** The median of the steady-state peak concentration (\(C_{\max,\mathrm{ss}}\)) at the highest dose tested (10 mg/kg Q2W).
 
 A weight band was judged to "stay in range" if no more than 10% of patients fell below the lower limit and no more than 5% exceeded the upper limit. These limits are proxies for the exposure used in the trials, not thresholds for efficacy or toxicity.
 
@@ -41,15 +41,15 @@ A weight band was judged to "stay in range" if no more than 10% of patients fell
 **Pembrolizumab** used the final model of Ahamadi and colleagues, [original Table 3](https://doi.org/10.1002/psp4.12139) ([5](#ref-5)).
 
 - Two-compartment, linear, time-invariant CL (typical value 0.22 L/day).
-- Weight exponents: 0.595 on CL and Q, 0.489 on Vc and Vp (reference 76.8 kg).
-- Females have 15% lower CL and 13% lower Vc.
+- Weight exponents: 0.595 on CL and \(Q\), 0.489 on \(V_c\) and \(V_p\) (reference 76.8 kg).
+- Females have 15% lower CL and 13% lower \(V_c\).
 - Inter-individual variability (IIV): 38% CV on CL, 21% CV on V.
 
 The footnote of the paper's table also gave a formula with different values (CL 0.202, weight exponent 0.578). The exponent 0.578 is the same as the value reported by Freshwater and colleagues ([1](#ref-1)), who evaluated flat dosing, and is probably from another version of the same model. The values in the table were used for the main analysis and those in the footnote for a sensitivity analysis.
 
 **Nivolumab** used the final model of Bajaj and colleagues, [original Table 1](https://doi.org/10.1002/psp4.12143) ([6](#ref-6)).
 
-- Two-compartment, linear, with CL decreasing over time (by up to about 26%, sigmoid Emax, T50 1,410 hours).
+- Two-compartment, linear, with CL decreasing over time (by up to about 26%, sigmoid \(E_{\max}\), T50 1,410 hours).
 - Weight exponents: 0.566 on CL and 0.597 on VC (reference 80 kg).
 - CL is 18% higher in men.
 - The inter-individual variabilities of CL and VC are correlated.
@@ -59,7 +59,7 @@ The footnote of the paper's table also gave a formula with different values (CL 
 **Calculation:**
 - 30-minute infusions were repeated in rxode2, and exposure was obtained in the first dosing interval from week 52 after the start of dosing.
 - Both drugs have linear PK, so the concentration per 1 mg was computed once and multiplied by the dose of each regimen.
-- The implementation was checked with 10 tests (for example, the steady-state average concentration matching dose/(CL·τ) and reproduction of the typical values in the papers).
+- The implementation was checked with 10 tests (for example, the steady-state average concentration matching dose/(\(\mathrm{CL} \cdot \tau\)) and reproduction of the typical values in the papers).
 
 ## Results {#results-more-flat-dose-patients-fall-below-the-lower-limit-on-the-heavy-side}
 
@@ -100,7 +100,7 @@ For 400 mg Q6W and 480 mg Q4W, more than 10% fell below the lower limit from the
 
 This is not inconsistent with previous work; the difference lies in how the lower limit is set. Lala and colleagues ([2](#ref-2)) used the troughs observed with the Q3W regimen (near the lowest values) as the reference and reported that fewer than 1% of patients fell below it. Using the same criterion here (the minimum trough of the virtual patients on the Q3W regimen), 0.06% fell below with 400 mg Q6W. The lower limit in this article is the stricter 5th percentile. Whether the "range" is defined by the minimum or by the 5th percentile changes the assessment of extended-interval regimens a great deal.
 
-As a post hoc check not in the analysis plan, the same judgment was made with the average concentration (Cavg,ss).
+As a post hoc check not in the analysis plan, the same judgment was made with the average concentration (\(C_{\mathrm{avg},\mathrm{ss}}\)).
 - **Extended-interval regimens:** The distribution of the average concentration was identical to that of 200 mg Q3W and 240 mg Q2W, which have the same dosing rate.
 - **Heavy side (150 kg and above):** The proportion of flat doses below the lower limit was 13.7% (pembrolizumab) and 22.5% (nivolumab) even when judged by the average concentration.
 
@@ -133,7 +133,7 @@ Figure 3 and Table 2 compare sensitivity results in the heavy band.
 
 ### Implementation checks {#checking-the-implementation}
 
-- **Independent recalculation:** The exposure computed with rxode2, the core of the calculation, was recomputed with a separate implementation. Across 960 values (30 virtual patients per drug × 4 regimens × 4 metrics), the maximum relative difference was 1.1×10⁻⁵. The separate implementation integrates the differential equations directly dose by dose in Python, without the shortcut of multiplying the concentration per 1 mg.
+- **Independent recalculation:** The exposure computed with rxode2, the core of the calculation, was recomputed with a separate implementation. Across 960 values (30 virtual patients per drug × 4 regimens × 4 metrics), the maximum relative difference was \(1.1 \times 10^{-5}\). The separate implementation integrates the differential equations directly dose by dose in Python, without the shortcut of multiplying the concentration per 1 mg.
 - **Recalculation of the summaries:** The lower and upper limits and the proportions by weight band were also recomputed from the exposure file and agreed.
 - **Comparison with published values:** For nivolumab 480 mg Q4W relative to 3 mg/kg, the ratios were 0.98 for average, 0.79 for trough and 1.34 for peak concentration, close to the "similar, about 16% lower, about 45% higher" of Long and colleagues ([4](#ref-4)). For pembrolizumab, the ratio of average concentration for 400 mg Q6W to 200 mg Q3W was 1.00 (Lala and colleagues report about 1% higher ([2](#ref-2))), and the peak of 400 mg Q6W was 31% of that of 10 mg/kg Q2W (Lala and colleagues report about 65% lower ([2](#ref-2))).
 - **Reproducibility:** The random seed is fixed, and the same result files are regenerated.

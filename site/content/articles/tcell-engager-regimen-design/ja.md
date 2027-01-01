@@ -14,8 +14,8 @@
 
 | Question (QOI) | Metric used here | Scope of the judgment |
 | --- | --- | --- |
-| Is the recalculation of the public model sound? | Cavg, Cmax and Ctrough after the first dose, the first 10 mg dose and at steady state | Implementation consistency and differences from published summaries |
-| What does "efficacy saturates" mean? | Cycle 1 Cavg and the published Emax model | Interpretation and scope of average exposure |
+| Is the recalculation of the public model sound? | \(C_{\mathrm{avg}}\), \(C_{\max}\) and \(C_{\mathrm{trough}}\) after the first dose, the first 10 mg dose and at steady state | Implementation consistency and differences from published summaries |
+| What does "efficacy saturates" mean? | Cycle 1 \(C_{\mathrm{avg}}\) and the published \(E_{\max}\) model | Interpretation and scope of average exposure |
 | How is CRS distributed across doses? | Number of patients with all-grade CRS by observation period | What the summary does and does not show |
 | What changes when the maintenance interval is extended? | Steady-state average, peak and trough; within-patient ratios | PK trade-offs |
 
@@ -31,7 +31,7 @@
 | --- | --- | --- |
 | FDA multidisciplinary review (2024), Tables 66–67 | Two-compartment PK, IIV, intervals for fixed effects | Published model estimates ([2](#ref-2)) |
 | Original PopPK paper (2025) | 420 patients, 8,509 samples, model and role of covariates | Original analysis of patient data ([3](#ref-3)) |
-| Original exposure–response paper (2025), FDA Table 71 | Efficacy model against Cycle 1 Cavg | Published exposure–response estimates ([2](#ref-2), [4](#ref-4)) |
+| Original exposure–response paper (2025), FDA Table 71 | Efficacy model against Cycle 1 \(C_{\mathrm{avg}}\) | Published exposure–response estimates ([2](#ref-2), [4](#ref-4)) |
 | DeLLphi-301 adverse-event management paper, Figure 2 | CRS counts by period in 133 patients | Published observational summary ([5](#ref-5)) |
 | US label, Section 12.3, Table 17 | Mean concentrations with CV%, dosing conditions | Model-based published summaries ([1](#ref-1)) |
 
@@ -60,12 +60,12 @@
 | Parameter | Reference value | Published 95% CI |
 | --- | ---: | ---: |
 | CL (L/day) | 0.649 | 0.616–0.682 |
-| Vc (L) | 3.44 | 3.25–3.62 |
-| Q (L/day) | 1.11 | 0.874–1.34 |
-| Vp (L) | 5.06 | 4.40–5.71 |
-| SD of η for CL | 0.437 | 0.364–0.510 |
-| SD of η for Vc | 0.387 | 0.329–0.445 |
-| Correlation of ηCL and ηVc | 0.535 | 0.314–0.755 |
+| \(V_c\) (L) | 3.44 | 3.25–3.62 |
+| \(Q\) (L/day) | 1.11 | 0.874–1.34 |
+| \(V_p\) (L) | 5.06 | 4.40–5.71 |
+| SD of \(\eta\) for CL | 0.437 | 0.364–0.510 |
+| SD of \(\eta\) for \(V_c\) | 0.387 | 0.329–0.445 |
+| Correlation of \(\eta_{\mathrm{CL}}\) and \(\eta_{V_c}\) | 0.535 | 0.314–0.755 |
 
 出典はFDA Tables 66–67 ([2](#ref-2))。IIVの0.437と0.387は、同表の**標準偏差・相関表記**として使う。CVと解釈してlog-SDへ再変換しない。
 
@@ -79,7 +79,7 @@ V_{c,i}=3.44\exp(\eta_{Vc,i}),\quad
 \end{pmatrix}\right).
 \]
 
-5,000人を固定した乱数シード `20261005` で生成した。全員を参照共変量（73 kg、White、binding ADA陰性）に固定し、QとVpは固定した。原著の体重・人種・ADAの共変量モデルを含む試験集団の再生成ではない。残差誤差は観測値の誤差であり、潜在曝露の分布には加えていない。
+5,000人を固定した乱数シード `20261005` で生成した。全員を参照共変量（73 kg、White、binding ADA陰性）に固定し、\(Q\)とVpは固定した。原著の体重・人種・ADAの共変量モデルを含む試験集団の再生成ではない。残差誤差は観測値の誤差であり、潜在曝露の分布には加えていない。
 
 各仮想被験者について、すべての投与条件で曝露を計算した。独立に生成した2集団を比較するより、個体間差とレジメンによる変化を区別できる。
 
@@ -99,7 +99,7 @@ V_{c,i}=3.44\exp(\eta_{Vc,i}),\quad
 
 *図1．初期濃度推移。帯は仮想被験者の5–95パーセンタイルであり、推定値の信頼区間ではない。*
 
-表はng/mL。公表値は添付文書の**平均**、典型値はη=0、仮想平均は参照共変量固定の集団に対する算術平均である。
+表はng/mL。公表値は添付文書の**平均**、典型値は\(\eta = 0\)、仮想平均は参照共変量固定の集団に対する算術平均である。
 
 表4に公表平均曝露との照合を示す。
 
@@ -107,15 +107,15 @@ V_{c,i}=3.44\exp(\eta_{Vc,i}),\quad
 
 | Period | Metric | Published mean | Typical value | Virtual mean |
 | --- | --- | ---: | ---: | ---: |
-| First 1 mg dose, 7 days | Cavg | 106 | 106.6 | 106.8 |
-| Same | Cmax | 314 | 287.6 | 311.6 |
-| Same | Ctrough | 49 | 51.0 | 51.8 |
-| First 10 mg dose, 7 days | Cavg | 1,100 | 1,106.4 | 1,109.4 |
-| Same | Cmax | 3,190 | 2,927.1 | 3,168.0 |
-| Same | Ctrough | 517 | 541.8 | 552.2 |
-| Steady state 10 mg Q2W | Cavg | 1,040 | 1,100.6 | 1,216.3 |
-| Same | Cmax | 3,640 | 3,423.1 | 3,779.0 |
-| Same | Ctrough | 472 | 548.2 | 664.2 |
+| First 1 mg dose, 7 days | \(C_{\mathrm{avg}}\) | 106 | 106.6 | 106.8 |
+| Same | \(C_{\max}\) | 314 | 287.6 | 311.6 |
+| Same | \(C_{\mathrm{trough}}\) | 49 | 51.0 | 51.8 |
+| First 10 mg dose, 7 days | \(C_{\mathrm{avg}}\) | 1,100 | 1,106.4 | 1,109.4 |
+| Same | \(C_{\max}\) | 3,190 | 2,927.1 | 3,168.0 |
+| Same | \(C_{\mathrm{trough}}\) | 517 | 541.8 | 552.2 |
+| Steady state 10 mg Q2W | \(C_{\mathrm{avg}}\) | 1,040 | 1,100.6 | 1,216.3 |
+| Same | \(C_{\max}\) | 3,640 | 3,423.1 | 3,779.0 |
+| Same | \(C_{\mathrm{trough}}\) | 472 | 548.2 | 664.2 |
 
 初回ピークは仮想平均を使うと公表平均に近づく。一方、定常状態のトラフは一致しない。典型値でも公表平均より約16%、仮想平均では約41%高い。集団の共変量分布、モデル・集約方法の違いを再現していないため、すべての指標を一致させたとは言えない。
 
@@ -129,15 +129,15 @@ V_{c,i}=3.44\exp(\eta_{Vc,i}),\quad
 p(E)=\frac{E_{max}E}{EC_{50}+E},\qquad E=C_{avg,\mathrm{first\ cycle}}.
 \]
 
-出版社の[原著Supplementary Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12616239/)で正式な推定値を確認した ([4](#ref-4))。ORRは\(E_{max}=0.339\)、\(EC_{50}=57.4\) ng/mL（95% CI 22.5–146）、DCRは\(E_{max}=0.650\)、\(EC_{50}=49.4\) ng/mL（95% CI 20.9–117）である。患者レベルデータなしに、新しいEmax推定を行うことはしない。
+出版社の[原著Supplementary Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12616239/)で正式な推定値を確認した ([4](#ref-4))。ORRは\(E_{max}=0.339\)、\(EC_{50}=57.4\) ng/mL（95% CI 22.5–146）、DCRは\(E_{max}=0.650\)、\(EC_{50}=49.4\) ng/mL（95% CI 20.9–117）である。患者レベルデータなしに、新しい\(E_{\max}\)推定を行うことはしない。
 
 図2に示す。
 
 ![ORRとDCRの公表Emaxモデル。淡色はEC50の公表区間端点だけを動かした感度分析であり、信頼帯・予測帯ではない。](shared/tcell-engager-regimen-design/figures/04-efficacy.png)
 
-*図2．ORRとDCRの公表Emaxモデル。淡色はEC50の公表区間端点だけを動かした感度分析であり、信頼帯・予測帯ではない。*
+*図2．ORRとDCRの公表\(E_{\max}\)モデル。淡色は\(\mathrm{EC}_{50}\)の公表区間端点だけを動かした感度分析であり、信頼帯・予測帯ではない。*
 
-\(E_{90}=9EC_{50}=444.6\) ng/mLは、モデル最大値の90%に到達するCycle 1 Cavgである。DCRが90%になる濃度ではなく、同モデルでは\(0.9\times0.650=58.5\%\)に対応する。また、これを維持投与のCtrough閾値へ置き換える根拠はない。
+\(E_{90}=9EC_{50}=444.6\) ng/mLは、モデル最大値の90%に到達するCycle 1 \(C_{\mathrm{avg}}\)である。DCRが90%になる濃度ではなく、同モデルでは\(0.9\times0.650=58.5\%\)に対応する。また、これを維持投与の\(C_{\mathrm{trough}}\)閾値へ置き換える根拠はない。
 
 原著が報告した予測値を、今回の再計算値と区別して示す ([4](#ref-4))。
 
@@ -153,7 +153,7 @@ p(E)=\frac{E_{max}E}{EC_{50}+E},\qquad E=C_{avg,\mathrm{first\ cycle}}.
 
 これらは各用量に対応する**中央値の曝露で評価した原著モデル予測**であり、観察された奏効率でも、今回の仮想集団の平均奏効率でもない。\(p(\operatorname{mean}E)\)と\(\operatorname{mean}p(E)\)は非線形モデルでは一般に一致しない。
 
-ORRのEC50はFDAテキスト抽出では確認できなかったが、出版社の補足PDFで57.4 ng/mLと確認できた。公表予測3点から逆算するのではなく、この正式推定値を使用した。ORRの\(E_{90}\)は516.6 ng/mLである。両モデルのEC50区間は広く、近似的な飽和位置を精密な閾値として扱わない。
+ORRの\(\mathrm{EC}_{50}\)はFDAテキスト抽出では確認できなかったが、出版社の補足PDFで57.4 ng/mLと確認できた。公表予測3点から逆算するのではなく、この正式推定値を使用した。ORRの\(E_{90}\)は516.6 ng/mLである。両モデルの\(\mathrm{EC}_{50}\)区間は広く、近似的な飽和位置を精密な閾値として扱わない。
 
 10 mg近傍で飽和が見られることは、より高い用量の追加利益が小さいという公表解析の解釈と整合する。しかし、同じCycle 1平均曝露を作る別スケジュールの同等性を実証してはいない。まして、別のDLL3標的薬は結合能、半減期、分布、作用構造が異なるため、この濃度やmg用量を直接移植できない。
 
@@ -196,7 +196,7 @@ DeLLphi-301の133例について、[原著Figure 2](https://pmc.ncbi.nlm.nih.gov
 
 <span id="table-7"></span>表7．維持投与の患者内曝露比
 
-| Condition | Cavg ratio | Cmax ratio [5–95%] | Ctrough ratio [5–95%] |
+| Condition | \(C_{\mathrm{avg}}\) ratio | \(C_{\max}\) ratio [5–95%] | \(C_{\mathrm{trough}}\) ratio [5–95%] |
 | --- | ---: | ---: | ---: |
 | 10 mg Q2W | 1.000 | 1.000 | 1.000 |
 | 10 mg Q3W | 0.667 | 0.923 [0.857–0.966] | 0.518 [0.434–0.580] |
@@ -216,7 +216,7 @@ DeLLphi-301の133例について、[原著Figure 2](https://pmc.ncbi.nlm.nih.gov
 
 #### 個体間変動と推定不確実性 {#_7}
 
-上図の幅は固定したΩに基づくIIVであり、パラメータ推定の不確実性ではない。別にCL、Vc、Q、Vpの公表95% CI端点を組み合わせた16条件で比を再計算した。これはパラメータの同時分布を復元した信頼区間ではなく、端点の組合せによるストレステストである。
+上図の幅は固定した\(\Omega\)に基づくIIVであり、パラメータ推定の不確実性ではない。別にCL、\(V_c\)、\(Q\)、Vpの公表95% CI端点を組み合わせた16条件で比を再計算した。これはパラメータの同時分布を復元した信頼区間ではなく、端点の組合せによるストレステストである。
 
 公表固定効果の範囲を動かしても、投与強度一定なら平均が保存され、ピークが上がりトラフが下がるという方向は維持された。モデル構造を線形2コンパートメントとしたこと、時間変化するCLや免疫反応を含めていないことによる構造的不確実性は、この感度分析には含まれない。
 

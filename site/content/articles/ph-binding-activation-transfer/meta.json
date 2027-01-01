@@ -22,6 +22,9 @@
     }
   },
   "reviewed": {
-    "en": "281055f99c15b577300fbbd8b286a22feb5a7fcd025158004fae291e2e11938a"
+    "en": "8e8a30aabede041174e909f9ce45e24e03b3b834f7287d567d59f843bd15418d"
+  },
+  "tex": {
+    "EC50": "\\mathrm{EC}_{50}"
   }
 }

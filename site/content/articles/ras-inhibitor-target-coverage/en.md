@@ -73,7 +73,7 @@ Two source ambiguities deserve attention. First, S9 doses are nmol/kg while S8 l
 BP(C_b)=5.5-\frac{5.2C_b}{1819+C_b},
 \]
 
-whereas the mouse binding table prints an IC50 of approximately 1.8188 with an nM label. Those denominators differ by roughly 1,000-fold. I used the printed Methods expression as the primary implementation and the literal table value as a sensitivity scenario, without silently correcting either source. Tumor concentration here is total concentration; the source's exchange terms do not establish an identifiable unbound tumor partition coefficient.
+whereas the mouse binding table prints an \(\mathrm{IC}_{50}\) of approximately 1.8188 with an nM label. Those denominators differ by roughly 1,000-fold. I used the printed Methods expression as the primary implementation and the literal table value as a sensitivity scenario, without silently correcting either source. Tumor concentration here is total concentration; the source's exchange terms do not establish an identifiable unbound tumor partition coefficient.
 
 ![Published mouse group means versus reconstructed blood, tumor and DUSP6 curves for a single 25 mg/kg dose and the tenth daily dose. Solid lines use the Methods binding equation; dashed lines use the literal table denominator.](shared/ras-inhibitor-target-coverage/figures/01-public-model.png)
 
@@ -93,9 +93,9 @@ These are descriptive reconstruction residuals, not goodness-of-fit estimates fr
 
 #### A separate human summary check {#a-separate-human-summary-check}
 
-The FDA label ([5](#ref-5)) reports, at 300 mg QD, AUC 3,760 ng·h/mL, Cmax 365 ng/mL, median Tmax 2.2 h, terminal half-life 9.2 h, and apparent clearance 80.4 L/h. These systemic summaries should not be mixed with mouse whole-blood observations.
+The FDA label ([5](#ref-5)) reports, at 300 mg QD, AUC 3,760 ng·h/mL, \(C_{\max}\) 365 ng/mL, median \(T_{\max}\) 2.2 h, terminal half-life 9.2 h, and apparent clearance 80.4 L/h. These systemic summaries should not be mixed with mouse whole-blood observations.
 
-As a deliberately limited check, I combined clearance and terminal half-life into a one-compartment approximation and solved absorption rate to match single-dose Tmax. Its periodic QD AUC was **3,731 ng·h/mL**, but peak concentration was **287.8 ng/mL**, about 21% below the label summary. Agreement in AUC follows largely from dose/clearance; it does not validate the concentration–time shape. Terminal half-life, mean clearance and median Tmax also need not describe one shared typical patient. I therefore did not transfer this approximation into a claimed human tumor-response model.
+As a deliberately limited check, I combined clearance and terminal half-life into a one-compartment approximation and solved absorption rate to match single-dose \(T_{\max}\). Its periodic QD AUC was **3,731 ng·h/mL**, but peak concentration was **287.8 ng/mL**, about 21% below the label summary. Agreement in AUC follows largely from dose/clearance; it does not validate the concentration–time shape. Terminal half-life, mean clearance and median \(T_{\max}\) also need not describe one shared typical patient. I therefore did not transfer this approximation into a claimed human tumor-response model.
 
 ### Virtual-drug assumptions {#3-defining-virtual-drugs-without-pretending-they-are-observed-patients}
 
@@ -240,7 +240,7 @@ The evolving clearance in Figure 8 invalidates a single stationary profile as a 
 
 *Figure 9. Entirely synthetic data; no clinical patient observations. Higher simulated severity increases exposure and lowers response probability.*
 
-For Figure 9, in 20,000 synthetic subjects, I generated log exposure from severity plus noise, then generated response from exposure and severity. The generating exposure log-odds coefficient was +0.6. A naive logistic model estimated **−0.506**, while the severity-adjusted model estimated **+0.575**. The example demonstrates a possible sign reversal under explicit assumptions; it does not establish that this mechanism explains any RAS inhibitor trial.
+For Figure 9, in 20,000 synthetic subjects, I generated \(\log\,\mathrm{exposure}\) from severity plus noise, then generated response from exposure and severity. The generating exposure log-odds coefficient was +0.6. A naive logistic model estimated **−0.506**, while the severity-adjusted model estimated **+0.575**. The example demonstrates a possible sign reversal under explicit assumptions; it does not establish that this mechanism explains any RAS inhibitor trial.
 
 The lesson is methodological: an aggregate exposure–response curve cannot by itself distinguish inadequate drug activity, confounding by illness, changing clearance, selective follow-up, or a true concentration effect. A clinical analysis would require a defensible longitudinal dataset, timing and a specified causal question.
 

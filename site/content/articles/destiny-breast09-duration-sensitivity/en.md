@@ -4,7 +4,7 @@ The comparison includes the drugs and how they were managed in the trial. The la
 
 ## How much does the post-stop assumption change the prediction?
 
-For illustration, place the stop at the end of eight cycles, 168 days or about 5.52 months. Fix the hazard before this time and apply a multiplier only afterward. The reference constant hazard is ln(2)/40.7 per month, which reproduces the reported median in the T-DXd combination arm. The model uses the median alone and was not fitted to the full trial curve. Adding the cumulative hazards before and after the stop and exponentiating their negative gives 24-month PFS.
+For illustration, place the stop at the end of eight cycles, 168 days or about 5.52 months. Fix the hazard before this time and apply a multiplier only afterward. The reference constant hazard is \(\ln(2)/40.7\) per month, which reproduces the reported median in the T-DXd combination arm. The model uses the median alone and was not fitted to the full trial curve. Adding the cumulative hazards before and after the stop and exponentiating their negative gives 24-month PFS.
 
 **Table 1.** Model-based PFS under different post-stop hazard assumptions.
 

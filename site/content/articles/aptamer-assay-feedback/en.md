@@ -28,8 +28,8 @@ Table 1. Reported hit rates among newly designed target-directed candidates.
 
 | Target | Round 1 | Round 2 | Round 3 |
 |---|---:|---:|---:|
-| Myoglobin | 20/196 = 10.2% | 9/244 = 3.7% | 184/549 = 33.5% |
-| α-Thrombin | 0/167 = 0% | 54/208 = 26.0% | 131/311 = 42.1% |
+| Myoglobin | \(20/196 = 10.2\%\) | \(9/244 = 3.7\%\) | \(184/549 = 33.5\%\) |
+| α-Thrombin | \(0/167 = 0\%\) | \(54/208 = 26.0\%\) | \(131/311 = 42.1\%\) |
 
 These are recalculations of headline counts with new target-directed candidates as denominators. Round-1 myoglobin has a threshold-label caveat discussed below ([Supplementary Table S3, pp. 25–26](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf#page=25)).
 
@@ -39,7 +39,7 @@ Figure 1. Author's redrawing of reported aggregate hit rates, not an independent
 
 From myoglobin Round 2 to Round 3, hit rate increased about 9.1-fold, but hit count increased about 20.4-fold, from nine to 184. Candidate count also rose 2.25-fold, from 244 to 549. The comparison does not hold search effort fixed.
 
-A newly synthesized candidate is not necessarily free of known motifs. Excluding known-motif descendants gives α-thrombin Round 3 as 106/286 =37.1%, distinct from 42.1% for all new candidates. Table S3 also gives a strict de novo myoglobin subset of 184/547 =33.6%. I retain the main-table denominator of 549 rather than switching it mid-comparison.
+A newly synthesized candidate is not necessarily free of known motifs. Excluding known-motif descendants gives α-thrombin Round 3 as \(106/286 = 37.1\%\), distinct from 42.1% for all new candidates. Table S3 also gives a strict de novo myoglobin subset of \(184/547 = 33.6\%\). I retain the main-table denominator of 549 rather than switching it mid-comparison.
 
 Reported “specificity” uses another denominator: among statistically detected binders in a benchmark with counter-target measurements, the fraction binding only the intended target. Myoglobin values are 75.0% →19.1% →72.4%, but these do not describe the same population as 20/196. Multiplying the two quantities would not establish a probability of obtaining a usable candidate.
 
@@ -51,11 +51,11 @@ Table 2. Hit rates recalculated from the report's alternative-threshold counts.
 
 | Criterion | Round 2 | Round 3 | Difference | Ratio |
 |---|---:|---:|---:|---:|
-| Lenient | 16/244 = 6.6% | 211/549 = 38.4% | +31.9 percentage points | 5.9-fold |
-| Headline | 9/244 = 3.7% | 184/549 = 33.5% | +29.8 percentage points | 9.1-fold |
-| Strict | 6/244 = 2.5% | 85/549 = 15.5% | +13.0 percentage points | 6.3-fold |
+| Lenient | \(16/244 = 6.6\%\) | \(211/549 = 38.4\%\) | +31.9 percentage points | 5.9-fold |
+| Headline | \(9/244 = 3.7\%\) | \(184/549 = 33.5\%\) | +29.8 percentage points | 9.1-fold |
+| Strict | \(6/244 = 2.5\%\) | \(85/549 = 15.5\%\) | +13.0 percentage points | 6.3-fold |
 
-Calculations use original integer counts. The lenient criterion is described as FDR <0.05, log2 fold change >0.5 and bead-corrected residual >0.5. The strict criterion uses FDR <0.01, log2 fold change ≥1.5 and residual >1.5 ([Methods, p. 17](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf#page=17)).
+Calculations use original integer counts. The lenient criterion is described as FDR <0.05, \(\log_2\) fold change >0.5 and bead-corrected residual >0.5. The strict criterion uses FDR <0.01, \(\log_2\) fold change ≥1.5 and residual >1.5 ([Methods, p. 17](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf#page=17)).
 
 ![Myoglobin hit rates at three reported thresholds](shared/aptamer-assay-feedback/figures/threshold-sensitivity.png)
 
@@ -71,24 +71,24 @@ Bead correction is not necessarily subtraction. The report regresses enrichment 
 
 An increased count after correction is not automatically an error. The concern is the separately stated threshold on raw target enrichment.
 
-Methods describes FDR <0.05, target-versus-input enrichment and bead-corrected residual >1. Table S3's Round-3 myoglobin row also states log2 fold change ≥1, alongside the following counts.
+Methods describes FDR <0.05, target-versus-input enrichment and bead-corrected residual >1. Table S3's Round-3 myoglobin row also states \(\log_2\) fold change ≥1, alongside the following counts.
 
 Table 3. Reported raw enrichment and on-target hits in the same candidate population.
 
 | New Round-3 myoglobin candidates | Count |
 |---|---:|
-| Raw enriched, log2 fold change ≥1 | 164/549 |
+| Raw enriched, \(\log_2\) fold change ≥1 | 164/549 |
 | On-target hit including statistical and bead-correction criteria | 184/549 |
 
 If the original ≥1 requirement remains in force for the same 549 candidates, adding requirements must yield a subset. Instead, 20 more candidates appear. The analogous α-thrombin counts, 251/311 →131/311, satisfy that necessary ordering, though a smaller count alone does not validate its full aggregation.
 
 An alternative reading distinguishes the Methods' positive-raw-enrichment condition from the parenthetical ≥1 threshold for “volcano pre-hits”. Under different-stage rules, a corrected count can increase: regression residuals can admit candidates whose raw values were below one.
 
-For illustration, the stated Round-3 myoglobin background prediction is −0.454 +0.430 ×bead enrichment. If target log2 fold change were 0.8 and bead enrichment zero, the residual would be 0.8 −(−0.454) =1.254. With the FDR condition also satisfied, positive raw enrichment and residual >1 would admit it despite a raw value below one. This is an illustrative candidate, not an observed measurement.
+For illustration, the stated Round-3 myoglobin background prediction is \(-0.454 + 0.430 \times \text{bead enrichment}\). If target \(\log_2\) fold change were 0.8 and bead enrichment zero, the residual would be \(0.8 - (-0.454) = 1.254\). With the FDR condition also satisfied, positive raw enrichment and residual >1 would admit it despite a raw value below one. This is an illustrative candidate, not an observed measurement.
 
-Thus, the ordering 164 versus 184 does not alone prove an error. Reproduction requires identifying which rule actually generated the counts. The relation between Table S3/Supplementary Figure S1's ≥1 language and the separate-stage reading of Methods remains unresolved. I do not arbitrarily remove the extra 20 candidates to invent a corrected hit rate ([Methods and Supplementary Figure S1, pp. 17 and 21](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf#page=21)).
+Thus, the ordering 164 versus 184 does not alone prove an error. Reproduction requires identifying which rule actually generated the counts. The relation between Table S3/Supplementary Figure S1'\(s \ge 1\) language and the separate-stage reading of Methods remains unresolved. I do not arbitrarily remove the extra 20 candidates to invent a corrected hit rate ([Methods and Supplementary Figure S1, pp. 17 and 21](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf#page=21)).
 
-Round 1 has a similar caveat: the headline myoglobin count is 20/196, while Table S3 also reports 18 satisfying log2 fold change ≥1. That gives 18/196 =9.2%. Its relationship to Methods' statement of consistent criteria across rounds is unresolved. Accordingly, 10.2% →3.7% →33.5% is not treated as a fully harmonized time series.
+Round 1 has a similar caveat: the headline myoglobin count is 20/196, while Table S3 also reports 18 satisfying \(\log_2\) fold change ≥1. That gives \(18/196 = 9.2\%\). Its relationship to Methods' statement of consistent criteria across rounds is unresolved. Accordingly, 10.2% →3.7% →33.5% is not treated as a fully harmonized time series.
 
 The report states that complete sequence–activity and differential-enrichment tables will accompany peer-reviewed publication. The checked materials do not yet permit obtaining those tables and reproducing identical classifications ([Data availability, p. 18](https://www.gstatic.com/science-ai/agentic_aptamer_sandbox.pdf#page=18)).
 

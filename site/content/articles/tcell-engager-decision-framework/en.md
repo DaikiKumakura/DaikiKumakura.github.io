@@ -2,7 +2,7 @@
 
 ## Abstract {#abstract}
 
-Public clinical pharmacology evidence can inform regimen questions before molecule-specific data become available, but its evidential limits must remain visible. I reconstructed a reference-covariate two-compartment tarlatamab model, propagated published interindividual variability in 5,000 virtual subjects, and used published ORR and DCR Emax parameters. Nine generalized Bayesian model and sensitivity conditions examined three overlapping aggregate CRS windows. Fourteen step-up schedules were compared, followed by steady-state maintenance simulations. A separate, explicitly hypothetical model explored dimensionless molecule feasibility, approximate decision value of measurements, and PK/cytokine sampling designs. Initial mean exposures were reasonably close to label summaries, whereas steady-state trough agreement remained incomplete. Exposure-history and administration-category models both described the three CRS summaries; the history timescale remained prior-sensitive despite satisfactory sampling diagnostics. Equal dose intensity preserved average exposure while changing peaks and troughs. In hypothetical decision scenarios, priming measurements had substantial value, but rankings depended on assumed utility and measurement models. Local information calculations showed weak CL identification from early-only sampling. These results support a reproducible route from evidence to testable measurement requirements, rather than identification of a clinically optimal schedule. No individual clinical data were used, and neither the CRS extrapolations nor hypothetical assay rankings are validated clinical predictions.
+Public clinical pharmacology evidence can inform regimen questions before molecule-specific data become available, but its evidential limits must remain visible. I reconstructed a reference-covariate two-compartment tarlatamab model, propagated published interindividual variability in 5,000 virtual subjects, and used published ORR and DCR \(E_{\max}\) parameters. Nine generalized Bayesian model and sensitivity conditions examined three overlapping aggregate CRS windows. Fourteen step-up schedules were compared, followed by steady-state maintenance simulations. A separate, explicitly hypothetical model explored dimensionless molecule feasibility, approximate decision value of measurements, and PK/cytokine sampling designs. Initial mean exposures were reasonably close to label summaries, whereas steady-state trough agreement remained incomplete. Exposure-history and administration-category models both described the three CRS summaries; the history timescale remained prior-sensitive despite satisfactory sampling diagnostics. Equal dose intensity preserved average exposure while changing peaks and troughs. In hypothetical decision scenarios, priming measurements had substantial value, but rankings depended on assumed utility and measurement models. Local information calculations showed weak CL identification from early-only sampling. These results support a reproducible route from evidence to testable measurement requirements, rather than identification of a clinically optimal schedule. No individual clinical data were used, and neither the CRS extrapolations nor hypothetical assay rankings are validated clinical predictions.
 
 ## Introduction {#1-regimen-design-is-more-than-choosing-a-target-dose}
 
@@ -32,7 +32,7 @@ This framing is consistent with the emphasis on efficacy, safety, and tolerabili
 | --- | --- | --- |
 | FDA tarlatamab review, [Tables 66–67](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761344Orig1s000MultidisciplineR.pdf) ([5](#ref-5)) | Structural PK and IIV | Reference parameters do not recover the trial covariate distribution |
 | Tarlatamab PopPK ([6](#ref-6)) and label [Table 17](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782) ([7](#ref-7)) | Model context and exposure benchmarks | Benchmarks are model-derived means, not raw observations |
-| Formal tarlatamab E–R, [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) ([8](#ref-8)) | ORR/DCR Emax | Patient-level dosing records and outcomes unavailable |
+| Formal tarlatamab E–R, [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) ([8](#ref-8)) | ORR/DCR \(E_{\max}\) | Patient-level dosing records and outcomes unavailable |
 | DeLLphi-301 AE-management [Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11775405/) ([9](#ref-9)) | 54/133, 39/133, 10/133 all-grade CRS | Repeated subjects; windows are 7, 7, and 14 days |
 | Epcoritamab RTTE analysis ([10](#ref-10)) | Structural comparison | Grade ≥2 CRS, CD20 disease, SC administration; no numeric parameter transfer |
 | Teclistamab modeling ([11](#ref-11)) | Example of a pharmacologic exposure margin | Different molecule, endpoint and responder population |
@@ -49,7 +49,7 @@ For amounts in mg, volumes in L, and time in days:
 \dot A_p=QA_c/V_c-QA_p/V_p,\qquad C=A_c/V_c.
 \]
 
-The infusion duration is 1 hour. FDA values are CL=0.649 L/day, Vc=3.44 L, Vp=5.06 L, and Q=1.11 L/day ([5](#ref-5)). The reference is 73 kg, White, binding ADA-negative. CL and Vc are lognormally distributed with η SDs 0.437 and 0.387 and correlation 0.535. These are **SD/correlation values**, not CV values requiring a second transformation. Residual error is not added to latent exposure.
+The infusion duration is 1 hour. FDA values are \(\mathrm{CL} = 0.649\) L/day, \(V_c = 3.44\) L, \(V_p = 5.06\) L, and \(Q = 1.11\) L/day ([5](#ref-5)). The reference is 73 kg, White, binding ADA-negative. CL and \(V_c\) are lognormally distributed with \(\eta\) SDs 0.437 and 0.387 and correlation 0.535. These are **SD/correlation values**, not CV values requiring a second transformation. Residual error is not added to latent exposure.
 
 The analytical infusion solution was checked against a matrix exponential, numerical AUC integration, and repeated-dose accumulation. The reference terminal half-life is approximately 11.2 days. All 5,000 subjects retain reference covariates, and the same subject is used across schedules. This reproduces the full two-compartment **structure**, not all covariate distributions or actual trial dosing histories.
 
@@ -61,17 +61,17 @@ The analytical infusion solution was checked against a matrix exponential, numer
 
 | Period | Metric | Published mean | Virtual mean | Difference |
 | --- | --- | ---: | ---: | ---: |
-| First 1 mg | Cavg | 106 | 106.2 | +0.2% |
-| First 1 mg | Cmax | 314 | 308.1 | −1.9% |
-| First 1 mg | Ctrough | 49 | 51.6 | +5.4% |
-| First 10 mg | Cavg | 1,100 | 1,103.4 | +0.3% |
-| First 10 mg | Cmax | 3,190 | 3,132.8 | −1.8% |
-| First 10 mg | Ctrough | 517 | 550.0 | +6.4% |
-| Steady Q2W | Cavg | 1,040 | 1,211.7 | +16.5% |
-| Steady Q2W | Cmax | 3,640 | 3,742.4 | +2.8% |
-| Steady Q2W | Ctrough | 472 | 662.5 | +40.4% |
+| First 1 mg | \(C_{\mathrm{avg}}\) | 106 | 106.2 | +0.2% |
+| First 1 mg | \(C_{\max}\) | 314 | 308.1 | −1.9% |
+| First 1 mg | \(C_{\mathrm{trough}}\) | 49 | 51.6 | +5.4% |
+| First 10 mg | \(C_{\mathrm{avg}}\) | 1,100 | 1,103.4 | +0.3% |
+| First 10 mg | \(C_{\max}\) | 3,190 | 3,132.8 | −1.8% |
+| First 10 mg | \(C_{\mathrm{trough}}\) | 517 | 550.0 | +6.4% |
+| Steady Q2W | \(C_{\mathrm{avg}}\) | 1,040 | 1,211.7 | +16.5% |
+| Steady Q2W | \(C_{\max}\) | 3,640 | 3,742.4 | +2.8% |
+| Steady Q2W | \(C_{\mathrm{trough}}\) | 472 | 662.5 | +40.4% |
 
-The steady trough discrepancy in Figure 2 and Table 2 prevents qualification as a complete reproduction of label population exposure. At η=0, the corresponding discrepancy is about +16%; adding IIV changes the mean. Matching a typical value to a population mean would conceal this distinction. Relative within-model comparisons remain computable, but absolute threshold claims are not justified by this benchmark.
+The steady trough discrepancy in Figure 2 and Table 2 prevents qualification as a complete reproduction of label population exposure. At \(\eta = 0\), the corresponding discrepancy is about +16%; adding IIV changes the mean. Matching a typical value to a population mean would conceal this distinction. Relative within-model comparisons remain computable, but absolute threshold claims are not justified by this benchmark.
 
 The source reports weight, ADA and race effects ([5](#ref-5), [6](#ref-6)). A separate covariate bracket uses the reported proportional coefficients with both linear and exponential weight forms, because the exact weight functional form was not independently confirmed. These calculations are labeled assumptions and are not called a reproduction of the full covariate model.
 
@@ -83,15 +83,15 @@ The published model is
 p(E)=E_{max}E/(EC_{50}+E),\qquad E=C_{avg,\mathrm{first\ cycle}}.
 \]
 
-[Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) gives ORR Emax=0.339 and EC50=57.4 ng/mL (95% CI 22.5–146), and DCR Emax=0.650 and EC50=49.4 ng/mL (20.9–117) ([8](#ref-8)). These formal estimates are used throughout the reconstructed efficacy calculations.
+[Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) gives ORR \(E_{\max} = 0.339\) and \(\mathrm{EC}_{50} = 57.4\) ng/mL (95% CI 22.5–146), and DCR \(E_{\max} = 0.650\) and \(\mathrm{EC}_{50} = 49.4\) ng/mL (20.9–117) ([8](#ref-8)). These formal estimates are used throughout the reconstructed efficacy calculations.
 
 ![Formal ORR and DCR curves, with reconstructed exposure positions.](shared/tcell-engager-decision-framework/figures/03-efficacy.png)
 
-**Figure 3.** Published Emax parameters; vertical lines are reconstructed Cycle-1 median Cavg for a common 1 mg→target→target schedule. They are not observed cohort exposure medians. Curves show point estimates, not prediction bands.
+**Figure 3.** Published \(E_{\max}\) parameters; vertical lines are reconstructed Cycle-1 median \(C_{\mathrm{avg}}\) for a common 1 mg→target→target schedule. They are not observed cohort exposure medians. Curves show point estimates, not prediction bands.
 
 At the reconstructed medians for 3/10/100 mg shown in Figure 3, ORR is 28.2/31.7/33.7%, compared with the original paper's reported 26.2/31.4/33.6%. DCR is 55.3/61.4/64.6%, compared with 52.0/60.8/64.5% ([8](#ref-8)). The common schedule and reference-covariate population do not reconstruct the original pooled actual dosing records. I therefore reproduce the **function**, but do not claim exact reproduction of all cohort predictions.
 
-An E90 of 9×EC50 means 90% of the model maximum, not 90% response. Neither this Cycle-1 average-exposure relation nor its plateau supplies a maintenance trough threshold. A response model transferred to a new schedule is an exploratory calculation, not demonstrated efficacy equivalence. One-at-a-time EC50 endpoint sensitivity for every schedule is supplied in `results/efficacy-sensitivity.csv`; it does not propagate a joint Emax–EC50 posterior.
+An E90 of \(9 \times \mathrm{EC}_{50}\) means 90% of the model maximum, not 90% response. Neither this Cycle-1 average-exposure relation nor its plateau supplies a maintenance trough threshold. A response model transferred to a new schedule is an exploratory calculation, not demonstrated efficacy equivalence. One-at-a-time \(\mathrm{EC}_{50}\) endpoint sensitivity for every schedule is supplied in `results/efficacy-sensitivity.csv`; it does not propagate a joint \(E_{\max}\)–\(\mathrm{EC}_{50}\) posterior.
 
 ### What the CRS summaries motivate {#6-what-the-crs-summaries-motivate}
 
@@ -115,17 +115,17 @@ H_{ik}=\sum_{m<k}\frac{x_{im}}{r+x_{im}}
 \qquad p_{ik}=\operatorname{logit}^{-1}(\alpha+\beta\log x_{ik}-\gamma H_{ik}).
 \]
 
-I average p over a fixed 256-subject reference-covariate integration sample. H is a phenomenological exposure-history state, not established immune tolerance. Its effect may absorb unmeasured differences between periods.
+I average \(p\) over a fixed 256-subject reference-covariate integration sample. \(H\) is a phenomenological exposure-history state, not established immune tolerance. Its effect may absorb unmeasured differences between periods.
 
 **Table 3. Baseline priors for the history model**
 
 | Parameter | Baseline prior | Interpretation |
 | --- | --- | --- |
-| α | Normal(logit(0.4), 1.5²) | Exploratory baseline log-odds |
-| log β | Normal(log(0.43), 0.7²) | Assumed positive acute slope; not an external estimate |
-| log γ | Normal(log(2), 0.7²) | Assumed attenuation strength |
-| log TH | Normal(log(20), 0.8²) | Assumed history timescale, days |
-| log r | Normal(log(0.1), 1.5²) | Assumed dimensionless saturation scale |
+| \(\alpha\) | \(\mathrm{Normal}(\operatorname{logit}(0.4),\ 1.5^{2})\) | Exploratory baseline log-odds |
+| \(\log \beta\) | \(\mathrm{Normal}(\log(0.43),\ 0.7^{2})\) | Assumed positive acute slope; not an external estimate |
+| \(\log \gamma\) | \(\mathrm{Normal}(\log(2),\ 0.7^{2})\) | Assumed attenuation strength |
+| log TH | \(\mathrm{Normal}(\log(20),\ 0.8^{2})\) | Assumed history timescale, days |
+| log \(r\) | \(\mathrm{Normal}(\log(0.1),\ 1.5^{2})\) | Assumed dimensionless saturation scale |
 
 Because the same patients occur in different windows, the product of three binomial likelihoods is not a recovered joint likelihood. I instead use an explicitly exploratory **power composite likelihood**:
 
@@ -134,7 +134,7 @@ q(\theta\mid y)\propto p(\theta)
 \left\{\prod_{k=1}^3\mathrm{Binomial}(y_k;133,\bar p_k(\theta))\right\}^{w},\quad w=0.5.
 \]
 
-Sensitivity uses w=0.25 and 1. Down-weighting does not solve the unknown dependence; it only exposes sensitivity to an assumed information scale. The resulting intervals are generalized-posterior intervals, not calibrated patient-risk confidence intervals.
+Sensitivity uses \(w = 0.25\) and 1. Down-weighting does not solve the unknown dependence; it only exposes sensitivity to an assumed information scale. The resulting intervals are generalized-posterior intervals, not calibrated patient-risk confidence intervals.
 
 I fit positive-slope exposure-only, unconstrained exposure-only, administration-category and continuous-history models, plus wider-prior and fast/slow-history conditions. Each uses four NUTS chains, 1,500 tuning and 1,200 retained draws per chain. Across nine fits, maximum R-hat is below 1.008, minimum bulk ESS exceeds 816, and there are zero divergences. These diagnostics assess sampling, not model identification.
 
@@ -152,7 +152,7 @@ I fit positive-slope exposure-only, unconstrained exposure-only, administration-
 | D8–14 | 29.3% | 27.2% | 29.3% | 28.5% |
 | D15–28 | 7.5% | 27.5% | 8.2% | 8.4% |
 
-Figure 5 and Table 4 show marginal fits; Figure 6 shows prior sensitivity and chain behavior. Marginal replicated-count checks are saved in `results/crs-ppc.csv`. Each window is simulated conditional on its fitted probability; these checks do not recover the unknown joint dependence between windows. Both category and history models can describe these summaries. This does not select the history model as a unique mechanism. Baseline history-model medians (90% intervals) are β=0.334 (0.121–0.751), γ=2.38 (1.42–4.42), TH=24.1 days (8.3–81.0), and r=0.088 (0.0087–0.549).
+Figure 5 and Table 4 show marginal fits; Figure 6 shows prior sensitivity and chain behavior. Marginal replicated-count checks are saved in `results/crs-ppc.csv`. Each window is simulated conditional on its fitted probability; these checks do not recover the unknown joint dependence between windows. Both category and history models can describe these summaries. This does not select the history model as a unique mechanism. Baseline history-model medians (90% intervals) are \(\beta = 0.334\) (0.121–0.751), \(\gamma = 2.38\) (1.42–4.42), \(\mathrm{TH} = 24.1\) days (8.3–81.0), and \(r = 0.088\) (0.0087–0.549).
 
 With prior centers of 5 versus 60 days, TH intervals shift to approximately 4.7–29.1 versus 17.6–231.5 days. A plausible fit to three summaries therefore does not establish a 20-day adaptation constant.
 
@@ -176,7 +176,7 @@ Fourteen prefixes are tested at 7-day spacing. After the first 10 mg target admi
 | 0.3→1→10 | 14 | 60.6% | 31.7% |
 | 0.3→1→3→10 | 21 | 58.2% | 31.5% |
 
-CRS summaries combine 400 posterior draws with 250 virtual subjects; sensitivity comparisons use 200 draws and 100 subjects. Marginal p intervals for every administration, full exposure distributions, and sensitivity results are supplied in the result tables. Maximum marginal probability is **not** the probability of any CRS over the complete schedule; event dependence prevents that calculation. The extension associates one peak with each observed window without fitting event-time hazards. Its administration outputs are not risks over a common follow-up duration: the 7/14-day observation-window difference cannot be corrected from these summaries.
+CRS summaries combine 400 posterior draws with 250 virtual subjects; sensitivity comparisons use 200 draws and 100 subjects. Marginal \(p\) intervals for every administration, full exposure distributions, and sensitivity results are supplied in the result tables. Maximum marginal probability is **not** the probability of any CRS over the complete schedule; event dependence prevents that calculation. The extension associates one peak with each observed window without fitting event-time hazards. Its administration outputs are not risks over a common follow-up duration: the 7/14-day observation-window difference cannot be corrected from these summaries.
 
 ![Exploratory trade-off across step-up schedules.](shared/tcell-engager-decision-framework/figures/06-step-up.png)
 
@@ -204,24 +204,24 @@ Figure 8 compares the population simulated at steady state under six conditions.
 
 ![Maintenance within-subject exposure ratios.](shared/tcell-engager-decision-framework/figures/07-maintenance.png)
 
-**Figure 8.** Median and 5–95% IIV ranges. Equal-dose-intensity schedules preserve Cavg, but 15 mg Q3W raises peaks by approximately 38% and lowers troughs by approximately 22%; 20 mg Q4W raises peaks by approximately 78% and lowers troughs by approximately 40%. These are PK comparisons, not efficacy-equivalence claims.
+**Figure 8.** Median and 5–95% IIV ranges. Equal-dose-intensity schedules preserve \(C_{\mathrm{avg}}\), but 15 mg Q3W raises peaks by approximately 38% and lowers troughs by approximately 22%; 20 mg Q4W raises peaks by approximately 78% and lowers troughs by approximately 40%. These are PK comparisons, not efficacy-equivalence claims.
 
-Teclistamab supplies an example of a different evidence chain: median estimated troughs of 20.4, 14.4 and 11.7 µg/mL were compared with an ex-vivo cytotoxicity EC90,max of 6.039 µg/mL ([11](#ref-11)). The resulting calculated margins are 3.38, 2.38 and 1.94. The threshold came from five patient bone-marrow samples, and the switching analysis concerned responders. It is neither a universal TCE threshold nor a sufficient condition for every patient. No such validated tarlatamab maintenance margin is introduced here.
+Teclistamab supplies an example of a different evidence chain: median estimated troughs of 20.4, 14.4 and 11.7 µg/mL were compared with an ex-vivo cytotoxicity \(\mathrm{EC}_{90}\),max of 6.039 µg/mL ([11](#ref-11)). The resulting calculated margins are 3.38, 2.38 and 1.94. The threshold came from five patient bone-marrow samples, and the switching analysis concerned responders. It is neither a universal TCE threshold nor a sufficient condition for every patient. No such validated tarlatamab maintenance margin is introduced here.
 
 ### A dimensionless molecule feasibility map {#12-a-dimensionless-molecule-feasibility-map}
 
 I separately define a hypothetical one-compartment bolus model. Normalized TDCC E90 is 1; functional TI is cytokine E50/TDCC E90. Its units are not convertible to tarlatamab mg. The model has no fitted clinical CRS likelihood.
 
-For dose D, volume scale V, interval τ and elimination k=ln2/half-life:
+For dose \(D\), volume scale \(V\), interval \(\tau\) and elimination \(k=\ln 2/t_{1/2}\) (\(t_{1/2}\): half-life):
 
 \[
 C_{max,ss}=\frac{D/V}{1-e^{-k\tau}},\quad
 C_{trough,ss}=C_{max,ss}e^{-k\tau},\quad C_{avg,ss}=\frac{D}{Vk\tau}.
 \]
 
-I use 160 grid actions: normalized doses 1/2/4/8; intervals 3/7/14/21/28 days; priming fractions 0.03/0.1/0.3/0.5; and one/two priming administrations separated by 7 days. Hypothetical immune stimulation is S(C)=C/(cytokine E50+C), attenuated at rechallenge by exp(−γH). P50=0.3, γ=2 and history half-life=10 days are assumed. Peak residual drug and each previous priming administration are included; the worst early stimulation score is retained.
+I use 160 grid actions: normalized doses 1/2/4/8; intervals 3/7/14/21/28 days; priming fractions 0.03/0.1/0.3/0.5; and one/two priming administrations separated by 7 days. Hypothetical immune stimulation is \(S(C)=\dfrac{C}{E_{50,\mathrm{cytokine}}+C}\), attenuated at rechallenge by exp(−γH). \(P_{50} = 0.3\), \(\gamma = 2\) and history half-life = 10 days are assumed. Peak residual drug and each previous priming administration are included; the worst early stimulation score is retained.
 
-For the feasibility map in Figure 9, across TI=1–100 and half-life=1–21 days, each condition uses 500 virtual subjects with log-SDs 0.35 for half-life and 0.30 for volume. A grid action is called feasible only if at least 90% have trough/E90>1, at least 80% have early stimulation below the stated limit, and at least 80% meet the priming-response limit. These are illustrative constraints.
+For the feasibility map in Figure 9, across \(\mathrm{TI} = 1\text{–}100\) and half-life = 1–21 days, each condition uses 500 virtual subjects with log-SDs 0.35 for half-life and 0.30 for volume. A grid action is called feasible only if at least 90% have \(\text{trough}/E_{90} > 1\), at least 80% have early stimulation below the stated limit, and at least 80% meet the priming-response limit. These are illustrative constraints.
 
 ![Hypothetical molecule feasibility under three constraint sets.](shared/tcell-engager-decision-framework/figures/08-feasibility.png)
 
@@ -231,18 +231,18 @@ For the feasibility map in Figure 9, across TI=1–100 and half-life=1–21 days
 
 The purpose of an assay is to change or stabilize a defined decision. I therefore evaluate expected utility, rather than labeling a reduction in parameter variance as value of information.
 
-For normalized efficacy score E, stimulation score S, priming index P, maintenance margin M, number of priming administrations N and interval τ:
+For normalized efficacy score \(E\), stimulation score \(S\), priming index \(P\), maintenance margin \(M\), number of priming administrations \(N\) and interval \(\tau\):
 
 \[
 U=E-w_S S-w_P\max(0.8-P,0)
 -w_M\frac{\max(1-M,0)}{1+\max(1-M,0)}-0.02N-0.02(7/\tau).
 \]
 
-Here E=Cavg/(Cavg+E90/9), including an assumed target-density multiplier. All weights are dimensionless preferences, not health utilities. I evaluate (wS,wP,wM)=(1,1,0.3), (2,1,0.3), and (1,2,0.6).
+Here \(E = C_{\mathrm{avg}}/(C_{\mathrm{avg}} + E_{90}/9)\), including an assumed target-density multiplier. All weights are dimensionless preferences, not health utilities. I evaluate (wS,wP,wM)=(1,1,0.3), (2,1,0.3), and (1,2,0.6).
 
 Eight independent lognormal uncertainties are assigned to half-life, TDCC E90, cytokine E50, priming P50, history half-life, history strength, target-density factor and volume scale. Their assumed medians/log-SDs are in `data/generic-assumptions.json`. Independent training and test sets of 6,000 draws each prevent choosing and evaluating the same conditional decision on one sample.
 
-EVPI is estimated as E[maxa U(a,θ)]−E[U(a0,θ)]. Partial information uses 12 bins of one parameter or its noisy log-measurement, selects an action in each training bin and evaluates that action out-of-sample. I report this as **binned EVPPI/EVSI approximation**, not exact posterior integration. Assay log-error SDs 0.15 and 0.40 are hypothetical.
+EVPI is estimated as \(E[\max_a U(a,\theta)]-E[U(a_0,\theta)]\). Partial information uses 12 bins of one parameter or its noisy log-measurement, selects an action in each training bin and evaluates that action out-of-sample. I report this as **binned EVPPI/EVSI approximation**, not exact posterior integration. Assay log-error SDs 0.15 and 0.40 are hypothetical.
 
 ![Approximate measurement value under three utility scenarios.](shared/tcell-engager-decision-framework/figures/09-information-value.png)
 
@@ -263,11 +263,11 @@ Tumor-growth/kill measurements are not given a numeric information-value rank: t
 
 ### PK and cytokine sampling designs {#14-pk-and-cytokine-sampling-designs}
 
-I calculate local Fisher information for log(CL,Vc,Q,Vp), with assumed independent log-concentration error SD 0.30. Concentrations follow 1→10→10 mg at days 0/7/14; the residual SD is an **assumed design value**, not the FDA's reported residual SD. Information is per subject and excludes BLQ, random effects, dropout and between-occasion variation. Pre-dose zero concentrations contribute no log-information.
+I calculate local Fisher information for \(\log(\mathrm{CL},\ V_c,\ Q,\ V_p)\), with assumed independent log-concentration error SD 0.30. Concentrations follow 1→10→10 mg at days 0/7/14; the residual SD is an **assumed design value**, not the FDA's reported residual SD. Information is per subject and excludes BLQ, random effects, dropout and between-occasion variation. Pre-dose zero concentrations contribute no log-information.
 
 **Table 7. Local PK sampling information**
 
-| Design | Postdose sampling times | Reference SE log(CL) |
+| Design | Postdose sampling times | Reference SE \(\log(\mathrm{CL})\) |
 | --- | --- | ---: |
 | Sparse early | 1/6/24 h, day 7 | 85.16 |
 | Intermediate early | 1/4/8/24/48 h, day 7 | 12.49 |
@@ -275,13 +275,13 @@ I calculate local Fisher information for log(CL,Vc,Q,Vp), with assumed independe
 | Sparse + late | Sparse plus days 14 and 28 | 0.324 |
 | Dense + late | Dense plus days 14 and 28 | 0.278 |
 
-For the designs in Figure 11 and Table 7, day-7 and day-14 samples are before their infusions. Extremely large early-design values indicate ill-conditioning; the local approximation is not a usable precision forecast in that range. Fixing Q and Vp would give an artificially easier problem. CL multipliers 0.5 and 3.33 are also tested; these alter terminal half-life through the two-compartment system and are not literal half-life multipliers.
+For the designs in Figure 11 and Table 7, day-7 and day-14 samples are before their infusions. Extremely large early-design values indicate ill-conditioning; the local approximation is not a usable precision forecast in that range. Fixing \(Q\) and \(V_p\) would give an artificially easier problem. CL multipliers 0.5 and 3.33 are also tested; these alter terminal half-life through the two-compartment system and are not literal half-life multipliers.
 
 ![Sampling information and hypothetical cytokine-peak capture.](shared/tcell-engager-decision-framework/figures/10-sampling.png)
 
-**Figure 11.** Left: log(CL) SE under three CL conditions; early sample density alone is insufficient. Right: peak capture in an assumed cytokine scenario, not observed clinical kinetics.
+**Figure 11.** Left: \(\log(\mathrm{CL})\) SE under three CL conditions; early sample density alone is insufficient. Right: peak capture in an assumed cytokine scenario, not observed clinical kinetics.
 
-For cytokines, I assume peak time uniformly distributed from 2–12 h and response exp{−0.5[log(t/tpeak)/0.6]²}, with no measurement error. Capturing at least 80% of the true peak occurs in 49.2% of simulations for 0/6/24 h, 89.6% for 0/2/6/12/24 h and 100% for 0/2/4/6/12/24 h. The last value follows the smooth assumed peak shapes and timing range; it does not guarantee clinical peak capture. Kinetic and assay noise sensitivity is required before using a real sampling recommendation.
+For cytokines, I assume peak time uniformly distributed from 2–12 h and response \(\exp\{-0.5\,[\log(t/t_{\mathrm{peak}})/0.6]^2\}\), with no measurement error. Capturing at least 80% of the true peak occurs in 49.2% of simulations for 0/6/24 h, 89.6% for 0/2/6/12/24 h and 100% for 0/2/4/6/12/24 h. The last value follows the smooth assumed peak shapes and timing range; it does not guarantee clinical peak capture. Kinetic and assay noise sensitivity is required before using a real sampling recommendation.
 
 ## Discussion {#article-discussion}
 
@@ -318,7 +318,7 @@ Replacing PK alone is insufficient. Cytokine potency, target density, tissue dis
 | --- | --- | --- |
 | Two-compartment reference implementation is internally consistent | Robust mathematical check | Independent solution, integration and accumulation checks |
 | Label population exposure is completely recovered | Unsupported | Steady trough mean remains approximately 40% high |
-| Formal Emax saturates over increasing exposure | Reconstructed, conditional on source model | Parameters verified in [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) |
+| Formal \(E_{\max}\) saturates over increasing exposure | Reconstructed, conditional on source model | Parameters verified in [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) |
 | One positive monotone exposure term fits the CRS ordering | Unsupported under tested assumptions | Category/history terms or a negative slope fit better |
 | Clinical biological adaptation is established | Unsupported | Sparse overlapping aggregates and unmeasured period changes |
 | Equal dose intensity preserves average, not waveform | Robust within the linear PK structure | Analytical identity and paired simulation |

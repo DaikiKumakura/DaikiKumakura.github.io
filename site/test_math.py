@@ -43,6 +43,30 @@ class MathRenderingTests(unittest.TestCase):
             self.assertIn('alt="Loss for R≥2 and R&lt;2"', rendered)
             self.assertEqual(rendered.count('class="math"'), 1)
 
+    def test_math_in_heading_reaches_the_contents_list_and_a_plain_id(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            folder = Path(temporary)
+            (folder / 'en.md').write_text(r'## Trough and \(C_{\max}\) at \(b < 0.5\)' + '\n\ntext\n', encoding='utf-8')
+            rendered, toc = build.render_body({'folder': folder, 'meta': {'math': True}}, 'en')
+            self.assertIn('id="trough-and-cmax-at-b-05"', rendered)
+            self.assertIn(r'<span class="math">\(C_{\max}\)</span>', toc)
+            self.assertIn('href="#trough-and-cmax-at-b-05"', toc)
+            self.assertNotIn('PLACEHOLDER', (rendered + toc).upper())
+
+    def test_plain_text_of_tex(self):
+        for tex, plain in {r'\(\mathrm{EC}_{50}\)': 'EC50', r'\(C_{\max}\)': 'Cmax', r'\(10^{-3}\)': '10⁻³', r'\(1{,}157 \times 2\)': '1,157 ×2',
+                           r'\(\gamma \ge 0.5\)': 'γ≥0.5', r'\[\dfrac{a}{b}\]': 'a/b', '$k_a$': 'ka'}.items():
+            self.assertEqual(build.tex_plain(tex), plain)
+
+    def test_summary_terms_are_typeset_and_the_rest_is_escaped(self):
+        self.assertEqual(str(build.typeset('Cmax <b> Cmaxx', {'Cmax': r'C_{\max}'})), r'<span class="math">\(C_{\max}\)</span> &lt;b&gt; Cmaxx')
+        self.assertEqual(str(build.typeset('a < b', None)), 'a &lt; b')
+
+    def test_every_article_has_balanced_math_delimiters(self):
+        for path in (build.BASE / 'content/articles').glob('*/*.md'):
+            text = re.sub(r'^```[\s\S]*?^```|`[^`\n]*`', '', path.read_text(encoding='utf-8'), flags=re.M)
+            self.assertEqual(text.count(r'\('), text.count(r'\)'), path)
+
     def test_template_uses_single_runtime_backslash(self):
         template = (build.BASE / 'templates/base.html').read_text(encoding='utf-8')
         self.assertIn(r"inlineMath:[['\\(','\\)']]", template)

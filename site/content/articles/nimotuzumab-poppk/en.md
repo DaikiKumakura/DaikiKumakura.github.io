@@ -34,7 +34,7 @@ Table 1 gives the corresponding comparison.
 | BLQ | No dedicated flag; whether unrecorded BLQ values exist cannot be determined |
 | Independent information | Not 321 rows but, first of all, 12 people; 3 independent subjects per dose |
 
-The log scale is consistent with `IPRED = log(conc)` in the official model example ([3](#ref-3)). DV = 0 in dosing rows is not mixed with concentration observations. The recorded dosing intervals were 93.0–312.6 h and were not rounded to the nominal 168 h for estimation.
+The log scale is consistent with `IPRED = log(conc)` in the official model example ([3](#ref-3)). \(\mathrm{DV} = 0\) in dosing rows is not mixed with concentration observations. The recorded dosing intervals were 93.0–312.6 h and were not rounded to the nominal 168 h for estimation.
 
 The earlier audit of the original paper recorded 443 concentration observations, but the distributed data contain 321, and there is no table mapping extraction or processing ([1](#ref-1), [2](#ref-2)). The analysis uses the 321 distributed observations; it cannot be described as reproducing the full data of the original study. Estimation used the recorded RATE, and replacing all infusions with 0.5 h was re-estimated as a separate sensitivity analysis.
 
@@ -54,7 +54,7 @@ M3 adds the following Michaelis–Menten term to central elimination in M2.
 -\frac{V_{\max}C}{K_m+C}.
 \]
 
-M1 omits Q and the peripheral compartment. In all three candidates, log-normal between-subject variability (IIV) was placed on CL and V1, with the covariance fixed at 0.
+M1 omits \(Q\) and the peripheral compartment. In all three candidates, log-normal between-subject variability (IIV) was placed on CL and \(V_1\), with the covariance fixed at 0.
 
 \[
 CL_i=CL_{\mathrm{pop}}\exp(\eta_{CL,i}),\quad
@@ -62,26 +62,26 @@ V_{1,i}=V_{1,\mathrm{pop}}\exp(\eta_{V,i}),\quad
 \eta_i\sim N(0,\Omega).
 \]
 
-The residual was additive error on log concentration.
+The residual was additive error on \(\log\,\mathrm{concentration}\).
 
 \[
 y_{ij}=\log\{C_i(t_{ij})+10^{-12}\}+\epsilon_{ij},\qquad
 \epsilon_{ij}\sim N(0,\sigma^2).
 \]
 
-Km in M3 is not the EGFR binding affinity or receptor occupancy, and it differs from the TMDD model in the official example. The nonlinear term here is a candidate structure for describing the PK curve and is not interpreted as identifying a biological mechanism.
+\(K_m\) in M3 is not the EGFR binding affinity or receptor occupancy, and it differs from the TMDD model in the official example. The nonlinear term here is a candidate structure for describing the PK curve and is not interpreted as identifying a biological mechanism.
 
 Estimation used R 4.5.1, `nlmixr2est` 7.1.0 and `rxode2` 5.1.8. In the reference estimation, SAEM was run from three starting points each, and M2/M3 were refined with FOCEi from three starting points each. Because differences due to the likelihood integration settings were detected, AIC was compared on the same data scale with independent adaptive Gauss–Hermite quadrature (25 points); the difference from 15 points was also saved. Diagnostic re-estimation used FOCEi with limits of 1000 outer / 300 inner iterations and ODE atol `1e-9` and rtol `1e-6` ([4](#ref-4)).
 
 ## Results {#article-results}
 
-The estimates of the selected candidate solutions are shown below. CL/Q are in L/h, V1/V2 in L, Vmax in mg/h and Km in µg/mL. **Values are on the natural scale after exponentiation.** sigma is the SD of log concentration, and omega is the variance of the log parameter.
+The estimates of the selected candidate solutions are shown below. CL/Q are in L/h, \(V_1/V_2\) in L, \(V_{\max}\) in mg/h and \(K_m\) in µg/mL. **Values are on the natural scale after exponentiation.** sigma is the SD of \(\log\,\mathrm{concentration}\), and omega is the variance of the log parameter.
 
 Table 2 gives the corresponding comparison.
 
 <span id="table-2"></span>Table 2. Candidate-model estimates
 
-| Model | CL | V1 | Q | V2 | Vmax | Km | sigma | omega_CL | omega_V1 |
+| Model | CL | \(V_1\) | \(Q\) | \(V_2\) | \(V_{\max}\) | \(K_m\) | sigma | omega_CL | omega_V1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | M1 | 0.008629 | 1.775 | — | — | — | — | 0.7459 | 0.2394 | 0.2786 |
 | M2 | 0.003797 | 1.47 | 0.004676 | 60.65 | — | — | 0.7035 | 0.8028 | 0.2611 |
@@ -148,7 +148,7 @@ Actual dosing times, rates and sampling times were kept, and 1000 datasets were 
 
 ![VPC by dose for the first and tenth doses](shared/nimotuzumab-poppk/a03/figures/03-vpc.png)
 
-**Figure 4.** Black is the observed median, colored lines are the median of the replicate simulations, and bands are the 90% simulation interval of the median in each bin. The vertical axis is log concentration and the horizontal axis is the upper edge of the bin, not the sampling times themselves. The 10th/50th/90th percentiles were saved in the full VPC output, but the figure shows only medians. The bands are neither the 90% interval of the between-subject distribution nor a confidence interval for parameters.
+**Figure 4.** Black is the observed median, colored lines are the median of the replicate simulations, and bands are the 90% simulation interval of the median in each bin. The vertical axis is \(\log\,\mathrm{concentration}\) and the horizontal axis is the upper edge of the bin, not the sampling times themselves. The 10th/50th/90th percentiles were saved in the full VPC output, but the figure shows only medians. The bands are neither the 90% interval of the between-subject distribution nor a confidence interval for parameters.
 
 With three subjects per dose, several observations in a bin do not add independent subjects. Medians are shifted for some doses and periods, and inclusion within a wide band alone does not guarantee fit. This is an uncorrected VPC by dose, not a prediction-corrected VPC.
 
@@ -175,13 +175,13 @@ No candidate reaches the prespecified 80% criterion, so 95% confidence intervals
 
 ![Finite grid search of nonlinear elimination parameters](shared/nimotuzumab-poppk/a03/figures/07-profile.png)
 
-**Figure 6.** Km or Vmax was fixed at 1/64 to 64 times the candidate solution (7 points), and the remaining parameters were re-estimated. The vertical axis is the difference from the reference diagnostic FOCEi objective function. This is a finite grid search, not the independent-quadrature curve used for AIC and not a formal profile confidence interval. Points with convergence warnings are shown as open symbols rather than hidden. The curve is not taken as a smooth true profile, and the boundedness of an interval is not asserted.
+**Figure 6.** \(K_m\) or \(V_{\max}\) was fixed at 1/64 to 64 times the candidate solution (7 points), and the remaining parameters were re-estimated. The vertical axis is the difference from the reference diagnostic FOCEi objective function. This is a finite grid search, not the independent-quadrature curve used for AIC and not a formal profile confidence interval. Points with convergence warnings are shown as open symbols rather than hidden. The curve is not taken as a smooth true profile, and the boundedness of an interval is not asserted.
 
 ### The same ranking of dosing conditions does not mean the same numbers {#the-same-ranking-of-dosing-conditions-does-not-mean-the-same-numbers}
 
 Estimation used the actual dosing history. For the comparison simulations, conditions were standardized: 50 / 100 / 200 / 400 mg, a 168 h interval, a 0.5 h infusion and 10 doses. Fixed effects were set to the candidate solutions, and 10,000 people following each model's Omega were generated from the same standard normal random numbers. **Within each model, this is a paired comparison giving every condition to the same virtual individuals.** Using the same random numbers across models does not guarantee the same biological individual differences in the same real patient.
 
-From the concentrations, AUC, Cmax, Ctrough and Cavg were calculated for the first dose (0–168 h) and the tenth dose (1512–1680 h). The tenth dose is not called steady state. Cmax is the maximum on an evaluation grid that includes the end of infusion, and AUC is a numerical integral. Residual error was not added to exposure simulations that show IIV.
+From the concentrations, AUC, \(C_{\max}\), \(C_{\mathrm{trough}}\) and \(C_{\mathrm{avg}}\) were calculated for the first dose (0–168 h) and the tenth dose (1512–1680 h). The tenth dose is not called steady state. \(C_{\max}\) is the maximum on an evaluation grid that includes the end of infusion, and AUC is a numerical integral. Residual error was not added to exposure simulations that show IIV.
 
 The table gives the 10th/50th/90th percentiles of tenth-dose AUC (µg·h/mL) and the median of each virtual individual's ratio to the 200 mg condition. "The ratio of medians" and "the median of individual ratios" are distinguished.
 
@@ -191,18 +191,18 @@ Table 7 gives the corresponding comparison.
 
 | model | amount_mg | p10 | median | p90 | Paired median ratio vs 200 mg |
 | --- | --- | --- | --- | --- | --- |
-| M1 | 50 | 3102 | 5781 | 1.046e+04 | 0.25 |
-| M1 | 100 | 6205 | 1.156e+04 | 2.092e+04 | 0.5 |
-| M1 | 200 | 1.241e+04 | 2.312e+04 | 4.184e+04 | 1 |
-| M1 | 400 | 2.482e+04 | 4.625e+04 | 8.369e+04 | 2 |
+| M1 | 50 | 3102 | 5781 | \(1.046 \times 10^{4}\) | 0.25 |
+| M1 | 100 | 6205 | \(1.156 \times 10^{4}\) | \(2.092 \times 10^{4}\) | 0.5 |
+| M1 | 200 | \(1.241 \times 10^{4}\) | \(2.312 \times 10^{4}\) | \(4.184 \times 10^{4}\) | 1 |
+| M1 | 400 | \(2.482 \times 10^{4}\) | \(4.625 \times 10^{4}\) | \(8.369 \times 10^{4}\) | 2 |
 | M2 | 50 | 3107 | 6213 | 9010 | 0.25 |
-| M2 | 100 | 6213 | 1.243e+04 | 1.802e+04 | 0.5 |
-| M2 | 200 | 1.243e+04 | 2.485e+04 | 3.604e+04 | 1 |
-| M2 | 400 | 2.485e+04 | 4.97e+04 | 7.208e+04 | 2 |
+| M2 | 100 | 6213 | \(1.243 \times 10^{4}\) | \(1.802 \times 10^{4}\) | 0.5 |
+| M2 | 200 | \(1.243 \times 10^{4}\) | \(2.485 \times 10^{4}\) | \(3.604 \times 10^{4}\) | 1 |
+| M2 | 400 | \(2.485 \times 10^{4}\) | \(4.97 \times 10^{4}\) | \(7.208 \times 10^{4}\) | 2 |
 | M3 | 50 | 2891 | 5905 | 7086 | 0.2141 |
-| M3 | 100 | 5879 | 1.248e+04 | 1.534e+04 | 0.4524 |
-| M3 | 200 | 1.212e+04 | 2.758e+04 | 3.563e+04 | 1 |
-| M3 | 400 | 2.541e+04 | 6.497e+04 | 9.158e+04 | 2.351 |
+| M3 | 100 | 5879 | \(1.248 \times 10^{4}\) | \(1.534 \times 10^{4}\) | 0.4524 |
+| M3 | 200 | \(1.212 \times 10^{4}\) | \(2.758 \times 10^{4}\) | \(3.563 \times 10^{4}\) | 1 |
+| M3 | 400 | \(2.541 \times 10^{4}\) | \(6.497 \times 10^{4}\) | \(9.158 \times 10^{4}\) | 2.351 |
 
 ![Absolute tenth-dose exposure and paired dose ratios](shared/nimotuzumab-poppk/a03/figures/04-dose-exposure.png)
 
@@ -210,13 +210,13 @@ Table 7 gives the corresponding comparison.
 
 In M1/M2, linearity makes the 400 mg to 200 mg AUC ratio exactly 2. The paired median for M3 was about 2.35. This difference in ratio exceeds the prespecified 10% criterion. On the other hand, M3 retains problems with identification of the nonlinear term and stability of re-estimation. It therefore cannot be concluded either that "2.35 is the correct dose ratio" or that "the linear 2 is enough". The comparison establishes how much the estimated exposure ratio depends on the model structure.
 
-Ten doses of 200 mg at intervals of 144 / 168 / 192 h were also compared. The total dose is the same but the total duration differs, so Cavg over the tenth interval is compared in addition to AUC. Higher concentrations with shorter intervals are not to be read as a safety or efficacy advantage.
+Ten doses of 200 mg at intervals of 144 / 168 / 192 h were also compared. The total dose is the same but the total duration differs, so \(C_{\mathrm{avg}}\) over the tenth interval is compared in addition to AUC. Higher concentrations with shorter intervals are not to be read as a safety or efficacy advantage.
 
 ![Dosing interval and tenth-dose average concentration](shared/nimotuzumab-poppk/a03/figures/05-interval-exposure.png)
 
 **Figure 8.** Median and 10th–90th percentiles from the IIV of each candidate solution. The length of the tenth interval itself differs by condition. Uncertainty in the fixed-effect estimates is not included in the bands.
 
-With the same parameters, changing a 0.5 h infusion to 1 h changed the median within-individual change in first-dose Cmax by about −0.1% to −0.2% in all three models. This is a comparison in which "only the infusion was changed with the same pharmacokinetics", which differs from the input-history sensitivity below.
+With the same parameters, changing a 0.5 h infusion to 1 h changed the median within-individual change in first-dose \(C_{\max}\) by about −0.1% to −0.2% in all three models. This is a comparison in which "only the infusion was changed with the same pharmacokinetics", which differs from the input-history sensitivity below.
 
 ### What happens when the input-history and body-weight assumptions change {#what-happens-when-the-input-history-and-body-weight-assumptions-change}
 
@@ -228,16 +228,16 @@ Table 8 gives the corresponding comparison.
 
 | model | endpoint | minimum | maximum | screen_pass_folds |
 | --- | --- | --- | --- | --- |
-| M1 | typical_AUC200 | 2.126e+04 | 2.513e+04 | 5 |
+| M1 | typical_AUC200 | \(2.126 \times 10^{4}\) | \(2.513 \times 10^{4}\) | 5 |
 | M1 | typical_ratio400_200 | 2 | 2 | 5 |
-| M2 | typical_AUC200 | 2.342e+04 | 2.723e+04 | 0 |
+| M2 | typical_AUC200 | \(2.342 \times 10^{4}\) | \(2.723 \times 10^{4}\) | 0 |
 | M2 | typical_ratio400_200 | 2 | 2 | 0 |
-| M3 | typical_AUC200 | 2.558e+04 | 3.113e+04 | 1 |
+| M3 | typical_AUC200 | \(2.558 \times 10^{4}\) | \(3.113 \times 10^{4}\) | 1 |
 | M3 | typical_ratio400_200 | 2.187 | 2.466 | 1 |
 
-The M3 dose ratio stayed at about 2.19–2.47 when subjects were left out one at a time, different from the linear value of 2. However, only 1 of the 12 M3 solutions passed the convergence screen. This is kept as a sensitivity check of whether a single subject changes the result, not as a robust population prediction. The leave-one-out Km/Vmax solutions were saved in a separate CSV.
+The M3 dose ratio stayed at about 2.19–2.47 when subjects were left out one at a time, different from the linear value of 2. However, only 1 of the 12 M3 solutions passed the convergence screen. This is kept as a sensitivity check of whether a single subject changes the result, not as a robust population prediction. The leave-one-out \(K_m/V_{\max}\) solutions were saved in a separate CSV.
 
-A re-estimation replacing all recorded infusions with 0.5 h, and a re-estimation with fixed allometry using baseline body weight (CL exponent 0.75, V1 exponent 1, reference 70 kg), were saved separately from the original candidates. The exponents were not estimated. The table gives the typical-individual tenth-dose AUC for 200 mg weekly, 10 doses, 0.5 h infusion, for each re-estimated solution. Allometry is compared at 70 kg.
+A re-estimation replacing all recorded infusions with 0.5 h, and a re-estimation with fixed allometry using baseline body weight (CL exponent 0.75, \(V_1\) exponent 1, reference 70 kg), were saved separately from the original candidates. The exponents were not estimated. The table gives the typical-individual tenth-dose AUC for 200 mg weekly, 10 doses, 0.5 h infusion, for each re-estimated solution. Allometry is compared at 70 kg.
 
 Table 9 gives the corresponding comparison.
 
@@ -245,16 +245,16 @@ Table 9 gives the corresponding comparison.
 
 | group | allometry-fixed | baseline | infusion-0.5h | infusion-0.5h / baseline | allometry-fixed / baseline |
 | --- | --- | --- | --- | --- | --- |
-| M1 | 2.164e+04 | 2.299e+04 | 2.293e+04 | 0.9973 | 0.9412 |
-| M2 | 2.406e+04 | 2.483e+04 | 2.499e+04 | 1.007 | 0.9693 |
-| M3 | 2.759e+04 | 2.751e+04 | 2.797e+04 | 1.017 | 1.003 |
-| nlminb-M1 | 2.159e+04 | 2.317e+04 | 2.28e+04 | 0.9839 | 0.9319 |
+| M1 | \(2.164 \times 10^{4}\) | \(2.299 \times 10^{4}\) | \(2.293 \times 10^{4}\) | 0.9973 | 0.9412 |
+| M2 | \(2.406 \times 10^{4}\) | \(2.483 \times 10^{4}\) | \(2.499 \times 10^{4}\) | 1.007 | 0.9693 |
+| M3 | \(2.759 \times 10^{4}\) | \(2.751 \times 10^{4}\) | \(2.797 \times 10^{4}\) | 1.017 | 1.003 |
+| nlminb-M1 | \(2.159 \times 10^{4}\) | \(2.317 \times 10^{4}\) | \(2.28 \times 10^{4}\) | 0.9839 | 0.9319 |
 
 Because convergence warnings also remain for each sensitivity re-estimation, the differences are not treated as proof of a robust covariate effect or of the correct infusion duration. In addition, exposure including body weight and IIV was calculated for 10,000 people with recorded baseline weights resampled with replacement (`allometry-exposure.csv`). This is a sensitivity analysis conditional on the weight distribution of the 12 observed people, not the distribution of a general patient population. It does not claim to have synthesized the joint distribution of unknown patient characteristics.
 
 ### What numerical checks confirmed {#what-numerical-checks-confirmed}
 
-An independent Python implementation (analytical transitions for the linear models, DOP853 for M3) was compared with the R predictions for nine estimated solutions covering the reference, infusion sensitivity and allometry. The maximum difference in log prediction was 3.3e-06. Changing the integration grid from 337 to 673 points changed AUC by at most 3.6e-07 in relative terms (a cohort of 32 people with the same random numbers). It was also confirmed that the paired dose ratios for M1/M2 match the theoretical linear values, that LOSO covered 36 subject folds and 963 observation evaluations, and that the exposure table has 168 rows.
+An independent Python implementation (analytical transitions for the linear models, DOP853 for M3) was compared with the R predictions for nine estimated solutions covering the reference, infusion sensitivity and allometry. The maximum difference in log prediction was \(3.3 \times 10^{-6}\). Changing the integration grid from 337 to 673 points changed AUC by at most \(3.6 \times 10^{-7}\) in relative terms (a cohort of 32 people with the same random numbers). It was also confirmed that the paired dose ratios for M1/M2 match the theoretical linear values, that LOSO covered 36 subject folds and 963 observation evaluations, and that the exposure table has 168 rows.
 
 These are checks of the implementation and numerical integration. They do not resolve the provenance of the data, the convergence of estimation, or the biological validity of the model.
 

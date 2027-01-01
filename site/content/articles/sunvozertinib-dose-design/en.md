@@ -33,7 +33,7 @@ The approved reference is 200 mg once daily with food ([1](#ref-1)). BID extrapo
 
 | Source | Information | Role |
 | --- | --- | --- |
-| [Wang et al. 2022, Supplementary Table S6](https://doi.org/10.1158/2159-8290.CD-21-1615) ([3](#ref-3)) | Geometric-mean AUC/Cmax, CV and n for five groups from 50–400 mg | Estimate parameters from aggregate measurements |
+| [Wang et al. 2022, Supplementary Table S6](https://doi.org/10.1158/2159-8290.CD-21-1615) ([3](#ref-3)) | Geometric-mean \(\mathrm{AUC}/C_{\max}\), CV and n for five groups from 50–400 mg | Estimate parameters from aggregate measurements |
 | FDA PopPK tables ([4](#ref-4)) | Apparent CL/volumes, absorption, presystemic metabolism and covariance | Parent-drug implementation and virtual individuals |
 | WU-KONG1B dose comparison ([4](#ref-4), [5](#ref-5)) | Responses in randomized efficacy-evaluable groups | Dose-group response probabilities |
 | FDA 120-day safety update, [Table 62](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219839Orig1s000MultidisciplineR.pdf) ([4](#ref-4)) | Grade 3–4 diarrhea in all-treated 200/300 mg groups | Descriptive safety comparison |
@@ -42,7 +42,7 @@ Table S6 labels its values preliminary, unvalidated and subject to change. They 
 
 **Table 3. Early-study aggregate PK**
 
-| Daily dose, mg | n | AUCτ, ng·h/mL | Cmax, ng/mL |
+| Daily dose, mg | \(n\) | \(\mathrm{AUC}_{\tau}\), ng·h/mL | \(C_{\max}\), ng/mL |
 | --- | ---: | ---: | ---: |
 | 50 | 5 | 1271 | 68.42 |
 | 100 | 7 | 4371 | 252.1 |
@@ -56,7 +56,7 @@ Values are geometric means at Cycle 2 Day 1. Sample sizes refer to each summary 
 
 ### Dose–exposure relationships {#_3}
 
-For AUC and Cmax separately, fit
+For AUC and \(C_{\max}\) separately, fit
 
 \[
 Y(D)=a\left(\frac{D}{200}\right)^b
@@ -76,7 +76,7 @@ Weighted least squares uses assumptions about CV, lognormality and independent g
 
 **Table 4. Power-model estimates**
 
-| Endpoint | Coefficient a at 200 mg | Exponent b | Approximate 95% interval for b |
+| Endpoint | Coefficient a at 200 mg | Exponent \(b\) | Approximate 95% interval for \(b\) |
 | --- | ---: | ---: | --- |
 | AUC | 6897.9 | 1.143 | 0.974–1.313 |
 | CMAX | 397.5 | 1.144 | 0.963–1.326 |
@@ -85,7 +85,7 @@ Weighted least squares uses assumptions about CV, lognormality and independent g
 
 **Figure 1. Aggregate PK and fitted power models.** Error bars are approximate intervals derived from group CV and n.
 
-Removing the 50 mg group changes exponents to 0.930 for AUC and 0.896 for Cmax, indicating substantial influence. Both main estimates exceed one but their intervals include one. This table neither rejects dose proportionality nor identifies a nonlinear mechanism. Coefficient a has AUC units ng·h/mL and Cmax units ng/mL.
+Removing the 50 mg group changes exponents to 0.930 for AUC and 0.896 for \(C_{\max}\), indicating substantial influence. Both main estimates exceed one but their intervals include one. This table neither rejects dose proportionality nor identifies a nonlinear mechanism. Coefficient a has AUC units ng·h/mL and \(C_{\max}\) units ng/mL.
 
 Individual CL, volumes and absorption rates were not identified from these means. Instead, estimates assess compatibility of early summaries with the published dose-proportional assumption. Unweighted and leave-one-group-out fits are retained in CSVs.
 
@@ -146,17 +146,17 @@ With absorption amounts \(A_{T1},A_{T2}\) and central/peripheral amounts \(A_c,A
 \dot A_p=Q(C_c-C_p),\quad C_c=A_c/V_c,\quad C_p=A_p/V_p
 \]
 
-CL and volumes are apparent coefficients; absolute F was not independently identified. \(f_{pre}=0.125\) represents the presystemic branch to metabolite, not absolute bioavailability. Each dose enters \(A_{T1}\).
+CL and volumes are apparent coefficients; absolute \(F\) was not independently identified. \(f_{pre}=0.125\) represents the presystemic branch to metabolite, not absolute bioavailability. Each dose enters \(A_{T1}\).
 
 **Table 6. Reference parent-drug parameters**
 
 | Parameter | Value |
 | --- | ---: |
-| CL/F | 22.1 L/h |
-| Central Vc/F | 954 L |
-| Peripheral Vp/F | 569 L |
-| Q/F | 15.0 L/h |
-| ka | 1.53 h⁻¹ |
+| \(\mathrm{CL}/F\) | 22.1 L/h |
+| Central \(V_c/F\) | 954 L |
+| Peripheral \(V_p/F\) | 569 L |
+| \(Q/F\) | 15.0 L/h |
+| \(k_a\) | 1.53 h⁻¹ |
 | Presystemic branch fpre | 0.125 |
 
 Reference is a 65.7 kg cancer patient without healthy-volunteer factors. Weight and background joint distributions were not invented to reconstruct the trial population.
@@ -177,7 +177,7 @@ Reference is a 65.7 kg cancer patient without healthy-volunteer factors. Weight 
 \end{pmatrix}
 \]
 
-Published CL–Vc covariance is preserved; unreported covariance with ka is set to zero as a condition. Residual error is not added to true-exposure variability. A fixed seed creates 4,096 individuals with shared \(\eta_i\) across schedules. They are conditional virtual individuals, not resampled trial participants.
+Published CL–Vc covariance is preserved; unreported covariance with \(k_a\) is set to zero as a condition. Residual error is not added to true-exposure variability. A fixed seed creates 4,096 individuals with shared \(\eta_i\) across schedules. They are conditional virtual individuals, not resampled trial participants.
 
 ### Common 24-hour exposure comparisons {#24}
 
@@ -185,7 +185,7 @@ Schedules are 200, 250 and 300 mg QD and 100 and 150 mg BID. Periodic steady sta
 
 **Table 7. Conditional exposure distributions**
 
-| Schedule | Median AUC24 [5th–95th percentiles] | Median Cmax [5th–95th percentiles] | Median trough [5th–95th percentiles] |
+| Schedule | Median \(\mathrm{AUC}_{24}\) [5th–95th percentiles] | Median \(C_{\max}\) [5th–95th percentiles] | Median trough [5th–95th percentiles] |
 | --- | --- | --- | --- |
 | 200 QD | 7947 [4339–14142] | 410 [217–763] | 257 [138–471] |
 | 250 QD | 9933 [5424–17678] | 513 [271–954] | 321 [173–589] |
@@ -199,7 +199,7 @@ AUC units are ng·h/mL and concentration units ng/mL. These reflect variability 
 
 **Figure 3. Conditional regimen comparisons.** Paired-ratio ranges are 5th–95th percentiles across virtual individuals, not credible intervals for estimated parameters.
 
-The paired Cmax ratio has median 0.887 and percentiles 0.798–0.940; the trough ratio has median 1.143 and percentiles 1.073–1.261. The effect of splitting the daily dose therefore varies between individuals. Under linearity, 250 and 300 mg QD multiply every metric from 200 mg QD by 1.25 and 1.50.
+The paired \(C_{\max}\) ratio has median 0.887 and percentiles 0.798–0.940; the trough ratio has median 1.143 and percentiles 1.073–1.261. The effect of splitting the daily dose therefore varies between individuals. Under linearity, 250 and 300 mg QD multiply every metric from 200 mg QD by 1.25 and 1.50.
 
 At steady state with linear elimination and an unchanged absorption branch,
 
@@ -211,7 +211,7 @@ Equal daily doses therefore imply equal AUC structurally. The informative questi
 
 Fixed effects were also varied individually to published 95% CI bounds. Without joint covariance-based sampling, these ranges are not 95% predictive intervals. Paired peak ratios were 0.878–0.890 and trough ratios 1.136–1.152.
 
-A structural control distinguished a dosing depot plus two transit states. One variant retained ka; the other multiplied it by 1.5 to preserve mean absorption time. These unestimated controls examine interpretation of a public description, not validated bounds.
+A structural control distinguished a dosing depot plus two transit states. One variant retained \(k_a\); the other multiplied it by 1.5 to preserve mean absorption time. These unestimated controls examine interpretation of a public description, not validated bounds.
 
 **Table 8. Alternative absorption-state controls**
 
@@ -220,11 +220,11 @@ A structural control distinguished a dosing depot plus two transit states. One v
 | 3steps_same_ka | 0.890 | 0.801–0.942 |
 | 3steps_same_mean_absorption | 0.883 | 0.794–0.937 |
 
-Both use the same η for 4,096 individuals. Until absorption structure and ka correspondence are established, these ratios are not exact reproductions of the original model.
+Both use the same \(\eta\) for 4,096 individuals. Until absorption structure and \(k_a\) correspondence are established, these ratios are not exact reproductions of the original model.
 
 **Table 9. Absolute exposure scale comparison**
 
-| Dose | Reconstructed reference AUC24 | Early-study geometric-mean AUCτ | Simple ratio |
+| Dose | Reconstructed reference \(\mathrm{AUC}_{24}\) | Early-study geometric-mean \(\mathrm{AUC}_{\tau}\) | Simple ratio |
 | --- | ---: | ---: | ---: |
 | 200 mg | 7919 | 6817 | 1.16 |
 | 300 mg | 11878 | 9131 | 1.30 |
@@ -233,13 +233,13 @@ Units are ng·h/mL. Fixed-weight reference predictions and different early-study
 
 ### Numerical checks {#_6}
 
-Matrix-exponential and independent ODE AUCs differed relatively by 4e-12; maximum periodic-state error was 1.4e-09 µg. Refining peak sampling gave relative difference 2.9e-05 at reference. Among 48 conditions selected from virtual absorption-rate and other extremes, maximum grid difference was 0.00067. Nine tests covered mass balance, equal-dose AUC, linearity, positive-definite covariance, random reproducibility and recovery of a known exponent.
+Matrix-exponential and independent ODE AUCs differed relatively by \(4 \times 10^{-12}\); maximum periodic-state error was \(1.4 \times 10^{-9}\) µg. Refining peak sampling gave relative difference \(2.9 \times 10^{-5}\) at reference. Among 48 conditions selected from virtual absorption-rate and other extremes, maximum grid difference was 0.00067. Nine tests covered mass balance, equal-dose AUC, linearity, positive-definite covariance, random reproducibility and recovery of a known exponent.
 
 These check the independent numerical implementation, not original-code reproduction or clinical validity.
 
 ## Discussion {#_5}
 
-FDA's efficacy E–R analysis detected no significant time-average-exposure/ORR relationship over 200–300 mg QD. That does not guarantee unchanged efficacy under an untested regimen. Safety endpoints use AUC or average exposure depending on the event; a Cmax reduction cannot be substituted directly for a diarrhea-risk reduction ([4](#ref-4)).
+FDA's efficacy E–R analysis detected no significant time-average-exposure/ORR relationship over 200–300 mg QD. That does not guarantee unchanged efficacy under an untested regimen. Safety endpoints use AUC or average exposure depending on the event; a \(C_{\max}\) reduction cannot be substituted directly for a diarrhea-risk reduction ([4](#ref-4)).
 
 Group ORR and diarrhea rates were not regressed on group-mean AUC to create an individual E–R model. Group-level relationships need not represent individual exposure–response, and two doses cannot adequately test curve shape.
 

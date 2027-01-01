@@ -19,7 +19,7 @@ On 102 perturbations from a public dataset by Norman et al., I computed discrimi
 ### Metric definitions
 
 - **Effect:** the mean expression of perturbed cells minus the mean expression of control cells, per gene.
-- **Discrimination (PDS):** for each perturbation, the rank of the correct reference among all perturbations' real effects when ordered by closeness to the predicted effect. A value of 1 means closest and 0.5 means no discrimination. Distance is cosine distance, and rank is converted as 1 − (rank ÷ (number of perturbations − 1)). Ties receive the mid-rank.
+- **Discrimination (PDS):** for each perturbation, the rank of the correct reference among all perturbations' real effects when ordered by closeness to the predicted effect. A value of 1 means closest and 0.5 means no discrimination. Distance is cosine distance, and rank is converted as \(1 - \dfrac{\text{rank}}{\text{number of perturbations} - 1}\). Ties receive the mid-rank.
 - **Alignment:** cosine similarity between the predicted and real effects. A value of 1 is the same direction, and 0 means the two effect vectors are orthogonal.
 - **Target-gene exclusion:** cell-eval2 is a reimplementation of Arc Institute's cell-eval ([3](#ref-3)). The bundled AUTHORS file indicates that the maintainer is affiliated with Arc Institute. I have not confirmed agreement with the official VCC scoring. In cell-eval2's `vcc2026` preset, all target genes of the panel are removed from the evaluated genes (panel), so that target-gene changes alone cannot give discrimination. The older rule (row) removes only the perturbation's own target ([3](#ref-3)). I also computed the case without exclusion.
 
@@ -31,7 +31,7 @@ I used the public dataset of Norman et al. ([4](#ref-4)) as harmonized in scPert
 
 - Cells of each perturbation were randomly split into two halves (seed 20261030). One half (mean 276 cells) is treated as the “real” effect; predictions are built from the other half. Pseudobulk here means a single profile obtained by averaging cells.
 - The predictions are:
-  - the average of k cells of the same perturbation (k = 1–60, and the entire half);
+  - the average of k cells of the same perturbation (\(k = 1\text{–}60\), and the entire half);
   - the average effect of the other perturbations (excluding the perturbation itself);
   - a vector moving only the target gene itself;
   - a content-free vector moving every target gene regardless of perturbation (−1, the reverse direction, because the experiment is activation).
@@ -41,7 +41,7 @@ The data are 102 CRISPRa perturbations, whereas the VCC evaluates CRISPR interfe
 
 ### Implementation checks
 
-- The same author reimplemented in R the discrimination (three exclusion rules) and alignment and recomputed them on a public subset (102 perturbations × 1,502 genes). The definitions are the same, so this is not third-party confirmation. Across nine combinations (three predictions × three rules), the maximum difference in discrimination and alignment was 5.0 × 10⁻⁷, below 1 × 10⁻⁴ (`results/validation.json`). The re-implementation covers only three predictions: replicate, average of the others and target only. The cell-count curve, content-free prediction, bootstrap and cross-perturbation cosines were not recomputed in R.
+- The same author reimplemented in R the discrimination (three exclusion rules) and alignment and recomputed them on a public subset (102 perturbations × 1,502 genes). The definitions are the same, so this is not third-party confirmation. Across nine combinations (three predictions × three rules), the maximum difference in discrimination and alignment was \(5.0 \times 10^{-7}\), below \(1 \times 10^{-4}\) (`results/validation.json`). The re-implementation covers only three predictions: replicate, average of the others and target only. The cell-count curve, content-free prediction, bootstrap and cross-perturbation cosines were not recomputed in R.
 - Six unit tests passed (a perfect prediction gives 1; all-tied ranks give 0.5; target-gene exclusion gives 0.5 for the target-only prediction; mid-rank handling of ties; and others) (`test_analysis.py`).
 - Re-running with the same seed reproduces the result files. Inputs are pinned by SHA-256.
 
@@ -49,7 +49,7 @@ The data are 102 CRISPRa perturbations, whereas the VCC evaluates CRISPR interfe
 
 ### Discrimination becomes high while alignment is still low
 
-Table 1 shows alignment and discrimination for predictions made by averaging k real cells of the same perturbation. It corresponds to the blue line in Figure 1.
+Table 1 shows alignment and discrimination for predictions made by averaging \(k\) real cells of the same perturbation. It corresponds to the blue line in Figure 1.
 
 Table 1. Number of cells used for the prediction, alignment and discrimination (panel rule, 102 perturbations, 95% bootstrap intervals).
 
@@ -67,11 +67,11 @@ Source: `results/replicate-curve.csv`; the row for about 276 is from `results/pr
 
 ![Scatter plot of discrimination against alignment. Predictions using more cells move to the right while discrimination levels off near 0.98.](shared/vcc2026-discrimination-alignment/figures/01-pds-vs-alignment.png)
 
-Figure 1. Discrimination (vertical) against alignment (horizontal). The blue line is predictions averaging k real cells; the orange point is the average of the other perturbations; red squares are the target-gene-only prediction (filled: no exclusion; open: panel rule); the green star is the participant's report (different data; not comparable). The dotted line is discrimination 0.5. 102 perturbations from Norman 2019 (CRISPRa, K562). The sample size for each point on the blue line is n = 102 perturbations; intervals are in Table 1. The points are built from the same cell split and are not independent.
+Figure 1. Discrimination (vertical) against alignment (horizontal). The blue line is predictions averaging \(k\) real cells; the orange point is the average of the other perturbations; red squares are the target-gene-only prediction (filled: no exclusion; open: panel rule); the green star is the participant's report (different data; not comparable). The dotted line is discrimination 0.5. 102 perturbations from Norman 2019 (CRISPRa, K562). The sample size for each point on the blue line is \(n = 102\) perturbations; intervals are in Table 1. The points are built from the same cell split and are not independent.
 
 Discrimination approaches its upper limit faster than alignment. As Table 1 shows, while alignment moves from 0.11 to 0.74, discrimination moves only from 0.83 to 0.98. A prediction with alignment 0.16 and one with alignment 0.74 look like a difference of only 0.89 versus 0.98 in discrimination.
 
-The following explanation seems likely. In a space of about 9,500 genes, cosines between two independent, uniformly sampled directions concentrate near 0 (the theoretical standard deviation is 1/√9,499 ≈ 0.0103; `results/summary.json`). A one-cell prediction is noisy, with a cosine of only 0.11 to the correct effect. But its cosine to wrong candidates is smaller still, 0.03 on average. The rank depends only on whether the cosine to the correct effect exceeds that to the wrong ones, not on how large the margin is.
+The following explanation seems likely. In a space of about 9,500 genes, cosines between two independent, uniformly sampled directions concentrate near 0 (the theoretical standard deviation is \(1/\sqrt{9{,}499} \approx 0.0103\); `results/summary.json`). A one-cell prediction is noisy, with a cosine of only 0.11 to the correct effect. But its cosine to wrong candidates is smaller still, 0.03 on average. The rank depends only on whether the cosine to the correct effect exceeds that to the wrong ones, not on how large the margin is.
 
 The participant's report (alignment 0.084, discrimination 0.86, agreement between real halves 0.65) lies in a region near the one-cell prediction in this dataset (alignment 0.11, discrimination 0.83). The data and definitions differ, however. This closeness shows only that low alignment and high discrimination can coexist as a property of the metrics; it does not show that the predictions were noisy.
 
@@ -97,7 +97,7 @@ Source: `results/predictions-summary.csv`. An interval of zero width arises beca
 
 ![Bar chart of discrimination for three predictions under three exclusion rules.](shared/vcc2026-discrimination-alignment/figures/02-exclusion-scope.png)
 
-Figure 2. Discrimination under different exclusion rules: no exclusion (red), row (orange) and panel (blue). Error bars are 95% bootstrap intervals; the dotted line is discrimination 0.5. The horizontal axis shows the type of prediction and the vertical axis shows PDS. n = 102 perturbations.
+Figure 2. Discrimination under different exclusion rules: no exclusion (red), row (orange) and panel (blue). Error bars are 95% bootstrap intervals; the dotted line is discrimination 0.5. The horizontal axis shows the type of prediction and the vertical axis shows PDS. \(n = 102\) perturbations.
 
 Without target-gene exclusion, the target-only prediction is almost perfectly discriminating (0.98), because only the perturbation's own target gene changes strongly. Alignment measured on non-target genes is 0. Under cell-eval2's default rule (panel), discrimination is 0.50.
 

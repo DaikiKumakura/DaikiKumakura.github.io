@@ -8,7 +8,7 @@ Molecular information recoverable from images could narrow regions for additiona
 
 Holon-S1 is a research model that estimates spatial gene expression from routine hematoxylin and eosin (H&E) pathology images. The developer's technical report evaluates multiple tissues and spatial-transcriptomics assays, selecting genes with supported predictions for each tissue. It does not claim equal accuracy for every gene ([1](#ref-1)).
 
-A region in a spatial map is not necessarily one cell. The example cases use 56×56 µm regions ([1](#ref-1)); these are not measurements of individual cells' expression.
+A region in a spatial map is not necessarily one cell. The example cases use \(56 \times 56\) µm regions ([1](#ref-1)); these are not measurements of individual cells' expression.
 
 “RNA-seq” also covers different measurements. Bulk RNA-seq, single-cell RNA-seq and spatial transcriptomics provide different information. The question here is whether an image-derived spatial expression map can serve as a biomarker. The report does not establish replacement of RNA analysis generally, including mutation and splicing analysis.
 
@@ -20,7 +20,7 @@ The [breast-cancer analysis](https://sophont.med/blog/holon/#spatial-organizatio
 
 The shift from “Is EREG high?” to “How do predicted EREG values change across locations?” interested me. The same collection of expression values can yield different statistics when grouped together or interspersed.
 
-I checked this with a small synthetic grid. Each position in a 16×16 grid holds either 0 or 1, with equal numbers of each. One arrangement puts all the ones in the left half; another is a checkerboard. The values, mean and variance are identical. Only their arrangement changes.
+I checked this with a small synthetic grid. Each position in a \(16 \times 16\) grid holds either 0 or 1, with equal numbers of each. One arrangement puts all the ones in the left half; another is a checkerboard. The values, mean and variance are identical. Only their arrangement changes.
 
 To illustrate local variation, I averaged the absolute difference between horizontally or vertically adjacent positions:
 
@@ -28,17 +28,17 @@ $$
 G=\frac{1}{|E|}\sum_{(i,j)\in E}|x_i-x_j|.
 $$
 
-Here E is the set of adjacent grid edges. This is not a reimplementation of Holon-S1's gEREG. It is an educational statistic whose dependence on spatial arrangement can be calculated with all conditions specified.
+Here \(E\) is the set of adjacent grid edges. This is not a reimplementation of Holon-S1's gEREG. It is an educational statistic whose dependence on spatial arrangement can be calculated with all conditions specified.
 
 ![Synthetic grids with the same mean expression but different adjacent differences](shared/holon-spatial-biomarker/figures/spatial-layout.svg)
 
-**Figure 1.** All data are synthetic. The split and checkerboard both have mean 0.5 and variance 0.25, but their mean adjacent differences G are 0.0333 and 1, respectively. No patient data or Holon-S1 predictions were used.
+**Figure 1.** All data are synthetic. The split and checkerboard both have mean 0.5 and variance 0.25, but their mean adjacent differences \(G\) are 0.0333 and 1, respectively. No patient data or Holon-S1 predictions were used.
 
-I also randomly permuted the same values 1,000 times with a fixed seed. Mean G was 0.5019, close to the expectation 128/255 (approximately 0.5020) obtained from the probability that an edge joins unequal values. The [results and reproduction code](shared/holon-spatial-biomarker/companion.zip) are available. Random placement is not proposed as a correct tissue model; it provides a comparison that destroys arrangement while preserving the total.
+I also randomly permuted the same values 1,000 times with a fixed seed. Mean \(G\) was 0.5019, close to the expectation 128/255 (approximately 0.5020) obtained from the probability that an edge joins unequal values. The [results and reproduction code](shared/holon-spatial-biomarker/companion.zip) are available. Random placement is not proposed as a correct tissue model; it provides a comparison that destroys arrangement while preserving the total.
 
 ## A high spatial statistic has alternative explanations {#_2}
 
-The example also shows why the checkerboard's high G does not establish strong intercellular interaction. High and low values were simply placed alternately.
+The example also shows why the checkerboard's high \(G\) does not establish strong intercellular interaction. High and low values were simply placed alternately.
 
 In real specimens, tumor–stroma mixing, cell density, section quality and fine-scale prediction errors may all enter the statistic. Conversely, smoothing predictions can erase both real boundaries and errors. A spatial statistic therefore includes the tissue mask, adjacency definition, resolution and smoothing conditions as parts of its measurement procedure.
 
@@ -68,7 +68,7 @@ The report compares gEREG with image-estimated sTIL, not all alternatives includ
 
 ## Data and code availability {#_5}
 
-The [reproduction ZIP](shared/holon-spatial-biomarker/companion.zip) uses only the Python standard library: a 16×16 grid, 128 instances of each value, nonperiodic boundaries, horizontal/vertical adjacency, and seed 20261026. It generates figures, CSV and summary JSON without estimating biological parameters or patient effect sizes.
+The [reproduction ZIP](shared/holon-spatial-biomarker/companion.zip) uses only the Python standard library: a \(16 \times 16\) grid, 128 instances of each value, nonperiodic boundaries, horizontal/vertical adjacency, and seed 20261026. It generates figures, CSV and summary JSON without estimating biological parameters or patient effect sizes.
 
 The technical report was checked on 26 October 2026. It is a developer report on a research model; this article is not independent clinical validation. The announcement date, 20 October ([3](#ref-3)), is not assumed to be the technical report's first publication date.
 

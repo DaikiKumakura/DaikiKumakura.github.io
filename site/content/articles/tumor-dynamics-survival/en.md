@@ -79,7 +79,7 @@ The concordance difference was **+0.049**, with a conditional 95% interval of **
 
 *Figure 3. Held-out calibration for subsequent survival in the landmark-eligible subset. Predictions were averaged across repeated patient-separated folds. Original analysis.*
 
-The full-data extended model associated increasing transformed tumor burden with worse survival, but that association did not establish useful prediction. Schoenfeld-residual tests did not detect a global proportional-hazards departure (clinical p = 0.58; extended p = 0.76). These tests have limited power and do not certify the model.
+The full-data extended model associated increasing transformed tumor burden with worse survival, but that association did not establish useful prediction. Schoenfeld-residual tests did not detect a global proportional-hazards departure (clinical \(p = 0.58\); extended \(p = 0.76\)). These tests have limited power and do not certify the model.
 
 ### Sensitivity analyses {#sensitivity-changes-the-target-population}
 

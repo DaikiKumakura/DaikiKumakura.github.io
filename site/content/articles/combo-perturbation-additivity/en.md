@@ -16,46 +16,46 @@ Counts are normalized to 10,000 per cell and transformed with log1p, the natural
 
 Double-perturbation cells are randomly split into three fixed-seed groups. The first selects the 50 largest-changing genes, avoiding selection on the same sampling noise used for evaluation. Activated targets A and B are excluded after an initial analysis revision; changes before and after revision are reported below. At least one target was absent from the initial 7,812-gene set in 97 of 131 pairs. The other two groups provide nonoverlapping cell observations within the same experiment, not independent biological replicates.
 
-The nonadditive fraction F multiplies each observation's residual from the additive prediction and divides by the cross-product of observed changes. Independent mean-zero observation errors cancel in expectation in the cross-product. F=0 represents additivity; F=0.2 describes a nonadditive squared-change component equal to 20% of the squared change norm, not 20% of genes. Estimates can exceed one when residuals exceed total change or become negative through noise.
+The nonadditive fraction \(F\) multiplies each observation's residual from the additive prediction and divides by the cross-product of observed changes. Independent mean-zero observation errors cancel in expectation in the cross-product. \(F = 0\) represents additivity; \(F = 0.2\) describes a nonadditive squared-change component equal to 20% of the squared change norm, not 20% of genes. Estimates can exceed one when residuals exceed total change or become negative through noise.
 
-A one-coefficient comparison multiplies the additive prediction by c, fitted using the first split independently of the evaluation groups. c<1 attenuates the sum and c>1 amplifies it. I also fit separate coefficients c1 and c2 for A and B, as in Norman et al.; the single-coefficient form constrains c1=c2. The original study uses these coefficients among other information to classify synergy, suppression and dominance. This analysis revisits those patterns quantitatively.
+A one-coefficient comparison multiplies the additive prediction by \(c\), fitted using the first split independently of the evaluation groups. \(c < 1\) attenuates the sum and \(c > 1\) amplifies it. I also fit separate coefficients c1 and c2 for A and B, as in Norman et al.; the single-coefficient form constrains \(c_{1} = c_{2}\). The original study uses these coefficients among other information to classify synergy, suppression and dominance. This analysis revisits those patterns quantitatively.
 
-The reported R² uses squared change norm as denominator. It is not the usual gene-mean-centered R². One denotes perfect prediction. The plan was fixed before calculation. Post-result additions include correction for single-perturbation prediction noise, summaries of c and exploratory interpretations of pairs such as those containing CEBPE.
+The reported \(R^{2}\) uses squared change norm as denominator. It is not the usual gene-mean-centered \(R^{2}\). One denotes perfect prediction. The plan was fixed before calculation. Post-result additions include correction for single-perturbation prediction noise, summaries of \(c\) and exploratory interpretations of pairs such as those containing CEBPE.
 
 ## Median nonadditivity is small
 
 ![Cumulative distribution of estimated nonadditive fraction](shared/combo-perturbation-additivity/figures/01-nonadditive-share.png)
 
-Figure 1. F across 131 pairs. Blue uses unscaled additivity; orange scales it with one coefficient.
+Figure 1. \(F\) across 131 pairs. Blue uses unscaled additivity; orange scales it with one coefficient.
 
 Table 1. Nonadditivity and additive-prediction summaries, excluding target genes.
 
 | Metric, top 50 genes excluding targets | Value |
 | --- | ---: |
-| Median F, interquartile range | 0.09 (0.05–0.17) |
-| Pairs with F >0.2 | 27 (21%) |
-| Median F after one coefficient | 0.06 |
-| Pairs with F >0.2 after one coefficient, among all 131 | 8 |
-| Median F after two coefficients, Norman form | 0.05 |
-| Median F after single-perturbation noise correction, post hoc | 0.08 |
-| Median additive R², including noise | 0.89 |
-| Median R² between two observation groups | 0.96 |
+| Median \(F\), interquartile range | 0.09 (0.05–0.17) |
+| Pairs with \(F > 0.2\) | 27 (21%) |
+| Median \(F\) after one coefficient | 0.06 |
+| Pairs with \(F > 0.2\) after one coefficient, among all 131 | 8 |
+| Median \(F\) after two coefficients, Norman form | 0.05 |
+| Median \(F\) after single-perturbation noise correction, post hoc | 0.08 |
+| Median additive \(R^{2}\), including noise | 0.89 |
+| Median \(R^{2}\) between two observation groups | 0.96 |
 
-The prespecified rule calls headroom small when median F<0.2. The result meets that rule. Interquartile range means the 25th–75th percentiles. Additive R² of 0.89 versus within-experiment agreement between splits of 0.96 gives an orienting gap, not a universal model ceiling.
+The prespecified rule calls headroom small when median \(F < 0.2\). The result meets that rule. Interquartile range means the 25th–75th percentiles. Additive \(R^{2}\) of 0.89 versus within-experiment agreement between splits of 0.96 gives an orienting gap, not a universal model ceiling.
 
-Excluding target genes changed median F from 0.090 to 0.094, left the count above 0.2 at 27, and changed scaled median F from 0.047 to 0.061. Moving coefficient estimation to the first split also contributes to the last change.
+Excluding target genes changed median \(F\) from 0.090 to 0.094, left the count above 0.2 at 27, and changed scaled median \(F\) from 0.047 to 0.061. Moving coefficient estimation to the first split also contributes to the last change.
 
-Four split seeds including the main analysis gave median F 0.08–0.09. Using top 20 or 200 genes gave 0.09; excluding three low-agreement pairs with R²<0.5 also gave 0.09. Across all 7,812 genes F rose to 0.21. Halving single-perturbation cell counts increased F, allowing a post hoc correction for that prediction-noise bias; corrected F was 0.13. Including small-change genes therefore increases estimated nonadditivity somewhat.
+Four split seeds including the main analysis gave median \(F\) 0.08–0.09. Using top 20 or 200 genes gave 0.09; excluding three low-agreement pairs with \(R^{2} < 0.5\) also gave 0.09. Across all 7,812 genes \(F\) rose to 0.21. Halving single-perturbation cell counts increased \(F\), allowing a post hoc correction for that prediction-noise bias; corrected \(F\) was 0.13. Including small-change genes therefore increases estimated nonadditivity somewhat.
 
 ## Large deviations often concern response magnitude
 
 ![Scale coefficient and nonadditive fraction across pairs](shared/combo-perturbation-additivity/figures/02-scale-vs-share.png)
 
-Figure 2. Coefficient c against F for 131 pairs; point area represents cell count.
+Figure 2. Coefficient \(c\) against \(F\) for 131 pairs; point area represents cell count.
 
-Table 2. The 27 pairs with F>0.2, ordered by F.
+Table 2. The 27 pairs with \(F > 0.2\), ordered by \(F\).
 
-| Pair | Cells | F | c | F after one coefficient | R² between observation groups |
+| Pair | Cells | \(F\) | \(c\) | \(F\) after one coefficient | \(R^{2}\) between observation groups |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | ZC3HAV1 + CEBPE | 410 | 1.47 | 0.54 | 0.106 | 0.91 |
 | DUSP9 + MAPK1 | 290 | 1.35 | 0.56 | 0.121 | 0.81 |
@@ -86,13 +86,13 @@ Table 2. The 27 pairs with F>0.2, ordered by F.
 | CNN1 + UBASH3A | 178 | 0.21 | 1.93 | 0.195 | 0.95 |
 
 
-Both c and scaled F use c fitted on the first split. Scaling can worsen held-out F when few cells or weak changes make estimation unstable, as for C3orf72+FOXL2 and KIF18B+KIF2C.
+Both \(c\) and scaled \(F\) use \(c\) fitted on the first split. Scaling can worsen held-out \(F\) when few cells or weak changes make estimation unstable, as for C3orf72+FOXL2 and KIF18B+KIF2C.
 
-Of these 27 pairs, 22 have c<1; their post hoc median c is 0.70. Many largely preserve change direction while attenuating magnitude. Two-coefficient fits additionally reveal attenuation of one contribution: for ZC3HAV1+CEBPE, coefficients are 0.96 and 0.46, respectively. This includes patterns resembling the original dominance category, beyond uniform attenuation. Three pairs have c>1.8: FEV+CBFA2T3, PTPN12+UBASH3A and CNN1+UBASH3A.
+Of these 27 pairs, 22 have \(c < 1\); their post hoc median \(c\) is 0.70. Many largely preserve change direction while attenuating magnitude. Two-coefficient fits additionally reveal attenuation of one contribution: for ZC3HAV1+CEBPE, coefficients are 0.96 and 0.46, respectively. This includes patterns resembling the original dominance category, beyond uniform attenuation. Three pairs have \(c > 1.8\): FEV+CBFA2T3, PTPN12+UBASH3A and CNN1+UBASH3A.
 
-Five of the 27 remain above F=0.2 after one coefficient, so 22 fall below it. These are not necessarily the same 22 with c<1. Three originally below 0.2 instead rise above it, giving eight among all 131. C3orf72+FOXL2 has only 59 cells and scaled F=1.83 versus unscaled 0.78. KIF18B+KIF2C has between-split R²=−0.16; its underlying change is poorly measured. C3orf72+FOXL2 has agreement 0.50. Such small-cell or weak-change estimates are unreliable.
+Five of the 27 remain above \(F = 0.2\) after one coefficient, so 22 fall below it. These are not necessarily the same 22 with \(c < 1\). Three originally below 0.2 instead rise above it, giving eight among all 131. C3orf72+FOXL2 has only 59 cells and scaled \(F = 1.83\) versus unscaled 0.78. KIF18B+KIF2C has between-split \(R^{2} = -0.16\); its underlying change is poorly measured. C3orf72+FOXL2 has agreement 0.50. Such small-cell or weak-change estimates are unreliable.
 
-Seven of the 27 pairs contain the granulocytic-differentiation transcription factor CEBPE. Its large single-perturbation response tends to weaken in combinations. This exploratory observation cannot distinguish biological interaction from guide efficiency or changed differentiation-state composition. Across all 131 pairs, median c is 0.99, interquartile range 0.82–1.19; 22% have c<0.8. Both attenuation and amplification occur.
+Seven of the 27 pairs contain the granulocytic-differentiation transcription factor CEBPE. Its large single-perturbation response tends to weaken in combinations. This exploratory observation cannot distinguish biological interaction from guide efficiency or changed differentiation-state composition. Across all 131 pairs, median \(c\) is 0.99, interquartile range 0.82–1.19; 22% have \(c < 0.8\). Both attenuation and amplification occur.
 
 ## Interpreting predictive-model evaluations
 
@@ -106,13 +106,13 @@ Noise treatment and gene selection change the result. Selecting and evaluating g
 
 - K562 CRISPRa results do not establish behavior under knockout, inhibitors, drug combinations or other cell types. Activation strengths vary by guide and may weaken in double perturbations.
 - The 131 pairs were selected by the original investigators to study interactions, not sampled randomly.
-- Additivity is defined on log-transformed expression. c<1 can reflect technical effects such as expression saturation.
+- Additivity is defined on log-transformed expression. \(c < 1\) can reflect technical effects such as expression saturation.
 - Only RNA changes are evaluated, not growth, survival or synthetic lethality.
 - The smallest condition has 54 cells, leaving 18 per split. Pair-specific confidence intervals were not calculated.
 
 ## Implementation checks
 
-An independent implementation for 12 pairs used scanpy normalization and dense-matrix means. F agreed through five decimal places. It reimplemented the same splitting rule, so cannot detect an error in that rule itself. Four synthetic checks cover noise inflation, recovery of nonadditive fraction, correct splitting and F=0/c=1 under exact additivity. Fixed-seed reruns produce byte-identical result files; input hashes use SHA-256.
+An independent implementation for 12 pairs used scanpy normalization and dense-matrix means. \(F\) agreed through five decimal places. It reimplemented the same splitting rule, so cannot detect an error in that rule itself. Four synthetic checks cover noise inflation, recovery of nonadditive fraction, correct splitting and \(F=0\) and \(c=1\) under exact additivity. Fixed-seed reruns produce byte-identical result files; input hashes use SHA-256.
 
 ## Data and code availability
 

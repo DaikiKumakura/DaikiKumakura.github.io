@@ -63,6 +63,7 @@ BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE / '.deps'))
 from seo import display_width, search_title
 import markdown
+from markdown.extensions.toc import slugify
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
 LANGS = ('ja', 'en')
@@ -192,6 +193,30 @@ def load_articles(content, preview=False, now=None):
         datetime.fromisoformat(a['meta'].get('publish_at') or a['meta']['date']+'T00:00:00+09:00'),
         a['slug']), reverse=True)
 
+TEX_WORDS = {'alpha': 'α', 'beta': 'β', 'gamma': 'γ', 'delta': 'δ', 'Delta': 'Δ', 'epsilon': 'ε', 'varepsilon': 'ε', 'eta': 'η', 'theta': 'θ', 'kappa': 'κ',
+             'lambda': 'λ', 'mu': 'μ', 'pi': 'π', 'rho': 'ρ', 'sigma': 'σ', 'Sigma': 'Σ', 'sum': 'Σ', 'tau': 'τ', 'phi': 'φ', 'varphi': 'φ', 'Phi': 'Φ', 'omega': 'ω',
+             'Omega': 'Ω', 'ge': '≥', 'geq': '≥', 'le': '≤', 'leq': '≤', 'ne': '≠', 'approx': '≈', 'sim': '~', 'times': '×', 'cdot': '·', 'pm': '±', 'infty': '∞',
+             'to': '→', 'rightarrow': '→', 'propto': '∝', 'partial': '∂', 'sqrt': '√', 'quad': ' ', 'qquad': ' '}
+SUPERSCRIPTS = str.maketrans('0123456789-+', '⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺')
+
+def tex_plain(tex):
+    """Plain text of a TeX fragment, for places that cannot hold markup (alt text, heading ids, word counts)."""
+    tex = re.sub(r'^(?:\\[(\[]|\$\$?)|(?:\\[)\]]|\$\$?)$', '', tex.strip()).replace('{,}', ',').replace(r'\%', '%')
+    tex = re.sub(r'\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}', r'\1/\2', tex)
+    tex = re.sub(r'\\(?:mathrm|mathbf|mathcal|text|operatorname|bar|hat|tilde|overline|left|right|bigl|bigr)(?![a-zA-Z])', '', tex)
+    tex = re.sub(r'\\([a-zA-Z]+)(?:\s+(?=\S)|)', lambda m: TEX_WORDS.get(m[1], m[1] if m[1] in ('max', 'min', 'log', 'ln', 'exp') else m[0].rstrip()), tex)
+    tex = re.sub(r'\\[,;:! ]', ' ', tex)
+    tex = re.sub(r'\^(?:\{([0-9+-]+)\}|([0-9]))', lambda m: (m[1] or m[2]).translate(SUPERSCRIPTS), tex)
+    return re.sub(r'[{}_]', '', tex)
+
+def typeset(text, terms):
+    """Escaped text in which the article's "tex" entries, {"Cmax": "C_{\\max}"}, are set as math."""
+    if not terms:
+        return escape(text)
+    pattern = '|'.join(re.escape(t) for t in sorted(terms, key=len, reverse=True))
+    parts = re.split(r'(?<![A-Za-z0-9])(' + pattern + r')(?![A-Za-z0-9])', text)
+    return Markup('').join(Markup('<span class="math">\\({}\\)</span>').format(terms[p]) if i % 2 else p for i, p in enumerate(parts))
+
 def render_body(article, lang):
     body = (article['folder'] / f'{lang}.md').read_text(encoding='utf-8')
     # One shared source file can be included by both translations without duplication.
@@ -224,20 +249,21 @@ def render_body(article, lang):
         for i in range(0, len(parts), 2):
             parts[i] = math_pattern.sub(protect_math, parts[i])
         body = ''.join(parts)
-    parser = markdown.Markdown(extensions=['fenced_code', 'tables', 'toc', 'attr_list'])
+    def plain_math(match):
+        return tex_plain(html.unescape(math_fragments[int(match[1])]))
+    # A heading with math keeps the id its plain text would give.
+    def heading_id(text, separator):
+        return slugify(re.sub(r'MATHPLACEHOLDER(\d+)END', plain_math, text), separator)
+    parser = markdown.Markdown(extensions=['fenced_code', 'tables', 'toc', 'attr_list'], extension_configs={'toc': {'slugify': heading_id}})
     rendered = parser.convert(body)
     # An attribute such as the alt text of a figure takes plain text: markup there would end the tag.
-    def plain_math(match):
-        tex = math_fragments[int(match[1])][2:-2].strip()
-        for command, character in {r'\ge': '≥', r'\le': '≤', r'\times': '×'}.items():
-            tex = re.sub(re.escape(command) + r'(?![a-zA-Z])\s*', character, tex)
-        return tex
-    rendered = re.sub(r'="[^"]*MATHPLACEHOLDER\d+END[^"]*"', lambda m: re.sub(r'MATHPLACEHOLDER(\d+)END', plain_math, m[0]), rendered)
-    for i, fragment in enumerate(math_fragments):
-        rendered = rendered.replace(f'MATHPLACEHOLDER{i}END', '<span class="math">' + fragment + '</span>')
+    rendered = re.sub(r'="[^"]*MATHPLACEHOLDER\d+END[^"]*"', lambda m: re.sub(r'MATHPLACEHOLDER(\d+)END', lambda f: html.escape(plain_math(f)), m[0]), rendered)
+    def fill_math(text):
+        return re.sub(r'MATHPLACEHOLDER(\d+)END', lambda m: '<span class="math">' + math_fragments[int(m[1])] + '</span>', text)
+    rendered = fill_math(rendered)
     from citations import link_numbered_references
     rendered = link_numbered_references(rendered)
-    return rendered, parser.toc
+    return rendered, fill_math(parser.toc)
 
 def image_size(path):
     """Intrinsic size of a PNG or SVG figure, or None."""
@@ -450,11 +476,13 @@ def build(project=BASE, preview=False, strict_translations=False):
         return found
     STOPWORDS=set('about above after again against also among analysis analyses and any are because been before being below between both but can could did does doing down during each few for from further had has have having her here hers him his how into its itself just more most not off once only other our out over own same she should some such than that the their them then there these they this those through too under until very was were what when where which while who whom why will with would you your table figure fig data public model models'.split())
     def article_vector(a):
-        """Term counts from the English text (code, math, URLs and reference lists removed)."""
+        """Term counts from the English text (code, displayed equations, URLs and reference lists removed)."""
         folder=a['folder']; path=folder/'en.md' if (folder/'en.md').exists() else folder/(a['meta']['source_language']+'.md')
         text=path.read_text(encoding='utf-8')
         text=re.split(r'^## (?:References|参照)\s*$',text,flags=re.M)[0]
-        text=re.sub(r'```.*?```|\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\)|\]\([^)]*\)|https?://\S+','',text,flags=re.S)
+        text=re.sub(r'```.*?```|\$\$.*?\$\$|\\\[.*?\\\]|\]\([^)]*\)|https?://\S+','',text,flags=re.S)
+        # Inline symbols such as C_max count as the words they stand for.
+        text=re.sub(r'\\\(.*?\\\)',lambda x:tex_plain(x[0]),text,flags=re.S)
         counts={}
         for w in re.findall(r'[a-z][a-z0-9+-]{2,}',text.lower()):
             if w not in STOPWORDS:counts[w]=counts.get(w,0)+1
@@ -519,7 +547,7 @@ def build(project=BASE, preview=False, strict_translations=False):
         for language in m['locales']:
             body,toc=render_body(a,language)
             body=add_image_attributes(body,a)
-            page=env.get_template('article.html').render(site=site,lang=language,ui=ui,preview=preview,active='writing',root='../',alternatives=alternatives,title=m['locales'][language]['title'],description=m['locales'][language]['summary'],math=m.get('math',False),author=m.get('author',site['name']),date=m['date'],category=m['category'],method=m.get('method'),version=m.get('version',''),draft=m['draft'],stale=a['stale'][language],body=body,toc=toc,has_abstract=bool(re.search(r'<h2[^>]*>(?:要旨|Abstract)</h2>',body)),key_findings=m['locales'][language].get('key_findings',[]),english=m.get('english') if language!='en' and 'en' not in m['locales'] else None,cite=cite_text(m,m['locales'][language]['title'],alternatives[language]),terms=glossary_terms(a['slug'],language),related=related_articles(a['slug'],language),related_software=software_by_article.get(a['slug'], []))
+            page=env.get_template('article.html').render(site=site,lang=language,ui=ui,preview=preview,active='writing',root='../',alternatives=alternatives,title=m['locales'][language]['title'],description=m['locales'][language]['summary'],math=m.get('math',False),author=m.get('author',site['name']),date=m['date'],category=m['category'],method=m.get('method'),version=m.get('version',''),draft=m['draft'],stale=a['stale'][language],body=body,toc=toc,has_abstract=bool(re.search(r'<h2[^>]*>(?:要旨|Abstract)</h2>',body)),key_findings=[typeset(k,m.get('tex')) for k in m['locales'][language].get('key_findings',[])],heading=typeset(m['locales'][language]['title'],m.get('tex')),lead=typeset(m['locales'][language]['summary'],m.get('tex')),english_summary=typeset(m['english']['summary'],m.get('tex')) if m.get('english') else None,english=m.get('english') if language!='en' and 'en' not in m['locales'] else None,cite=cite_text(m,m['locales'][language]['title'],alternatives[language]),terms=glossary_terms(a['slug'],language),related=related_articles(a['slug'],language),related_software=software_by_article.get(a['slug'], []))
             output('writing/'+alternatives[language],page,language,m,og_card,terms=glossary_terms(a['slug'],language))
         shared = shared_asset_root(a)
         for asset in shared_files(shared):

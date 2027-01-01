@@ -25,7 +25,7 @@ SunvozertinibはEGFR exon 20 insertion変異を持つ非小細胞肺がんに用
 | Newly estimated | Dose–exposure exponents and coefficients from aggregate measured PK; uncertainty in dose-group response and diarrhea probabilities. |
 | Published inputs | PopPK structure, fixed effects and interindividual variability, rather than newly estimated individual PK or E–R. |
 
-承認された基準は200 mg・1日1回を食事とともに投与する条件である ([1](#ref-1))。BIDへの変更は、QDで推定された吸収・食事・製剤・相対Fの条件を各回にそのまま移す外挿でもある。食事時刻、服薬遵守、DZ0753の挙動は検証していない。
+承認された基準は200 mg・1日1回を食事とともに投与する条件である ([1](#ref-1))。BIDへの変更は、QDで推定された吸収・食事・製剤・相対\(F\)の条件を各回にそのまま移す外挿でもある。食事時刻、服薬遵守、DZ0753の挙動は検証していない。
 
 250 mg・1日1回、100 mg・1日2回、150 mg・1日2回は本記事の探索条件であり、推奨レジメンではない。
 
@@ -35,7 +35,7 @@ SunvozertinibはEGFR exon 20 insertion変異を持つ非小細胞肺がんに用
 
 | Source | Information | Role |
 | --- | --- | --- |
-| [Wang et al. 2022, Supplementary Table S6](https://doi.org/10.1158/2159-8290.CD-21-1615) ([3](#ref-3)) | Geometric-mean AUC/Cmax, CV and n for five groups from 50–400 mg | Estimate parameters from aggregate measurements |
+| [Wang et al. 2022, Supplementary Table S6](https://doi.org/10.1158/2159-8290.CD-21-1615) ([3](#ref-3)) | Geometric-mean \(\mathrm{AUC}/C_{\max}\), CV and n for five groups from 50–400 mg | Estimate parameters from aggregate measurements |
 | FDA PopPK tables ([4](#ref-4)) | Apparent CL/volumes, absorption, presystemic metabolism and covariance | Parent-drug implementation and virtual individuals |
 | WU-KONG1B dose comparison ([4](#ref-4), [5](#ref-5)) | Responses in randomized efficacy-evaluable groups | Dose-group response probabilities |
 | FDA 120-day safety update, [Table 62](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219839Orig1s000MultidisciplineR.pdf) ([4](#ref-4)) | Grade 3–4 diarrhea in all-treated 200/300 mg groups | Descriptive safety comparison |
@@ -44,7 +44,7 @@ Table S6の数値には、原資料に「preliminary, unvalidated and subject to
 
 **表3　初期試験の実測PK集計**
 
-| Daily dose, mg | n | AUCτ, ng·h/mL | Cmax, ng/mL |
+| Daily dose, mg | \(n\) | \(\mathrm{AUC}_{\tau}\), ng·h/mL | \(C_{\max}\), ng/mL |
 | --- | ---: | ---: | ---: |
 | 50 | 5 | 1271 | 68.42 |
 | 100 | 7 | 4371 | 252.1 |
@@ -52,13 +52,13 @@ Table S6の数値には、原資料に「preliminary, unvalidated and subject to
 | 300 | 11 | 9131 | 521.4 |
 | 400 | 10 | 16730 | 976.2 |
 
-初期試験Cycle 2 Day 1の幾何平均。nは各群の集計対象数で、患者個票は取得していない。
+初期試験Cycle 2 Day 1の幾何平均。\(n\)は各群の集計対象数で、患者個票は取得していない。
 
 ## 集計値の推定と結果 {#article-aggregate}
 
 ### 用量–曝露関係 {#_3}
 
-まず、AUCとCmaxそれぞれについて、
+まず、AUCと\(C_{\max}\)それぞれについて、
 
 \[
 Y(D)=a\left(\frac{D}{200}\right)^b
@@ -85,11 +85,11 @@ SE_g\simeq\sqrt{\frac{\log\{1+(CV_g/100)^2\}}{n_g}}
 
 ![初期試験の群別幾何平均と、用量と曝露をべき乗で結ぶモデル。エラーバーは集計CVとnから計算した近似区間。](shared/sunvozertinib-dose-design/figures/01-fit.png)
 
-**図1　集計実測PKと用量–曝露モデル。** 区間は集計CVとnから求めた近似値。
+**図1　集計実測PKと用量–曝露モデル。** 区間は集計CVと\(n\)から求めた近似値。
 
-50 mg群を除くと指数はAUCで0.930、Cmaxで0.896となり、低用量群の影響が大きい。両指標の指数は1より大きい点推定になったが、近似区間は1を含む。この集計表だけから、用量比例を否定したり、非線形PKの機構を同定したりはしない。係数aの単位はAUCがng·h/mL、Cmaxがng/mLである。
+50 mg群を除くと指数はAUCで0.930、\(C_{\max}\)で0.896となり、低用量群の影響が大きい。両指標の指数は1より大きい点推定になったが、近似区間は1を含む。この集計表だけから、用量比例を否定したり、非線形PKの機構を同定したりはしない。係数\(a\)の単位はAUCがng·h/mL、\(C_{\max}\)がng/mLである。
 
-この推定は、個人別のCL・V・吸収速度を同定したものではない。平均AUCとCmaxだけから多区画モデルの係数を全て推定することは避け、公表PopPKの用量比例という仮定と、初期集計値の整合を調べる位置づけにした。重みなし・1群ずつ除外した推定もCSVへ残した。
+この推定は、個人別のCL・\(V\)・吸収速度を同定したものではない。平均AUCと\(C_{\max}\)だけから多区画モデルの係数を全て推定することは避け、公表PopPKの用量比例という仮定と、初期集計値の整合を調べる位置づけにした。重みなし・1群ずつ除外した推定もCSVへ残した。
 
 ### 臨床比較の集団と確率推定 {#_4}
 
@@ -123,7 +123,7 @@ p_g\mid r_g,n_g\sim Beta(r_g+1/2,n_g-r_g+1/2)
 
 **図2　用量群別の発現確率。** 奏効と下痢は異なる集団を使い、同一人の便益・害の同時確率ではない。
 
-300−200 mgの奏効率差の事後平均は1.3パーセントポイント、95%信用区間は-13.4〜15.9だった。下痢の記述的な群差は18.3パーセントポイント、区間は10.3〜26.7。後者を用量変更の因果効果とはしない。
+\(300 - 200\) mgの奏効率差の事後平均は1.3パーセントポイント、95%信用区間は-13.4〜15.9だった。下痢の記述的な群差は18.3パーセントポイント、区間は10.3〜26.7。後者を用量変更の因果効果とはしない。
 
 奏効差の区間が0をまたぐことは、同等性や非劣性の証明ではない。また、群全体の奏効・毒性から、同じ患者が奏効し、かつ有害事象を起こさない確率は計算できない。
 
@@ -148,17 +148,17 @@ p_g\mid r_g,n_g\sim Beta(r_g+1/2,n_g-r_g+1/2)
 \dot A_p=Q(C_c-C_p),\quad C_c=A_c/V_c,\quad C_p=A_p/V_p
 \]
 
-ここでCL、Vは見かけの係数であり、絶対的なFを新たに同定していない。\(f_{pre}=0.125\)は公表モデルでの吸収中の代謝物側への分岐で、絶対バイオアベイラビリティではない。投与量は各イベントで \(A_{T1}\) へ加えた。
+ここでCL、\(V\)は見かけの係数であり、絶対的な\(F\)を新たに同定していない。\(f_{pre}=0.125\)は公表モデルでの吸収中の代謝物側への分岐で、絶対バイオアベイラビリティではない。投与量は各イベントで \(A_{T1}\) へ加えた。
 
 **表6　親薬物の公表パラメータ**
 
 | Parameter | Value |
 | --- | ---: |
-| CL/F | 22.1 L/h |
-| Central Vc/F | 954 L |
-| Peripheral Vp/F | 569 L |
-| Q/F | 15.0 L/h |
-| ka | 1.53 h⁻¹ |
+| \(\mathrm{CL}/F\) | 22.1 L/h |
+| Central \(V_c/F\) | 954 L |
+| Peripheral \(V_p/F\) | 569 L |
+| \(Q/F\) | 15.0 L/h |
+| \(k_a\) | 1.53 h⁻¹ |
 | Presystemic branch fpre | 0.125 |
 
 体重65.7 kgのがん患者を基準とし、健康成人の係数を適用しない。体重・他の背景の同時分布を創作して実際の試験集団を再現したことにはしない。
@@ -179,7 +179,7 @@ p_g\mid r_g,n_g\sim Beta(r_g+1/2,n_g-r_g+1/2)
 \end{pmatrix}
 \]
 
-CLとVcの公表共分散を保持した。kaとの共分散は公表表に記載がないため0とする条件である。残差誤差は真の曝露のばらつきではないので、曝露分布には加えない。固定した乱数シードで4096人を生成し、同じ \(\eta_i\) を各条件に使った。これは公表モデルに条件付けた仮想患者であり、試験参加者の再標本化ではない。
+CLとVcの公表共分散を保持した。\(k_a\)との共分散は公表表に記載がないため0とする条件である。残差誤差は真の曝露のばらつきではないので、曝露分布には加えない。固定した乱数シードで4096人を生成し、同じ \(\eta_i\) を各条件に使った。これは公表モデルに条件付けた仮想患者であり、試験参加者の再標本化ではない。
 
 ### 共通24時間の曝露比較 {#24}
 
@@ -187,7 +187,7 @@ CLとVcの公表共分散を保持した。kaとの共分散は公表表に記�
 
 **表7　条件付き仮想患者の曝露分布**
 
-| Schedule | Median AUC24 [5th–95th percentiles] | Median Cmax [5th–95th percentiles] | Median trough [5th–95th percentiles] |
+| Schedule | Median \(\mathrm{AUC}_{24}\) [5th–95th percentiles] | Median \(C_{\max}\) [5th–95th percentiles] | Median trough [5th–95th percentiles] |
 | --- | --- | --- | --- |
 | 200 QD | 7947 [4339–14142] | 410 [217–763] | 257 [138–471] |
 | 250 QD | 9933 [5424–17678] | 513 [271–954] | 321 [173–589] |
@@ -195,7 +195,7 @@ CLとVcの公表共分散を保持した。kaとの共分散は公表表に記�
 | 100 BID | 7947 [4339–14142] | 360 [194–651] | 296 [161–531] |
 | 150 BID | 11920 [6508–21213] | 541 [291–976] | 444 [242–797] |
 
-AUC24はng·h/mL、濃度はng/mL。固定効果を固定した条件付き個体差であり、パラメータ推定誤差や臨床予測区間ではない。
+\(\mathrm{AUC}_{24}\)はng·h/mL、濃度はng/mL。固定効果を固定した条件付き個体差であり、パラメータ推定誤差や臨床予測区間ではない。
 
 ![基準背景の反復濃度と、同一仮想患者に100 mg BID・200 mg QDを与えた曝露比。右の範囲は仮想患者間の5–95%点で、推定値の信用区間ではない。](shared/sunvozertinib-dose-design/figures/03-regimens.png)
 
@@ -215,7 +215,7 @@ AUC_{24}=\frac{(1-f_{pre})\,Dose_{day}}{CL/F}
 
 固定効果の単独変更では100 mg BID/200 mg QDのピーク比は0.878–0.890、トラフ比は1.136–1.152だった。
 
-吸収の数え方の感度解析として、投与先の区画と二つの通過区画を区別する3段階の実装も計算した。同じkaを保つ場合と、平均吸収時間を保つようkaを1.5倍にする場合を分けた。新しい推定や妥当な上下限ではなく、公開記述の具体化に依存する程度を調べる対照である。
+吸収の数え方の感度解析として、投与先の区画と二つの通過区画を区別する3段階の実装も計算した。同じ\(k_a\)を保つ場合と、平均吸収時間を保つよう\(k_a\)を1.5倍にする場合を分けた。新しい推定や妥当な上下限ではなく、公開記述の具体化に依存する程度を調べる対照である。
 
 **表8　吸収構造を変更した対照**
 
@@ -224,13 +224,13 @@ AUC_{24}=\frac{(1-f_{pre})\,Dose_{day}}{CL/F}
 | 3steps_same_ka | 0.890 | 0.801–0.942 |
 | 3steps_same_mean_absorption | 0.883 | 0.794–0.937 |
 
-いずれも4096人の同じηを使用。吸収構造とkaの対応を確定するまでは、予測倍率を原モデルの厳密な再現値とはしない。
+いずれも4096人の同じ\(\eta\)を使用。吸収構造と\(k_a\)の対応を確定するまでは、予測倍率を原モデルの厳密な再現値とはしない。
 
 絶対曝露も確認した。
 
 **表9　絶対曝露の規模の比較**
 
-| Dose | Reconstructed reference AUC24 | Early-study geometric-mean AUCτ | Simple ratio |
+| Dose | Reconstructed reference \(\mathrm{AUC}_{24}\) | Early-study geometric-mean \(\mathrm{AUC}_{\tau}\) | Simple ratio |
 | --- | ---: | ---: | ---: |
 | 200 mg | 7919 | 6817 | 1.16 |
 | 300 mg | 11878 | 9131 | 1.30 |
@@ -239,13 +239,13 @@ AUC_{24}=\frac{(1-f_{pre})\,Dose_{day}}{CL/F}
 
 ### 数値実装の検算 {#_6}
 
-行列指数の周期解と独立ODE積分のAUC相対差は4e-12、周期状態の最大誤差は1.4e-09 µg。基準背景のピーク計算の時間刻みを細かくした相対差は2.9e-05だった。仮想患者の吸収速度等の端から選んだ48条件での刻み幅比較の最大相対差は0.00067。量収支、同じ1日量のAUC、線形性、共分散の正定値、乱数再現性、既知指数の回収を含む9検査が成功した。
+行列指数の周期解と独立ODE積分のAUC相対差は\(4 \times 10^{-12}\)、周期状態の最大誤差は\(1.4 \times 10^{-9}\) µg。基準背景のピーク計算の時間刻みを細かくした相対差は\(2.9 \times 10^{-5}\)だった。仮想患者の吸収速度等の端から選んだ48条件での刻み幅比較の最大相対差は0.00067。量収支、同じ1日量のAUC、線形性、共分散の正定値、乱数再現性、既知指数の回収を含む9検査が成功した。
 
 これらは自作実装の数値検査であり、原モデルのコード再現性や臨床妥当性を保証しない。
 
 ## 考察 {#_5}
 
-FDA資料の有効性E–Rでは、200–300 mg QDの範囲で時間平均曝露とORRに有意な関係が認められていない。これは未知の投与法でも有効性が変わらないことを保証しない。安全性でも、事象によってAUCや時間平均曝露が使われ、今回のCmax低下率を、そのまま下痢リスクの低下率へ代入できない ([4](#ref-4))。
+FDA資料の有効性E–Rでは、200–300 mg QDの範囲で時間平均曝露とORRに有意な関係が認められていない。これは未知の投与法でも有効性が変わらないことを保証しない。安全性でも、事象によってAUCや時間平均曝露が使われ、今回の\(C_{\max}\)低下率を、そのまま下痢リスクの低下率へ代入できない ([4](#ref-4))。
 
 群別ORRと群別下痢を、各用量の平均AUCに当てはめて個人E–Rを作ることもしなかった。群平均での関係は個人の曝露―反応関係とは限らず、2用量だけでは曲線形を十分に検証できないためである。
 

@@ -2,7 +2,7 @@ For EGFR variants reported in colorectal cancer, the team found that five of 60 
 
 ## Bounds from the complete-coverage count
 
-Count wild type and each of the six single mutants equally, scoring detected binding as 1 and its absence as 0. Five designs cover seven versions each. Each of the other 55 designs could cover anywhere from zero to six. The complete-coverage count alone therefore bounds the mean coverage across 60 designs between 35/60=0.58 versions and 365/60=6.08 versions. Both extremes are possible under this count, by assigning the other designs zero or six covered versions. These are logical bounds from one published aggregate, rather than confidence intervals or additional measurements.
+Count wild type and each of the six single mutants equally, scoring detected binding as 1 and its absence as 0. Five designs cover seven versions each. Each of the other 55 designs could cover anywhere from zero to six. The complete-coverage count alone therefore bounds the mean coverage across 60 designs between \(35/60 = 0.58\) versions and \(365/60 = 6.08\) versions. Both extremes are possible under this count, by assigning the other designs zero or six covered versions. These are logical bounds from one published aggregate, rather than confidence intervals or additional measurements.
 
 The proportion covering all versions and the average number of versions covered serve different purposes. If complete coverage is required, each condition must be checked for each candidate even if mean coverage is used elsewhere. Ranking candidates by continuous affinities would require matched measurements across candidates and variants. This calculation does not infer signaling inhibition or therapeutic efficacy.
 

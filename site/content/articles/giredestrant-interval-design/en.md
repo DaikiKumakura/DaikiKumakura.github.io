@@ -18,9 +18,9 @@ Inputs come from Malhi and colleagues' [Table 1](https://pmc.ncbi.nlm.nih.gov/ar
 
 | Input | Geometric mean | Geometric CV |
 | --- | ---: | ---: |
-| Cmax | 177 ng/mL | 23.5% |
-| AUC0–24 | 2,100 ng·h/mL | 26.4% |
-| AUC0–∞ | 5,090 ng·h/mL | 30.1% |
+| \(C_{\max}\) | 177 ng/mL | 23.5% |
+| \(\mathrm{AUC}_{0\text{–}24}\) | 2,100 ng·h/mL | 26.4% |
+| \(\mathrm{AUC}_{0\text{–}\infty}\) | 5,090 ng·h/mL | 30.1% |
 | Terminal half-life | 43.0 h | 14.7% |
 
 This is new estimation from summaries, not transplantation of a published PopPK model or individual-level NLME fitting. Geometric means of several endpoints need not all arise from one typical individual's PK.
@@ -45,23 +45,23 @@ I used first-order absorption and two-compartment disposition:
 
 Dose in mg is added to \(A_g\). Time is hours, volumes liters and concentration ng/mL. Apparent parameters already include bioavailability, so absolute \(F\) is not multiplied separately. Compartment amounts are computational quantities in this oral parameterization, not measured amounts in the body.
 
-With \(k_a=1\ \mathrm{h}^{-1}\) fixed, CL/F, Vc/F, Q/F and Vp/F were fitted by least squares on a log scale. Working weights used \(\sqrt{\log(1+CV^2)/n}\), with CV expressed as a fraction. Unknown covariances between summaries from the same participants prevent treating this as a full likelihood or using it for likelihood-based intervals or model-selection tests.
+With \(k_a=1\ \mathrm{h}^{-1}\) fixed, \(\mathrm{CL}/F\), \(V_c/F\), \(Q/F\) and \(V_p/F\) were fitted by least squares on a log scale. Working weights used \(\sqrt{\log(1+CV^2)/n}\), with CV expressed as a fraction. Unknown covariances between summaries from the same participants prevent treating this as a full likelihood or using it for likelihood-based intervals or model-selection tests.
 
 **Table 2. Fitted coefficients.**
 
 | Parameter | Estimate |
 | --- | ---: |
-| CL/F | 5.894 L/h |
-| Vc/F | 117.5 L |
-| Q/F | 15.40 L/h |
-| Vp/F | 197.0 L |
-| ka | Fixed at 1 h⁻¹ |
+| \(\mathrm{CL}/F\) | 5.894 L/h |
+| \(V_c/F\) | 117.5 L |
+| \(Q/F\) | 15.40 L/h |
+| \(V_p/F\) | 197.0 L |
+| \(k_a\) | Fixed at 1 h⁻¹ |
 
-A one-compartment model with the same ka could not match all four summaries simultaneously. Its Cmax was 122.4 ng/mL, AUC0–24 2,485.9 ng·h/mL, AUC0–∞ 7,426.5 ng·h/mL and half-life 39.1 h.
+A one-compartment model with the same \(k_a\) could not match all four summaries simultaneously. Its \(C_{\max}\) was 122.4 ng/mL, \(\mathrm{AUC}_{0\text{–}24}\) 2,485.9 ng·h/mL, \(\mathrm{AUC}_{0\text{–}\infty}\) 7,426.5 ng·h/mL and half-life 39.1 h.
 
 ![Single-dose summaries and one- versus two-compartment fits.](shared/giredestrant-interval-design/figures/01-fit.png)
 
-**Figure 1.** Fits to single-dose summaries. Matching four endpoints with four free coefficients is not independent validation and leaves no residual degrees of freedom. The figure displays Cmax, AUC0–24 and half-life; AUC0–∞ is listed above. This constructs a candidate structure accommodating both peak and terminal tail. Absorption is not uniquely identified.
+**Figure 1.** Fits to single-dose summaries. Matching four endpoints with four free coefficients is not independent validation and leaves no residual degrees of freedom. The figure displays \(C_{\max}\), \(\mathrm{AUC}_{0\text{–}24}\) and half-life; \(\mathrm{AUC}_{0\text{–}\infty}\) is listed above. This constructs a candidate structure accommodating both peak and terminal tail. Absorption is not uniquely identified.
 
 ## Overprediction in unused repeated-dose summaries {#_4}
 
@@ -71,11 +71,11 @@ Comparison with ten participants receiving repeated 30 mg doses uses the [origin
 
 | Endpoint | Published geometric mean | Model | Model/published |
 | --- | ---: | ---: | ---: |
-| Cmax,ss (ng/mL) | 266 | 322.5 | 1.21 |
-| AUC0–24,ss (ng·h/mL) | 4,320 | 5,090 | 1.18 |
+| \(C_{\max,\mathrm{ss}}\) (ng/mL) | 266 | 322.5 | 1.21 |
+| \(\mathrm{AUC}_{0\text{–}24,\mathrm{ss}}\) (ng·h/mL) | 4,320 | 5,090 | 1.18 |
 | Cycle 2 Day 1 predose concentration (ng/mL) | 130 | 150.8 | 1.16 |
 
-Overprediction was 16–21% near 30 mg. At repeated doses of 10, 90 and 250 mg, Cmax ratios were 1.48, 1.35 and 1.98. Simple dose-proportional extrapolation from single-dose 30 mg therefore does not adequately reproduce absolute values across higher doses.
+Overprediction was 16–21% near 30 mg. At repeated doses of 10, 90 and 250 mg, \(C_{\max}\) ratios were 1.48, 1.35 and 1.98. Simple dose-proportional extrapolation from single-dose 30 mg therefore does not adequately reproduce absolute values across higher doses.
 
 ![Prediction ratios against unused repeated-dose summaries.](shared/giredestrant-interval-design/figures/02-holdout.png)
 
@@ -93,11 +93,11 @@ All comparisons use periodic steady state, the same formulation, bioavailability
 AUC_{48}=\frac{48}{\tau}\frac{1000D}{CL/F}.
 \]
 
-Equal \(D/\tau\) gives equal AUC48 algebraically, not as a new clinical discovery.
+Equal \(D/\tau\) gives equal \(\mathrm{AUC}_{48}\) algebraically, not as a new clinical discovery.
 
 **Table 4. Periodic steady-state comparisons at equal average dose.**
 
-| Hypothetical schedule | Cmax (ng/mL) | Predose concentration (ng/mL) | AUC48 (ng·h/mL) |
+| Hypothetical schedule | \(C_{\max}\) (ng/mL) | Predose concentration (ng/mL) | \(\mathrm{AUC}_{48}\) (ng·h/mL) |
 | --- | ---: | ---: | ---: |
 | 15 mg Q12h | 253.5 | 173.1 | 10,180 |
 | 30 mg Q24h | 322.5 | 150.8 | 10,180 |
@@ -107,7 +107,7 @@ Relative to daily dosing, splitting lowers the peak and raises the predose conce
 
 ### Conditional virtual individuals {#_6}
 
-Without individual PK or a published covariance matrix, I did not estimate a population model. I generated 2,048 virtual individuals varying only CL/F:
+Without individual PK or a published covariance matrix, I did not estimate a population model. I generated 2,048 virtual individuals varying only \(\mathrm{CL}/F\):
 
 \[
 (CL/F)_i=(CL/F)_{\mathrm{fit}}\exp(\eta_i),
@@ -116,13 +116,13 @@ Without individual PK or a published covariance matrix, I did not estimate a pop
 
 CV values of 30% or 60% are assumptions, not direct substitutions of aggregate PK variability for IIV. Median clearance equals the fitted value. The same individuals receive every schedule in paired comparisons; volumes, absorption, covariates and measurement error are not varied.
 
-**Table 5. Paired schedule ratios with clearance CV=60%, relative to 30 mg Q24h.**
+**Table 5. Paired schedule ratios with clearance \(\mathrm{CV} = 60\%\), relative to 30 mg Q24h.**
 
 | Endpoint | Median | Virtual-individual 5th–95th percentiles |
 | --- | ---: | ---: |
-| 15 mg Q12h: Cmax | 0.787 | 0.651–0.891 |
+| 15 mg Q12h: \(C_{\max}\) | 0.787 | 0.651–0.891 |
 | 15 mg Q12h: predose | 1.147 | 1.061–1.331 |
-| 60 mg Q48h: Cmax | 1.460 | 1.234–1.740 |
+| 60 mg Q48h: \(C_{\max}\) | 1.460 | 1.234–1.740 |
 | 60 mg Q48h: predose | 0.806 | 0.633–0.911 |
 
 ![Periodic profiles and paired comparisons in conditional virtual individuals.](shared/giredestrant-interval-design/figures/03-regimens.png)
@@ -131,7 +131,7 @@ CV values of 30% or 60% are assumptions, not direct substitutions of aggregate P
 
 These assumed between-individual ranges are neither confidence intervals nor prediction intervals validated in patients. CV30% outputs are also distributed. Aggregate-fit parameter uncertainty is not propagated as a distribution.
 
-Refitting with ka fixed at 0.5, 2 or 4 h⁻¹ gave 30 mg Q24h Cmax of 320.9–326.2 ng/mL but single-dose Tmax of 0.92–2.74 h. The published median was 1.75 h. Thus absorption timing remains incompletely identified. The interval-comparison direction persisted in this sensitivity range, without covering all structural uncertainty.
+Refitting with \(k_a\) fixed at 0.5, 2 or 4 h⁻¹ gave 30 mg Q24h \(C_{\max}\) of 320.9–326.2 ng/mL but single-dose \(T_{\max}\) of 0.92–2.74 h. The published median was 1.75 h. Thus absorption timing remains incompletely identified. The interval-comparison direction persisted in this sensitivity range, without covering all structural uncertainty.
 
 ## Lower peaks do not establish less bradycardia {#_7}
 
@@ -148,13 +148,13 @@ The clinical paper reports bradycardia during monotherapy regardless of attribut
 
 Small nonrandomized cohort counts cannot supply individual concentration–response curves. The 30 mg group includes a grade 2 event attributed to concomitant beta-blocker and digoxin. Follow-up and background differences also prevent predicting rates for a new interval from these counts.
 
-The ECG analysis found no clear acute dose- or exposure-dependent heart-rate change after the first dose, but an exposure-associated reduction at steady state stabilizing after Day 15 ([4](#ref-4)). That delay complicates a peak-only explanation. Published QTc coefficients cannot substitute for heart-rate coefficients. The examined public materials did not provide individual time series and coefficients sufficient to estimate heart-rate EC50 or delay kinetics. A 2026 zebrafish study supports nuclear ER signaling involvement, not reduced human bradycardia from split dosing ([5](#ref-5)).
+The ECG analysis found no clear acute dose- or exposure-dependent heart-rate change after the first dose, but an exposure-associated reduction at steady state stabilizing after Day 15 ([4](#ref-4)). That delay complicates a peak-only explanation. Published QTc coefficients cannot substitute for heart-rate coefficients. The examined public materials did not provide individual time series and coefficients sufficient to estimate heart-rate \(\mathrm{EC}_{50}\) or delay kinetics. A 2026 zebrafish study supports nuclear ER signaling involvement, not reduced human bradycardia from split dosing ([5](#ref-5)).
 
 If a slow response is driven mainly by average exposure, moving peaks without changing average exposure might have little heart-rate benefit. This remains a hypothesis, not a result of the PK calculation.
 
 ## Preserved target effect is also unestablished {#_8}
 
-FES-PET reported greater-than-90% tracer-uptake reduction in 11 of 14 evaluable participants. That does not identify the slope or EC50 of a concentration–effect relationship, establish sufficient effect at hour 48 under alternate-day dosing, or provide a clinical-efficacy threshold ([3](#ref-3), [6](#ref-6)).
+FES-PET reported greater-than-90% tracer-uptake reduction in 11 of 14 evaluable participants. That does not identify the slope or \(\mathrm{EC}_{50}\) of a concentration–effect relationship, establish sufficient effect at hour 48 under alternate-day dosing, or provide a clinical-efficacy threshold ([3](#ref-3), [6](#ref-6)).
 
 Public summaries cannot jointly identify within-individual concentration–heart-rate relationships and adaptation toward Day 15. The present model therefore cannot separate peak-driven from delayed average-exposure effects or determine whether lower troughs alter target action.
 

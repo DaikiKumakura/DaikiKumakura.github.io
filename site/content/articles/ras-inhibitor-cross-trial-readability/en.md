@@ -24,7 +24,7 @@ The numbers lined up differ in tumor, line of therapy, comparator and analysis s
 
 Table 1. Design of the trials checked (ORR: objective response rate; NSCLC: non-small cell lung cancer). Patient numbers are those randomized (experimental / control).
 
-| Trial | Tumor | Comparator | Randomized n | ORR denominator |
+| Trial | Tumor | Comparator | Randomized \(n\) | ORR denominator |
 | --- | --- | --- | ---: | --- |
 | CodeBreaK 200 | KRAS G12C NSCLC, after prior therapy | Docetaxel | 171 / 174 | Randomized |
 | Krascendo 1 | KRAS G12C NSCLC, after prior therapy | Sotorasib or adagrasib | 167 / 171 | Response-evaluable (161 / 167) |
@@ -57,7 +57,7 @@ I examined the reported values from two arms that included sotorasib. Sotorasib 
 
 ### Single-arm phase 1 response rates have wide intervals and cannot be ranked
 
-The response rate was 42% (22–63) for elironrasib (n = 24) and 52% (recomputed interval 32–71) for zoldonrasib (n = 27), with interval widths of about 40 percentage points (Figure 1) ([7](#ref-7), [9](#ref-9)). The two intervals overlap widely, and they partly overlap the interval for divarasib's 58% in Krascendo 1 (49.7–65.5). Overlap does not mean the response rates are equal. With these sample sizes, however, neither a difference nor a ranking can be claimed. In addition, the elironrasib population had all received a KRAS G12C inhibitor, and 92% had progressed on it ([8](#ref-8)); zoldonrasib targets a different mutation (KRAS G12D) in patients after immunotherapy and platinum ([9](#ref-9)). The progression-free survival values in the figure (6.2 months for elironrasib and 11.1 months for zoldonrasib) are not compared in the same way, because follow-up periods differ and intervals for the medians are not shown.
+The response rate was 42% (22–63) for elironrasib (\(n = 24\)) and 52% (recomputed interval 32–71) for zoldonrasib (\(n = 27\)), with interval widths of about 40 percentage points (Figure 1) ([7](#ref-7), [9](#ref-9)). The two intervals overlap widely, and they partly overlap the interval for divarasib's 58% in Krascendo 1 (49.7–65.5). Overlap does not mean the response rates are equal. With these sample sizes, however, neither a difference nor a ranking can be claimed. In addition, the elironrasib population had all received a KRAS G12C inhibitor, and 92% had progressed on it ([8](#ref-8)); zoldonrasib targets a different mutation (KRAS G12D) in patients after immunotherapy and platinum ([9](#ref-9)). The progression-free survival values in the figure (6.2 months for elironrasib and 11.1 months for zoldonrasib) are not compared in the same way, because follow-up periods differ and intervals for the medians are not shown.
 
 ### Checking the figure's numbers
 

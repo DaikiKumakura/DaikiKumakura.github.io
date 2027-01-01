@@ -45,11 +45,11 @@ ADCは線形の2コンパートメントで記述する。
 | Parameter | Value |
 |---|---:|
 | CL | 1.34 L/day |
-| Vc | 3.44 L |
-| Q | 1.21 L/day |
-| Vp | 2.41 L |
+| \(V_c\) | 3.44 L |
+| \(Q\) | 1.21 L/day |
+| \(V_p\) | 2.41 L |
 | Log-scale interindividual variance of CL | 0.0946 |
-| Log-scale interindividual variance of Vc | 0.0268 |
+| Log-scale interindividual variance of \(V_c\) | 0.0268 |
 
 最後の2つはCVそのものではなく、対数ランダム効果の分散である。公表CVはそれぞれ31.5%、16.5%に相当する。4096組のランダム効果を生成し、同じ組を全投与条件へ与えた。残差誤差と固定効果の推定不確実性は加えていない。
 
@@ -114,7 +114,7 @@ ORRモデルの対象はc-Met中間・高発現の193例、PNの安全性解析�
 |---|---:|---:|
 | Fixed 1.9 | 34.63% | 12.02% |
 | Fixed 1.6 | 27.13% | 6.51% |
-| Difference (1.9−1.6) | 7.49 percentage points | 5.50 percentage points |
+| Difference (\(1.9 - 1.6\)) | 7.49 percentage points | 5.50 percentage points |
 
 原著にも用量別のシミュレーション値があるが、異なる曝露指標・元の共変量分布に基づくため、この数値が一致することを検証目標にはしていない。今回の係数・単位・数値解法は点検した一方、独立した患者データによる予測の検証は行えていない。
 

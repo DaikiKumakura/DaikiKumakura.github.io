@@ -2,7 +2,7 @@ The phase 3 ASCENT-07 trial randomized 690 patients with advanced hormone-recept
 
 ## Comparing estimates requires their covariance
 
-I divided the investigator-assessed HR by the central-review HR. The point estimate is 0.78/0.85 = 0.918. I estimated each standard error from its interval width on the log scale and calculated an approximate 95% interval for the ratio at several assumed correlations between the log HR estimates. The correlation describes the two estimators, rather than agreement between assessments for any individual patient.
+I divided the investigator-assessed HR by the central-review HR. The point estimate is \(0.78/0.85 = 0.918\). I estimated each standard error from its interval width on the log scale and calculated an approximate 95% interval for the ratio at several assumed correlations between the \(\log \mathrm{HR}\) estimates. The correlation describes the two estimators, rather than agreement between assessments for any individual patient.
 
 **Table 1. Approximate 95% intervals for the HR ratio under different correlations.**
 

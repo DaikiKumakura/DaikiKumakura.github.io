@@ -32,6 +32,9 @@
   },
   "updated": "2026-10-28",
   "reviewed": {
-    "ja": "0991a89cd3bee578f6389b42def270b58cbb25081f9419c0512e9917797f5cdf"
+    "ja": "b7f8129447ba151fa7dcab56b8d5faa13f3e012ab572cc924ebe1d121ef25861"
+  },
+  "tex": {
+    "Emax": "E_{\\max}"
   }
 }

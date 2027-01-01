@@ -15,7 +15,7 @@ For the rescaled example, use $q=(0.1+\sqrt{0.41})/2$, $R_c=0.2(1+q)$, $s=q$, $K
 | Local maximum | 7.405 |
 | Supply level | 6.330 |
 | Local minimum | 5.255 |
-| Positive roots (dimensionless z) | 0.616, 2.243, 6.094 |
+| Positive roots (dimensionless \(z\)) | 0.616, 2.243, 6.094 |
 
 ## Data and code availability
 

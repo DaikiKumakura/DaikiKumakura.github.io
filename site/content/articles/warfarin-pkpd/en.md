@@ -40,25 +40,25 @@ The administered dose already depends on weight. This is not an experiment contr
 
 ### PK and PD models {#the-minimum-models}
 
-The oral one-compartment model has first-order absorption after a lag time, apparent clearance CL/F and apparent volume V/F. Bioavailability cannot be separated from clearance or volume using these oral data. Individual CL/F, V/F, absorption rate and lag time are lognormally distributed with diagonal covariance. The lag places the four zero concentrations at 0.5 h before absorption begins in the subjects whose lag exceeds 0.5 h. Concentration error is normal on the natural scale, with standard deviation sqrt(add² + (prop × concentration)²), matching nlmixr2's combined2 implementation. The four zeros therefore enter as observations, not logged zeros or invented BLQ values.
+The oral one-compartment model has first-order absorption after a lag time, apparent clearance \(\mathrm{CL}/F\) and apparent volume \(V/F\). Bioavailability cannot be separated from clearance or volume using these oral data. Individual \(\mathrm{CL}/F\), \(V/F\), absorption rate and lag time are lognormally distributed with diagonal covariance. The lag places the four zero concentrations at 0.5 h before absorption begins in the subjects whose lag exceeds 0.5 h. Concentration error is normal on the natural scale, with standard deviation \(\sqrt{\mathrm{add}^{2} + (\mathrm{prop} \times \mathrm{concentration})^{2}}\), matching nlmixr2's combined2 implementation. The four zeros therefore enter as observations, not logged zeros or invented BLQ values.
 
 The PK model is written as differential equations. With nlmixr2's closed-form solution (`linCmt()`) and a lag, the model without weight stopped near an objective function value of 383 from every start I tried, whereas the same model as differential equations reached 223. The allometric model reached 192 with either form.
 
-Prespecified allometry scales CL/F by (weight/70)^0.75 and V/F by weight/70. The comparator has no weight scaling. These are candidate PK descriptions, not discovered causal weight effects.
+Prespecified allometry scales \(\mathrm{CL}/F\) by \((\mathrm{weight}/70)^{0.75}\) and \(V/F\) by weight/70. The comparator has no weight scaling. These are candidate PK descriptions, not discovered causal weight effects.
 
-For normalized PCA R and concentration C, the direct model is R = 1/(1+(C/IC50)^γ). The turnover alternative is:
+For normalized PCA \(R\) and concentration \(C\), the direct model is \(R = 1/(1 + (C/\mathrm{IC}_{50})^{\gamma})\). The turnover alternative is:
 
-    dR/dt = kout [1/(1+(C/IC50)^γ) − R],   R(0) = 1.
+    \(dR/dt = k_{\mathrm{out}}\) [\(1/(1 + (C/\mathrm{IC}_{50})^{\gamma}) - R\)],   \(R(0) = 1\).
 
-Maximum inhibition is fixed to one; the Hill exponent γ is a typical-value parameter without between-subject variability (fixed to one in versions 1.0 and 1.1). The turnover rate delays the response even when plasma concentration changes promptly. This is consistent with the distinction between concentration and the time course of effect described by Wright et al. ([4](#ref-4)). It is a deliberately reduced biomarker model, not a model of individual clotting factors.
+Maximum inhibition is fixed to one; the Hill exponent \(\gamma\) is a typical-value parameter without between-subject variability (fixed to one in versions 1.0 and 1.1). The turnover rate delays the response even when plasma concentration changes promptly. This is consistent with the distinction between concentration and the time course of effect described by Wright et al. ([4](#ref-4)). It is a deliberately reduced biomarker model, not a model of individual clotting factors.
 
-PK is estimated first with first-order conditional estimation with interaction (FOCEi); its empirical Bayes individual estimates, including the individual lag, drive the PD model. PD has random IC50 and, for turnover, random kout, with additive normalized-PCA error. This is **sequential conditional estimation**, not simultaneous PK/PD estimation. PD random effects may absorb PK estimation error. Subject resampling refits both stages, but does not remove this conditioning limitation or baseline-normalization bias.
+PK is estimated first with first-order conditional estimation with interaction (FOCEi); its empirical Bayes individual estimates, including the individual lag, drive the PD model. PD has random \(\mathrm{IC}_{50}\) and, for turnover, random \(k_{\mathrm{out}}\), with additive normalized-PCA error. This is **sequential conditional estimation**, not simultaneous PK/PD estimation. PD random effects may absorb PK estimation error. Subject resampling refits both stages, but does not remove this conditioning limitation or baseline-normalization bias.
 
 ## Results {#what-the-fit-and-diagnostics-show}
 
 ### Fit and diagnostics {#revision-section-1}
 
-Typical PK estimates without weight scaling were CL/F 0.134 L/h, V/F 8.03 L, ka 1.22 h⁻¹ and lag time 0.99 h. Turnover estimates were IC50 1.46 mg/L, Hill exponent 1.28 and kout 0.0495 h⁻¹, corresponding to a turnover half-life of 14.0 h. With γ fixed to one (version 1.1), IC50 was 1.18 mg/L and kout 0.0536 h⁻¹. In version 1.0 (no lag, γ = 1) the estimates were CL/F 0.134 L/h, V/F 7.84 L, ka 0.567 h⁻¹, IC50 1.15 mg/L and kout 0.0515 h⁻¹. These are conditional estimates from this implementation, not replacements for a clinically qualified model.
+Typical PK estimates without weight scaling were \(\mathrm{CL}/F\) 0.134 L/h, \(V/F\) 8.03 L, \(k_a\) 1.22 h⁻¹ and lag time 0.99 h. Turnover estimates were \(\mathrm{IC}_{50}\) 1.46 mg/L, Hill exponent 1.28 and \(k_{\mathrm{out}}\) 0.0495 h⁻¹, corresponding to a turnover half-life of 14.0 h. With \(\gamma\) fixed to one (version 1.1), \(\mathrm{IC}_{50}\) was 1.18 mg/L and \(k_{\mathrm{out}}\) 0.0536 h⁻¹. In version 1.0 (no lag, \(\gamma = 1\)) the estimates were \(\mathrm{CL}/F\) 0.134 L/h, \(V/F\) 7.84 L, \(k_a\) 0.567 h⁻¹, \(\mathrm{IC}_{50}\) 1.15 mg/L and \(k_{\mathrm{out}}\) 0.0515 h⁻¹. These are conditional estimates from this implementation, not replacements for a clinically qualified model.
 
 Table 2 summarizes the comparison.
 
@@ -72,15 +72,15 @@ Table 2 summarizes the comparison.
 | weight-refined | 677.7457 | True |
 | weight-turn | -563.6735 | True |
 
-Compare AIC only within the PK candidates or within the two PD candidates, where the likelihood observations are identical. AIC across PK and PD is not meaningful. The PK objective function fell from 423.4 (version 1.0) to 225.1 with the lag. Estimating γ lowered the turnover objective function by 17.3 (−906.0 to −923.3, with the same PD observations and PK inputs) and the direct model's by 119.7. The refined candidates follow a second optimizer initialized from the first fit; all original outputs and warnings are preserved. The turnover model improves conditional PD fit substantially, but PK optimization still reports failure to establish a minimum. A small objective difference between starts does not resolve that warning.
+Compare AIC only within the PK candidates or within the two PD candidates, where the likelihood observations are identical. AIC across PK and PD is not meaningful. The PK objective function fell from 423.4 (version 1.0) to 225.1 with the lag. Estimating \(\gamma\) lowered the turnover objective function by 17.3 (−906.0 to −923.3, with the same PD observations and PK inputs) and the direct model's by 119.7. The refined candidates follow a second optimizer initialized from the first fit; all original outputs and warnings are preserved. The turnover model improves conditional PD fit substantially, but PK optimization still reports failure to establish a minimum. A small objective difference between starts does not resolve that warning.
 
 ![Conditional fit and residual diagnostics](shared/warfarin-pkpd/figures/02-model-diagnostics.png)
 
 *Figure 2. Conditional predictions use the subjects' fitted random effects; these panels are in-sample diagnostics, not validation. Time-patterned residuals leave possible structural misspecification; a good conditional fit is not proof of a biological mechanism.*
 
-Variance shrinkage is high for the absorption rate (83%) and the lag time (85%), and 37% for kout: sparse early sampling makes individual absorption weakly informed. Removing the four zero PK values and averaging the four repeated time keys were separate sensitivity refits, not changes to the primary data; CL/F changed from 0.134 to 0.133 and 0.132 L/h. No formal parameter confidence intervals are claimed from warning-bearing fits.
+Variance shrinkage is high for the absorption rate (83%) and the lag time (85%), and 37% for \(k_{\mathrm{out}}\): sparse early sampling makes individual absorption weakly informed. Removing the four zero PK values and averaging the four repeated time keys were separate sensitivity refits, not changes to the primary data; \(\mathrm{CL}/F\) changed from 0.134 to 0.133 and 0.132 L/h. No formal parameter confidence intervals are claimed from warning-bearing fits.
 
-All 147 refits (folds, resamples and sensitivity runs) start from the same generic initial values. One bootstrap PK refit did not move from them and was excluded, so 59 of 60 planned subject-bootstrap sequences are used; 2 passed the explicit optimization-warning screen. Across them, γ ranged from 1.12 to 1.45 (2.5th to 97.5th percentile). Parameter variation from these finite fits is retained only as sensitivity.
+All 147 refits (folds, resamples and sensitivity runs) start from the same generic initial values. One bootstrap PK refit did not move from them and was excluded, so 59 of 60 planned subject-bootstrap sequences are used; 2 passed the explicit optimization-warning screen. Across them, \(\gamma\) ranged from 1.12 to 1.45 (2.5th to 97.5th percentile). Parameter variation from these finite fits is retained only as sensitivity.
 
 ### Held-out prediction {#does-limited-pk-information-help-a-held-out-subject}
 
@@ -101,7 +101,7 @@ Table 3 summarizes the comparison.
 | 48 | population | 29 | 0.1016 | 0.1150 | 0.0000 |
 | 48 | weight | 29 | 0.1007 | — | 0.0000 |
 
-Estimating γ did not improve held-out population prediction of the turnover model (24 h: 0.0827 vs 0.0807 with γ = 1; 48 h: 0.1016 vs 0.0987), although it improved the in-sample fit. It narrowed the gap of the direct model, which remains worse than turnover. Errors are normalized PCA units, computed by averaging squared error within each subject, then across subjects before taking the square root. Different cutoffs contain different future windows and must not be compared as if the scored outcomes were identical. “24 h” also does not mean one sample: the actual earlier sampling varies. The 48 h subset excludes the subject with no later PCA.
+Estimating \(\gamma\) did not improve held-out population prediction of the turnover model (24 h: 0.0827 vs 0.0807 with \(\gamma = 1\); 48 h: 0.1016 vs 0.0987), although it improved the in-sample fit. It narrowed the gap of the direct model, which remains worse than turnover. Errors are normalized PCA units, computed by averaging squared error within each subject, then across subjects before taking the square root. Different cutoffs contain different future windows and must not be compared as if the scored outcomes were identical. “24 h” also does not mean one sample: the actual earlier sampling varies. The 48 h subset excludes the subject with no later PCA.
 
 Table 4 summarizes the comparison.
 
@@ -173,9 +173,9 @@ Table 7 summarizes the comparison.
 
 | check | max_absolute_error |
 | --- | --- |
-| pk-refined | 8.74e-06 |
-| turn-refined | 7.32e-05 |
-| direct-refined | 2.79e-07 |
+| pk-refined | \(8.74 \times 10^{-6}\) |
+| turn-refined | \(7.32 \times 10^{-5}\) |
+| direct-refined | \(2.79 \times 10^{-7}\) |
 
 Agreement verifies implementation, not biology or clinical validity. The in-sample predictive check uses 500 subject-level random-effect draws per original subject at actual sampling times, then adds PD residual error. Its bands include IIV and residual error at fixed fitted parameters; they are not parameter confidence bands or held-out coverage.
 

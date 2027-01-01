@@ -29,7 +29,7 @@ Mechanistic questions instead include whether inhibiting a protein changes downs
 These are not one type of question. I distinguish at least three layers:
 
 1. **Prediction under observation:** predict another observation under comparable conditions, targeting \(P(Y\mid X)\).
-2. **Prediction under intervention:** predict Y when A changes, targeting \(\mathbb{E}[Y\mid do(A=a)]\), or its difference between \(a_1\) and \(a_0\).
+2. **Prediction under intervention:** predict \(Y\) when A changes, targeting \(\mathbb{E}[Y\mid do(A=a)]\), or its difference between \(a_1\) and \(a_0\).
 3. **Mechanistic claims:** specify the pathways and mediators producing an effect. Whether receptor occupancy mediates an effect concerns mediation, rather than the total intervention effect.
 
 Accurate observational prediction does not establish the second or third layer. Accurate intervention prediction does not by itself establish the pathway in the third.
@@ -72,13 +72,13 @@ Identification in this section is causal. Consider
 U\rightarrow X,\quad U\rightarrow Y,\quad X\rightarrow M\rightarrow Y,\quad X\rightarrow Z
 \]
 
-\(U\) is an unmeasured common cause, \(M\) a mediator and \(Z\) a downstream proxy that does not affect Y. Suppose X and M move almost perfectly together in the observed data.
+\(U\) is an unmeasured common cause, \(M\) a mediator and \(Z\) a downstream proxy that does not affect \(Y\). Suppose \(X\) and \(M\) move almost perfectly together in the observed data.
 
 Either \(Y=f(X)\) or \(Y=g(Z)\) might predict accurately, yet intervention questions differ:
 
-- Manipulating Z does not change Y; the accuracy of g(Z) establishes no effect of Z.
-- The effect of intervening on X differs from \(P(Y\mid X)\), which includes association through U. Obtaining \(P(Y\mid do(X))\) needs additional conditions such as adjustment for U, interventional data or external structural knowledge.
-- Inhibiting M alone is effectively extrapolation if almost no observations vary M independently of X: positivity is nearly absent.
+- Manipulating \(Z\) does not change \(Y\); the accuracy of \(g(Z)\) establishes no effect of \(Z\).
+- The effect of intervening on \(X\) differs from \(P(Y\mid X)\), which includes association through U. Obtaining \(P(Y\mid do(X))\) needs additional conditions such as adjustment for \(U\), interventional data or external structural knowledge.
+- Inhibiting \(M\) alone is effectively extrapolation if almost no observations vary \(M\) independently of \(X\): positivity is nearly absent.
 
 In a simple unconfounded \(X\rightarrow M\rightarrow Y\) system whose other relationships remain unchanged under intervention, \(P(Y\mid do(X))=P(Y\mid X)\). Prediction and intervention can agree. Confounding, selection, proxies and extrapolation to absent variation can make them diverge; establishing their absence in real data is often difficult.
 
@@ -88,18 +88,18 @@ Large SHAP values, attention weights or feature importance cannot alone establis
 
 There is an opposite trap. Identification here and in the next section concerns parameters.
 
-Suppose a turnover model represents drug-induced removal of a response R, such as target abundance or a biomarker:
+Suppose a turnover model represents drug-induced removal of a response \(R\), such as target abundance or a biomarker:
 
 \[
 \frac{dR}{dt}=k_{\mathrm{in}}-k_{\mathrm{out}}R-k_{\mathrm{drug}}C(t)R,
 \qquad R(0)=R_0=\frac{k_{\mathrm{in}}}{k_{\mathrm{out}}}
 \]
 
-This is the stimulated-loss form of Jusko and colleagues' indirect-response models with a linear drug effect. Defining \(S=k_{\mathrm{drug}}/k_{\mathrm{out}}\) gives \(\dfrac{dR}{dt}=k_{\mathrm{in}}-k_{\mathrm{out}}\bigl(1+S\,C(t)\bigr)R\); S is the conventional slope parameter for that form ([12](#ref-12), [13](#ref-13)). Its terms have mechanistic interpretations: production, turnover, exposure and stimulation of removal.
+This is the stimulated-loss form of Jusko and colleagues' indirect-response models with a linear drug effect. Defining \(S=k_{\mathrm{drug}}/k_{\mathrm{out}}\) gives \(\dfrac{dR}{dt}=k_{\mathrm{in}}-k_{\mathrm{out}}\bigl(1+S\,C(t)\bigr)R\); \(S\) is the conventional slope parameter for that form ([12](#ref-12), [13](#ref-13)). Its terms have mechanistic interpretations: production, turnover, exposure and stimulation of removal.
 
-Observing only R(t), however, need not identify \(k_{\mathrm{in}}\), \(k_{\mathrm{out}}\) and \(k_{\mathrm{drug}}\) precisely. At least two problems differ.
+Observing only \(R(t)\), however, need not identify \(k_{\mathrm{in}}\), \(k_{\mathrm{out}}\) and \(k_{\mathrm{drug}}\) precisely. At least two problems differ.
 
-**Structural identifiability** asks whether infinitely accurate observations uniquely determine parameters. With dose known but C(t) unmeasured, one-compartment PK gives \(C(t)=\mathrm{Dose}/V\cdot e^{-k_et}\). The response contains only the ratio \(k_{\mathrm{drug}}/V\). Response data alone cannot separate volume V from drug-effect strength.
+**Structural identifiability** asks whether infinitely accurate observations uniquely determine parameters. With dose known but \(C(t)\) unmeasured, one-compartment PK gives \(C(t)=\mathrm{Dose}/V\cdot e^{-k_et}\). The response contains only the ratio \(k_{\mathrm{drug}}/V\). Response data alone cannot separate volume \(V\) from drug-effect strength.
 
 **Practical identifiability** asks whether actual observation times, counts and errors constrain parameters narrowly enough. Structurally identifiable models can still yield nearly identical responses from different parameter combinations. “Sloppy” sensitivities, where many combinations weakly affect outputs, are common in systems biology ([14](#ref-14)). Profile likelihood can diagnose structural and practical non-identifiability ([15](#ref-15)), and related methods obtain confidence intervals for predictions rather than parameters ([16](#ref-16)).
 
@@ -109,53 +109,53 @@ The structure itself can also be wrong. A well-fitted ODE does not prove that na
 
 ### Methods {#toy-methods}
 
-I examined the turnover model with synthetic data. True values were \(k_{\mathrm{out}}=2\)/day and \(S=0.075\) L/mg, or \(k_{\mathrm{drug}}=0.15\) L/mg/day. A single 100-mg IV dose followed one-compartment PK with V=5 L, \(k_e=0.1\)/day, half-life about 6.9 days and R0=100. R was observed on days 1, 2, 4, 7, 14, 21 and 28, with log-scale measurement SD 0.10 and seed 20261024. R0, C(t) and error SD were treated as known when calculating the likelihood of kout and S.
+I examined the turnover model with synthetic data. True values were \(k_{\mathrm{out}}=2\)/day and \(S=0.075\) L/mg, or \(k_{\mathrm{drug}}=0.15\) L/mg/day. A single 100-mg IV dose followed one-compartment PK with \(V = 5\) L, \(k_e=0.1\)/day, half-life about 6.9 days and \(R_{0} = 100\). \(R\) was observed on days 1, 2, 4, 7, 14, 21 and 28, with log-scale measurement SD 0.10 and seed 20261024. \(R_0\), \(C(t)\) and error SD were treated as known when calculating the likelihood of \(k_{\mathrm{out}}\) and S.
 
-Known C(t) makes this model structurally identifiable. The example concerns **practical non-identifiability caused by placing the first sample one day after dosing**.
+Known \(C(t)\) makes this model structurally identifiable. The example concerns **practical non-identifiability caused by placing the first sample one day after dosing**.
 
-Likelihood was evaluated on a two-dimensional grid: 81 logarithmically spaced kout values from 0.1 to 1,000/day and 121 S values from 0.03 to 0.15. Reported intervals are minima and maxima among 1,619 points satisfying \(2\Delta\mathrm{NLL}\le3.84\), a grid approximation to 95% profile-likelihood intervals for each quantity.
+Likelihood was evaluated on a two-dimensional grid: 81 logarithmically spaced \(k_{\mathrm{out}}\) values from 0.1 to 1,000/day and 121 \(S\) values from 0.03 to 0.15. Reported intervals are minima and maxima among 1,619 points satisfying \(2\Delta\mathrm{NLL}\le3.84\), a grid approximation to 95% profile-likelihood intervals for each quantity.
 
 ### Results {#toy-results}
 
 ![Parameter combinations compatible with the data give similar weekly-regimen predictions when only kout varies, but sharply different predictions during the first unobserved 24 hours.](shared/prediction-vs-mechanism/figures/identifiability.png)
 
-**Figure 1.** Synthetic data, not real observations. (a) Observations and fits for three parameter pairs in the likelihood region used to obtain the 95% profile intervals; both kout and S differ slightly. Gray dashes show the instantaneous direct-effect model \(R=R_0/(1+S\,C)\). (b) kout profile likelihood: blue is the original design, purple adds samples at three and six hours; dashed threshold is 3.84, the one-degree-of-freedom 95% chi-square point. (c) Unobserved dosing of 25 mg weekly for 12 doses. (d) The first 24 h after 100 mg, with a vertical line at six hours.
+**Figure 1.** Synthetic data, not real observations. (a) Observations and fits for three parameter pairs in the likelihood region used to obtain the 95% profile intervals; both \(k_{\mathrm{out}}\) and S differ slightly. Gray dashes show the instantaneous direct-effect model \(R=R_0/(1+S\,C)\). (b) \(k_{\mathrm{out}}\) profile likelihood: blue is the original design, purple adds samples at three and six hours; dashed threshold is 3.84, the one-degree-of-freedom 95% chi-square point. (c) Unobserved dosing of 25 mg weekly for 12 doses. (d) The first 24 h after 100 mg, with a vertical line at six hours.
 
 Figure 1 and Table 1 summarize the results. Outputs are `results/summary.json`, `results/likelihood_set.csv` and `results/kout_profile.csv`.
 
 **Table 1. Parameter and prediction intervals**
 
-| Quantity | 95% interval, grid approximation | Range holding S=0.073 and varying only kout |
+| Quantity | 95% interval, grid approximation | Range holding \(S = 0.073\) and varying only \(k_{\mathrm{out}}\) |
 |---|---|---|
-| kout (/day) | Lower bound about 0.77; no upper bound | — |
-| S (L/mg) | 0.059–0.086; true 0.075 | — |
-| R on day 84 with 25 mg weekly | 69.2–77.1 | 71.7–73.5 |
-| Minimum R during 25 mg weekly | 54.0–65.2 | 58.0–61.9 |
-| R six hours after 100 mg | 37.3–77.3 | 41.2–77.3 |
+| \(k_{\mathrm{out}}\) (/day) | Lower bound about 0.77; no upper bound | — |
+| \(S\) (L/mg) | 0.059–0.086; true 0.075 | — |
+| \(R\) on day 84 with 25 mg weekly | 69.2–77.1 | 71.7–73.5 |
+| Minimum \(R\) during 25 mg weekly | 54.0–65.2 | 58.0–61.9 |
+| \(R\) six hours after 100 mg | 37.3–77.3 | 41.2–77.3 |
 
-**First, kout has only a lower bound.** Likelihood improves slightly as kout increases, and no interior minimum was obtained on the explored grid: the negative log likelihood was smallest at its boundary of 1,000/day. Even noiseless data at the true values give only 0.017 for \(2\Delta\mathrm{NLL}\) at kout=1,000. The absent upper bound reflects the observation design rather than just this random realization.
+**First, \(k_{\mathrm{out}}\) has only a lower bound.** Likelihood improves slightly as \(k_{\mathrm{out}}\) increases, and no interior minimum was obtained on the explored grid: the negative log likelihood was smallest at its boundary of 1,000/day. Even noiseless data at the true values give only 0.017 for \(2\Delta\mathrm{NLL}\) at \(k_{\mathrm{out}} = 1{,}000\). The absent upper bound reflects the observation design rather than just this random realization.
 
 **Second, the observations cannot distinguish a delayed response from an effectively instantaneous response.** Earlier measurements are needed to resolve the delay. The best negative log likelihood of the direct-effect model, 0.72033, matches that of the turnover model, 0.72034. The direct-effect model is its \(k_{\mathrm{out}}\to\infty\) limit. When concentration changes much more slowly than turnover, \(R\approx R_0/(1+S\,C)\), so the data primarily identify S. Such time-scale separation in indirect-response models has long been recognized ([12](#ref-12), [13](#ref-13)).
 
-**Third, whether non-identifiability matters depends on the question.** Uncertainty for 25 mg weekly in Figure 1c mainly comes from S. At fixed S, varying kout from about 0.8 to 1,000/day within the likelihood set changes day-84 R by only about two units and the minimum by about four. In the unobserved first hours, the same variation changes six-hour R from about 41 to 77. Weekly dosing still has concentration changes slower than turnover except immediately after each dose, permitting a quasi-steady approximation. The residual four-unit minimum difference comes from those transients. Short-half-life drugs or regimens with concentration changes over hours can violate that condition.
+**Third, whether non-identifiability matters depends on the question.** Uncertainty for 25 mg weekly in Figure 1c mainly comes from S. At fixed \(S\), varying \(k_{\mathrm{out}}\) from about 0.8 to 1,000/day within the likelihood set changes day-84 \(R\) by only about two units and the minimum by about four. In the unobserved first hours, the same variation changes six-hour \(R\) from about 41 to 77. Weekly dosing still has concentration changes slower than turnover except immediately after each dose, permitting a quasi-steady approximation. The residual four-unit minimum difference comes from those transients. Short-half-life drugs or regimens with concentration changes over hours can violate that condition.
 
-**Fourth, additional early observations narrowed the interval in this example.** The fitted lower bound near 0.77/day suggests a response time scale at most roughly a day. True target half-life without drug, \(\ln2/k_{\mathrm{out}}\), is about eight hours, shortened to about three hours immediately after dosing. Adding three- and six-hour observations narrows the 95% kout interval to about 1.5–4.1/day in this random realization (purple in Figure 1b). A specified question indicates which times need measurement.
+**Fourth, additional early observations narrowed the interval in this example.** The fitted lower bound near 0.77/day suggests a response time scale at most roughly a day. True target half-life without drug, \(\ln2/k_{\mathrm{out}}\), is about eight hours, shortened to about three hours immediately after dosing. Adding three- and six-hour observations narrows the 95% \(k_{\mathrm{out}}\) interval to about 1.5–4.1/day in this random realization (purple in Figure 1b). A specified question indicates which times need measurement.
 
-Failure to estimate kout therefore does not automatically make the model useless. Comparisons of slowly changing exposure regimens can remain answerable within S uncertainty. The necessary check is **whether the data determine the parameter combinations on which the question depends**.
+Failure to estimate \(k_{\mathrm{out}}\) therefore does not automatically make the model useless. Comparisons of slowly changing exposure regimens can remain answerable within \(S\) uncertainty. The necessary check is **whether the data determine the parameter combinations on which the question depends**.
 
 This calculation assumes the structure is correct and remains invariant with regimen changes. That is analogous to the [causal-identification assumptions](#4) and is stipulated in the simulation; real applications require intervention data to test it. The example illustrates one mechanism and establishes nothing about a particular actual drug or target.
 
 ### Numerical implementation checks and limits {#numerical-checks}
 
-The ODE is linear in R. At 0.002-day steps, each interval uses the midpoint loss rate and an analytic interval solution, an exponential-integration method. The [independent check](shared/prediction-vs-mechanism/check_integrator.py) compares weekly 25-mg predictions against Radau at tolerance \(10^{-10}\): differences were below \(10^{-5}\) at kout=2/day and about 0.001 R units at the grid boundary kout=1,000/day.
+The ODE is linear in R. At 0.002-day steps, each interval uses the midpoint loss rate and an analytic interval solution, an exponential-integration method. The [independent check](shared/prediction-vs-mechanism/check_integrator.py) compares weekly 25-mg predictions against Radau at tolerance \(10^{-10}\): differences were below \(10^{-5}\) at \(k_{\mathrm{out}} = 2\)/day and about 0.001 \(R\) units at the grid boundary \(k_{\mathrm{out}} = 1{,}000\)/day.
 
-Measurement SD, R0 and concentration profiles are known. Interindividual variability, PK uncertainty and misspecification are omitted. Grid-based interval endpoints depend on resolution, including S steps of 0.001. The kout lower bound uses linear interpolation on the log scale between grid points. A chi-square-based 95% threshold remains approximate when parameters move toward a boundary.
+Measurement SD, \(R_0\) and concentration profiles are known. Interindividual variability, PK uncertainty and misspecification are omitted. Grid-based interval endpoints depend on resolution, including \(S\) steps of 0.001. The \(k_{\mathrm{out}}\) lower bound uses linear interpolation on the log scale between grid points. A chi-square-based 95% threshold remains approximate when parameters move toward a boundary.
 
 ## Discussion {#7-pkpdmidd}
 
 For predicting tumor size at the next measurement, predictive performance takes priority. If carrying the last observation forward beats a complex tumor-growth model, that purpose can favor the simpler predictor.
 
-Asking why efficacy persists at a longer dosing interval is different. Without distinguishing the roles of AUC, Cmax, Cmin, target turnover and receptor occupancy, extrapolation to an unobserved regimen can fail. Prediction within an existing dose range requires different assumptions from
+Asking why efficacy persists at a longer dosing interval is different. Without distinguishing the roles of AUC, \(C_{\max}\), \(C_{\min}\), target turnover and receptor occupancy, extrapolation to an unobserved regimen can fail. Prediction within an existing dose range requires different assumptions from
 
 \[
 \text{unobserved dose}\rightarrow\text{unobserved exposure profile}\rightarrow\text{response}

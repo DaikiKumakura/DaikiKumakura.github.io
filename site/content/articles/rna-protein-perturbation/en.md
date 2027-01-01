@@ -65,7 +65,7 @@ The decision rule fixed in advance was: a corrected correlation below 0.5 is des
 
 ### Implementation checks {#_5}
 
-- **Independent recomputation:** I read the file directly with h5py and rewrote the library-size calculation, CLR and group means in separate code. Direct-target values agreed within a maximum difference of 4.9×10⁻⁶, and the indirect-effect correlation (0.26475) and number of pairs (13,251) also agreed (`results/validation.json`).
+- **Independent recomputation:** I read the file directly with h5py and rewrote the library-size calculation, CLR and group means in separate code. Direct-target values agreed within a maximum difference of \(4.9 \times 10^{-6}\), and the indirect-effect correlation (0.26475) and number of pairs (13,251) also agreed (`results/validation.json`).
 - **Unit tests:** Four points were checked on synthetic data (`test_analysis.py`).
   - The difference from the control in the same condition.
   - The Spearman–Brown formula.

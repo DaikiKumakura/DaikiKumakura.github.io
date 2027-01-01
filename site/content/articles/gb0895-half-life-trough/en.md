@@ -4,7 +4,7 @@ The phase 3 SOLAIRIA-1 and SOLAIRIA-2 trials are evaluating a 300 mg subcutaneou
 
 I assumed that each dose immediately adds the same increment to concentration, doses add linearly, and that concentration then declines as a single exponential. The interval in days divided by the half-life gives the number of halvings. Twenty-six weeks is 182 days, or 1.86 half-lives with a 98-day half-life. The predicted concentration just before the next dose is therefore \(2^{-182/98}\), about 27.6% of the preceding peak.
 
-With repeated equal doses, some of the previous doses remain. If the fraction remaining after one interval is r, the steady-state peak is \(1/(1-r)\) times the first peak, and the steady-state trough is \(r/(1-r)\) times the first peak. Table 1 shows the results for 26 weeks.
+With repeated equal doses, some of the previous doses remain. If the fraction remaining after one interval is \(r\), the steady-state peak is \(1/(1-r)\) times the first peak, and the steady-state trough is \(r/(1-r)\) times the first peak. Table 1 shows the results for 26 weeks.
 
 **Table 1. Model-based concentration ratios for repeated dosing every 26 weeks.**
 

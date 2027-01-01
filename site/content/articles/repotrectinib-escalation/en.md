@@ -87,7 +87,7 @@ The first dose is at time zero. Twice-daily dosing begins at 168, 336 or 504 h a
 
 **Table 4　Dosing histories and 28-day exposure**
 
-| Lead-in | Total dose over 28 days (mg) | AUC0–28 days (ng·h/mL) | Predose Day 29 (ng/mL) |
+| Lead-in | Total dose over 28 days (mg) | \(\mathrm{AUC}_{0\text{–}28}\) days (ng·h/mL) | Predose Day 29 (ng/mL) |
 |---|---:|---:|---:|
 | 7 days | 7,840 | 201,065 | 251.1 |
 | 14 days | 6,720 | 178,977 | 251.0 |
@@ -196,7 +196,7 @@ The table gives predose concentrations, not absorption-phase peaks. Sampling cou
 
 Calculations used Python, NumPy, SciPy and Matplotlib. Checks covered dose amounts, nonnegative drug amounts and mass balance across absorption, central, peripheral and eliminated amounts. With autoinduction removed, results were compared with an independently constructed linear-model matrix-exponential solution. The main analysis used fourth-order Runge–Kutta, with SciPy's adaptive solver as a separate check.
 
-Six numerical tests passed. Between solvers, the largest relative difference in reference AUC or final trough was 2.1e-08%; maximum mass-balance error was 4.1e-12 mg. Halving the step also made little difference to either metric. Steps were capped for the whole virtual population to avoid instability with small volumes. Output: `outputs/verification.json`.
+Six numerical tests passed. Between solvers, the largest relative difference in reference AUC or final trough was \(2.1 \times 10^{-8}\)%; maximum mass-balance error was \(4.1 \times 10^{-12}\) mg. Halving the step also made little difference to either metric. Steps were capped for the whole virtual population to avoid instability with small volumes. Output: `outputs/verification.json`.
 
 ## Discussion {#article-discussion}
 

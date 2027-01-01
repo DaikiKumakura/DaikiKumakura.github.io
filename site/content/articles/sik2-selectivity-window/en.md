@@ -6,7 +6,7 @@ Let free concentration be $C$, with inhibition for each isoform modeled as $C^h/
 
 The lower bound for at least 90% SIK2 inhibition is $9^{1/h}K_2$. The upper bound for no more than 10% inhibition of both SIK1 and SIK3 is $\min(K_1,K_3)/9^{1/h}$. The bounds coincide when the limiting off-target to SIK2 potency-parameter ratio equals $9^{2/h}$. At $h=1$, a ratio of at least 81 is required.
 
-| Compound | SIK2 potency parameter (nM) | Limiting off-target parameter (nM) | Model interval at h = 1 (nM) | Critical h |
+| Compound | SIK2 potency parameter (nM) | Limiting off-target parameter (nM) | Model interval at \(h = 1\) (nM) | Critical h |
 |---|---:|---:|---:|---:|
 | NTX-147 | 2 | 240 (SIK3) | 18.0–26.7 | 0.918 |
 | NTX-856 | 3 | 320 (SIK1) | 27.0–35.6 | 0.941 |

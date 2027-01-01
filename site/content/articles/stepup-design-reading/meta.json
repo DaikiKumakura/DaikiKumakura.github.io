@@ -4,7 +4,7 @@
   "date": "2026-11-17",
   "publish_at": "2026-11-17T18:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -24,6 +24,6 @@
     "summary": "Elranatamab and epcoritamab studies distinguish first-dose exposure from step count and prophylaxis, with nonrandomized evidence limiting causal attribution."
   },
   "reviewed": {
-    "en": "6a7c3ee32c5a14537286ce01b53236a90c5596a3bd312fa7d533d8b7e04db75d"
+    "en": "f5deb19507665c308cd40e0b8215167900c3893b06cb5057f9c0d86888159f70"
   }
 }

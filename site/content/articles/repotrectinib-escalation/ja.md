@@ -87,7 +87,7 @@ I_{\max}\frac{C_{\rm pre}}{EC_{50}+C_{\rm pre}}
 
 **表4　投与履歴と28日曝露**
 
-| Lead-in | Total dose over 28 days (mg) | AUC0–28 days (ng·h/mL) | Predose Day 29 (ng/mL) |
+| Lead-in | Total dose over 28 days (mg) | \(\mathrm{AUC}_{0\text{–}28}\) days (ng·h/mL) | Predose Day 29 (ng/mL) |
 |---|---:|---:|---:|
 | 7 days | 7,840 | 201,065 | 251.1 |
 | 14 days | 6,720 | 178,977 | 251.0 |
@@ -196,7 +196,7 @@ unknownは食事条件が不明な観測のためのモデルカテゴリーで�
 
 計算はPython、NumPy、SciPy、Matplotlibで実行した。投与量、非負の薬物量、吸収区画・中心・末梢・消失量の物質収支を確認した。自己誘導をゼロにした場合は、独立に作った線形モデルの行列指数解と照合した。主解析は4次Runge–Kutta法、別の検算はSciPyの適応刻みソルバーを用いた。
 
-6件の数値テストは通過した。基準条件のAUCと期間終了時トラフのソルバー間相対差は最大2.1e-08%、物質収支の誤差は最大4.1e-12 mgだった。刻み半減でも両指標の差は小さかった。仮想集団では小さい分布容積による不安定性を避けるため、全員を含めて計算刻みを制限した。出力：`outputs/verification.json`。
+6件の数値テストは通過した。基準条件のAUCと期間終了時トラフのソルバー間相対差は最大\(2.1 \times 10^{-8}\)%、物質収支の誤差は最大\(4.1 \times 10^{-12}\) mgだった。刻み半減でも両指標の差は小さかった。仮想集団では小さい分布容積による不安定性を避けるため、全員を含めて計算刻みを制限した。出力：`outputs/verification.json`。
 
 ## 考察 {#article-discussion}
 

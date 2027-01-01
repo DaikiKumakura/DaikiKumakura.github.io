@@ -6,7 +6,7 @@ SELFTACの開発構想では、小さな二分子が脳内で可逆的に会合�
 
 この積を全時間で積分すると $ab e^{-k\Delta}/(2k)$ になる。会合体の解離・消失が線形で、会合体濃度が始点と無限時間でゼロに戻るとき、会合体のAUCはこの積分に定数を掛けた値になる。前駆体のAUCの和を固定すると $a+b$ は一定で、積 $ab$ は $a=b$ で最大になる。遅延をAの半減期の単位で $d$、濃度比を $r=a/b$ とすると、同時到達・均等配分を100%とした相対値は $4r/(1+r)^2 \cdot 2^{-d}$ になる。
 
-| Delay (half-lives of A) | Relative overlap at A:B = 1:1 | Relative overlap at A:B = 3:1 |
+| Delay (half-lives of A) | Relative overlap at \(A{:}B = 1{:}1\) | Relative overlap at \(A{:}B = 3{:}1\) |
 |---|---:|---:|
 | 0 | 100.0% | 75.0% |
 | 0.5 | 70.7% | 53.0% |

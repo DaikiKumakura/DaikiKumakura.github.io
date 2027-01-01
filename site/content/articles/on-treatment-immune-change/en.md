@@ -32,11 +32,11 @@ The duplicate on-treatment samples were not chosen between by response or expres
 
 ### Fixed scores and assay differences {#fixed-scores-with-assay-differences-made-explicit}
 
-The primary cytolytic-inspired score was the mean of log2(FPKM+1) for **GZMA and PRF1**. The gene choice follows the biological summary proposed by Rooney et al., but the published CYT measure used TPM. The present transformation, normalization, and pseudocount make this an adaptation rather than a reproduction of that assay ([3](#ref-3)).
+The primary cytolytic-inspired score was the mean of \(\log_2(\mathrm{FPKM} + 1)\) for **GZMA and PRF1**. The gene choice follows the biological summary proposed by Rooney et al., but the published CYT measure used TPM. The present transformation, normalization, and pseudocount make this an adaptation rather than a reproduction of that assay ([3](#ref-3)).
 
-A secondary, descriptive IFN-related score averaged log2(FPKM+1) over IFNG, STAT1, IDO1, CXCL9, CXCL10 and HLA-DRA. The literature motivates the panel; its NanoString-based scoring and clinical cutoffs are not imported into these RNA-seq measurements ([4](#ref-4)).
+A secondary, descriptive IFN-related score averaged \(\log_2(\mathrm{FPKM} + 1)\) over IFNG, STAT1, IDO1, CXCL9, CXCL10 and HLA-DRA. The literature motivates the panel; its NanoString-based scoring and clinical cutoffs are not imported into these RNA-seq measurements ([4](#ref-4)).
 
-No genes or threshold were selected using this cohort's response labels. Change was defined as on-treatment minus pretreatment score. As a normalization sensitivity, the primary score was also computed from log2(CPM+1), using each raw-count library total. CPM does not perform gene-length normalization and does not establish equivalence to FPKM or TPM.
+No genes or threshold were selected using this cohort's response labels. Change was defined as on-treatment minus pretreatment score. As a normalization sensitivity, the primary score was also computed from \(\log_2(\mathrm{CPM} + 1)\), using each raw-count library total. CPM does not perform gene-length normalization and does not establish equivalence to FPKM or TPM.
 
 ### Response-association evaluation {#response-association-methods}
 

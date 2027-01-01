@@ -20,7 +20,7 @@ The paper reports 48 unperturbed attractors, approximately 12.5% enterocyte-like
 
 ## What the paper reports experimentally {#2}
 
-The authors introduced shRNAs targeting the three genes into HCT116, CACO2 and HT29 colorectal-cancer lines. They reported greater proliferation reduction than with single knockdowns in vitro, using three replicates and t tests. Stable knockdown cells implanted subcutaneously in nude mice produced lower tumor volumes and weights, n=5. This is not treatment of an already established tumor.
+The authors introduced shRNAs targeting the three genes into HCT116, CACO2 and HT29 colorectal-cancer lines. They reported greater proliferation reduction than with single knockdowns in vitro, using three replicates and t tests. Stable knockdown cells implanted subcutaneously in nude mice produced lower tumor volumes and weights, \(n = 5\). This is not treatment of an already established tumor.
 
 They also reported RNA-seq positioning near normal tissue in a comparison with TCGA tumors and adjacent normal tissue, and increased KRT19, KRT20 and VDR proteins. Cell-line RNA-seq is available as GEO GSE327208, with two controls and two knockdown replicates per line ([3](#ref-3)). It became public in April 2026; a May correction updated data information ([4](#ref-4)). The paper discloses that the senior author is an inventor on related patents and a director and shareholder of a related company.
 
@@ -28,7 +28,7 @@ They also reported RNA-seq positioning near normal tissue in a comparison with T
 
 The questions are whether each target was expressed and decreased, whether an intestinal program increased specifically, whether proliferation programs decreased, and whether changes agreed across lines. Intended use is research interpretation of the public evidence, not therapeutic efficacy or drug-development decisions. Both mistaking growth-related secondary changes for differentiation and overlooking an intestinal signal are possible errors.
 
-I fixed a written plan and its hash before calculation, after viewing raw counts for nine genes, as disclosed in the plan. Counts were converted to counts per million, CPM. Gene-wise log2 ratios compare two-replicate mean CPM values after adding 0.5. A set score is the mean log2 ratio across its genes. Expression-stratified random sets of equal size were sampled 10,000 times to obtain a descriptive z score. Cell-type sets from Tabula Sapiens and PanglaoDB via Enrichr and MSigDB Hallmark were used ([5](#ref-5)); specificity was assessed by the mature-enterocyte set's rank among 469 Tabula Sapiens sets.
+I fixed a written plan and its hash before calculation, after viewing raw counts for nine genes, as disclosed in the plan. Counts were converted to counts per million, CPM. Gene-wise \(\log_2\) ratios compare two-replicate mean CPM values after adding 0.5. A set score is the mean \(\log_2\) ratio across its genes. Expression-stratified random sets of equal size were sampled 10,000 times to obtain a descriptive \(z\) score. Cell-type sets from Tabula Sapiens and PanglaoDB via Enrichr and MSigDB Hallmark were used ([5](#ref-5)); specificity was assessed by the mature-enterocyte set's rank among 469 Tabula Sapiens sets.
 
 I did not test individual genes with only two replicates per condition. Target engagement here concerns mRNA only; shRNA effects can also involve translation, so protein effects cannot be determined. The [original Figure 6A](https://doi.org/10.1002/advs.202402132) was not independently verified. Unexpressed is an operational label meaning mean control CPM below 2.
 
@@ -54,23 +54,23 @@ FOXA2 mRNA was scarce in HCT116 and HT29. The RNA measurements therefore cannot 
 
 **Figure 2.** Gene-set scores across cell lines.
 
-Mature-enterocyte sets increased in all three lines, with z approximately 2.2, 2.1 and 5.8 for HCT116, CACO2 and HT29. The planned rule, z>2 and p<0.05 in all three, was formally met. HCT116 and CACO2 p values of 0.035–0.036 were close to the threshold. The random-gene null does not preserve gene coexpression and can overstate significance. CACO2 replicate-specific scores also differed in sign, +0.15 and −0.06.
+Mature-enterocyte sets increased in all three lines, with \(z\) approximately 2.2, 2.1 and 5.8 for HCT116, CACO2 and HT29. The planned rule, \(z > 2\) and \(p < 0.05\) in all three, was formally met. HCT116 and CACO2 \(p\) values of 0.035–0.036 were close to the threshold. The random-gene null does not preserve gene coexpression and can overstate significance. CACO2 replicate-specific scores also differed in sign, +0.15 and −0.06.
 
 ![Mature-enterocyte set ranks among 469 cell-type sets.](shared/kaist-reversion-attractor/figures/03-specificity-rank.png)
 
 **Figure 3.** Mature-enterocyte rank among all 469 cell-type sets.
 
-The mature-enterocyte set ranked first in HT29, top 0.2%, thirteenth in HCT116, top 2.8%, and 400th in CACO2, top 85.3%. HCT116 and CACO2 had similar z values, 2.16 and 2.15; their different ranks reflect different distributions of other set scores. HCT116's distribution was narrower, whereas CACO2 had many scores around +2 to +4. Strong relative specificity was clearest in HT29. CACO2's highest sets included tracheal mucus-secreting cells and hepatocytes.
+The mature-enterocyte set ranked first in HT29, top 0.2%, thirteenth in HCT116, top 2.8%, and 400th in CACO2, top 85.3%. HCT116 and CACO2 had similar \(z\) values, 2.16 and 2.15; their different ranks reflect different distributions of other set scores. HCT116's distribution was narrower, whereas CACO2 had many scores around +2 to +4. Strong relative specificity was clearest in HT29. CACO2's highest sets included tracheal mucus-secreting cells and hepatocytes.
 
 ### Proliferation programs do not agree across lines {#_2}
 
-MYC-target, E2F-target and G2M-checkpoint z scores decreased in HCT116, −9.6, −18.3 and −17.0, and HT29, −2.4, −3.1 and −2.3, but increased in CACO2, +7.6, +7.3 and +4.5. The CACO2 counts therefore do not show a concurrent reduction in these proliferation programs alongside the intestinal signal.
+MYC-target, E2F-target and G2M-checkpoint \(z\) scores decreased in HCT116, −9.6, −18.3 and −17.0, and HT29, −2.4, −3.1 and −2.3, but increased in CACO2, +7.6, +7.3 and +4.5. The CACO2 counts therefore do not show a concurrent reduction in these proliferation programs alongside the intestinal signal.
 
 HT29's decreases were largely associated with the second knockdown replicate, MHF_2, which also showed stronger MYB reduction, −92% versus −46%. This single-sample exploratory observation is not causal. Matching control and knockdown replicate numbers is not a confirmed biological pairing, so replicate-specific ratios cannot be interpreted as paired experiments.
 
 ### Cross-line agreement {#_3}
 
-Spearman correlations of gene-wise log2 changes were 0.054 for HCT116–CACO2, 0.276 for HCT116–HT29 and 0.011 for CACO2–HT29. This does not test the paper's claim that treated lines become close in a normal-cell/embryonic-stem-cell signature plane. I used a different gene-wise-change comparison and leave the original projection claim unverified.
+Spearman correlations of gene-wise \(\log_2\) changes were 0.054 for HCT116–CACO2, 0.276 for HCT116–HT29 and 0.011 for CACO2–HT29. This does not test the paper's claim that treated lines become close in a normal-cell/embryonic-stem-cell signature plane. I used a different gene-wise-change comparison and leave the original projection claim unverified.
 
 ## Summary of RNA evidence {#4}
 
@@ -89,7 +89,7 @@ The counts support partial enterocyte-like expression signals across the three l
 
 A central issue is correspondence between model context and experiment. The model was inferred from normal intestinal single-cell data, where FOXA2 was selected as a factor blocking enterocyte differentiation. Two experimental cancer lines expressed little FOXA2 mRNA.
 
-In the source [GSE125970](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125970), FOXA2 was detected, UMI>0, in 23% of colonic stem cells and 14% of transit-amplifying cells, compared with approximately 60% for MYB and 76–84% for HDAC2. In colonic enterocytes it was 4%. Rectal stem and transit-amplifying cells showed 48% and 57%. The model combines colon and rectum, making regional differences relevant without establishing a causal explanation.
+In the source [GSE125970](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125970), FOXA2 was detected, \(\mathrm{UMI} > 0\), in 23% of colonic stem cells and 14% of transit-amplifying cells, compared with approximately 60% for MYB and 76–84% for HDAC2. In colonic enterocytes it was 4%. Rectal stem and transit-amplifying cells showed 48% and 57%. The model combines colon and rectum, making regional differences relevant without establishing a causal explanation.
 
 Sparse FOXA2 mRNA does not establish equivalence between a three-node fixed-state model and the shRNA experiment. The contrast with two-node control remains unverified here. The authors compared double knockdowns such as MYB+HDAC2 with triple knockdown in normal NCM-460 cells and reported agreement with predicted changes; I did not extract those figure values. The three cancer lines were examined with the triple intervention.
 

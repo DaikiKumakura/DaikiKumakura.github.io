@@ -4,7 +4,7 @@
   "date": "2026-11-14",
   "publish_at": "2026-11-14T13:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -25,6 +25,6 @@
     "summary": "An aggregate audit of a public 52,236-patient cachexia table distinguishes retrospective window baselines, threshold attainment, eventual nadirs and episode ends. No blood biomarker forecasting or survival model is fitted."
   },
   "reviewed": {
-    "en": "b09715bd3b790c7cea7e84afdc84ccd3c74a4881ca719bea56a17da244c079f3"
+    "en": "48e89e896efe1aa1d90e138a35b1c9df3f270fa05673b25968a3325654558a2f"
   }
 }

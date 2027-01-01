@@ -8,11 +8,11 @@ The question is whether weaker-CD3 molecules have concentration ranges retaining
 
 ## Tumor-antigen affinity changes the comparison
 
-Abdelmotaleb and colleagues compare related CD3 clones called high, intermed, low and vlow, with recombinant-human-CD3 KD values of 1.56, 29.1, 41.0 and 82.4 nM. These names are specific to these molecules, not universal affinity classes ([1](#ref-1)).
+Abdelmotaleb and colleagues compare related CD3 clones called high, intermed, low and vlow, with recombinant-human-CD3 \(K_D\) values of 1.56, 29.1, 41.0 and 82.4 nM. These names are specific to these molecules, not universal affinity classes ([1](#ref-1)).
 
 **Table 1.** Tumor-antigen (TA) affinities and source panels.
 
-| Target and line | Tumor-antigen KD | Label | Original figure |
+| Target and line | Tumor-antigen \(K_D\) | Label | Original figure |
 | --- | ---: | --- | --- |
 | FOLR1, SK-OV-3 | Approximately 57 nM | TA high | Figure 1 |
 | FOLR1, SK-OV-3 | Approximately 1,000 nM | TA low | Figure 2 |
@@ -41,7 +41,7 @@ The lowest concentration is not untreated control, making background subtraction
 
 I digitized 183 coordinates in 32 series from symbols in [the original Figures 1, 2, 5 and 6](https://doi.org/10.1080/19420862.2025.2584374), not fitted lines. Some low-signal overlaps require approximate displayed positions; individual original values were not all clearly recoverable. CSV files retain reading-status flags. CD3 intermed at 500 pM in [the original Figure 5A](https://doi.org/10.1080/19420862.2025.2584374) was excluded because its blue observed symbol could not be identified. No value was imputed from the fitted curve. Other coordinate errors found by independent checks were corrected before recalculation.
 
-The main analysis connects adjacent readings linearly on log concentration and finds ranges satisfying
+The main analysis connects adjacent readings linearly on \(\log\,\mathrm{concentration}\) and finds ranges satisfying
 
 \[
 r_{\mathrm{TDCC}}(C)\geq\alpha,
@@ -101,17 +101,17 @@ I also approximate background increments using
 \right]
 \]
 
-Slope \(h\) is fixed at 0.5, 1 or 2, fitting increment coefficient \(a\) and EC50 by least squares. Search remains within observed concentrations. EC50 is an empirical shape parameter, not a cytotoxic-mechanism constant. The monotonically increasing function cannot represent high-dose decline or hook effects.
+Slope \(h\) is fixed at 0.5, 1 or 2, fitting increment coefficient \(a\) and \(\mathrm{EC}_{50}\) by least squares. Search remains within observed concentrations. \(\mathrm{EC}_{50}\) is an empirical shape parameter, not a cytotoxic-mechanism constant. The monotonically increasing function cannot represent high-dose decline or hook effects.
 
 **Table 4.** Candidate-range log-width under interpolation and Hill assumptions.
 
-| Condition and CD3 molecule | Point interpolation | Hill h=0.5 | Hill h=1 | Hill h=2 |
+| Condition and CD3 molecule | Point interpolation | Hill \(h = 0.5\) | Hill \(h = 1\) | Hill \(h = 2\) |
 | --- | ---: | ---: | ---: | ---: |
 | FOLR1, TA high, intermed | 0 | 0.04 | 0.13 | 0.12 |
 | CEACAM5, TA high, intermed | 0 | 0.01 | 0.34 | 0.63 |
 | CEACAM5, TA low, intermed | 0.52 | 0.46 | 0.71 | 0.96 |
 
-Width is \(\log_{10}(C_{\mathrm{upper}}/C_{\mathrm{lower}})\); 0.52 corresponds to approximately a 3.3-fold range, and zero to no nonzero-width range. Smoothing creates ranges absent under interpolation without establishing the Hill model as correct. Of 96 sensitivity fits, 29 put EC50 outside observed concentrations. Weak or unsaturated series do not provide precise EC50 estimates. Even an in-range estimate need not be identifiable; parameters are used to examine model dependence, not rank affinity.
+Width is \(\log_{10}(C_{\mathrm{upper}}/C_{\mathrm{lower}})\); 0.52 corresponds to approximately a 3.3-fold range, and zero to no nonzero-width range. Smoothing creates ranges absent under interpolation without establishing the Hill model as correct. Of 96 sensitivity fits, 29 put \(\mathrm{EC}_{50}\) outside observed concentrations. Weak or unsaturated series do not provide precise \(\mathrm{EC}_{50}\) estimates. Even an in-range estimate need not be identifiable; parameters are used to examine model dependence, not rank affinity.
 
 ![Sensitivity to interpolation, Hill shape and reference choice](shared/tce-affinity-cytokine-window/figures/03-assumption-sensitivity.png)
 
@@ -121,7 +121,7 @@ Width is \(\log_{10}(C_{\mathrm{upper}}/C_{\mathrm{lower}})\); 0.52 corresponds 
 
 Comparisons of weaker CD3 binders depend on what is matched. Lower cytokines at the same concentration may simply accompany lower activity. Table 3 instead matches relative activity, but its concentrations are interpolated and activity and TNFα use separate reference increments. The resulting comparison is neither a clinical therapeutic index nor an absolute safety window.
 
-Tumor-antigen KD alone also does not determine candidate rank. These molecules bind tumor antigen bivalently and CD3 monovalently in a 2+1 format, so avidity, antigen abundance, epitope and cell background accompany monovalent affinity ([1](#ref-1)). FOLR1 and CEACAM5 comparisons change both target and cell line. Differences across the four conditions cannot be reduced to a causal effect of tumor-antigen KD alone.
+Tumor-antigen \(K_D\) alone also does not determine candidate rank. These molecules bind tumor antigen bivalently and CD3 monovalently in a 2+1 format, so avidity, antigen abundance, epitope and cell background accompany monovalent affinity ([1](#ref-1)). FOLR1 and CEACAM5 comparisons change both target and cell line. Differences across the four conditions cannot be reduced to a causal effect of tumor-antigen \(K_D\) alone.
 
 The original paper additionally examines healthy jejunal organoids in [Figure 7](https://doi.org/10.1080/19420862.2025.2584374) and mouse experiments in [Figures 4, 8 and 10](https://doi.org/10.1080/19420862.2025.2584374) ([1](#ref-1)). These do not validate the present TNFα threshold against normal-tissue injury or in-vivo safety. In Figure 10, tolerability required a lower CD3-high dose than for the other molecules, precluding a simple equal-dose comparison. Those animal and normal-tissue results were not fitted or used to rank candidates here.
 

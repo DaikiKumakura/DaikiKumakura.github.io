@@ -43,7 +43,7 @@
 | Source | Main use | Location |
 | --- | --- | --- |
 | Supplement of the PopPK paper (cts13825) | Structural equations, NONMEM implementation, competitive binding, exposure summaries based on actual patients | Equation 1, Table S2, final model code |
-| Supplement of the E–R paper (cpt3445) | Final fixed effects, Ω, RO–CRS regression | Tables S3, S12 |
+| Supplement of the E–R paper (cpt3445) | Final fixed effects, \(\Omega\), RO–CRS regression | Tables S3, S12 |
 | LUNSUMIO intravenous product information | Dosing days, infusion durations, exposure values by cycle | Dosage and Administration, Clinical Pharmacology |
 
 補足資料はEurope PMCの公開アーカイブから取得した。掲載するのは独自に作成した図、計算コードと結果であり、論文の図表の転載ではない。取得元とファイルのSHA-256を[資料マニフェスト](shared/mosunetuzumab-public-pk/results/source_manifest.json)に記録した。
@@ -76,12 +76,12 @@ CL(t)=CL_{ss}+(CL_{base}-CL_{ss})\exp\left(-\frac{\ln 2}{HL_{trans}}t\right)
 
 | Parameter | Typical value | Published 95% CI | Unit |
 | --- | --- | --- | --- |
-| CLbase | 1.08 | 0.962–1.20 | L/day |
-| CLss | 0.584 | 0.561–0.607 | L/day |
+| \(\mathrm{CL}_{\mathrm{base}}\) | 1.08 | 0.962–1.20 | L/day |
+| \(\mathrm{CL}_{\mathrm{ss}}\) | 0.584 | 0.561–0.607 | L/day |
 | HLtrans | 16.3 | 14.026–18.6 | day |
-| V1 | 5.49 | 5.221–5.76 | L |
-| V2 | 6.17 | 5.729–6.61 | L |
-| Q | 1.46 | 1.354–1.57 | L/day |
+| \(V_1\) | 5.49 | 5.221–5.76 | L |
+| \(V_2\) | 6.17 | 5.729–6.61 | L |
+| \(Q\) | 1.46 | 1.354–1.57 | L/day |
 
 固定効果は[原著補足資料のTable S3](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1002/cpt.3445)の最終推定値を使用した ([3](#ref-3))。NONMEMコードの初期値を最終推定値として読み込まないようにした。
 
@@ -93,7 +93,7 @@ CL(t)=CL_{ss}+(CL_{base}-CL_{ss})\exp\left(-\frac{\ln 2}{HL_{trans}}t\right)
 
 基本計算は、男性、体重78 kg、アルブミン39 g/L、腫瘍SPD 2,970 mm²（平方根54.5 mm）の参照条件に固定した。患者の背景分布を推定して作った集団ではない。
 
-IIVは、\(\eta\sim N(0,\Omega)\)、\(\theta_i=\theta_{typ}\exp(\eta_i)\)として実装した。パラメータの順序をCLbase、V1、CLss、HLtrans、V2とすると、使用した行列は次の通りである。QにはIIVを付けていない。
+IIVは、\(\eta\sim N(0,\Omega)\)、\(\theta_i=\theta_{typ}\exp(\eta_i)\)として実装した。パラメータの順序をCLbase、\(V_1\)、\(\mathrm{CL}_{\mathrm{ss}}\)、HLtrans、V2とすると、使用した行列は次の通りである。\(Q\)にはIIVを付けていない。
 
 \[
 \Omega=\begin{pmatrix}
@@ -105,7 +105,7 @@ IIVは、\(\eta\sim N(0,\Omega)\)、\(\theta_i=\theta_{typ}\exp(\eta_i)\)とし�
 \end{pmatrix}
 \]
 
-Table S3のCLbase–V1共分散には記号欄に不整合があるため、行名とNONMEMのランダム効果ブロックの順序も照合した。Ωの正定値性を確認し、乱数seedを20261002として2,000例を生成した。Ω自体の推定不確実性と測定誤差は加えていない。
+Table S3のCLbase–V1共分散には記号欄に不整合があるため、行名とNONMEMのランダム効果ブロックの順序も照合した。\(\Omega\)の正定値性を確認し、乱数seedを20261002として2,000例を生成した。\(\Omega\)自体の推定不確実性と測定誤差は加えていない。
 
 ### 投与条件と数値計算の確認 {#_5}
 
@@ -125,7 +125,7 @@ Table S3のCLbase–V1共分散には記号欄に不整合があるため、行�
 
 間隔変更では、**最初の2間隔を両方変更し、その後の投与日も初回60 mgを基準に動かす**。2回目の60 mgは初回60 mgの7日後、最初の30 mgは28日後である。この定義では、短縮条件は35日までに30 mgも投与されるが、参照条件ではその投与は42日になる。固定した0–42日のAUC比較には、このスケジュール差が入る。
 
-ODEは点滴開始・終了時刻に整合した15分刻みの4次Runge–Kutta法で解き、AUCは台形則で積分した。刻みを7.5分にした計算と比較し、初回Cmax、60 mg直前濃度、AUCの差が0.01%未満であることを確認した。また、イベントごとに区間を分割した独立の適応刻みソルバー（SciPy `solve_ivp`）でも42日AUCを計算した。125.082680と125.082679 µg·day/mLが得られ、数値積分の差は結論に影響しない大きさだった。
+ODEは点滴開始・終了時刻に整合した15分刻みの4次Runge–Kutta法で解き、AUCは台形則で積分した。刻みを7.5分にした計算と比較し、初回\(C_{\max}\)、60 mg直前濃度、AUCの差が0.01%未満であることを確認した。また、イベントごとに区間を分割した独立の適応刻みソルバー（SciPy `solve_ivp`）でも42日AUCを計算した。125.082680と125.082679 µg·day/mLが得られ、数値積分の差は結論に影響しない大きさだった。
 
 この検証は実装と数値計算の検証である。新たな臨床データを使ったモデル検証ではない。
 
@@ -139,7 +139,7 @@ ODEは点滴開始・終了時刻に整合した15分刻みの4次Runge–Kutta�
 RO(t)=100\frac{C_M(t)}{C_M(t)+K_{D,M}+\frac{K_{D,M}}{K_{D,R}}C_R(t)+\frac{K_{D,M}}{K_{D,G}}C_G(t)}
 \]
 
-ここでMはモスネツズマブ、Rはrituximab（RTX）、Gはobinutuzumab（OBI）である。\(K_{D,M}=10.2\)、\(K_{D,R}=0.675\)、\(K_{D,G}=0.600\) µg/mLとした。RTXとOBIは開始時濃度から、それぞれ半減期24日、28日で減衰させた。[原著補足資料のRO式と実装](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1111/cts.13825)に従い、開始時濃度を42日間一定に保つ計算ではない ([2](#ref-2))。
+ここで\(M\)はモスネツズマブ、\(R\)はrituximab（RTX）、\(G\)はobinutuzumab（OBI）である。\(K_{D,M}=10.2\)、\(K_{D,R}=0.675\)、\(K_{D,G}=0.600\) µg/mLとした。RTXとOBIは開始時濃度から、それぞれ半減期24日、28日で減衰させた。[原著補足資料のRO式と実装](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1111/cts.13825)に従い、開始時濃度を42日間一定に保つ計算ではない ([2](#ref-2))。
 
 RO式は競合結合に基づくCD20占有の近似である。血中濃度を入力して計算したROを、腫瘍組織内の占有率やT細胞活性化の直接測定と同一視しない。
 
@@ -178,16 +178,16 @@ Table S12の見出しはGrade 2と記載されているが、論文本文のGrad
 | Metric and unit | Published geometric mean | Recalculated typical value | Difference (%) |
 | --- | --- | --- | --- |
 | Cycle 1 AUC: µg·day/mL | 35.2 | 34.80 | -1.14 |
-| Cycle 1 Cmax: µg/mL | 11.1 | 10.66 | -4.00 |
+| Cycle 1 \(C_{\max}\): µg/mL | 11.1 | 10.66 | -4.00 |
 | Concentration at end of Cycle 1 interval: µg/mL | 2.6 | 2.59 | -0.42 |
 | AUC 0–42: µg·day/mL | 126 | 125.08 | -0.73 |
 | Cycle 4 AUC: µg·day/mL | 52.9 | 52.70 | -0.38 |
 
 参照値は[製品情報](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ef0cf38-101c-4681-98fe-c05dc9ead443)と[PopPK原著補足資料のTable S2](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1111/cts.13825)に基づく。投与間隔末の参照値には、[2025年FDA製品情報のTable 10](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761263s006lbl.pdf)にも記載されている2.6 µg/mLを使用した ([1](#ref-1), [2](#ref-2), [4](#ref-4))。
 
-AUCと投与間隔末濃度は近かったが、Cycle 1 Cmaxには約−4.0%の差があった。Cmaxは点滴時間にも依存するため、点滴を瞬時投与として扱うことは避けた。
+AUCと投与間隔末濃度は近かったが、Cycle 1 \(C_{\max}\)には約−4.0%の差があった。\(C_{\max}\)は点滴時間にも依存するため、点滴を瞬時投与として扱うことは避けた。
 
-さらに、公表値は患者集団のモデル予測曝露の幾何平均であり、ここで計算した参照共変量・η=0の典型曲線とは統計量が異なる。公表の患者別パラメータ、共変量分布と同じものを用いた再現ではない。**この近接性は実装の整合性を確認する参考材料であり、独立した外部検証や患者集団の再現を意味しない。**
+さらに、公表値は患者集団のモデル予測曝露の幾何平均であり、ここで計算した参照共変量・\(\eta = 0\)の典型曲線とは統計量が異なる。公表の患者別パラメータ、共変量分布と同じものを用いた再現ではない。**この近接性は実装の整合性を確認する参考材料であり、独立した外部検証や患者集団の再現を意味しない。**
 
 ### 同一仮想患者でのレジメン比較 {#2}
 
@@ -197,7 +197,7 @@ AUCと投与間隔末濃度は近かったが、Cycle 1 Cmaxには約−4.0%の�
 
 <span id="table-6"></span>表6．同一仮想患者における曝露の変化率
 
-| Change | First Cmax | Concentration before first 60 mg | AUC 0–42 |
+| Change | First \(C_{\max}\) | Concentration before first 60 mg | AUC 0–42 |
 | --- | --- | --- | --- |
 | First dose 1 → 0.5 mg | -50.0% | -11.0% | -0.4% |
 | First dose 1 → 2 mg | +100.0% | +22.1% | +0.8% |
@@ -212,7 +212,7 @@ AUCと投与間隔末濃度は近かったが、Cycle 1 Cmaxには約−4.0%の�
 
 #### 初回量と2回目量による直近の曝露変化 {#2_1}
 
-このPKモデルは、同じ時間依存CLの下では投与入力に対して線形である。したがって、ほかの投与前に測る初回Cmaxは初回量に比例し、0.5 mgでは−50%、2 mgでは＋100%となる。この厳密な比例はモデルの性質であり、臨床的なCRSの比例関係ではない。
+このPKモデルは、同じ時間依存CLの下では投与入力に対して線形である。したがって、ほかの投与前に測る初回\(C_{\max}\)は初回量に比例し、0.5 mgでは−50%、2 mgでは＋100%となる。この厳密な比例はモデルの性質であり、臨床的なCRSの比例関係ではない。
 
 2回目量を1 mgに減らすと初回60 mg直前濃度の中央値は約−39%、4 mgに増やすと約＋78%だった。一方、初回量・2回目量だけを変えた場合の42日AUC変化は約−0.9%から＋1.7%である。累積曝露では、その後の60 mg投与の寄与が大きい。
 
@@ -232,7 +232,7 @@ AUCと投与間隔末濃度は近かったが、Cycle 1 Cmaxには約−4.0%の�
 
 *図3．他のパラメータを固定した局所的な感度解析。各点の条件と数値はCSVで公開する。独自計算。*
 
-最大の絶対変化は、初回Cmaxで約4.9%、60 mg直前濃度で約7.9%、42日AUCで約3.9%だった。初回量変更によるピークや、2回目量・間隔変更による直前濃度の変化は、今回の局所的な固定効果感度より大きい。
+最大の絶対変化は、初回\(C_{\max}\)で約4.9%、60 mg直前濃度で約7.9%、42日AUCで約3.9%だった。初回量変更によるピークや、2回目量・間隔変更による直前濃度の変化は、今回の局所的な固定効果感度より大きい。
 
 ただし、これは全指標に共通する結論ではない。初回量・2回目量だけを変えた42日AUCの差は、このパラメータ感度より小さい場合がある。また、これらのCIでは構造モデルの誤指定や患者背景の不足を評価できない。
 
@@ -246,11 +246,11 @@ AUCと投与間隔末濃度は近かったが、Cycle 1 Cmaxには約−4.0%の�
 
 | Metric | Median | 2.5th–97.5th percentile |
 | --- | --- | --- |
-| First Cmax (µg/mL) | 0.175 | 0.096–0.333 |
+| First \(C_{\max}\) (µg/mL) | 0.175 | 0.096–0.333 |
 | Concentration before first 60 mg (µg/mL) | 0.101 | 0.032–0.191 |
 | AUC 0–42 (µg·day/mL) | 123.830 | 55.519–193.473 |
 
-絶対曝露にはばらつきがある一方、同じ仮想患者で比較すると2回目量や間隔変更の効果の方向は維持された。しかし、この集団は参照共変量を固定してΩだけを反映したものであり、実患者の体重、腫瘍量、アルブミン、残存抗CD20抗体とIIVの同時分布を再現していない。患者集団の曝露分布として検証されたものではない。
+絶対曝露にはばらつきがある一方、同じ仮想患者で比較すると2回目量や間隔変更の効果の方向は維持された。しかし、この集団は参照共変量を固定して\(\Omega\)だけを反映したものであり、実患者の体重、腫瘍量、アルブミン、残存抗CD20抗体とIIVの同時分布を再現していない。患者集団の曝露分布として検証されたものではない。
 
 ### PK・RO・CRSの接続 {#4pkrocrs}
 
@@ -281,7 +281,7 @@ ROの競合結合のみを変える条件と、CLbase共変量も変える条件
 | --- | --- | --- |
 | PK implementation | Independently implemented the structural equations and dosing events and confirmed numerical consistency | External validation with new patient data |
 | Dose comparison | Exposure changes within the same model and the same patient parameters | A guarantee that the model has the same clinical accuracy after the change |
-| Uncertainty | Local fixed-effect sensitivity and individual differences based on Ω | A full predictive distribution integrating fixed effects, covariates and model structure |
+| Uncertainty | Local fixed-effect sensitivity and individual differences based on \(\Omega\) | A full predictive distribution integrating fixed effects, covariates and model structure |
 | RO–CRS | How much results depend on assumptions about residual drug and the regression | Population CRS incidence for a modified regimen, individual risk, the optimal regimen |
 
 患者別のPK観測、共変量と残存抗CD20抗体濃度の同時分布、CRSの時点と投与履歴を結び付けたデータは今回の公開資料から得られなかった。また、元のRO–CRS関係が、仮想的な3.5日・14日間隔でも成り立つかを確認するデータもない。

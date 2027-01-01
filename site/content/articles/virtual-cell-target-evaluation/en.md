@@ -46,7 +46,7 @@ CRISPR knockout also does not equate loss of function with disappearance of mRNA
 
 ## Different problems should not all be called leakage {#3-leakage}
 
-Let I be the intervention label, Z the post-intervention target expression, X other expression and c the cellular background. Predicting the full response from the label could target
+Let I be the intervention label, \(Z\) the post-intervention target expression, \(X\) other expression and c the cellular background. Predicting the full response from the label could target
 
 \[
 p(Z,X\mid I,c)
@@ -75,15 +75,15 @@ Under PEREGGRN's closest-control setting, prediction replaces target expression 
 
 ## A shortcut from removing only the query target {#4}
 
-Retrieval evaluation matches a prediction to observed candidates and ranks the correct match. For perturbation i, prediction \(\hat x_i\) is compared with true \(x_i\) and other perturbations \(x_j\), rewarding a closer true match.
+Retrieval evaluation matches a prediction to observed candidates and ranks the correct match. For perturbation \(i\), prediction \(\hat x_i\) is compared with true \(x_i\) and other perturbations \(x_j\), rewarding a closer true match.
 
-The problematic row mask removes only query target i from every comparison. Coordinates are shared within a query, yet correct and competing targets are treated asymmetrically:
+The problematic row mask removes only query target \(i\) from every comparison. Coordinates are shared within a query, yet correct and competing targets are treated asymmetrically:
 
 \[
 d_{-i}(\hat x_i,x_i),\qquad d_{-i}(\hat x_i,x_j).
 \]
 
-Candidate j retains its strong decrease at target j. Artificially raising other targets in the prediction can push incorrect candidates farther away.
+Candidate \(j\) retains its strong decrease at target j. Artificially raising other targets in the prediction can push incorrect candidates farther away.
 
 Arc's public specification reports `pds_cosine` values of 0.798, 0.757 and 0.761 for such shortcut predictions across three validation contexts, against baselines of 0.530, 0.528 and 0.510. These are Arc's reported results, not my recalculation from real data ([8](#ref-8)).
 
@@ -134,7 +134,7 @@ The example establishes that **outputs without downstream prediction can achieve
 
 Panel masking has the benefit of fixed coordinates. But if B responds when A is suppressed, that response also disappears whenever B is another panel target. Potentially relevant information is lost.
 
-Kernfeld's appendix proposes removing both targets for each correct-versus-competing pair i,j. I add explicit tie handling:
+Kernfeld's appendix proposes removing both targets for each correct-versus-competing pair \(i,j\). I add explicit tie handling:
 
 \[
 S_i=\frac{1}{N-1}\sum_{j\ne i}

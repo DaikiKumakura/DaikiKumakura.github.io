@@ -14,11 +14,11 @@ The units remain mismatched. BIO counts phase transitions for molecule–indicat
 
 ## What ten outcomes establish
 
-For four successes in ten outcomes, the exact Clopper–Pearson 95% confidence interval is 12.2–73.8%. An exact binomial test against 28.9% gives p=0.49.
+For four successes in ten outcomes, the exact Clopper–Pearson 95% confidence interval is 12.2–73.8%. An exact binomial test against 28.9% gives \(p = 0.49\).
 
 ![Uncertainty around an observed 40% success rate and sample sizes for detecting improvements](shared/ai-phase2-sample-size/figures/phase2_numbers.png)
 
-Figure 1. (a) Clopper–Pearson 95% intervals around an observed 40% success rate by number of phase 2 outcomes; the dashed reference is 28.9%. (b) Outcomes required for 80% power at two-sided α=0.05 under assumed true AI success rates. Solid blue uses exact binomial tests with a fixed known reference. Dotted blue doubles the sample requirement to illustrate clustering. Green uses equal-sized AI and non-AI groups with a normal approximation. The vertical axis is logarithmic and the horizontal line indicates approximately ten outcomes. The doubling is illustrative, not empirically estimated.
+Figure 1. (a) Clopper–Pearson 95% intervals around an observed 40% success rate by number of phase 2 outcomes; the dashed reference is 28.9%. (b) Outcomes required for 80% power at two-sided \(\alpha = 0.05\) under assumed true AI success rates. Solid blue uses exact binomial tests with a fixed known reference. Dotted blue doubles the sample requirement to illustrate clustering. Green uses equal-sized AI and non-AI groups with a normal approximation. The vertical axis is logarithmic and the horizontal line indicates approximately ten outcomes. The doubling is illustrative, not empirically estimated.
 
 The interval extends below the reference and above 70%. Neither “40% means no improvement” nor “40% exceeds 28.9%, so improvement is established” follows. With ten outcomes, exact-binomial power is only about 38% if the true success rate is 50%, and about 63% if it is 60%. Outputs are `results/summary.json` and `results/required_n.csv`.
 

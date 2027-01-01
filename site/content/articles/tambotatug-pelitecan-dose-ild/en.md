@@ -4,7 +4,7 @@ I used public data to examine how much response and adverse events differed betw
 
 ## Abstract
 
-The public data do not show an efficacy gain from escalating to 2.4 mg/kg, and Grade ≥3 adverse events were higher at 2.4 mg/kg. The tumor-type-standardized difference in confirmed objective response rate (ORR) was 1.9 points (95% credible interval −10.9 to 13.4), which cannot rule out a gain or a loss of around 10 points. For Grade ≥3 treatment-related adverse events (TRAEs), the standardized difference was 17.0 points (3.8 to 29.3), higher at 2.4 mg/kg (background other than tumor type is not adjusted). ILD was 11/324 and 11/335 patients (ratio 0.97, 0.42–2.21); because follow-up and the allocation of patients with metastatic castration-resistant prostate cancer (mCRPC) are not published, whether the doses differ cannot be judged. In the pharmacokinetics (PK) of dose-escalation patients, the ADC AUC0–21d (area under the concentration–time curve to day 21) ratio was 1.53 (1.18–1.98), and the interval spans the dose ratio of 1.2. This is an exploratory comparison between non-randomized cohorts and not a causal effect of the escalation.
+The public data do not show an efficacy gain from escalating to 2.4 mg/kg, and Grade ≥3 adverse events were higher at 2.4 mg/kg. The tumor-type-standardized difference in confirmed objective response rate (ORR) was 1.9 points (95% credible interval −10.9 to 13.4), which cannot rule out a gain or a loss of around 10 points. For Grade ≥3 treatment-related adverse events (TRAEs), the standardized difference was 17.0 points (3.8 to 29.3), higher at 2.4 mg/kg (background other than tumor type is not adjusted). ILD was 11/324 and 11/335 patients (ratio 0.97, 0.42–2.21); because follow-up and the allocation of patients with metastatic castration-resistant prostate cancer (mCRPC) are not published, whether the doses differ cannot be judged. In the pharmacokinetics (PK) of dose-escalation patients, the ADC \(\mathrm{AUC}_{0\text{–}21\,\mathrm{d}}\) (area under the concentration–time curve to day 21) ratio was 1.53 (1.18–1.98), and the interval spans the dose ratio of 1.2. This is an exploratory comparison between non-randomized cohorts and not a causal effect of the escalation.
 
 ## Introduction
 
@@ -20,17 +20,17 @@ PK came from [supplementary Table 5](https://static-content.springer.com/esm/art
 
 ### Analysis of the PK summaries
 
-The log of each geometric mean was taken as $\mathcal{N}(\ln \mathrm{GM}, s^2/n)$ with $s = \sqrt{\ln(1 + \mathrm{CV}^2)}$ computed from the published geometric coefficient of variation (a lognormal assumption; the variance was treated as known, without its own uncertainty). The ratio of the 2.4 mg/kg group to the 2.0 mg/kg group was obtained with a parametric bootstrap of 200,000 draws on the log scale (seed 20261107), with the 2.5th and 97.5th percentiles as the interval, and compared with the dose ratio of 1.2; the table gives the share of bootstrap draws above 1.2 (not a posterior probability). Dose proportionality was assessed by weighted regression of ln(GM) on ln(dose) over the four ADC dose levels from 1.6 to 2.8 mg/kg (a slope of 1 is proportional). This is an analysis of summary values only, not a fit of a population PK model.
+The log of each geometric mean was taken as $\mathcal{N}(\ln \mathrm{GM}, s^2/n)$ with $s = \sqrt{\ln(1 + \mathrm{CV}^2)}$ computed from the published geometric coefficient of variation (a lognormal assumption; the variance was treated as known, without its own uncertainty). The ratio of the 2.4 mg/kg group to the 2.0 mg/kg group was obtained with a parametric bootstrap of 200,000 draws on the log scale (seed 20261107), with the 2.5th and 97.5th percentiles as the interval, and compared with the dose ratio of 1.2; the table gives the share of bootstrap draws above 1.2 (not a posterior probability). Dose proportionality was assessed by weighted regression of \(\ln(\mathrm{GM})\) on \(\ln(\mathrm{dose})\) over the four ADC dose levels from 1.6 to 2.8 mg/kg (a slope of 1 is proportional). This is an analysis of summary values only, not a fit of a population PK model.
 
-The population PK model of the original article ([supplementary Table 4](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03600-2/MediaObjects/41591_2025_3600_MOESM1_ESM.pdf#page=18)) contains saturable elimination of the ADC (Vmax 2.31 nmol/h, Km 5.1 nM) ([2](#ref-2)). Individual concentrations are not published and it was not refitted here.
+The population PK model of the original article ([supplementary Table 4](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03600-2/MediaObjects/41591_2025_3600_MOESM1_ESM.pdf#page=18)) contains saturable elimination of the ADC (\(V_{\max}\) 2.31 nmol/h, \(K_m\) 5.1 nM) ([2](#ref-2)). Individual concentrations are not published and it was not refitted here.
 
 ### Tumor-type-standardized comparison
 
-For each dose group and stratum (SCLC, NPC, other), the count was modeled as $Y \sim \mathrm{Binomial}(n, p)$ with a Beta(0.5, 0.5) prior on $p$, treating strata and groups independently (no borrowing). Posteriors were summarized with 200,000 draws. The crude difference is the difference between group totals; the standardized difference is the sum of stratum differences weighted by the share of each stratum in the pooled patients of both groups. As a sensitivity to the choice of weights, the stratum shares of the 2.0 mg/kg group and of the 2.4 mg/kg group were also used. As frequentist references, the Newcombe interval and Fisher's exact test for the crude difference and a stratified Mantel–Haenszel odds ratio (Robins–Breslow–Greenland variance) are reported. The strata are tumor types only, with no adjustment for other background.
+For each dose group and stratum (SCLC, NPC, other), the count was modeled as $Y \sim \mathrm{Binomial}(n, p)$ with a \(\mathrm{Beta}(0.5,\ 0.5)\) prior on $p$, treating strata and groups independently (no borrowing). Posteriors were summarized with 200,000 draws. The crude difference is the difference between group totals; the standardized difference is the sum of stratum differences weighted by the share of each stratum in the pooled patients of both groups. As a sensitivity to the choice of weights, the stratum shares of the 2.0 mg/kg group and of the 2.4 mg/kg group were also used. As frequentist references, the Newcombe interval and Fisher's exact test for the crude difference and a stratified Mantel–Haenszel odds ratio (Robins–Breslow–Greenland variance) are reported. The strata are tumor types only, with no adjustment for other background.
 
 ### Analysis of ILD
 
-For ILD, beta-binomial posteriors per dose group and their difference and ratio were obtained first. As a sensitivity analysis for the difference in follow-up, onset time was assumed lognormal (median 94.5 days; σ of 0.8, 1.0 or 1.3), and follow-up was set (i) fixed at each group's median, (ii) exponential with that median, or (iii) uniform from 0 to twice the median; $F_{\mathrm{eff}}$ is the mean probability that onset occurs within follow-up. The adjusted model-based risk allowing for unobserved onset was taken as the observed risk divided by $F_{\mathrm{eff}}$, and the ratio of 2.4 mg/kg to 2.0 mg/kg was compared. σ = 1.0 is consistent with the poster's median onset time of 94.5 days (range 17–549 days, 22 patients). This sensitivity analysis ignores treatment discontinuation and risk windows and is not an estimate. For mCRPC, all 99 patients (no ILD) were assumed to be in either the 2.0 or the 2.4 mg/kg group, the number assumed to be at 2.4 mg/kg was varied from 0 to 99, and the ratio of ILD proportions among the other patients was computed.
+For ILD, beta-binomial posteriors per dose group and their difference and ratio were obtained first. As a sensitivity analysis for the difference in follow-up, onset time was assumed lognormal (median 94.5 days; \(\sigma\) of 0.8, 1.0 or 1.3), and follow-up was set (i) fixed at each group's median, (ii) exponential with that median, or (iii) uniform from 0 to twice the median; $F_{\mathrm{eff}}$ is the mean probability that onset occurs within follow-up. The adjusted model-based risk allowing for unobserved onset was taken as the observed risk divided by $F_{\mathrm{eff}}$, and the ratio of 2.4 mg/kg to 2.0 mg/kg was compared. \(\sigma = 1.0\) is consistent with the poster's median onset time of 94.5 days (range 17–549 days, 22 patients). This sensitivity analysis ignores treatment discontinuation and risk windows and is not an estimate. For mCRPC, all 99 patients (no ILD) were assumed to be in either the 2.0 or the 2.4 mg/kg group, the number assumed to be at 2.4 mg/kg was varied from 0 to 99, and the ratio of ILD proportions among the other patients was computed.
 
 ## Results
 
@@ -40,20 +40,20 @@ Figure 1 shows cycle 1 exposure in dose-escalation patients. Table 1 gives ratio
 
 ![Geometric means with 95% intervals by dose of ADC Cmax and AUC0-21d and free payload AUC0-21d, with 2.0 and 2.4 mg/kg in different colors.](shared/tambotatug-pelitecan-dose-ild/figures/fig1_exposure.png)
 
-Figure 1. Cycle 1 exposure (dose-escalation patients; geometric mean with 95% interval from the geometric CV; blue is 2.0 and orange 2.4 mg/kg). Cmax is the maximum concentration. Computed from supplementary Table 5 ([2](#ref-2)).
+Figure 1. Cycle 1 exposure (dose-escalation patients; geometric mean with 95% interval from the geometric CV; blue is 2.0 and orange 2.4 mg/kg). \(C_{\max}\) is the maximum concentration. Computed from supplementary Table 5 ([2](#ref-2)).
 
 Table 1. Exposure ratio, 2.4 mg/kg group over 2.0 mg/kg group (`analysis/01_pk_exposure.py`). The dose ratio is 1.2. GM is the geometric mean; the last column is the share of bootstrap draws in which the ratio exceeds 1.2 (not a posterior probability).
 
-| Analyte | Parameter | GM at 2.0 mg/kg (n = 9) | GM at 2.4 mg/kg (n = 16) | Ratio (95% interval) | Share of draws > 1.2 |
+| Analyte | Parameter | GM at 2.0 mg/kg (\(n = 9\)) | GM at 2.4 mg/kg (\(n = 16\)) | Ratio (95% interval) | Share of draws > 1.2 |
 | --- | --- | ---: | ---: | --- | ---: |
-| ADC | Cmax, µg/mL | 35.3 | 43.8 | 1.24 (1.02–1.51) | 0.63 |
-| ADC | AUC0–21d, µg·h/mL | 1,516 | 2,314 | 1.53 (1.18–1.98) | 0.97 |
-| Total antibody | Cmax, µg/mL | 36.5 | 44.3 | 1.21 (1.04–1.42) | 0.56 |
-| Total antibody | AUC0–21d, µg·h/mL | 1,670 | 2,320 | 1.39 (1.13–1.71) | 0.92 |
-| Free payload | Cmax, ng/mL | 0.917 | 1.061 | 1.16 (0.78–1.72) | 0.43 |
-| Free payload | AUC0–21d, ng·h/mL | 96.8 | 124 | 1.28 (0.93–1.78) | 0.65 |
+| ADC | \(C_{\max}\), µg/mL | 35.3 | 43.8 | 1.24 (1.02–1.51) | 0.63 |
+| ADC | \(\mathrm{AUC}_{0\text{–}21\,\mathrm{d}}\), µg·h/mL | 1,516 | 2,314 | 1.53 (1.18–1.98) | 0.97 |
+| Total antibody | \(C_{\max}\), µg/mL | 36.5 | 44.3 | 1.21 (1.04–1.42) | 0.56 |
+| Total antibody | \(\mathrm{AUC}_{0\text{–}21\,\mathrm{d}}\), µg·h/mL | 1,670 | 2,320 | 1.39 (1.13–1.71) | 0.92 |
+| Free payload | \(C_{\max}\), ng/mL | 0.917 | 1.061 | 1.16 (0.78–1.72) | 0.43 |
+| Free payload | \(\mathrm{AUC}_{0\text{–}21\,\mathrm{d}}\), ng·h/mL | 96.8 | 124 | 1.28 (0.93–1.78) | 0.65 |
 
-The ADC Cmax ratio of 1.24 nearly matches the dose ratio of 1.2. The AUC0–21d ratio of 1.53 has a point estimate above the dose ratio, but its interval of 1.18–1.98 includes 1.2 and its lower end is close to it. The "share above 1.2 of 0.97" comes from a bootstrap that treats the variance as known, so the true uncertainty is larger. The slopes over 1.6 to 2.8 mg/kg are 1.85 (0.89–2.80) for AUC and 0.95 (0.25–1.64) for Cmax; both intervals include 1. The supplement states that a nonlinear term was added to ADC elimination to define target saturation above 2 mg/kg ([2](#ref-2), [supplementary methods](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03600-2/MediaObjects/41591_2025_3600_MOESM1_ESM.pdf#page=3)). An AUC ratio above the dose ratio is consistent with some saturable elimination remaining near 2.0 mg/kg, but with 9 and 16 patients and a geometric CV of about 30%, it cannot be distinguished from small-sample variation. Free payload has a large CV (35–53%), and whether exposure rises with the increase cannot be determined.
+The ADC \(C_{\max}\) ratio of 1.24 nearly matches the dose ratio of 1.2. The \(\mathrm{AUC}_{0\text{–}21\,\mathrm{d}}\) ratio of 1.53 has a point estimate above the dose ratio, but its interval of 1.18–1.98 includes 1.2 and its lower end is close to it. The "share above 1.2 of 0.97" comes from a bootstrap that treats the variance as known, so the true uncertainty is larger. The slopes over 1.6 to 2.8 mg/kg are 1.85 (0.89–2.80) for AUC and 0.95 (0.25–1.64) for \(C_{\max}\); both intervals include 1. The supplement states that a nonlinear term was added to ADC elimination to define target saturation above 2 mg/kg ([2](#ref-2), [supplementary methods](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03600-2/MediaObjects/41591_2025_3600_MOESM1_ESM.pdf#page=3)). An AUC ratio above the dose ratio is consistent with some saturable elimination remaining near 2.0 mg/kg, but with 9 and 16 patients and a geometric CV of about 30%, it cannot be distinguished from small-sample variation. Free payload has a large CV (35–53%), and whether exposure rises with the increase cannot be determined.
 
 ### Response: crude and tumor-type-standardized differences
 
@@ -61,9 +61,9 @@ In the crude comparison, the confirmed ORR looks higher at 2.0 mg/kg. Figure 2 a
 
 ![Confirmed ORR difference by SCLC, NPC and other strata, with the crude difference and the standardized difference. After standardization the negative direction of the crude difference disappears.](shared/tambotatug-pelitecan-dose-ild/figures/fig2_orr_strata.png)
 
-Figure 2. Confirmed ORR difference (2.4 − 2.0 mg/kg; posterior median and 95% credible interval). The parentheses in the stratum labels are n/N at 2.0 mg/kg versus n/N at 2.4 mg/kg.
+Figure 2. Confirmed ORR difference (\(2.4 - 2.0\) mg/kg; posterior median and 95% credible interval). The parentheses in the stratum labels are n/N at 2.0 mg/kg versus n/N at 2.4 mg/kg.
 
-Table 2. Proportions and differences by dose group for confirmed ORR and Grade ≥3 TRAE (2.4 − 2.0 mg/kg; `analysis/02_efficacy_safety.py`). SCLC, NPC and all patients are from supplementary Table 7 ([2](#ref-2)); "other" is derived by subtraction.
+Table 2. Proportions and differences by dose group for confirmed ORR and Grade ≥3 TRAE (\(2.4 - 2.0\) mg/kg; `analysis/02_efficacy_safety.py`). SCLC, NPC and all patients are from supplementary Table 7 ([2](#ref-2)); "other" is derived by subtraction.
 
 | Endpoint | Stratum | 2.0 mg/kg, n/N (%) | 2.4 mg/kg, n/N (%) | Difference, median (95% credible interval), points |
 | --- | --- | --- | --- | --- |
@@ -86,15 +86,15 @@ Grade ≥3 TRAE has a higher point estimate at 2.4 mg/kg in all three strata, bu
 
 ![Grade 3 or higher treatment-related adverse event difference by SCLC, NPC and other strata, with the crude difference and the standardized difference. All point estimates are higher at 2.4 mg/kg, but the stratum intervals include 0.](shared/tambotatug-pelitecan-dose-ild/figures/fig3_g3_trae_strata.png)
 
-Figure 3. Grade ≥3 TRAE difference (2.4 − 2.0 mg/kg; posterior median and 95% credible interval).
+Figure 3. Grade ≥3 TRAE difference (\(2.4 - 2.0\) mg/kg; posterior median and 95% credible interval).
 
-The standardized difference is 17.0 points (3.8 to 29.3; posterior probability of being positive, 0.99), and the stratified Mantel–Haenszel odds ratio was 1.97 (1.15–3.37). With the weights of the 2.0 mg/kg group's mix the difference is 15.5 points, and with the 2.4 mg/kg group's mix 17.7 points, so it changes little. The crude difference is 12.6 points (0.4 to 24.5; Fisher's exact test p = 0.046), and it becomes larger on standardization. The 2.0 mg/kg group is weighted toward SCLC and NPC, whose Grade ≥3 TRAE proportions in that group are higher than in "other" (34.8%), so the crude difference looks smaller than the within-stratum differences. At 2.4 mg/kg, however, NPC (56.8%) and "other" (55.0%) are close. Region (in the pooled analysis of the ESMO poster, 98.5% of the 2.4 mg/kg group is Asian) and treatment duration are not adjusted, and the difference may include their effects.
+The standardized difference is 17.0 points (3.8 to 29.3; posterior probability of being positive, 0.99), and the stratified Mantel–Haenszel odds ratio was 1.97 (1.15–3.37). With the weights of the 2.0 mg/kg group's mix the difference is 15.5 points, and with the 2.4 mg/kg group's mix 17.7 points, so it changes little. The crude difference is 12.6 points (0.4 to 24.5; Fisher's exact test \(p = 0.046\)), and it becomes larger on standardization. The 2.0 mg/kg group is weighted toward SCLC and NPC, whose Grade ≥3 TRAE proportions in that group are higher than in "other" (34.8%), so the crude difference looks smaller than the within-stratum differences. At 2.4 mg/kg, however, NPC (56.8%) and "other" (55.0%) are close. Region (in the pooled analysis of the ESMO poster, 98.5% of the 2.4 mg/kg group is Asian) and treatment duration are not adjusted, and the difference may include their effects.
 
 Table 3 gives the item-by-item comparison, centered on hematologic toxicity. It is a crude comparison, not standardized for tumor type.
 
-Table 3. Number of patients with TRAEs by dose group and differences (crude comparison, 2.4 − 2.0 mg/kg; `analysis/02_efficacy_safety.py`; counts from Table 2 of the original article ([1](#ref-1))). SAE is serious adverse event.
+Table 3. Number of patients with TRAEs by dose group and differences (crude comparison, \(2.4 - 2.0\) mg/kg; `analysis/02_efficacy_safety.py`; counts from Table 2 of the original article ([1](#ref-1))). SAE is serious adverse event.
 
-| Endpoint | 2.0 mg/kg (n = 96) | 2.4 mg/kg (n = 195) | Difference, median (95% credible interval), points | Fisher exact p |
+| Endpoint | 2.0 mg/kg (\(n = 96\)) | 2.4 mg/kg (\(n = 195\)) | Difference, median (95% credible interval), points | Fisher exact \(p\) |
 | --- | --- | --- | --- | ---: |
 | Grade ≥3 leukopenia | 17 (17.7%) | 70 (35.9%) | 18.0 (7.5 to 27.8) | 0.002 |
 | Grade ≥3 neutropenia | 21 (21.9%) | 72 (36.9%) | 14.9 (4.0 to 25.2) | 0.011 |
@@ -107,7 +107,7 @@ Table 3. Number of patients with TRAEs by dose group and differences (crude comp
 | TRAE with death | 1 (1.0%) | 6 (3.1%) | 1.8 (−2.0 to 5.2) | 0.43 |
 | Treatment-related SAE | 23 (24.0%) | 64 (32.8%) | 8.8 (−2.3 to 19.2) | 0.14 |
 
-Of the five hematologic Grade ≥3 items, three (leukopenia, neutropenia and anemia) are more frequent at 2.4 mg/kg, whereas the intervals for lymphopenia and thrombocytopenia include 0. Leukopenia and neutropenia are related items and not independent findings. The proportions of TRAEs that led to discontinuation, dose reduction or interruption differ little. There are many items and no multiplicity correction was made, so the p values are exploratory. Supplementary Figure 7 shows logistic regressions of exposure and response in dose-escalation patients ([2](#ref-2), [supplementary Figure 7](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03600-2/MediaObjects/41591_2025_3600_MOESM1_ESM.pdf#page=11)), but it is an image, its direction of effect was not read, and it was not used here.
+Of the five hematologic Grade ≥3 items, three (leukopenia, neutropenia and anemia) are more frequent at 2.4 mg/kg, whereas the intervals for lymphopenia and thrombocytopenia include 0. Leukopenia and neutropenia are related items and not independent findings. The proportions of TRAEs that led to discontinuation, dose reduction or interruption differ little. There are many items and no multiplicity correction was made, so the \(p\) values are exploratory. Supplementary Figure 7 shows logistic regressions of exposure and response in dose-escalation patients ([2](#ref-2), [supplementary Figure 7](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03600-2/MediaObjects/41591_2025_3600_MOESM1_ESM.pdf#page=11)), but it is an image, its direction of effect was not read, and it was not used here.
 
 ### ILD: follow-up and tumor-type composition
 
@@ -117,13 +117,13 @@ In the ESMO 2026 pooled analysis, ILD/pneumonitis was 11/324 (3.4%) at 2.0 mg/kg
 
 Figure 4. ILD/pneumonitis at 2.0 and 2.4 mg/kg. Left, posterior density (Jeffreys prior); right, patients by grade.
 
-The crude difference is −0.1 points (−2.9 to 2.7), the ratio 0.97 (0.42–2.21) and Fisher's exact test p = 1.00. The posterior probability that the ratio exceeds 1.5 is 0.15. The median time to onset is reported as 94.5 days (range 17–549 days) for all grades and 67 days (range 21–144 days) for Grade 3 ([3](#ref-3)). At the time of the phase 1 original article (312 patients), ILD was 4 patients (1.3%): 2/96 (2.1%) at 2.0 mg/kg and 2/195 (1.0%) at 2.4 mg/kg ([1](#ref-1), Table 2). The pooled analysis has 22 patients with ILD (3.0%), consistent with a larger population and longer follow-up.
+The crude difference is −0.1 points (−2.9 to 2.7), the ratio 0.97 (0.42–2.21) and Fisher's exact test \(p = 1.00\). The posterior probability that the ratio exceeds 1.5 is 0.15. The median time to onset is reported as 94.5 days (range 17–549 days) for all grades and 67 days (range 21–144 days) for Grade 3 ([3](#ref-3)). At the time of the phase 1 original article (312 patients), ILD was 4 patients (1.3%): 2/96 (2.1%) at 2.0 mg/kg and 2/195 (1.0%) at 2.4 mg/kg ([1](#ref-1), Table 2). The pooled analysis has 22 patients with ILD (3.0%), consistent with a larger population and longer follow-up.
 
 Median follow-up is reported as 9.2 months at 2.0 mg/kg and 16.8 months at 2.4 mg/kg ([3](#ref-3)). With the same number of events, the longer-followed 2.4 mg/kg group had more opportunity to show events. Table 4 and the left panel of Figure 5 give the follow-up-adjusted model-based risk allowing for unobserved onset ratio of 2.4 mg/kg to 2.0 mg/kg when the onset-time distribution and the follow-up model are changed.
 
-Table 4. Sensitivity to follow-up (ILD, 2.4 mg/kg / 2.0 mg/kg; `analysis/03_ild.py`). All nine combinations. Onset time is lognormal (median 94.5 days). F_eff is the mean probability that onset is observed within follow-up.
+Table 4. Sensitivity to follow-up (ILD, 2.4 mg/kg / 2.0 mg/kg; `analysis/03_ild.py`). All nine combinations. Onset time is lognormal (median 94.5 days). \(F_{\mathrm{eff}}\) is the mean probability that onset is observed within follow-up.
 
-| σ | Follow-up model | F_eff at 2.0 mg/kg | F_eff at 2.4 mg/kg | Adjusted risk ratio, median (95% credible interval) |
+| \(\sigma\) | Follow-up model | \(F_{\mathrm{eff}}\) at 2.0 mg/kg | \(F_{\mathrm{eff}}\) at 2.4 mg/kg | Adjusted risk ratio, median (95% credible interval) |
 | ---: | --- | ---: | ---: | --- |
 | 0.8 | Fixed at median | 0.913 | 0.983 | 0.90 (0.39–2.05) |
 | 0.8 | Exponential | 0.751 | 0.848 | 0.86 (0.38–1.96) |
@@ -135,13 +135,13 @@ Table 4. Sensitivity to follow-up (ILD, 2.4 mg/kg / 2.0 mg/kg; `analysis/03_ild.
 | 1.3 | Exponential | 0.705 | 0.804 | 0.85 (0.37–1.94) |
 | 1.3 | Uniform | 0.707 | 0.815 | 0.84 (0.37–1.92) |
 
-With σ = 1.0, 13.9% of onsets occur later than 9.2 months and 4.6% later than 16.8 months. Across the nine combinations the adjusted median ratio is 0.84 to 0.90, slightly below the observed ratio of 0.97 and small against the width of the interval (about 0.37–2.05). The longer-followed 2.4 mg/kg group has more opportunity to show events, and correcting for that moves the ratio downward. This is stated as a direction only. The onset-time distribution rests on events observed within follow-up, so its right tail may be missing, and the size of the correction may be too small or too large. The interval does not include the uncertainty of $F_{\mathrm{eff}}$, and follow-up was used, not treatment duration.
+With \(\sigma = 1.0\), 13.9% of onsets occur later than 9.2 months and 4.6% later than 16.8 months. Across the nine combinations the adjusted median ratio is 0.84 to 0.90, slightly below the observed ratio of 0.97 and small against the width of the interval (about 0.37–2.05). The longer-followed 2.4 mg/kg group has more opportunity to show events, and correcting for that moves the ratio downward. This is stated as a direction only. The onset-time distribution rests on events observed within follow-up, so its right tail may be missing, and the size of the correction may be too small or too large. The interval does not include the uncertainty of $F_{\mathrm{eff}}$, and follow-up was used, not treatment duration.
 
 ![Follow-up-adjusted model-based risk allowing for unobserved onset ratio of ILD for 2.4 versus 2.0 mg/kg under nine assumptions, and the ratio when the number of mCRPC patients allocated to 2.4 mg/kg is varied.](shared/tambotatug-pelitecan-dose-ild/figures/fig5_ild_sensitivity.png)
 
 Figure 5. Sensitivity analyses of ILD. Left, the follow-up model; right, the effect of the unpublished allocation of the mCRPC patients (99 patients, no ILD).
 
-The pooled analysis includes 99 patients with mCRPC, with no ILD (the numbers per dose group are not reported). Assuming that all 99 are in either the 2.0 or the 2.4 mg/kg group: if all of them were allocated to 2.4 mg/kg, the ILD proportion among the other patients would be 3.4% (11/324) at 2.0 mg/kg and 4.7% (11/236) at 2.4 mg/kg, a ratio of 1.37. If all were allocated to 2.0 mg/kg, it would be 4.9% (11/225) versus 3.3%, a ratio of 0.67 (right panel of Figure 5; `outputs/tables/ild_mcrpc_allocation.csv`). This range of 0.67–1.37 has the extreme allocations as its end points. The follow-up adjustment (0.84–0.90) is a value under an assumed distribution, so the two are not on the same scale. The assumption ignores that mCRPC patients may also be among the 52 patients at 1.6 mg/kg or the 12 patients of unknown dose (723 − 324 − 335 − 52). In addition, the proportion of Asian patients is 72.8% in the 2.0 mg/kg group and 98.5% in the 2.4 mg/kg group, and prior thoracic radiotherapy is 6.2% versus 4.2%, suggesting that region and the participating cohorts differ between the groups ([3](#ref-3), Table 1). The ESMO poster states that the low ILD rates support continued development at 1.6 and 2.0 mg/kg ([3](#ref-3)).
+The pooled analysis includes 99 patients with mCRPC, with no ILD (the numbers per dose group are not reported). Assuming that all 99 are in either the 2.0 or the 2.4 mg/kg group: if all of them were allocated to 2.4 mg/kg, the ILD proportion among the other patients would be 3.4% (11/324) at 2.0 mg/kg and 4.7% (11/236) at 2.4 mg/kg, a ratio of 1.37. If all were allocated to 2.0 mg/kg, it would be 4.9% (11/225) versus 3.3%, a ratio of 0.67 (right panel of Figure 5; `outputs/tables/ild_mcrpc_allocation.csv`). This range of 0.67–1.37 has the extreme allocations as its end points. The follow-up adjustment (0.84–0.90) is a value under an assumed distribution, so the two are not on the same scale. The assumption ignores that mCRPC patients may also be among the 52 patients at 1.6 mg/kg or the 12 patients of unknown dose (\(723 - 324 - 335 - 52\)). In addition, the proportion of Asian patients is 72.8% in the 2.0 mg/kg group and 98.5% in the 2.4 mg/kg group, and prior thoracic radiotherapy is 6.2% versus 4.2%, suggesting that region and the participating cohorts differ between the groups ([3](#ref-3), Table 1). The ESMO poster states that the low ILD rates support continued development at 1.6 and 2.0 mg/kg ([3](#ref-3)).
 
 ### Benefit and harms side by side
 
@@ -175,7 +175,7 @@ As a judgment on the value of escalation, the public data stay at "no efficacy g
 - **Sponsor:** the e-poster was funded by Roche and MediLink Therapeutics. The conclusion statements of the poster are the interpretation of its authors including the sponsor and are not evaluated here.
 - **Unused sources:** supplementary Figure 7 (exposure–response) is an image and was not used. The primary source of the ILD figure from the phase 3 TAISHAN-302 (11/224, quoted in the e-poster) was not read. The ESMO 2026 poster comparing 1.6 and 2.0 mg/kg in non-small cell lung cancer (NSCLC) was not read.
 - **PFS:** median PFS by dose group is described only and was not analyzed.
-- **Multiplicity and exploration:** item-wise p values and credible intervals are exploratory values without correction. The analysis plan was not fixed in advance.
+- **Multiplicity and exploration:** item-wise \(p\) values and credible intervals are exploratory values without correction. The analysis plan was not fixed in advance.
 
 ## Conclusion
 

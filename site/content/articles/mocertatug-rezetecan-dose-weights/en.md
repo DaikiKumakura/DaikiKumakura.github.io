@@ -24,7 +24,7 @@ $w$ is a dimensionless weight: how many responses one grade ≥3 TRAE is worth a
 
 ### Sampling variation
 
-Proportions are shown with Clopper–Pearson exact 95% confidence intervals. To add sampling variation, 200,000 draws were taken for each dose and endpoint from the posterior Beta(1+x, 1+n−x) under a uniform prior (random seed 20261206). For $w$ from 0 to 1.5 in steps of 0.01, the share of draws in which each dose maximised Equation (1) was counted and is called the probability that the dose is selected. The correlation of response and toxicity within patients is not published, so the two endpoints and three arms were treated as independent. The posterior of each switching weight was computed only in draws where the higher dose of the pair had more toxicity (98.3% of draws for 4.8 versus 5.8 mg/kg, 99.6% for 2.8 versus 4.8 mg/kg) and is summarised by quantiles of the ratio. The ratio distribution is heavy-tailed, so its 95% interval is a rough guide to the spread.
+Proportions are shown with Clopper–Pearson exact 95% confidence intervals. To add sampling variation, 200,000 draws were taken for each dose and endpoint from the posterior \(\mathrm{Beta}(1 + x,\ 1 + n - x)\) under a uniform prior (random seed 20261206). For $w$ from 0 to 1.5 in steps of 0.01, the share of draws in which each dose maximised Equation (1) was counted and is called the probability that the dose is selected. The correlation of response and toxicity within patients is not published, so the two endpoints and three arms were treated as independent. The posterior of each switching weight was computed only in draws where the higher dose of the pair had more toxicity (98.3% of draws for 4.8 versus 5.8 mg/kg, 99.6% for 2.8 versus 4.8 mg/kg) and is summarised by quantiles of the ratio. The ratio distribution is heavy-tailed, so its 95% interval is a rough guide to the spread.
 
 ## Results
 
@@ -48,9 +48,9 @@ On point estimates, 5.8 mg/kg is best only when $w<0.26$. For $0.26<w<0.79$ 4.8 
 
 ### Selection probability under sampling variation
 
-Table 2. Probability that each dose is selected, by weight w
+Table 2. Probability that each dose is selected, by weight \(w\)
 
-| w | 2.8 mg/kg | 4.8 mg/kg | 5.8 mg/kg |
+| \(w\) | 2.8 mg/kg | 4.8 mg/kg | 5.8 mg/kg |
 | --- | --- | --- | --- |
 | 0 | 0.001 | 0.29 | 0.71 |
 | 0.1 | 0.006 | 0.37 | 0.63 |
@@ -67,7 +67,7 @@ The weight at which 4.8 and 5.8 mg/kg swap is itself uncertain. In draws where t
 
 ![Left: proportion with grade 3 or higher treatment-related adverse events (x axis) and confirmed response rate (y axis) for the three doses with exact 95% confidence intervals. Right: probability that each dose is selected as the weight w moves from 0 to 1.5, with doses distinguished by line style.](shared/mocertatug-rezetecan-dose-weights/figures/figure1.png)
 
-Figure 1. Left: proportion with grade ≥3 treatment-related adverse events (TRAEs) and confirmed objective response rate (ORR) by dose (point estimates with Clopper–Pearson exact 95% confidence intervals; filled circle 2.8 mg/kg, open square 4.8 mg/kg, filled triangle 5.8 mg/kg). TRAE counts at 2.8 and 4.8 mg/kg were allocated from the abstract total and news-reported percentages, and their horizontal error bars are dashed. Right: probability that each dose maximises the utility of Equation (1) (ORR − w × grade ≥3 TRAE) as a function of w (dotted 2.8 mg/kg, dashed 4.8 mg/kg, solid 5.8 mg/kg). Grey vertical lines mark the weights at which the point estimates switch (0.26 and 0.79). Inputs are from the 30 June 2026 data cut-off ([1](#ref-1), [2](#ref-2)).
+Figure 1. Left: proportion with grade ≥3 treatment-related adverse events (TRAEs) and confirmed objective response rate (ORR) by dose (point estimates with Clopper–Pearson exact 95% confidence intervals; filled circle 2.8 mg/kg, open square 4.8 mg/kg, filled triangle 5.8 mg/kg). TRAE counts at 2.8 and 4.8 mg/kg were allocated from the abstract total and news-reported percentages, and their horizontal error bars are dashed. Right: probability that each dose maximises the utility of Equation (1) (\(\mathrm{ORR} - w \times \text{grade ≥3 TRAE}\)) as a function of \(w\) (dotted 2.8 mg/kg, dashed 4.8 mg/kg, solid 5.8 mg/kg). Grey vertical lines mark the weights at which the point estimates switch (0.26 and 0.79). Inputs are from the 30 June 2026 data cut-off ([1](#ref-1), [2](#ref-2)).
 
 ### Comparison with the earlier cut-off
 

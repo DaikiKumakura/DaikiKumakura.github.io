@@ -12,5 +12,8 @@
   "category": "essay",
   "author": "Daiki Kumakura",
   "date": "2026-12-31",
-  "math": true
+  "math": true,
+  "tex": {
+    "EC50": "\\mathrm{EC}_{50}"
+  }
 }

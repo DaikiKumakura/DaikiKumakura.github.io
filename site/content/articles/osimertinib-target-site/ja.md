@@ -65,7 +65,7 @@ U_i=k_{on,i} A_i\frac{\max(R_iV_i-B_i,0)}{V_{iw,i}}-k_{off,i}B_i
 | Blood/plasma ratio \(bp\) | 1/1.30 | Conversion to plasma concentration |
 | Absorption rate \(k_a\) | 0.24/60 min⁻¹ | Source value |
 | Absorption coefficient \(F\) | 0.70 | Its placement in the equations is compared below |
-| Calculated tumor Kp | 1.6014 | Calculated with source partition equations |
+| Calculated tumor \(K_p\) | 1.6014 | Calculated with source partition equations |
 | Lung-tumor volume | 0.046 L | Fixed source assumption |
 | Tumor EGFR concentration | 382.65 nM | Not an individual measurement |
 | Tumor \(k_{on},k_{off}\) | 0.18 nM⁻¹min⁻¹, 86.1 min⁻¹ | Source averages WT and L858R/T790M-mutant rates |
@@ -114,7 +114,7 @@ f_{bound}=B_{tumor}/(R_{tumor}V_{tumor})
 
 この違いには飽和可能な結合量が関わる。非EGFR結合量は増量にほぼ比例する一方、結合量には \(R_{tumor}V_{tumor}\) という上限がある。したがって、総量の増加率は血漿濃度の増加率より小さくなり得る。ただし、これを「160 mgでは薬効が飽和する」とは解釈できない。
 
-## F=0.70は吸収量を70%にしているか {#f07070}
+## \(F = 0.70\)は吸収量を70%にしているか {#f07070}
 
 公開コードでは、消化管内腔と腸管への流入の両方に、同じ \(F\) が掛かっている。
 
@@ -160,8 +160,8 @@ R_{loss}=(1-F)k_aA_{lumen}
 
 | Change | Mean plasma ratio | Mean tumor-total ratio | Mean binding fraction |
 | --- | --- | --- | --- |
-| Tumor Kp ×0.5 | 1.000000 | 0.580 | 74.1% |
-| Tumor Kp ×2.0 | 1.000000 | 1.802 | 92.0% |
+| Tumor \(K_p\) ×0.5 | 1.000000 | 0.580 | 74.1% |
+| Tumor \(K_p\) ×2.0 | 1.000000 | 1.802 | 92.0% |
 | Tumor blood flow ×0.5 | 1.000000 | 1.000 | 85.1% |
 | Tumor blood flow ×2.0 | 1.000000 | 1.000 | 85.1% |
 | Tumor EGFR abundance ×0.5 | 1.000000 | 0.892 | 85.1% |
@@ -190,9 +190,9 @@ R_{loss}=(1-F)k_aA_{lumen}
 
 | Check | Result |
 | --- | --- |
-| Change integrator and tolerances | Maximum relative difference in principal means: 7.9e-08 |
-| Final 24 hours at day 28 versus day 56 | Maximum relative difference in principal means: 4.5e-06 |
-| Administered dose = body amount + eliminated amount + unabsorbed amount | Maximum relative error: 7.3e-15 |
+| Change integrator and tolerances | Maximum relative difference in principal means: \(7.9 \times 10^{-8}\) |
+| Final 24 hours at day 28 versus day 56 | Maximum relative difference in principal means: \(4.5 \times 10^{-6}\) |
+| Administered dose = body amount + eliminated amount + unabsorbed amount | Maximum relative error: \(7.3 \times 10^{-15}\) |
 | Seven unit tests | Mass balance, binding bounds, Jacobian, dose proportionality without binding, absorption loss, and source parameters passed |
 
 1日ごとの投与イベントで積分を区切り、投与直前の量を次の積分へ受け渡した。結合の時間スケールが異なることで生じる数値積分の硬さに対処するためBDFと解析的Jacobianを使い、より厳しい許容誤差のRadauでも比較した。期間を56日まで延ばした値も確認したが、この数値的な安定性を臨床的妥当性とは呼ばない。

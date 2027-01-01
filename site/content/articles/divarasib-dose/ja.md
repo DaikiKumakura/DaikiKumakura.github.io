@@ -21,7 +21,7 @@ KRAS G12CはKRASタンパク質の変異で、非小細胞肺がん（NSCLC）�
 | Item | Value | Source |
 |---|---|---|
 | Steady-state AUC over 0–24 h at 400 mg | Mean 9,130 ng·h/mL (SD 3,160), 76 patients | Original phase I article, p. 717 |
-| Steady-state Cmax at 400 mg | Mean 657 ng/mL (SD 185) | Same |
+| Steady-state \(C_{\max}\) at 400 mg | Mean 657 ng/mL (SD 185) | Same |
 | Half-life after a single 400-mg dose | 17.6 h (SD 2.7), 4 patients | Same |
 | Median time to maximum concentration | 2.0 h | Same |
 | Confirmed NSCLC responses | All doses 31/58; 400 mg 22/39; below 400 mg 9/19 | Original phase I article, pp. 714–716; counts inferred from n and rounded confirmed-response percentages |
@@ -37,9 +37,9 @@ PKの定常状態の集計は、がん種を横断した評価可能76人で、�
 
 モデルは二つの単純な式でできている。
 
-**薬物動態**：経口投与の1コンパートメントモデル（体内を一つの箱とみなし、吸収と消失を一次の速度で表す）。見かけのクリアランスは、400 mgの定常状態のAUCから、CL/F＝400 mg÷9,130 ng·h/mL＝43.8 L/hとした。用量に比例すると仮定した（50〜400 mgの比例性は一次資料で確認していない）。個人のAUCは対数正規分布とし、変動係数は35%（AUCの標準偏差÷平均）とした。
+**薬物動態**：経口投与の1コンパートメントモデル（体内を一つの箱とみなし、吸収と消失を一次の速度で表す）。見かけのクリアランスは、400 mgの定常状態のAUCから、\(\mathrm{CL}/F = 400\ \mathrm{mg} \div 9{,}130\ \mathrm{ng\cdot h/mL} = 43.8\ \mathrm{L/h}\)とした。用量に比例すると仮定した（50〜400 mgの比例性は一次資料で確認していない）。個人のAUCは対数正規分布とし、変動係数は35%（AUCの標準偏差÷平均）とした。
 
-半減期と最高濃度到達時間から計算した典型的なCmaxは549 ng/mLで、報告の平均より16%低かった。蓄積の比も、モデルの1.64に対して報告は1.4だった。1区画モデルは濃度推移の形の近似にとどまるが、曝露反応にはAUCだけを使うので、この波形のずれはAUCだけを用いた今回の奏効モデルへは直接入らない。ただし、効果を決める曝露指標がAUCで十分かは検証していない。
+半減期と最高濃度到達時間から計算した典型的な\(C_{\max}\)は549 ng/mLで、報告の平均より16%低かった。蓄積の比も、モデルの1.64に対して報告は1.4だった。1区画モデルは濃度推移の形の近似にとどまるが、曝露反応にはAUCだけを使うので、この波形のずれはAUCだけを用いた今回の奏効モデルへは直接入らない。ただし、効果を決める曝露指標がAUCで十分かは検証していない。
 
 **曝露反応**：奏効の確率を、定常状態のAUCのロジスティック関数（確率を0〜1に収めるS字の関数）とした。
 

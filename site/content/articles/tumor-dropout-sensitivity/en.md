@@ -11,7 +11,7 @@ The context of use is a research decision: whether a TGI summary from such data 
 
 ## Methods {#data-and-what-they-allow}
 
-The `colorectal` and `colorectalLongi` datasets in CRAN frailtypack 3.8.1 ([2](#ref-2)) contain a random subset of 150 of the 410 participants of FFCD 2000–05, a randomized trial of sequential chemotherapy (fluorouracil first, then FOLFOX6, then FOLFIRI) versus upfront combination (FOLFOX6, then FOLFIRI). The original trial is reported by Ducreux and colleagues ([3](#ref-3)). Tumor size is the sum of lesion diameters after a Box–Cox transform (λ = 0.3); negative changes mean shrinkage on that scale. One participant has a measurement after death and was excluded, leaving 149 patients, 900 measurements and 120 deaths. Earlier analyses of the same subset looked at early tumor change and survival ([4](#ref-4)) and kinetic models at a landmark ([5](#ref-5)).
+The `colorectal` and `colorectalLongi` datasets in CRAN frailtypack 3.8.1 ([2](#ref-2)) contain a random subset of 150 of the 410 participants of FFCD 2000–05, a randomized trial of sequential chemotherapy (fluorouracil first, then FOLFOX6, then FOLFIRI) versus upfront combination (FOLFOX6, then FOLFIRI). The original trial is reported by Ducreux and colleagues ([3](#ref-3)). Tumor size is the sum of lesion diameters after a Box–Cox transform (\(\lambda = 0.3\)); negative changes mean shrinkage on that scale. One participant has a measurement after death and was excluded, leaving 149 patients, 900 measurements and 120 deaths. Earlier analyses of the same subset looked at early tumor change and survival ([4](#ref-4)) and kinetic models at a landmark ([5](#ref-5)).
 
 **No dropout reason is recorded.** The data contain death or censoring times and the times of new lesions, nothing about why scans stopped. The initial audit used all 150 participants before the exclusion noted above. Its count of patients still measured at a week means at least one measurement in the preceding four weeks, rather than the observed-mean sample in Table 1. The audit showed:
 
@@ -53,7 +53,7 @@ The observed mean suggested more shrinkage than the mixed-model estimate, with t
 
 ### Delta-adjustment sensitivity {#how-much-worse-would-unmeasured-patients-need-to-be}
 
-The joint model represents one specified link between tumor trajectories and death. The delta adjustment asks a more direct question: if every patient's unobserved trajectory after the last scan were worse than the mixed model predicts by δ per year, what would the estimates become? δ was fixed in advance at 0, 0.5, 1, 2 and 3 per year, bracketing the last-interval slopes seen before death.
+The joint model represents one specified link between tumor trajectories and death. The delta adjustment asks a more direct question: if every patient's unobserved trajectory after the last scan were worse than the mixed model predicts by \(\delta\) per year, what would the estimates become? \(\delta\) was fixed in advance at 0, 0.5, 1, 2 and 3 per year, bracketing the last-interval slopes seen before death.
 
 ![Delta-adjusted shrinkage at 48 weeks and the tipping point for the arm difference](shared/tumor-dropout-sensitivity/figures/02-delta-sensitivity.png)
 
@@ -61,9 +61,9 @@ The joint model represents one specified link between tumor trajectories and dea
 
 Figure 2 shows the delta sensitivity.
 
-- **Shrinkage within each arm.** With the same δ in both arms, the sequential arm's 48-week shrinkage was no longer supported at δ = 2 (−0.04, −0.54 to +0.30). The combination arm's shrinkage persisted up to δ = 3 (−0.65, −1.14 to −0.18). The joint model's shift corresponds to δ of roughly 0.5 to 1.
-- **The arm difference at 24 weeks** held in every scenario, including δ = 3 applied to the combination arm only (−0.64, −1.18 to −0.20).
-- **The arm difference at 48 weeks** lost its support at δ = 0.5 applied to the combination arm only (−0.63, −1.15 to +0.08), and its point estimate was close to zero at δ = 3. Applying δ to both arms, or to the sequential arm, widened the difference instead, because the sequential arm loses patients earlier.
+- **Shrinkage within each arm.** With the same \(\delta\) in both arms, the sequential arm's 48-week shrinkage was no longer supported at \(\delta = 2\) (−0.04, −0.54 to +0.30). The combination arm's shrinkage persisted up to \(\delta = 3\) (−0.65, −1.14 to −0.18). The joint model's shift corresponds to \(\delta\) of roughly 0.5 to 1.
+- **The arm difference at 24 weeks** held in every scenario, including \(\delta = 3\) applied to the combination arm only (−0.64, −1.18 to −0.20).
+- **The arm difference at 48 weeks** lost its support at \(\delta = 0.5\) applied to the combination arm only (−0.63, −1.15 to +0.08), and its point estimate was close to zero at \(\delta = 3\). Applying \(\delta\) to both arms, or to the sequential arm, widened the difference instead, because the sequential arm loses patients earlier.
 
 Two data choices pointed the same way. Excluding scans after the first new lesions, a common convention that ties dropout more closely to progression, left the 48-week difference from the mixed model with an interval that included zero (−0.62, −1.32 to +0.43). Excluding the 34 measurements at the transform's floor reduced shrinkage in both arms but left every conclusion unchanged.
 
@@ -91,7 +91,7 @@ The 48-week arm difference was fragile. Its support disappears if patients who l
 
 The results do not establish that dropout is ignorable or that the joint model's small shift means that dropout hardly matters; the joint model did not pass its synthetic-data check for the arm difference. Without recorded reasons, the dropout mechanism is not identified; the joint model and the delta adjustment are alternative assumptions. Nor does this analysis evaluate mechanistic TGI models, treatment benefit (the trial's primary endpoint was progression-free survival and showed no difference), physical tumor sizes, or other trials.
 
-Unrecorded assessment-stop reasons leave toxicity and progression dropout mixed under a single sensitivity parameter δ. Original-scale sizes and verified assessment histories linked to formal progression were also unavailable; the new-lesion dates and subsequent scans do not establish why assessment stopped. The analysis cannot separate toxicity and progression mechanisms.
+Unrecorded assessment-stop reasons leave toxicity and progression dropout mixed under a single sensitivity parameter \(\delta\). Original-scale sizes and verified assessment histories linked to formal progression were also unavailable; the new-lesion dates and subsequent scans do not establish why assessment stopped. The analysis cannot separate toxicity and progression mechanisms.
 
 ## Conclusion {#article-conclusion}
 
@@ -99,7 +99,7 @@ The 24-week arm difference was insensitive to the tested dropout assumptions, wh
 
 ## Data and code availability {#reproduce}
 
-The companion contains the acquisition and export scripts, the analysis, simulation and validation code, aggregate result tables and figure code. It does not contain participant-level data: `acquire.py` downloads the source package from CRAN and checks its SHA-256, and `export.R` writes the two datasets locally. Run `python acquire.py`, `Rscript export.R`, `python audit.py`, `Rscript analyze.R`, `Rscript simulate.R 1` (and 2, 3), `Rscript simulate.R combine`, `Rscript validate.R` and `python figures.py` (R 4.5.3 with nlme 3.1-168, survival 3.8-6, JMbayes2 0.6.0 and lme4 2.0-1; Python 3.12 with matplotlib). The mixed model was cross-checked against an independent implementation (lme4, fixed effects within 4 × 10⁻⁶), and the joint model against a second MCMC seed (posterior means within 0.005). The analysis outputs were byte-identical under R 4.5.1 with survival 3.8-3 and R 4.5.3 with survival 3.8-6.
+The companion contains the acquisition and export scripts, the analysis, simulation and validation code, aggregate result tables and figure code. It does not contain participant-level data: `acquire.py` downloads the source package from CRAN and checks its SHA-256, and `export.R` writes the two datasets locally. Run `python acquire.py`, `Rscript export.R`, `python audit.py`, `Rscript analyze.R`, `Rscript simulate.R 1` (and 2, 3), `Rscript simulate.R combine`, `Rscript validate.R` and `python figures.py` (R 4.5.3 with nlme 3.1-168, survival 3.8-6, JMbayes2 0.6.0 and lme4 2.0-1; Python 3.12 with matplotlib). The mixed model was cross-checked against an independent implementation (lme4, fixed effects within \(4 \times 10^{-6}\)), and the joint model against a second MCMC seed (posterior means within 0.005). The analysis outputs were byte-identical under R 4.5.1 with survival 3.8-3 and R 4.5.3 with survival 3.8-6.
 
 
 [Download the companion: code, aggregate results and figure scripts](shared/tumor-dropout-sensitivity/tumor-dropout-sensitivity-companion.zip)

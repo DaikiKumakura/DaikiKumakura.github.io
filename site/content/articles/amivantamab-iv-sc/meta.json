@@ -25,6 +25,9 @@
     "summary": "Conditional numerical simulations of the public EMA model distinguish systemic input, finite-window AUC and predose concentration. Reference profiles are contrasted with observed PALOMA-3 geometric mean ratios without claiming clinical noninferiority, population reproduction or individual switching predictions."
   },
   "reviewed": {
-    "en": "674b67ba0d661e41a64978c31d39471c4b6f0649d28b63fac3b78ec8a5ccd00a"
+    "en": "063b3e30634255fd67252b2cb3655a5ecd78fde6fdbbf598c3b749f449a16e5e"
+  },
+  "tex": {
+    "F": "F"
   }
 }

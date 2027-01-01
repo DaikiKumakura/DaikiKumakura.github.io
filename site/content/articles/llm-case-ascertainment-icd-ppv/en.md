@@ -16,7 +16,7 @@ $$
 
 Two readings of how sensitivity and specificity were computed were considered.
 
-- Sample-level reading: the 500 and 500 patients of the validation sample are treated as one 2×2 table. Sensitivity is $p/(p+q)$ and specificity is $(1-q)/\{(1-q)+(1-p)\}$.
+- Sample-level reading: the 500 and 500 patients of the validation sample are treated as one \(2 \times 2\) table. Sensitivity is $p/(p+q)$ and specificity is $(1-q)/\{(1-q)+(1-p)\}$.
 - Cohort-weighted reading: each stratum is scaled to the cohort counts $C$ and $U$. Sensitivity is $Cp/(Cp+Uq)$ and specificity is $U(1-q)/\{U(1-q)+C(1-p)\}$.
 
 Under either reading, the two equations for sensitivity 96.5% and specificity 85.4% determine a single pair $p$ and $q$, and Equation (1) gives the PPV. Because the numbers of true cases $a$ and $b$ in each 500-patient stratum must be integers, all integer pairs that round to 96.5% and 85.4% were also enumerated. Sampling error was assessed by a parametric bootstrap that resampled the two strata independently from binomial distributions (100,000 draws, random seed 20261206).

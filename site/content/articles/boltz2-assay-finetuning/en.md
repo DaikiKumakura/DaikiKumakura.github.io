@@ -60,33 +60,33 @@ The figure also retains variation between targets. Adding the same number of lab
 
 ### Rescoring budget and active recovery {#_3}
 
-A second question is whether an unadapted No-FT ranking can shortlist compounds for rescoring by the adapted heads. Let M be the number rescored and 100 the final selection size. The No-FT ranking here is distinct from the initial standard-inference ranking used to choose training compounds.
+A second question is whether an unadapted No-FT ranking can shortlist compounds for rescoring by the adapted heads. Let \(M\) be the number rescored and 100 the final selection size. The No-FT ranking here is distinct from the initial standard-inference ranking used to choose training compounds.
 
-I took the top M compounds according to the released unadapted scores and reranked that subset using adapted scores. With 300 adaptation labels and M=5,000, the mean active count was 34.75, close to the 34.38 obtained by rescoring the entire evaluation pool.
+I took the top \(M\) compounds according to the released unadapted scores and reranked that subset using adapted scores. With 300 adaptation labels and \(M = 5{,}000\), the mean active count was 34.75, close to the 34.38 obtained by rescoring the entire evaluation pool.
 
 ![Rescoring budget and active recovery with 300 adaptation labels. Thin lines show targets, the thick line their mean, the dashed line the unadapted mean and the dotted line the full-pool rescoring mean.](shared/boltz2-assay-finetuning/figures/02-rescoring-budget.png)
 
 **Figure 2. Rescoring budget and active recovery.** The 300-label condition. Thin lines show individual targets and the thick line their mean. Dashed and dotted lines indicate the unadapted and full-pool rescoring means, respectively. The horizontal axis is logarithmic.
 
-Increasing M need not increase the active count. Newly admitted compounds can include inactive compounds with high adapted scores. The slightly higher mean for 5,000 than for the full pool does not establish a general advantage of scoring fewer compounds.
+Increasing \(M\) need not increase the active count. Newly admitted compounds can include inactive compounds with high adapted scores. The slightly higher mean for 5,000 than for the full pool does not establish a general advantage of scoring fewer compounds.
 
-Conversely, compounds discarded at the shortlisting stage cannot be recovered by a better subsequent ranking. If A(M) is the number of active compounds in the top M of the No-FT ranking, the top-100 active count obeys
+Conversely, compounds discarded at the shortlisting stage cannot be recovered by a better subsequent ranking. If \(A(M)\) is the number of active compounds in the top \(M\) of the No-FT ranking, the top-100 active count obeys
 
 \[
 H_{100}(M) \leq \min\{100, A(M)\}
 \]
 
-Reporting this bound beside observed recovery separates losses at the entry stage from poor ordering among compounds that remain. The accompanying code outputs the recovery, remaining active count and bound for each M.
+Reporting this bound beside observed recovery separates losses at the entry stage from poor ordering among compounds that remain. The accompanying code outputs the recovery, remaining active count and bound for each \(M\).
 
 Reducing roughly 50,000 compounds to 5,000 cuts additional head evaluations by about 90%. This assumes that initial Boltz-2 inference, representation storage, label acquisition and adaptation have already taken place. It is not a measured 90% reduction in total runtime or drug discovery costs.
 
-For example, let C0 be common costs such as initial inference, c the cost per head evaluation and n the size of the evaluation pool. The cost difference between full rescoring and M-compound rescoring is c(n−M). The fraction saved out of total costs is
+For example, let \(C_0\) be common costs such as initial inference, \(c\) the cost per head evaluation and n the size of the evaluation pool. The cost difference between full rescoring and M-compound rescoring is c(\(n - M\)). The fraction saved out of total costs is
 
 \[
 \frac{c(n-M)}{C_0+cn}
 \]
 
-and shrinks as C0 grows. This equation decomposes costs; it does not estimate measured costs in this study.
+and shrinks as \(C_0\) grows. This equation decomposes costs; it does not estimate measured costs in this study.
 
 ### Similarity search using the same labels {#_4}
 

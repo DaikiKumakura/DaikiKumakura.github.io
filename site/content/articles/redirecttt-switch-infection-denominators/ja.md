@@ -12,7 +12,7 @@
 | Equal counts | 34/56 | 34/56 | 0.0 percentage points |
 | Most initial infections | 56/56 | 34/56 | −39.3 percentage points |
 
-表1のように、分母を同じ56人にそろえたときの記述的な差には正負の両方が入り得る。これは公開された人数だけで決まる算術上の範囲であり、信頼区間ではない。発表は全期間で感染を経験した72/90人も報告した（[スライド13](https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2025/ash-onc/efficacy-and-safety-of-talquetamab-teclistamab-in-patients-with-relapsedrefractory-multiple-myeloma.pdf#page=13)）。この72人が前後の感染者の和集合と同じ定義・期間なら、両期間に入るのは27人で、切替群の初期感染者の上限は27＋（56−34）＝49人になる。条件付きの差は−26.8〜＋5.4ポイントで、符号は確定しない。
+表1のように、分母を同じ56人にそろえたときの記述的な差には正負の両方が入り得る。これは公開された人数だけで決まる算術上の範囲であり、信頼区間ではない。発表は全期間で感染を経験した72/90人も報告した（[スライド13](https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2025/ash-onc/efficacy-and-safety-of-talquetamab-teclistamab-in-patients-with-relapsedrefractory-multiple-myeloma.pdf#page=13)）。この72人が前後の感染者の和集合と同じ定義・期間なら、両期間に入るのは27人で、切替群の初期感染者の上限は27＋\((56 - 34) = 49\)人になる。条件付きの差は−26.8〜＋5.4ポイントで、符号は確定しない。
 
 ## 期間と患者の選ばれ方をそろえる
 

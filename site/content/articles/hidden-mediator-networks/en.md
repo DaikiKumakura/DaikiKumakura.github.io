@@ -32,7 +32,7 @@ First, the terminology.
 
 In the **mediation** diagram, an effect reaches Y through M. This is causal: intervening on X changes Y. The total effect exists even without measuring M, but it does not establish a **direct** action from X to Y.
 
-In the **confounding** diagram, \(U\) is a **common cause of X and Y**. X and Y can be associated without adjustment for U, yet intervening on X need not change Y.
+In the **confounding** diagram, \(U\) is a **common cause of X and Y**. X and Y can be associated without adjustment for \(U\), yet intervening on X need not change Y.
 
 The observed relationship between two variables does not generally distinguish these structures ([3](#ref-3)). Confusing mediation with confounded association can lead to choosing the wrong experimental intervention.
 
@@ -47,7 +47,7 @@ Consider a simple dynamic model. Let \(x(t)\) be an upstream population or input
 \frac{dy}{dt}=b\,m(t)-\gamma\, y(t).
 \]
 
-There is **no direct x-to-y term**. All influence passes through m. Solving for m nevertheless gives
+There is **no direct x-to-y term**. All influence passes through m. Solving for \(m\) nevertheless gives
 
 \[
 m(t)=e^{-\lambda t}m(0)+a\int_0^t e^{-\lambda(t-s)}x(s)\,ds
@@ -60,7 +60,7 @@ and hence
 +ab\int_0^t e^{-\lambda(t-s)}x(s)\,ds
 \]
 
-**Removing m from the equation leaves a term through which past x affects y.** This follows algebraically from the linear model.
+**Removing \(m\) from the equation leaves a term through which past \(x\) affects \(y\).** This follows algebraically from the linear model.
 
 If metabolite removal is much faster than variation in x, and the initial transient has passed (\(t \gg 1/\lambda\)), a quasi-steady-state approximation gives
 
@@ -75,7 +75,7 @@ Pharmacology contains related forms. The reduced equation \(dy/dt = (ab/\lambda)
 
 ## Synthetic example {#3}
 
-I generated synthetic data from this model and fitted two models as an analyst who cannot observe the mediator. These are not experimental data. I set \(a=b=1\), \(\gamma=0.5\)/day and a known input x elevated for three days every ten days. Each model started at the steady state corresponding to the initial input x. Response y was observed daily with 2% lognormal measurement error. Mediator removal was either fast (\(\lambda=10\)/day) or slow (0.3/day). Removal combines degradation, uptake by other bacteria and outflow. An intervention making mediator removal five times faster could represent adding a degrading enzyme. Increasing culture dilution would also dilute y and is therefore a different intervention.
+I generated synthetic data from this model and fitted two models as an analyst who cannot observe the mediator. These are not experimental data. I set \(a=b=1\), \(\gamma=0.5\)/day and a known input \(x\) elevated for three days every ten days. Each model started at the steady state corresponding to the initial input x. Response \(y\) was observed daily with 2% lognormal measurement error. Mediator removal was either fast (\(\lambda=10\)/day) or slow (0.3/day). Removal combines degradation, uptake by other bacteria and outflow. An intervention making mediator removal five times faster could represent adding a degrading enzyme. Increasing culture dilution would also dilute \(y\) and is therefore a different intervention.
 
 - **Direct model:** \(dy/dt = k\,x(t) - g\,y\), omitting a mediator.
 - **Two-stage model:** \(dm/dt = c\,x - r_1m,\ dy/dt = m - r_2y\), with one unobserved compartment and the correct structural form.
@@ -86,13 +86,13 @@ I generated synthetic data from this model and fitted two models as an analyst w
 
 **Table 1　Fits and intervention predictions in the synthetic example**
 
-| Metric | Fast mediator (λ = 10/day) | Slow mediator (λ = 0.3/day) |
+| Metric | Fast mediator (\(\lambda = 10\)/day) | Slow mediator (\(\lambda = 0.3\)/day) |
 |---|---|---|
-| Direct-model fit, R² | 0.995 | 0.681 |
-| Direct-model steady gain k/g; true ab/(λγ) in parentheses | 0.202 (0.200) | 6.85 (6.67) |
-| Direct-model y removal g; true 0.5/day | 0.47 | 0.12 |
-| Two-stage fit, R² | 0.998 | 0.993 |
-| Two estimated rates; true {λ, γ} | {0.50, 8.7} | {0.29, 0.54} |
+| Direct-model fit, \(R^{2}\) | 0.995 | 0.681 |
+| Direct-model steady gain \(k/g\); true \(ab/(\lambda\gamma)\) in parentheses | 0.202 (0.200) | 6.85 (6.67) |
+| Direct-model y removal \(g\); true 0.5/day | 0.47 | 0.12 |
+| Two-stage fit, \(R^{2}\) | 0.998 | 0.993 |
+| Two estimated rates; true \(\{\lambda, \gamma\}\) | {0.50, 8.7} | {0.29, 0.54} |
 | Mean under fivefold mediator removal: true / correct rate assignment / swapped assignment | 0.20 / 0.20 / 0.20 | 0.20 / 0.20 / 0.20 |
 | Peak-to-trough amplitude under the same intervention: true / correct / swapped | 0.20 / 0.20 / 0.28 | 0.44 / 0.45 / 0.32 |
 
@@ -100,13 +100,13 @@ Intervention results are ratios against no intervention, using the mean and peak
 
 Table 1 and Figure 2 distinguish steady gain, estimated rates, rate assignment and the ability to represent an intervention.
 
-**The direct model recovers overall gain.** Its steady gain k/g is near \(ab/(\lambda\gamma)\) for both mediator rates. Doubling upstream x produces the correct 2.00-fold prediction in both cases. This follows from linearity and externally controlled, unconfounded x; any linear model gives that scaling. It is not evidence that the model is correct.
+**The direct model recovers overall gain.** Its steady gain k/g is near \(ab/(\lambda\gamma)\) for both mediator rates. Doubling upstream \(x\) produces the correct 2.00-fold prediction in both cases. This follows from linearity and externally controlled, unconfounded \(x\); any linear model gives that scaling. It is not evidence that the model is correct.
 
-**A slow mediator's memory appears as an incorrect parameter of another variable.** The direct model estimates y removal at 0.12/day, roughly one-quarter of its true value. Time spent in the mediator is absorbed into y's apparent turnover as a one-stage model tries to reproduce the input delay. The poor R² of about 0.68 reveals a fit problem without locating its cause.
+**A slow mediator's memory appears as an incorrect parameter of another variable.** The direct model estimates \(y\) removal at 0.12/day, roughly one-quarter of its true value. Time spent in the mediator is absorbed into y's apparent turnover as a one-stage model tries to reproduce the input delay. The poor \(R^{2}\) of about 0.68 reveals a fit problem without locating its cause.
 
-**Even the correct structure cannot identify which rate belongs to the mediator.** The two-stage model fits the slow-mediator case at R² 0.993 and estimates rates {0.29, 0.54}/day against true {0.3, 0.5}. But under these initial conditions and known input, the y time series is symmetric in the rates. Swapping them produces the same fitted curve, differing by at most \(2\times10^{-8}\). From x and y alone, mediator removal cannot be distinguished from y turnover: this is structural non-identifiability. It resembles PK flip-flop, where exchanging absorption and elimination rates can preserve a blood-concentration curve when apparent volume absorbs the change. Increasing either fitted rate fivefold gives the correct 0.20-fold mean because steady gain depends on their product. Dynamic amplitude differs: the correct assignment gives 0.45 against a true 0.44, whereas the swapped assignment gives 0.32.
+**Even the correct structure cannot identify which rate belongs to the mediator.** The two-stage model fits the slow-mediator case at \(R^{2}\) 0.993 and estimates rates {0.29, 0.54}/day against true {0.3, 0.5}. But under these initial conditions and known input, the \(y\) time series is symmetric in the rates. Swapping them produces the same fitted curve, differing by at most \(2\times10^{-8}\). From \(x\) and \(y\) alone, mediator removal cannot be distinguished from \(y\) turnover: this is structural non-identifiability. It resembles PK flip-flop, where exchanging absorption and elimination rates can preserve a blood-concentration curve when apparent volume absorbs the change. Increasing either fitted rate fivefold gives the correct 0.20-fold mean because steady gain depends on their product. Dynamic amplitude differs: the correct assignment gives 0.45 against a true 0.44, whereas the swapped assignment gives 0.32.
 
-**The direct model cannot express a mediator-specific intervention.** It has no mediator-removal parameter to change. Importing mechanistic knowledge that k is proportional to \(1/\lambda\) from the quasi-steady approximation gives the correct 0.20-fold mean for the fast-mediator case. That knowledge comes from a mechanistic assumption, rather than from these observations.
+**The direct model cannot express a mediator-specific intervention.** It has no mediator-removal parameter to change. Importing mechanistic knowledge that \(k\) is proportional to \(1/\lambda\) from the quasi-steady approximation gives the correct 0.20-fold mean for the fast-mediator case. That knowledge comes from a mechanistic assumption, rather than from these observations.
 
 A hidden mediator can therefore allow a good fit while leaving **the parameter corresponding to the intended intervention unidentified**. Measuring the mediator itself or intervening on it independently supplies information needed to resolve that assignment.
 

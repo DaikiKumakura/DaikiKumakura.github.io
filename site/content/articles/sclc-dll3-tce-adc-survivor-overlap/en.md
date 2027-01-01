@@ -4,7 +4,7 @@ Suppose 60% and 50% of cells from the same starting population survive the TCE a
 
 Consider 100 hypothetical cells. For every cell, ask whether it would be alive at a fixed time under a T-cell engager (TCE) alone and under an antibody-drug conjugate (ADC) alone. This is a hypothetical pairing of outcomes. Aggregate survival rates from separate arms do not reveal the pairing.
 
-Let A be the set that survives the TCE and B the set that survives the ADC. The overlap cannot exceed the size of the smaller set, 50. Because their union cannot exceed 100, at least 60 + 50 − 100 = 10 cells must be in both sets. All three examples reproduce the same single-agent rates.
+Let A be the set that survives the TCE and B the set that survives the ADC. The overlap cannot exceed the size of the smaller set, 50. Because their union cannot exceed 100, at least \(60 + 50 - 100 = 10\) cells must be in both sets. All three examples reproduce the same single-agent rates.
 
 | Scenario | Both | TCE only | ADC only | Neither |
 | --- | ---: | ---: | ---: | ---: |

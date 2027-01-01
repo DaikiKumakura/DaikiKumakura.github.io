@@ -43,7 +43,7 @@ Figure 1. A: median (symbol) and 2.5th–97.5th percentile (line) of the win rat
 
 ### Which component decides the pair
 
-Under S0, 36% of pairs were decided by death, 23% by relapse, 3.9% by acute GVHD, 5.5% by chronic GVHD, 5.7% by cardiac toxicity, 13.0% by infection and 11.9% by engraftment; 1.0% remained tied. With 20% mortality, 0.8 × 0.8 = 64% of pairs consist of two 1-year survivors, and all of them are decided by lower components.
+Under S0, 36% of pairs were decided by death, 23% by relapse, 3.9% by acute GVHD, 5.5% by chronic GVHD, 5.7% by cardiac toxicity, 13.0% by infection and 11.9% by engraftment; 1.0% remained tied. With 20% mortality, \(0.8 \times 0.8 = 64\%\) of pairs consist of two 1-year survivors, and all of them are decided by lower components.
 
 Under S1, 50% of the net benefit of 0.088 came from engraftment, 31% from infection and 18% from cardiac toxicity (Figure 1B). Under S3, death contributed only 36%, and the remaining 64% came from cardiac toxicity, infection and engraftment. Under S4, the negative contributions of acute and chronic GVHD (−0.012 and −0.014) offset 15% and 18% of the summed positive contributions of 0.081, and under S5 the negative contribution of relapse (−0.032) offset 39% of the summed positive contributions of 0.083. The gains in engraftment, infection and cardiac toxicity still outweighed them, and the median win ratio was 1.11 in both.
 

@@ -37,7 +37,7 @@ activity cliffは、小さな構造差に対して活性が大きく変わる領
 
 ### 誤差を統合する順序
 
-指標は二乗平均平方根誤差（root mean squared error; RMSE）である。活性は公開CSVの対数尺度を使う。activity cliffとactivity cliffに該当しない化合物のRMSEから全体を戻す際には、RMSEをそのまま平均してはいけない。各群の化合物数をn、RMSEをRとすると、各反復の全体値は次になる。
+指標は二乗平均平方根誤差（root mean squared error; RMSE）である。活性は公開CSVの対数尺度を使う。activity cliffとactivity cliffに該当しない化合物のRMSEから全体を戻す際には、RMSEをそのまま平均してはいけない。各群の化合物数を\(n\)、RMSEを\(R\)とすると、各反復の全体値は次になる。
 
 $$
 R_{\mathrm{total}}=\sqrt{\frac{n_{\mathrm{cliff}}R_{\mathrm{cliff}}^2+n_{\mathrm{noncliff}}R_{\mathrm{noncliff}}^2}{n_{\mathrm{cliff}}+n_{\mathrm{noncliff}}}}.
@@ -45,13 +45,13 @@ $$
 
 この値は、公開Markdownに載った全体RMSEと表示丸めの範囲で一致した。activity cliff別の値も、公開の図用CSVと照合した。
 
-次に、タスクt・モデルmの5反復のRMSEを平均して\(\bar R_{m,t}\)と置き、CheMeleonとRFの比を取った。全タスクの代表値Gは、その比の幾何平均である。
+次に、タスクt・モデルmの5反復のRMSEを平均して\(\bar R_{m,t}\)と置き、CheMeleonとRFの比を取った。全タスクの代表値\(G\)は、その比の幾何平均である。
 
 $$
 G=\exp\left[\frac{1}{30}\sum_{t=1}^{30}\log\left(\frac{\bar R_{\mathrm{CheMeleon},t}}{\bar R_{\mathrm{RF},t}}\right)\right].
 $$
 
-Gが1より小さければCheMeleonの誤差が小さい。各タスクを等重みにし、化合物数の多いタスクだけで代表値が決まらないようにした。改善率は100(1−G)%で表す。これは個々の化合物の誤差をまとめた改善率でも、実験成功率でもない。
+\(G\)が1より小さければCheMeleonの誤差が小さい。各タスクを等重みにし、化合物数の多いタスクだけで代表値が決まらないようにした。改善率は100(\(1 - G\))%で表す。これは個々の化合物の誤差をまとめた改善率でも、実験成功率でもない。
 
 区間はタスク単位で10,000回再標本化し、2.5%点と97.5%点を取った。同じタスクのモデル・群・反復をまとめて扱い、同じ抽選を対応比較に使った。公開ベンチマーク内のタスク間のばらつきを見る探索的な解析であり、将来の創薬課題を無作為抽出した検証ではない。
 

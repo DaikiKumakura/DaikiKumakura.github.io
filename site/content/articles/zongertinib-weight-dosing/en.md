@@ -30,14 +30,14 @@ The public PopPK model combines sequential zero-order input and first-order abso
 
 | Quantity | Published value | Treatment in this calculation |
 | --- | ---: | --- |
-| CL/F | 7.22 L/h | Fixed-effect coefficient |
-| Vc/F, Vp/F | 82.6, 48.2 L | Fixed-effect coefficients |
-| Q/F | 3.55 L/h | Fixed-effect coefficient |
-| Zero-order duration D1, first-order ka | 1.03 h, 1.22 h⁻¹ | Auxiliary concentration reconstruction |
+| \(\mathrm{CL}/F\) | 7.22 L/h | Fixed-effect coefficient |
+| \(V_c/F\), \(V_p/F\) | 82.6, 48.2 L | Fixed-effect coefficients |
+| \(Q/F\) | 3.55 L/h | Fixed-effect coefficient |
+| Zero-order duration D1, first-order \(k_a\) | 1.03 h, 1.22 h⁻¹ | Auxiliary concentration reconstruction |
 | MAT, MATfr | 1.85 h, 0.443 | Published absorption parameters; variability implementation described below |
-| Weight exponent for CL and Q | 0.75 | Fixed in the original model |
-| Weight exponent for Vc and Vp | 1.0 | Fixed in the original model |
-| IIV CV for CL, Vc and MAT | 0.244, 0.285, 0.415 | Converted from CV to log variance |
+| Weight exponent for CL and \(Q\) | 0.75 | Fixed in the original model |
+| Weight exponent for \(V_c\) and \(V_p\) | 1.0 | Fixed in the original model |
+| IIV CV for CL, \(V_c\) and MAT | 0.244, 0.285, 0.415 | Converted from CV to log variance |
 | CL–Vc correlation | 0.601 | Retained in virtual-individual generation |
 
 With common formulation and background conditions, daily steady-state AUC is:
@@ -53,7 +53,7 @@ r(w,D)=\frac{AUC(w,D)}{AUC(70,120)}
 =\frac{D}{120}\left(\frac{w}{70}\right)^{-0.75}.
 \]
 
-Common reference clearance, formulation F and absorption rate cancel. The main AUC question can therefore be handled by this simple equation. The covariate comparison in [FDA Figure 19](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219042Orig1s000MultidisciplineR.pdf) uses 70 kg, age 62, non-Asian background and SDD or SDD iCF formulation as reference conditions. Common background effects cancel in these AUC ratios. For the auxiliary profiles below, those covariate multipliers are suppressed to 1 and CL/F=7.22 is used as the 70 kg reference coefficient. The profiles do not reproduce all background adjustments underlying the source's absolute concentrations.
+Common reference clearance, formulation \(F\) and absorption rate cancel. The main AUC question can therefore be handled by this simple equation. The covariate comparison in [FDA Figure 19](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219042Orig1s000MultidisciplineR.pdf) uses 70 kg, age 62, non-Asian background and SDD or SDD iCF formulation as reference conditions. Common background effects cancel in these AUC ratios. For the auxiliary profiles below, those covariate multipliers are suppressed to 1 and \(\mathrm{CL}/F = 7.22\) is used as the 70 kg reference coefficient. The profiles do not reproduce all background adjustments underlying the source's absolute concentrations.
 
 FDA Table 89 gives 13 integer-percentage ratios for 120 mg across 33.6–122 kg and eight for 180 mg across 75–122 kg. Fitting only the 120 mg rows by least squares to:
 
@@ -138,7 +138,7 @@ For illustration, I count exposure below 0.8 and above 1.25 times the typical re
 
 Even continuous adjustment retains an approximately 0.67–1.49 percentile range, because removing weight's contribution does not remove within-weight clearance variability. These are percentiles across virtual individuals, not confidence intervals for estimates.
 
-The original model includes IOV in MAT and in relative F with a Box–Cox transformation. Without the original executable implementation, I did not replace those components with arbitrary normal draws; both IOV effects were fixed to 0. These distributions therefore exclude some clinical variability across individuals, occasions and backgrounds.
+The original model includes IOV in MAT and in relative \(F\) with a Box–Cox transformation. Without the original executable implementation, I did not replace those components with arbitrary normal draws; both IOV effects were fixed to 0. These distributions therefore exclude some clinical variability across individuals, occasions and backgrounds.
 
 ## A mathematical switching point near 90 kg {#90-kg_1}
 
@@ -174,7 +174,7 @@ u(t)=\begin{cases}D/D_1 & 0\le t<D_1,\\0 & D_1\le t<24,\end{cases}
 \quad C=\frac{A_c}{V_c}.
 \]
 
-CL and Q scale with weight to the power 0.75, and both volumes to the power 1. The table supplies reference apparent coefficients. Because CL/F and other apparent terms are used, the absolute bioavailability of 0.76 is not multiplied into the dose again. MAT variability is reconstructed by multiplying D1 and inversely scaling ka by the same factor.
+CL and \(Q\) scale with weight to the power 0.75, and both volumes to the power 1. The table supplies reference apparent coefficients. Because \(\mathrm{CL}/F\) and other apparent terms are used, the absolute bioavailability of 0.76 is not multiplied into the dose again. MAT variability is reconstructed by multiplying D1 and inversely scaling \(k_a\) by the same factor.
 
 There is an unresolved absorption-time discrepancy. First-order absorption proceeds while zero-order input continues, giving an input first moment of \(D_1/2+1/k_a=1.335\) h. The reported MAT is 1.85 h, numerically close to \(D_1+1/k_a\). Without the executable model or its naming conventions, I do not equate these quantities. Figure 3 is an auxiliary reconstruction, not a validated reproduction of the original absorption profile. Main AUC conclusions do not depend on this discrepancy; peak magnitudes and timing do.
 
@@ -182,7 +182,7 @@ There is an unresolved absorption-time discrepancy. First-order absorption proce
 
 **Figure 3.** Left: auxiliary profiles with zero random effects, normalized to the 70 kg, 120 mg mean concentration. The absorption-moment discrepancy remains unresolved. Right: switching weight minimizing log-AUC distance, not a proposed approved-regimen change.
 
-The calculated reference AUC was 31.0 µmol·h/L and Cmax 2.56 µmol/L, compared with label population geometric means of 34 and 3.0. Differences in reference covariates, aggregation over patients and occasions, and absorption implementation prevent interpreting this comparison as independent external validation ([4](#ref-4), Section 12.3).
+The calculated reference AUC was 31.0 µmol·h/L and \(C_{\max}\) 2.56 µmol/L, compared with label population geometric means of 34 and 3.0. Differences in reference covariates, aggregation over patients and occasions, and absorption implementation prevent interpreting this comparison as independent external validation ([4](#ref-4), Section 12.3).
 
 ## Discussion {#_5}
 

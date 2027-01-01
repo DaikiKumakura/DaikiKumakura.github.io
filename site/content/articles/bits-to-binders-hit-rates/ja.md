@@ -30,7 +30,7 @@
 
 **当たり率の区間：** 当たり数と試験数から、95%のウィルソン区間（二項割合の信頼区間の一種）を計算した。この区間は、設計ごとの結果が互いに独立だと仮定する。
 
-**Bits to Binders：** 公開のプール選別（CAR-Tの増殖で濃縮された配列を数える方法）の結果から、「Up」（FDR（false discovery rate、偽発見割合の期待値）0.05未満、濃縮が2倍超）の数を再現した。707個で、発表と一致した。閾値と分母を変えて数え直した。「Down」（濃縮と逆向きの変化）の数も、反対方向の観測結果として集計した。チーム間の当たり率の差には、設計の独立を仮定したχ²検定を用いた。
+**Bits to Binders：** 公開のプール選別（CAR-Tの増殖で濃縮された配列を数える方法）の結果から、「Up」（FDR（false discovery rate、偽発見割合の期待値）0.05未満、濃縮が2倍超）の数を再現した。707個で、発表と一致した。閾値と分母を変えて数え直した。「Down」（濃縮と逆向きの変化）の数も、反対方向の観測結果として集計した。チーム間の当たり率の差には、設計の独立を仮定した\(\chi^{2}\)検定を用いた。
 
 **Claude：** 公開の表で、測定機関ごとの結果から、基準を変えて数え直した。KDは結合の強さを表す解離定数で、小さいほど結合が強い。測定は表面プラズモン共鳴（SPR）などの結合測定による。KDの閾値別の件数は、Adaptyv Bioで結合と判定され、かつ平均KD（算術平均）が閾値以下の設計を数えた。
 
@@ -63,7 +63,7 @@
 
 **チームの差：**
 - **全体：** 28チーム（運営の対照配列を除く11,984個、704個がUp）の当たり率は、0.6%（Perforators）から38.4%（Nucleate UK London）まで、中央値は3.8%だった。
-- **ばらつき：** 設計の独立を仮定した粗い検定では、チームごとの当たり率は偶然のばらつきでは説明できなかった（χ² 1,054、自由度27）。最大のチームを除いても同じだった（χ² 288、自由度26）。二項分布の想定に対するばらつきは約39倍だった（`summary.json`）。チーム内の設計間の相関を無視しているため、p値の大きさは強い根拠として読まない。
+- **ばらつき：** 設計の独立を仮定した粗い検定では、チームごとの当たり率は偶然のばらつきでは説明できなかった（\(\chi^{2}\) 1,054、自由度27）。最大のチームを除いても同じだった（\(\chi^{2}\) 288、自由度26）。二項分布の想定に対するばらつきは約39倍だった（`summary.json`）。チーム内の設計間の相関を無視しているため、p値の大きさは強い根拠として読まない。
 - **集中：** Nucleate UK London（言語モデル）は、設計の3.5%（414個）で、Upの22.6%（159個）を出した。上位3チームで39.2%、上位5チームで51.4%である。
 
 **低い側の中身：**
@@ -81,7 +81,7 @@
 
 図2　「当たり」の定義による当たり率（95%ウィルソン区間）。左：Bits to Binders（12,000個、1標的）。右：Claudeのサソリ毒素の試験（211個、5毒素）。横軸は当たり率（%）。
 
-公表の基準は、データセットの説明によれば4条件である ([5](#ref-5))。(1)毒素に対し、両方の測定機関で全反復の結合、(2)主スクリーンのKDがすべて1 µM以下、(3)Twist Bioscienceの応答の最大値（Rmax）が理論値以内、(4)無関係なタンパク質CLEC12Aに信号がない。LqhIIIはAdaptyv Bioのみで測定されたため、そこでの結合と(2)(4)を求める。公表の17個は、公開の表で結合体と判定された列（`binder_against`）の件数であり、(3)のRmax条件を本記事が入力の表から独立に再現したものではない。以下で「公表の基準」と記すのは、この17個を指す。
+公表の基準は、データセットの説明によれば4条件である ([5](#ref-5))。(1)毒素に対し、両方の測定機関で全反復の結合、(2)主スクリーンのKDがすべて1 µM以下、(3)Twist Bioscienceの応答の最大値（\(R_{\max}\)）が理論値以内、(4)無関係なタンパク質CLEC12Aに信号がない。LqhIIIはAdaptyv Bioのみで測定されたため、そこでの結合と(2)(4)を求める。公表の17個は、公開の表で結合体と判定された列（`binder_against`）の件数であり、(3)のRmax条件を本記事が入力の表から独立に再現したものではない。以下で「公表の基準」と記すのは、この17個を指す。
 
 表3に、基準を変えた当たり数と当たり率を示す。
 
@@ -89,7 +89,7 @@
 
 | Criterion | Hits | Hit rate (95% interval) |
 | --- | ---: | ---: |
-| Published criteria (from the `binder_against` column; both laboratories, all replicates, KD 1 µM or tighter, Rmax condition, CLEC12A negative) | 17 | 8.1% (5.1–12.5%) |
+| Published criteria (from the `binder_against` column; both laboratories, all replicates, \(K_D\) 1 µM or tighter, \(R_{\max}\) condition, CLEC12A negative) | 17 | 8.1% (5.1–12.5%) |
 | Binding at both laboratories (no other criteria) | 34 | 16.1% (11.8–21.7%) |
 | Binding at one laboratory (Twist) | 39 | 18.5% (13.8–24.3%) |
 | Binding at one laboratory (Adaptyv) | 41 | 19.4% (14.7–25.3%) |
@@ -111,9 +111,9 @@
 - **標的と試験数：** 22標的（可溶性15、GPCR 7）。各標的で、選別した最大48個を試験した（CCR8は6個）。
 - **成功した標的：** 可溶性は15標的のうち8標的で31個の結合体（うち12個がKDで1桁〜2桁nM、この12個は未確認）。GPCRは7標的すべてで18個。
 - **標的ごとの例：** IL11は48個のうち5個。
-- **基準：** 可溶性の一次の当たりは、BLI（bio-layer interferometry、バイオレイヤー干渉法）の応答が150秒で0.06 nm超。確認された結合体は、5濃度のBLIでKDが5 µM未満。GPCRは、フローサイトメトリーのzスコアが10超（確認はEC50が1 µM未満）。
+- **基準：** 可溶性の一次の当たりは、BLI（bio-layer interferometry、バイオレイヤー干渉法）の応答が150秒で0.06 nm超。確認された結合体は、5濃度のBLIでKDが5 µM未満。GPCRは、フローサイトメトリーのzスコアが10超（確認は\(\mathrm{EC}_{50}\)が1 µM未満）。
 
-Claudeの基準（KD 1 µM以下、2つの測定機関、全反復、対照）より緩い定義で、事前に絞った最大48個の中から数えている。設計ごとの当たり率は、標的ごとの試験数が分からないので、本記事では計算できない。標的単位の成功（15標的中8標的）は、設計単位の当たり率とは別の量である。
+Claudeの基準（\(K_D\) 1 µM以下、2つの測定機関、全反復、対照）より緩い定義で、事前に絞った最大48個の中から数えている。設計ごとの当たり率は、標的ごとの試験数が分からないので、本記事では計算できない。標的単位の成功（15標的中8標的）は、設計単位の当たり率とは別の量である。
 
 ### 3つの発表で異なる6つの条件
 
@@ -124,7 +124,7 @@ Claudeの基準（KD 1 µM以下、2つの測定機関、全反復、対照）�
 | Condition | Bits to Binders | Claude | Pythia-1 |
 | --- | --- | --- | --- |
 | Assay | Enrichment under CAR-T proliferation (pooled) | SPR (2 laboratories, some BLI) | BLI, flow cytometry |
-| Threshold | FDR below 0.05, enrichment above 2-fold | KD 1 µM or tighter | Response above 0.06 nm, KD below 5 µM |
+| Threshold | FDR below 0.05, enrichment above 2-fold | \(K_D\) 1 µM or tighter | Response above 0.06 nm, \(K_D\) below 5 µM |
 | Replication | 3 replicates in the pool | Binding in all replicates | Five BLI concentrations (a concentration series, not replicates) |
 | Controls or opposite-direction comparison | Down calls; not a calibrated negative control | CLEC12A, OVA | Not confirmed in the main text |
 | Prior selection | Depends on the team | 180 chosen by Claude plus 31 added later with Claude's help | After narrowing to at most 48 |
@@ -150,7 +150,7 @@ Pythia-1は、基準が他の2つより緩く、事前選別の後の数であ�
 - **Bits to Binders：** Downは本当に減る設計も含むので、雑音や偽陽性の数を定量的に推定できない。チーム間の検定は設計の独立を仮定し、同一チーム内の相関を無視する。
 - **集計範囲：** Claudeの結果の再集計には、公開データと公表された判定基準を使った。
 - **区間の前提：** ウィルソン区間は、設計ごとの結果が独立だと仮定する。Claudeの211個は、事前に選別され、同じ標的・設計の群に分かれているので、実際の不確かさは、示した区間より広い可能性がある。
-- **検証の範囲：** 再計算は同じ筆者による別実装であり、第三者の確認ではない。Rでの再計算は件数、Up・Down、Claudeの17個と11個、ウィルソン区間（17/211）を対象とし、チーム別、χ²、方法別、感度分析は含まない。
+- **検証の範囲：** 再計算は同じ筆者による別実装であり、第三者の確認ではない。Rでの再計算は件数、Up・Down、Claudeの17個と11個、ウィルソン区間（17/211）を対象とし、チーム別、\(\chi^{2}\)、方法別、感度分析は含まない。
 
 ## 結論
 

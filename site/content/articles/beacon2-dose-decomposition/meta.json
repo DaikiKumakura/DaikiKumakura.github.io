@@ -4,7 +4,7 @@
   "date": "2026-11-05",
   "publish_at": "2026-11-05T13:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -31,6 +31,9 @@
     "summary": "A Japanese technical note that rebuilds 'doses from measured in vitro ADME' for the 325 OpenADMET-ExpansionRx compounds with transparent PK equations, showing that dose ranks are driven mainly by HLM CLint, that a constant-dose baseline already reaches a 2.4-2.8-fold error, and that the benchmark excludes potency and clinical doses."
   },
   "reviewed": {
-    "en": "ee2ba31fe20e97f82fb0ae3d7ff3b0dbae96520556007f6d1c72492c7bea8ae0"
+    "en": "8a0634096d4550166426c4a5e5ad4f00945c86a619b37ce9d104227bad958169"
+  },
+  "tex": {
+    "CLint": "\\mathrm{CL}_{\\mathrm{int}}"
   }
 }

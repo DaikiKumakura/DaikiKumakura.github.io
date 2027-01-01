@@ -6,7 +6,7 @@ In a common brain compartment, let unbound A follow $a e^{-kt}$ from time zero, 
 
 Integrating the product over all time gives $ab e^{-k\Delta}/(2k)$. With linear dissociation and loss of the assembled complex, and complex concentration zero initially and at infinite time, its AUC is proportional to that integral. Fixing the sum of the precursor AUCs fixes $a+b$, so $ab$ is maximal at $a=b$. For concentration ratio $r=a/b$ and delay $d$ in half-lives of A, overlap relative to equal allocation and simultaneous arrival is $4r/(1+r)^2 \cdot 2^{-d}$.
 
-| Delay (half-lives of A) | Relative overlap at A:B = 1:1 | Relative overlap at A:B = 3:1 |
+| Delay (half-lives of A) | Relative overlap at \(A{:}B = 1{:}1\) | Relative overlap at \(A{:}B = 3{:}1\) |
 |---|---:|---:|
 | 0 | 100.0% | 75.0% |
 | 0.5 | 70.7% | 53.0% |

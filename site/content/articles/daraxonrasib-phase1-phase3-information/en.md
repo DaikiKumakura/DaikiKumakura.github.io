@@ -8,9 +8,9 @@ QOI (question of interest) is the question this article answers, and COU (contex
 
 **Problem**　How much information did a small Phase 1 expansion cohort carry about the Phase 3 result? This is a retrospective check made now that the result is known: predictions were made from information public by the end of 2025 and compared with the observed values.
 
-**Methods**　From the Phase 1 ORR of 9/26, a beta-binomial model gave the predictive distribution of the number of Phase 3 responders, and the size of the shift between trials τ (on the logit scale for the ORR) was varied over four scenarios (0, 0.25, 0.5, 0.75). For median progression-free survival (PFS) and median overall survival (OS), the standard error on the log scale was recovered from the reported 95% confidence interval. A simulation over Phase 1 cohort sizes (26–104) gave the width of the predictive interval and the probability of a "proceed" call. Mechanistic models were not fitted.
+**Methods**　From the Phase 1 ORR of 9/26, a beta-binomial model gave the predictive distribution of the number of Phase 3 responders, and the size of the shift between trials \(\tau\) (on the logit scale for the ORR) was varied over four scenarios (0, 0.25, 0.5, 0.75). For median progression-free survival (PFS) and median overall survival (OS), the standard error on the log scale was recovered from the reported 95% confidence interval. A simulation over Phase 1 cohort sizes (26–104) gave the width of the predictive interval and the probability of a "proceed" call. Mechanistic models were not fitted.
 
-**Results**　The observed Phase 3 ORR of 33.2% (72/217; the count is back-calculated) fell inside the 95% predictive interval of 17.5–54.8% at τ = 0 and of 12.0–65.9% at τ = 0.5. The Phase 1-informed models had a log predictive score 1.1–1.8 nats better than a weak reference (Beta(0.5, 0.5)). Point extrapolation (using 9/26 as is) scored better still on this one pair (2.8 nats), but in repeated simulations it had the lowest coverage whether the true τ was 0 or 0.5. The observed median PFS of 7.3 months fell inside the predictive interval of 6.6–11.0 months and the observed median OS of 13.2 months inside 9.4–18.3 months; doubling the standard error widens the OS interval to 6.7–25.5 months, and because the Phase 3 follow-up is short the fact that the OS median lies within the interval offers little evidence of predictive validity. Enlarging the Phase 1 cohort from 26 to 104 patients narrowed the width of the τ = 0.5 predictive interval only from 51 to 45 percentage points.
+**Results**　The observed Phase 3 ORR of 33.2% (72/217; the count is back-calculated) fell inside the 95% predictive interval of 17.5–54.8% at \(\tau = 0\) and of 12.0–65.9% at \(\tau = 0.5\). The Phase 1-informed models had a log predictive score 1.1–1.8 nats better than a weak reference (\(\mathrm{Beta}(0.5,\ 0.5)\)). Point extrapolation (using 9/26 as is) scored better still on this one pair (2.8 nats), but in repeated simulations it had the lowest coverage whether the true \(\tau\) was 0 or 0.5. The observed median PFS of 7.3 months fell inside the predictive interval of 6.6–11.0 months and the observed median OS of 13.2 months inside 9.4–18.3 months; doubling the standard error widens the OS interval to 6.7–25.5 months, and because the Phase 3 follow-up is short the fact that the OS median lies within the interval offers little evidence of predictive validity. Enlarging the Phase 1 cohort from 26 to 104 patients narrowed the width of the \(\tau = 0.5\) predictive interval only from 51 to 45 percentage points.
 
 **Conclusion**　The 26 Phase 1 patients placed the Phase 3 ORR within 12–66%, depending on the assumed shift between trials, and the observed value was inside the interval. When the shift is large, enlarging the cohort barely narrows the predictive interval. The probability of a "proceed" call rose in some scenarios, but its size depends on the threshold, the rule and the assumed true ORR.
 
@@ -18,7 +18,7 @@ QOI (question of interest) is the question this article answers, and COU (contex
 
 A Phase 1 expansion cohort often serves as the basis for deciding whether to proceed to Phase 3. For daraxonrasib, the company disclosed in a Form 8-K (a current report filed with the U.S. Securities and Exchange Commission) on 10 September 2025 an ORR of 35% (9/26), a median PFS of 8.5 months and a median OS of 13.1 months for 26 patients with RAS G12X disease in the 2L efficacy-evaluable population (a population the document does not define) ([1](#ref-1)). The Phase 3 trial RASolute 302 was reported later ([2](#ref-2), [3](#ref-3)), and the Phase 1 paper was published ([4](#ref-4)). Because of this time gap, information public by the end of 2025 can be separated from the 2026 observations, and a prediction can be checked against them.
 
-This article counts how far the 26 patients constrained Phase 3 and what enlarging the cohort would have been worth. The check was designed with the observed values already known, so it is not blinded to them. No record exists to show that the models and benchmarks were fixed before the scripts were run. Benchmarks (b) and (c), the Beta(1,1) prior, the sensitivity analysis with doubled standard errors and the repeated-pair simulation were added after the first results were seen, as explanation. The choice of the end of 2025 as the training cutoff, and the classification of the 2026 Phase 1 paper as post hoc material, are also retrospective choices.
+This article counts how far the 26 patients constrained Phase 3 and what enlarging the cohort would have been worth. The check was designed with the observed values already known, so it is not blinded to them. No record exists to show that the models and benchmarks were fixed before the scripts were run. Benchmarks (b) and (c), the \(\mathrm{Beta}(1,\ 1)\) prior, the sensitivity analysis with doubled standard errors and the repeated-pair simulation were added after the first results were seen, as explanation. The choice of the end of 2025 as the training cutoff, and the classification of the 2026 Phase 1 paper as post hoc material, are also retrospective choices.
 
 ## Methods
 
@@ -26,17 +26,17 @@ This article counts how far the 26 patients constrained Phase 3 and what enlargi
 
 Training information was limited to what was public by 31 December 2025. The input was the 8-K ([1](#ref-1)), with a 2L data cutoff of 30 June 2025. For RAS G12X, the ORR was 9/26 (35%), the median PFS 8.5 months (95% confidence interval 6.7–10.5), the median OS 13.1 months (10.9 to NE, not estimable) and the median follow-up 16.7 months (range 10.3–24.6). For RAS-mutant disease overall (G12X, G13X or Q61X) it was 11/38 (29%). ORR follows RECIST v1.1, the standard criteria for judging tumour shrinkage in solid tumours, and counts responses that were confirmed or still had the potential to be confirmed ([1](#ref-1)). The safety population of the 8-K (83 patients) is second line or later, whereas the efficacy cohort is labelled "2L efficacy evaluable" without a definition. The waterfall plot and the interim PFS and OS plots in the [8-K (Figures 1–3)](https://www.sec.gov/Archives/edgar/data/1628171/000119312525200078/d947102d8k.htm) are image files; they were not read or reproduced.
 
-Holdout information is the RAS G12 population of the daraxonrasib arm in RASolute 302. Only the abstract of the original paper ([2](#ref-2)) could be read; the full text could not be retrieved. The G12 population values come from a secondary news report ([3](#ref-3)): ORR 33.2% (217 evaluable patients), median PFS 7.3 months (6.3–8.1), median OS 13.2 months (10.0 to NE), median follow-up 8.5 months (range 3.2–15.9; whole trial) and a data cutoff of 10 February 2026. The number of responders is not reported. The count of 72, back-calculated from 33.2% and 217, was used (72/217 = 33.2%, whereas 71 or 73 would not match the reported value). The count of 76, based on the 228 randomized patients, was a sensitivity analysis (76/228 = 33.3% does not reproduce the reported rounding, so it is only an approximation). The Phase 1 paper ([4](#ref-4)) and the FDA announcement ([5](#ref-5)) are dated after the end of 2025 and were used only for post hoc interpretation.
+Holdout information is the RAS G12 population of the daraxonrasib arm in RASolute 302. Only the abstract of the original paper ([2](#ref-2)) could be read; the full text could not be retrieved. The G12 population values come from a secondary news report ([3](#ref-3)): ORR 33.2% (217 evaluable patients), median PFS 7.3 months (6.3–8.1), median OS 13.2 months (10.0 to NE), median follow-up 8.5 months (range 3.2–15.9; whole trial) and a data cutoff of 10 February 2026. The number of responders is not reported. The count of 72, back-calculated from 33.2% and 217, was used (\(72/217 = 33.2\%\), whereas 71 or 73 would not match the reported value). The count of 76, based on the 228 randomized patients, was a sensitivity analysis (\(76/228 = 33.3\%\) does not reproduce the reported rounding, so it is only an approximation). The Phase 1 paper ([4](#ref-4)) and the FDA announcement ([5](#ref-5)) are dated after the end of 2025 and were used only for post hoc interpretation.
 
 ### Prediction of the response rate
 
-From the Phase 1 responder count of 9/26, the posterior of the true ORR $p_1$ was Beta(0.5 + 9, 0.5 + 17) (Jeffreys prior; Beta(1,1) as a sensitivity analysis). The true Phase 3 ORR $p_3$ allowed a shift between trials $\delta$:
+From the Phase 1 responder count of 9/26, the posterior of the true ORR $p_1$ was \(\mathrm{Beta}(0.5 + 9,\ 0.5 + 17)\) (Jeffreys prior; \(\mathrm{Beta}(1,\ 1)\) as a sensitivity analysis). The true Phase 3 ORR $p_3$ allowed a shift between trials $\delta$:
 
 $$\operatorname{logit}(p_3)=\operatorname{logit}(p_1)+\delta,\qquad \delta\sim\mathcal{N}(0,\tau^2)$$
 
 The number of Phase 3 responders $Y_3$ followed $\operatorname{Binomial}(217, p_3)$. $\tau$ (the size of the shift between trials) was placed at 0, 0.25, 0.5 and 0.75 as scenarios; these data cannot estimate $\tau$. A $\tau$ of 0.5 corresponds to one standard deviation moving the odds of response to about 1.65 times or 0.61 times the Phase 1 value. The predictive distribution was computed by numerical integration (4,000 quantile points of the beta posterior times 41 Gauss–Hermite nodes for $\delta$); no random numbers were used.
 
-The evaluation used the predictive intervals (50, 80, 95%), the predictive probability of the observed count, the log predictive score (the natural logarithm of the predictive probability of the observed count; a strictly proper scoring rule ([6](#ref-6)); in nats, larger is better) and the probability integral transform (PIT). The PIT gives the position of the observation in the cumulative predictive distribution; a value near 0.5 means the centre of the prediction. For a discrete distribution the midpoint version was used: the cumulative probability just below the observed count plus half the probability of the observed count. This is the expectation of the randomized PIT ([7](#ref-7)). Three benchmarks were used: (a) point extrapolation, using 9/26 as is; (b) a weak reference that does not use Phase 1 ($p_3 \sim$ Beta(0.5, 0.5), a U-shaped distribution with mean 50% spread over 0–100%, not a realistic weakly informative prior for 2025); and (c) the 11/38 of the overall RAS-mutant cohort as the prior (it includes the G12X patients and is not independent).
+The evaluation used the predictive intervals (50, 80, 95%), the predictive probability of the observed count, the log predictive score (the natural logarithm of the predictive probability of the observed count; a strictly proper scoring rule ([6](#ref-6)); in nats, larger is better) and the probability integral transform (PIT). The PIT gives the position of the observation in the cumulative predictive distribution; a value near 0.5 means the centre of the prediction. For a discrete distribution the midpoint version was used: the cumulative probability just below the observed count plus half the probability of the observed count. This is the expectation of the randomized PIT ([7](#ref-7)). Three benchmarks were used: (a) point extrapolation, using 9/26 as is; (b) a weak reference that does not use Phase 1 ($p_3 \sim$ \(\mathrm{Beta}(0.5,\ 0.5)\), a U-shaped distribution with mean 50% spread over 0–100%, not a realistic weakly informative prior for 2025); and (c) the 11/38 of the overall RAS-mutant cohort as the prior (it includes the G12X patients and is not independent).
 
 ### Median survival
 
@@ -60,12 +60,12 @@ Table 1. Inputs for training (Phase 1) and holdout (Phase 3, daraxonrasib arm in
 
 | Item | Phase 1 (training) | Phase 3, RAS G12 (holdout) |
 |---|---|---|
-| Population | RAS G12X, 2L, 300 mg once daily, "2L efficacy evaluable" (undefined) | RAS G12, after one prior line ([5](#ref-5)), 300 mg once daily, randomized n = 228 |
+| Population | RAS G12X, 2L, 300 mg once daily, "2L efficacy evaluable" (undefined) | RAS G12, after one prior line ([5](#ref-5)), 300 mg once daily, randomized \(n = 228\) |
 | ORR | 35% (9/26) | 33.2% (72/217, count back-calculated) |
 | Median PFS, months | 8.5 (6.7–10.5) | 7.3 (6.3–8.1) |
 | Median OS, months | 13.1 (10.9–NE) | 13.2 (10.0–NE) |
 | Median follow-up, months | 16.7 (range 10.3–24.6) | 8.5 (range 3.2–15.9), whole trial |
-| Control-arm ORR (not usable in 2025) | Not applicable | 11.8% (evaluable n = 221) |
+| Control-arm ORR (not usable in 2025) | Not applicable | 11.8% (evaluable \(n = 221\)) |
 | ORR definition | RECIST v1.1, confirmed or potentially confirmable | Not stated in the sources read |
 | ORR assessor | Not stated | Not stated in the sources read |
 | Data cutoff | 2025-06-30 | 2026-02-10 |
@@ -79,29 +79,29 @@ Figure 2 shows the predictive distributions at $\tau = 0$ and 0.5 with the obser
 
 ![The predictive distribution of the Phase 3 ORR: two curves for the shift between trials τ = 0 and 0.5, and a vertical line at the observed 33.2%.](shared/daraxonrasib-phase1-phase3-information/figures/fig2_orr_predictive.png)
 
-Figure 2. The distribution of the Phase 3 ORR predicted from the Phase 1 value of 9/26 (Jeffreys prior). Blue is τ = 0 and red is τ = 0.5. The vertical axis is the predictive probability per percentage point. The observed count of 72/217 for 33.2% is back-calculated.
+Figure 2. The distribution of the Phase 3 ORR predicted from the Phase 1 value of 9/26 (Jeffreys prior). Blue is \(\tau = 0\) and red is \(\tau = 0.5\). The vertical axis is the predictive probability per percentage point. The observed count of 72/217 for 33.2% is back-calculated.
 
 ![Predictive intervals at 50, 80 and 95% for each model (left) and the difference in log predictive score from the weak reference (b) (right).](shared/daraxonrasib-phase1-phase3-information/figures/fig3_orr_scenarios.png)
 
-Figure 3. Predictive intervals and log predictive scores (observed 72/217). Blue is the Phase 1-informed models (by τ) and orange is benchmarks (a)–(c). Left: 50% (thick), 80% (medium) and 95% (thin) predictive intervals; the dashed line is the observed value. Right: the score difference from the weak reference (b), in nats (larger is better).
+Figure 3. Predictive intervals and log predictive scores (observed 72/217). Blue is the Phase 1-informed models (by \(\tau\)) and orange is benchmarks (a)–(c). Left: 50% (thick), 80% (medium) and 95% (thin) predictive intervals; the dashed line is the observed value. Right: the score difference from the weak reference (b), in nats (larger is better).
 
 Table 2. Prediction of the Phase 3 ORR (observed 72/217; `analysis/01_orr_prediction.py`).
 
 | Model | Mean ORR | 95% predictive interval | Predictive probability of 72 | Log score | PIT |
 |---|---|---|---|---|---|
-| Phase 1-informed, tau = 0 | 35.2% | 17.5–54.8% | 0.019 | −3.98 | 0.43 |
-| Phase 1-informed, tau = 0.25 | 35.4% | 16.1–58.1% | 0.016 | −4.11 | 0.44 |
-| Phase 1-informed, tau = 0.5 | 35.9% | 12.0–65.9% | 0.012 | −4.39 | 0.46 |
-| Phase 1-informed, tau = 0.75 | 36.6% | 8.3–74.2% | 0.010 | −4.65 | 0.47 |
+| Phase 1-informed, \(\tau = 0\) | 35.2% | 17.5–54.8% | 0.019 | −3.98 | 0.43 |
+| Phase 1-informed, \(\tau = 0.25\) | 35.4% | 16.1–58.1% | 0.016 | −4.11 | 0.44 |
+| Phase 1-informed, \(\tau = 0.5\) | 35.9% | 12.0–65.9% | 0.012 | −4.39 | 0.46 |
+| Phase 1-informed, \(\tau = 0.75\) | 36.6% | 8.3–74.2% | 0.010 | −4.65 | 0.47 |
 | (a) Point extrapolation 9/26 | 34.6% | 28.6–41.0% | 0.052 | −2.96 | 0.33 |
-| (b) Weak reference Beta(0.5, 0.5) | 50.0% | 0–100% | 0.003 | −5.77 | 0.39 |
+| (b) Weak reference \(\mathrm{Beta}(0.5,\ 0.5)\) | 50.0% | 0–100% | 0.003 | −5.77 | 0.39 |
 | (c) Any-RAS cohort 11/38 | 29.5% | 15.2–45.6% | 0.020 | −3.94 | 0.69 |
 
 Note: tau, shift between trials (logit scale); log score, natural logarithm of the predictive probability of the observed count (nats; larger is better); PIT, probability integral transform (midpoint version; 0.5 means the centre of the prediction). The 80% predictive interval is shown in Figure 3.
 
 The posterior of the Phase 1 ORR (Jeffreys) has a mean of 35.2% and a 95% credible interval of 18.7–53.7%. The Phase 3 observation lay inside both the 95% and the 80% predictive intervals (Figure 3) of every model that used Phase 1, and the PIT of 0.43–0.47 put it near the centre of the prediction. Relative to the weak reference (b), the log predictive score was 1.80 nats better at $\tau = 0$, 1.66 nats at $\tau = 0.25$, 1.39 nats at $\tau = 0.5$ and 1.12 nats at $\tau = 0.75$. The point extrapolation (a) was 2.82 nats better and had the highest score; (c) was 1.84 nats better.
 
-Using 228 patients as the denominator (76 responders) lowered the log predictive scores by only about 0.05 nats and did not change the conclusion. With a Beta(1,1) prior the log predictive scores were −3.97 at $\tau = 0$ and −4.38 at $\tau = 0.5$, similar to Jeffreys.
+Using 228 patients as the denominator (76 responders) lowered the log predictive scores by only about 0.05 nats and did not change the conclusion. With a \(\mathrm{Beta}(1,\ 1)\) prior the log predictive scores were −3.97 at $\tau = 0$ and −4.38 at $\tau = 0.5$, similar to Jeffreys.
 
 The point extrapolation (a) scored highest because this single observation was close to 9/26. Whether the observation is close because the shift between trials $\tau$ is small or by chance cannot be distinguished from one pair. Repeated-pair simulations were therefore run with two assumed true values of $\tau$ (both are assumptions, not the actual $\tau$; the $\tau = 0$ simulation was added after the first results were seen). In each pair the true $p_1$ was drawn from the Phase 1 posterior, and a Phase 1 cohort of $n_1$ patients and a Phase 3 cohort of 217 patients were generated, 3,000 pairs each. With a true $\tau$ of 0.5, the 95% interval of (a) covered the simulated phase 3 response count in 33.5% of pairs at $n_1 = 26$ and 41.1% at $n_1 = 104$ (mean log predictive score −11.2 and −9.2); the prediction that allowed for $\tau = 0.5$ had coverage of 94.7–95.6% (−4.88 and −4.67), and the prediction that assumed $\tau = 0$ fell from 81.1% at $n_1 = 26$ to 64.1% at $n_1 = 104$. With a true $\tau$ of 0, (a) covered 48.1% at $n_1 = 26$ and 73.6% at $n_1 = 104$ (−7.40 and −4.43), the prediction that assumed $\tau = 0$ had 94.5–95.4% (−4.45 and −3.92), and the prediction that allowed for $\tau = 0.5$ had 99.6–100% (−4.60 and −4.30). Under either true $\tau$, (a) had the lowest coverage and the lowest mean score. That (a) was best on this one pair does not show that (a) is a good predictor.
 
@@ -111,7 +111,7 @@ Figure 4 and Table 3 show the predictive intervals for median survival and the o
 
 ![Predictive intervals for the median PFS (left) and median OS (right) at each shift between trials τ, with vertical lines at the observed Phase 3 medians.](shared/daraxonrasib-phase1-phase3-information/figures/fig4_survival_medians.png)
 
-Figure 4. Predictive intervals for the Phase 3 medians (95% predictive interval including the observation error of the observed median; log axis). Dark blue uses the standard error recovered from the confidence interval (lower bound only for OS) and light blue uses twice that value. The dashed vertical line is the observed median. τ is the shift between trials on the log-median scale.
+Figure 4. Predictive intervals for the Phase 3 medians (95% predictive interval including the observation error of the observed median; log axis). Dark blue uses the standard error recovered from the confidence interval (lower bound only for OS) and light blue uses twice that value. The dashed vertical line is the observed median. \(\tau\) is the shift between trials on the log-median scale.
 
 Table 3. Check of median survival (`analysis/02_survival_medians.py`).
 
@@ -119,9 +119,9 @@ Table 3. Check of median survival (`analysis/02_survival_medians.py`).
 |---|---|---|---|---|---|---|
 | PFS | 8.5 (6.7–10.5) | 7.3 (6.3–8.1) | 0 | 6.6–11.0 | −1.16 | 0.12 |
 | PFS | | | 0.5 | 3.1–23.4 | −0.29 | 0.38 |
-| PFS, se × 2 | | | 0 | 5.1–14.2 | −0.58 | 0.28 |
+| PFS, \(\mathrm{se} \times 2\) | | | 0 | 5.1–14.2 | −0.58 | 0.28 |
 | OS | 13.1 (10.9–NE) | 13.2 (10.0–NE) | 0 | 9.4–18.3 | 0.05 | 0.52 |
-| OS, se × 2 | | | 0 | 6.7–25.5 | 0.02 | 0.51 |
+| OS, \(\mathrm{se} \times 2\) | | | 0 | 6.7–25.5 | 0.02 | 0.51 |
 | OS | | | 0.5 | 4.7–36.9 | 0.01 | 0.51 |
 
 Note: se, standard error of the log median recovered from the reported confidence interval; z, the observed log median minus the predicted log median, divided by the predictive standard deviation; PIT, normal cumulative probability of z. Phase 1 values in parentheses are the 95% confidence intervals reported in the 8-K.
@@ -134,7 +134,7 @@ Figure 5 shows the width of the predictive interval and the probability of a "pr
 
 ![Left: the width of the 95% predictive interval for the Phase 3 ORR against Phase 1 cohort size at τ = 0 and 0.5. Right: the probability of a proceed call at thresholds of 20% and 25%.](shared/daraxonrasib-phase1-phase3-information/figures/fig5_information_value.png)
 
-Figure 5. Phase 1 cohort size and information. Left (true ORR 0.35): the expected width of the 95% predictive interval for the true Phase 3 ORR. Blue is τ = 0, red is τ = 0.5, and the dotted line is the width at τ = 0.5 as $n_1\to\infty$ (41.8 percentage points). Right: the probability of a proceed call under "proceed if $P(p>T)\ge0.8$". Colours are the true ORR (grey 0.25, orange 0.30, blue 0.35); solid lines are the threshold $T=25\%$ and dashed lines $T=20\%$. The thresholds are arbitrary.
+Figure 5. Phase 1 cohort size and information. Left (true ORR 0.35): the expected width of the 95% predictive interval for the true Phase 3 ORR. Blue is \(\tau = 0\), red is \(\tau = 0.5\), and the dotted line is the width at \(\tau = 0.5\) as $n_1\to\infty$ (41.8 percentage points). Right: the probability of a proceed call under "proceed if $P(p>T)\ge0.8$". Colours are the true ORR (grey 0.25, orange 0.30, blue 0.35); solid lines are the threshold $T=25\%$ and dashed lines $T=20\%$. The thresholds are arbitrary.
 
 The true ORR of 0.35 in the left panel was chosen after the fact as a value close to the observed 9/26; the results for 0.20–0.40 are in the distributed tables (`info_value_widths.csv`, `info_value_proceed.csv`). Increasing $n_1$ from 26 to 104 narrowed the width from 34.4 to 18.0 percentage points at $\tau = 0$, but only from 51.4 to 44.6 points at $\tau = 0.5$. Even with the Phase 1 ORR known exactly ($n_1\to\infty$), the width at $\tau = 0.5$ stopped at 41.8 points (16.6–58.4%). The floor widths at $\tau$ of 0.25 and 0.75 were 21.9 and 58.8 points.
 
@@ -142,7 +142,7 @@ For a threshold of 25% and a true ORR of 0.30, the probability of a proceed call
 
 Table 4. Calls for the actual Phase 1 result (9/26) under "proceed if $P(p>T)\ge0.8$".
 
-| Threshold T | P(p > T given 9/26) | Proceed at 0.8 |
+| Threshold \(T\) | P(\(p > T\) given 9/26) | Proceed at 0.8 |
 |---|---|---|
 | 15% | 0.994 | Yes |
 | 20% | 0.962 | Yes |

@@ -144,9 +144,9 @@ U\rightarrow X,\quad U\rightarrow Y,\quad X\rightarrow M\rightarrow Y,\quad X\ri
 
 **表1　パラメータと予測値の区間**
 
-| Quantity | 95% interval, grid approximation | Range holding S=0.073 and varying only kout |
+| Quantity | 95% interval, grid approximation | Range holding \(S = 0.073\) and varying only \(k_{\mathrm{out}}\) |
 |---|---|---|
-| kout (/day) | Lower bound about 0.77; no upper bound | — |
+| \(k_{\mathrm{out}}\) (/day) | Lower bound about 0.77; no upper bound | — |
 | S (L/mg) | 0.059–0.086; true 0.075 | — |
 | R on day 84 with 25 mg weekly | 69.2–77.1 | 71.7–73.5 |
 | Minimum R during 25 mg weekly | 54.0–65.2 | 58.0–61.9 |

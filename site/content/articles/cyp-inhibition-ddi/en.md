@@ -20,7 +20,7 @@ Clearance relative to baseline is the sum of the unaffected contribution, \(1-f_
 
 AUCR is the dimensionless ratio of exposure with and without the inhibitor. This explanatory hepatic-clearance approximation omits intestinal metabolism, induction, transporters, time variation and blood-flow effects.
 
-The challenge's direct-inhibition target is pIC50, the negative base-ten logarithm of the numerical IC50 in mol/L, where IC50 is the half-maximal inhibitory concentration ([1](#ref-1)). It cannot simply be substituted for the unbound inhibition constant in this equation. The relationship between IC50 and an inhibition constant depends on substrate concentration and inhibition mechanism; the following example therefore does not convert challenge predictions into clinical AUC ratios ([2](#ref-2)).
+The challenge's direct-inhibition target is pIC50, the negative base-ten logarithm of the numerical \(\mathrm{IC}_{50}\) in mol/L, where \(\mathrm{IC}_{50}\) is the half-maximal inhibitory concentration ([1](#ref-1)). It cannot simply be substituted for the unbound inhibition constant in this equation. The relationship between \(\mathrm{IC}_{50}\) and an inhibition constant depends on substrate concentration and inhibition mechanism; the following example therefore does not convert challenge predictions into clinical AUC ratios ([2](#ref-2)).
 
 Table 1 holds \(I_u/K_{i,u}=1\) constant. The dependence on the affected pathway alone changes the exposure ratio.
 

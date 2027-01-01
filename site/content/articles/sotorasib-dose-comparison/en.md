@@ -31,12 +31,12 @@ Four features of the trial affect how these arm-level differences can be interpr
 
 - **Efficacy and safety come from different cutoffs.** Response rate is from June 2023 and safety from January 2023, so benefit and harm are not compared at the same time point.
 - **Dose reduction was not allowed in the 240 mg arm.** "Adverse events leading to dose reduction or interruption" therefore do not mean the same thing in the two arms and are not used here ([1](#ref-1)).
-- **The exposure difference is much smaller than the dose difference.** The sponsor's document reports Cmax and AUC 22% higher at 960 mg, and the publication abstract reports 1.3-fold ([1](#ref-1), [2](#ref-2)). The fourfold dose difference does not translate into a fourfold exposure difference.
+- **The exposure difference is much smaller than the dose difference.** The sponsor's document reports \(C_{\max}\) and AUC 22% higher at 960 mg, and the publication abstract reports 1.3-fold ([1](#ref-1), [2](#ref-2)). The fourfold dose difference does not translate into a fourfold exposure difference.
 - **Disease burden and exposure are confounded.** Patients with more advanced disease were reported to have lower clearance, higher exposure and poorer response ([1](#ref-1)). Individual exposure–response cannot be estimated from arm-level summaries.
 
 ### Probability model and sensitivity analyses {#methods}
 
-For each arm, a uniform Beta(1, 1) prior and a binomial likelihood were placed on each proportion, and 200,000 samples were drawn from the posterior. The two main quantities are the differences:
+For each arm, a uniform \(\mathrm{Beta}(1,\ 1)\) prior and a binomial likelihood were placed on each proportion, and 200,000 samples were drawn from the posterior. The two main quantities are the differences:
 
 - Benefit: $\Delta \mathrm{ORR} = p_{960} - p_{240}$
 - Harm: $\Delta \mathrm{Tox} = q_{960} - q_{240}$ (Grade≥3 TRAE)
@@ -51,7 +51,7 @@ $w$ expresses how many additional responses are required in exchange for one add
 
 The weights, thresholds and sensitivity conditions were fixed in an analysis plan before the differences and probabilities were computed. The sensitivity analyses varied the prior, the response-rate cutoff, the definition of harm, the within-arm correlation between response and toxicity, and the threshold. Because the joint distribution of response and toxicity in the same patients is not public, the correlation was treated as an assumption of ±0.3.
 
-Posterior intervals for proportion differences were also compared with Newcombe intervals for independent proportions ([3](#ref-3)). OS probabilities use a normal approximation centered on the reported log HR, with standard error recovered from its reported 95% confidence interval. Interpreting this distribution as uncertainty about the HR requires that approximation; a frequentist confidence interval does not by itself supply a probability for the true HR. Required event counts use the Schoenfeld formula with two-sided alpha 0.05, 80% power, equal allocation and proportional hazards ([4](#ref-4)).
+Posterior intervals for proportion differences were also compared with Newcombe intervals for independent proportions ([3](#ref-3)). OS probabilities use a normal approximation centered on the reported \(\log \mathrm{HR}\), with standard error recovered from its reported 95% confidence interval. Interpreting this distribution as uncertainty about the HR requires that approximation; a frequentist confidence interval does not by itself supply a probability for the true HR. Required event counts use the Schoenfeld formula with two-sided alpha 0.05, 80% power, equal allocation and proportional hazards ([4](#ref-4)).
 
 Follow-up is limited and the trial was not powered for PFS or OS comparisons, so they are not included in $U(w)$; the reported HRs are shown as context.
 

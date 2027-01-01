@@ -6,7 +6,7 @@ Reference date: the facts in this article reflect public information as of 5 Nov
 
 We computed the body weight at which the exposure of flat dosing (the same dose for every patient regardless of weight) departs from a reference, using the weight exponent \(b\) of clearance (CL) reported by population pharmacokinetic (PK) models. A weight threshold was defined, not as a clinical boundary, but as the weight at which the exposure ratio to that of the reference-weight patient equals \(1\pm\delta\) (\(\delta\) is the tolerated relative difference; 0.1, 0.2 and 0.3 were computed). Nine antibodies whose exponent and reference weight could be confirmed in the text or tables of the primary source were analysed: pembrolizumab, nivolumab, atezolizumab, durvalumab, avelumab, tislelizumab, cemiplimab, dostarlimab and ipilimumab. The exponent \(b\) ranged from 0.324 to 0.694.
 
-The weight band in which exposure stays within ±20% of the reference (ratio 0.8–1.2) was 40–62 kg (light side) to 96–141 kg (heavy side) for flat dosing, and 39–51 kg to 93–145 kg for mg/kg dosing. All ±20% limits lay inside the minimum and maximum weights of the source populations for the six antibodies whose weight range could be obtained, but the range was not available for three antibodies, and the density of the data was not confirmed. The variance of log exposure (AUC or average concentration) due to weight alone is \(b^2\sigma^2\) for flat dosing and \((1-b)^2\sigma^2\) for mg/kg dosing, and the two are equal at \(b=0.5\). The point estimate of \(b\) was below 0.5 for four antibodies; the probability that \(b<0.5\) from the standard error alone was 1.00 for avelumab, 0.99 for durvalumab, 0.85 for dostarlimab and 0.66 for cemiplimab. The 95% interval of a threshold from the uncertainty of \(b\) alone was widest for avelumab (126–168 kg, heavy side of flat dosing) and narrowest for ipilimumab (107–114 kg). In a one-compartment approximation of the trough (pre-dose concentration), the heavy-side limit for all nine antibodies fell 2–13 kg (at the interval of the source regimen) below the limit based on the area under the concentration-time curve (AUC). The results are conditional on the power model, the reported exponents and the assumed weight distributions, and a difference in exposure does not mean a difference in efficacy.
+The weight band in which exposure stays within ±20% of the reference (ratio 0.8–1.2) was 40–62 kg (light side) to 96–141 kg (heavy side) for flat dosing, and 39–51 kg to 93–145 kg for mg/kg dosing. All ±20% limits lay inside the minimum and maximum weights of the source populations for the six antibodies whose weight range could be obtained, but the range was not available for three antibodies, and the density of the data was not confirmed. The variance of \(\log\,\mathrm{exposure}\) (AUC or average concentration) due to weight alone is \(b^2\sigma^2\) for flat dosing and \((1-b)^2\sigma^2\) for mg/kg dosing, and the two are equal at \(b=0.5\). The point estimate of \(b\) was below 0.5 for four antibodies; the probability that \(b<0.5\) from the standard error alone was 1.00 for avelumab, 0.99 for durvalumab, 0.85 for dostarlimab and 0.66 for cemiplimab. The 95% interval of a threshold from the uncertainty of \(b\) alone was widest for avelumab (126–168 kg, heavy side of flat dosing) and narrowest for ipilimumab (107–114 kg). In a one-compartment approximation of the trough (pre-dose concentration), the heavy-side limit for all nine antibodies fell 2–13 kg (at the interval of the source regimen) below the limit based on the area under the concentration-time curve (AUC). The results are conditional on the power model, the reported exponents and the assumed weight distributions, and a difference in exposure does not mean a difference in efficacy.
 
 ## Introduction
 
@@ -51,11 +51,11 @@ The weight at which the two regimens give equal exposure follows from equation (
 
 ### Crossover of variance
 
-If body weight is log-normal, \(\ln\mathrm{BW}\sim N(\mu,\sigma^2)\) (\(\mu\) is the mean and \(\sigma\) the standard deviation of \(\ln\mathrm{BW}\), both dimensionless), the variance of log exposure due to weight alone is
+If body weight is log-normal, \(\ln\mathrm{BW}\sim N(\mu,\sigma^2)\) (\(\mu\) is the mean and \(\sigma\) the standard deviation of \(\ln\mathrm{BW}\), both dimensionless), the variance of \(\log\,\mathrm{exposure}\) due to weight alone is
 
 \[ \mathrm{Var}[\ln R_\mathrm{flat}]=b^{2}\sigma^{2},\qquad \mathrm{Var}[\ln R_\mathrm{mg/kg}]=(1-b)^{2}\sigma^{2} \tag{4} \]
 
-The condition \(b^2=(1-b)^2\) holds at \(b=0.5\); for \(b<0.5\) the variance of flat dosing is smaller. This relation applies to the variance of log exposure defined as dose divided by CL (AUC and average concentration), not to the trough. The coefficient of variation (CV) of exposure is \(\sqrt{\exp(\mathrm{Var})-1}\).
+The condition \(b^2=(1-b)^2\) holds at \(b=0.5\); for \(b<0.5\) the variance of flat dosing is smaller. This relation applies to the variance of \(\log\,\mathrm{exposure}\) defined as dose divided by CL (AUC and average concentration), not to the trough. The coefficient of variation (CV) of exposure is \(\sqrt{\exp(\mathrm{Var})-1}\).
 
 ### Uncertainty of the exponent and conditions of interpretation
 
@@ -85,7 +85,7 @@ Table 1 lists the exponents used. The standard error was derived by multiplying 
 
 Table 1. CL weight exponents used and weight ranges of the source populations. SE: standard error. CI: 95% interval (bootstrap or as reported in the source). BWref: reference weight. "Not reported" means that no interval was reported and only an RSE is available. The weight ranges are the minimum and maximum reported by the source; the 5th and 95th percentiles were NOT AVAILABLE (not in the main text of any source).
 
-| Drug | b | SE (derived) | 95% CI (reported) | BWref (kg) | Source weight min–max (kg) |
+| Drug | \(b\) | SE (derived) | 95% CI (reported) | BWref (kg) | Source weight min–max (kg) |
 | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 0.595 | 0.047 | 0.506–0.686 | 76.8 | NOT AVAILABLE |
 | nivolumab | 0.566 | 0.046 | 0.479–0.658 | 80 | NOT AVAILABLE |
@@ -103,7 +103,7 @@ The antibodies that could not be confirmed were camrelizumab, adebrelimab, panit
 
 ![Provenance matrix. The nine antibodies used have the exponent, uncertainty, reference weight, equation and volume exponent available, with the equation only partial for dostarlimab; the seven not used lack some or all of them.](shared/flat-dose-weight-threshold/figures/fig2_data_provenance_matrix.png)
 
-Figure 2. Data provenance. CL: clearance. V: volume of distribution. Yes: confirmed. Partial: the equation is not explicit in the main text. RSE: only a relative standard error, no interval. CI: interval available. No: not confirmed or not used.
+Figure 2. Data provenance. CL: clearance. \(V\): volume of distribution. Yes: confirmed. Partial: the equation is not explicit in the main text. RSE: only a relative standard error, no interval. CI: interval available. No: not confirmed or not used.
 
 ### Calculation
 
@@ -129,7 +129,7 @@ Figure 3 shows the exposure curves from equation (2) for each antibody. Table 2 
 
 ![Nine small panels showing the exposure ratio of flat and mg/kg dosing for each antibody between 40 and 160 kg, with a grey band at 0.8 to 1.2.](shared/flat-dose-weight-threshold/figures/fig3_relative_exposure_by_drug.png)
 
-Figure 3. Relative exposure by antibody. Solid: flat dose; dashed: mg/kg dose; grey band: exposure ratio 0.8–1.2; dotted line: reference weight. Logarithmic vertical axis. b: weight exponent of CL; BWref: reference weight.
+Figure 3. Relative exposure by antibody. Solid: flat dose; dashed: mg/kg dose; grey band: exposure ratio 0.8–1.2; dotted line: reference weight. Logarithmic vertical axis. \(b\): weight exponent of CL; BWref: reference weight.
 
 Table 2. Weight band (kg, \(s=1\)) in which exposure stays within \(\pm\delta\) of the reference.
 
@@ -175,17 +175,17 @@ Source: `results/thresholds_uncertainty.csv`.
 
 ![Limit weights on the light and heavy sides with 95% intervals for each antibody, in two panels for flat and mg/kg dosing.](shared/flat-dose-weight-threshold/figures/fig4_threshold_weights_forest.png)
 
-Figure 4. ±20% limit weights (kg). Triangles: light-side limit; squares: heavy-side limit (simulation median); horizontal lines: 95% interval from the uncertainty of \(b\) alone; black diamonds: reference weight. Antibodies are ordered by \(b\) (ascending from bottom to top); b in the labels is the weight exponent of CL.
+Figure 4. ±20% limit weights (kg). Triangles: light-side limit; squares: heavy-side limit (simulation median); horizontal lines: 95% interval from the uncertainty of \(b\) alone; black diamonds: reference weight. Antibodies are ordered by \(b\) (ascending from bottom to top); \(b\) in the labels is the weight exponent of CL.
 
 The delta-method and simulation intervals were close, but the simulation intervals were asymmetric towards the upper side. The relative difference in interval width between the two methods was at most 11%. For the seven antibodies with reported intervals, substituting the ends of the interval into equation (3) also gave values close to the simulation interval (106–119 kg for the heavy-side limit of pembrolizumab flat dosing). For the heavy-side limit of flat dosing the widest interval was for avelumab (126–168 kg) and the narrowest for ipilimumab (107–114 kg); the narrowest light-side interval was also ipilimumab (60–63 kg).
 
 ### Crossover of variance at \(b=0.5\)
 
-For a log SD of weight \(\sigma=0.198\) (S1, median 75 kg, CV 20%), the SD of log exposure due to weight alone from equation (4) differed from the value of 400,000 random draws by at most 0.0003 (log units). Table 4 gives \(b\), the probability that \(b<0.5\), the CV of exposure and the regimen with the smaller variance at the point estimate. Figure 5 shows the ratio of SDs against \(b\) and the position of each antibody.
+For a \(\log \mathrm{SD}\) of weight \(\sigma=0.198\) (S1, median 75 kg, CV 20%), the SD of \(\log\,\mathrm{exposure}\) due to weight alone from equation (4) differed from the value of 400,000 random draws by at most 0.0003 (log units). Table 4 gives \(b\), the probability that \(b<0.5\), the CV of exposure and the regimen with the smaller variance at the point estimate. Figure 5 shows the ratio of SDs against \(b\) and the position of each antibody.
 
 Table 4. Variability of AUC (or average concentration) due to weight alone (\(\sigma=0.198\)). \(P(b<0.5)\) is a normal approximation based on the reported standard error alone and does not include uncertainty from model structure or between-study differences. "Lower variance (point estimate)" is the judgement from the point estimate of \(b\).
 
-| Drug | b | P(b<0.5) | CV flat (%) | CV mg/kg (%) | Lower variance (point estimate) |
+| Drug | \(b\) | \(P(b < 0.5)\) | CV flat (%) | CV mg/kg (%) | Lower variance (point estimate) |
 | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 0.595 | 0.022 | 11.8 | 8.0 | mg/kg |
 | nivolumab | 0.566 | 0.074 | 11.2 | 8.6 | mg/kg |
@@ -201,7 +201,7 @@ Source: `results/variance_crossover.csv`.
 
 ![Top: ratio of the SD of log exposure to the SD of log weight against b; the flat and mg/kg lines cross at b = 0.5. Bottom: b and its 95% interval for each antibody.](shared/flat-dose-weight-threshold/figures/fig5_variance_crossover.png)
 
-Figure 5. \(b\) and the variance crossover. Top: ratio of the SD of log exposure to the SD of log weight (\(|b|\) for flat dosing, \(|1-b|\) for mg/kg dosing). Bottom: \(b\) for each antibody (points) and estimate ± 1.96 SE (horizontal lines). The dotted line is \(b=0.5\).
+Figure 5. \(b\) and the variance crossover. Top: ratio of the SD of \(\log\,\mathrm{exposure}\) to the SD of \(\log\,\mathrm{weight}\) (\(|b|\) for flat dosing, \(|1-b|\) for mg/kg dosing). Bottom: \(b\) for each antibody (points) and estimate ± 1.96 SE (horizontal lines). The dotted line is \(b=0.5\).
 
 For cemiplimab and dostarlimab, the point estimate is close to 0.5 and the probability that \(b<0.5\) is only 0.66 and 0.85. \(P(b<0.5)\) is based on the reported standard error alone and excludes differences in model structure. Indeed, the differences in the exponent between models of the same antibody were 0.017 between the table and footnote of pembrolizumab, 0.052 between the two ipilimumab models and 0.011 for the time-invariant durvalumab model, which is 0.2–1.7 times the standard error of the main estimate. When a log-scale SD of 0.30 (assumed) for the between-patient variability of CL was added, the total SD differed by at most 0.024 between flat and mg/kg dosing (ipilimumab 0.330 and 0.306). When the between-patient variability of CL not due to weight is large, the difference between the regimens becomes small.
 
@@ -211,7 +211,7 @@ The proportions are those of patients whose exposure ratio falls outside 0.8–1
 
 ![For each antibody, the proportion with exposure ratio outside 0.8 to 1.2 under four weight-distribution scenarios, in two panels for flat and mg/kg dosing.](shared/flat-dose-weight-threshold/figures/fig6_weight_distribution_sensitivity.png)
 
-Figure 6. Proportion outside the exposure ratio 0.8–1.2 under the weight-distribution scenarios. S1–S4 are scenarios 1–4, assumed log-normal distributions (median and coefficient of variation, CV), not measured populations. The variability is that due to weight alone and excludes the between-patient variability of CL. b: weight exponent of CL.
+Figure 6. Proportion outside the exposure ratio 0.8–1.2 under the weight-distribution scenarios. S1–S4 are scenarios 1–4, assumed log-normal distributions (median and coefficient of variation, CV), not measured populations. The variability is that due to weight alone and excludes the between-patient variability of CL. \(b\): weight exponent of CL.
 
 The effects of the location shift and the spread can be separated (`results/distribution_shift_spread.csv`). With the median set to the reference weight, raising the CV from 20% to 30% increased the proportions from 0.2–14.5% to 3.7–32.2% for flat dosing and from 0.1–13.4% to 2.8–31.0% for mg/kg dosing. With CV 25%, moving only the median from 65 kg to 80 kg decreased the flat-dose proportion for pembrolizumab (reference weight 76.8 kg) from 29.9% to 16.7% and increased it for tislelizumab (reference weight 65 kg) from 14.9% to 23.9%. The proportions were affected by the spread and by the offset between the median and the reference weight about as much as by \(b\).
 
@@ -221,7 +221,7 @@ Table 5 gives, for a one-compartment approximation, the heavy-side weight at whi
 
 Table 5. Heavy-side limit weight of flat dosing (exposure ratio 0.8, kg). \(c_\mathrm{eff}\): effective weight exponent of \(V\) (base-2 logarithm of \(V_\mathrm{ss}(2\,\mathrm{BW}_\mathrm{ref})/V_\mathrm{ss}(\mathrm{BW}_\mathrm{ref})\)). \(t_{1/2}\): half-life in the approximation. Shift: the AUC limit minus the trough limit. Shift (2-comp): the same difference in a two-compartment (three for tislelizumab) bolus model, with the intercompartmental clearance held constant with weight / varied as \(x^{b}\). The \(c_\mathrm{eff}\) of cemiplimab is the net value including BMI.
 
-| Drug | b | c_eff | t1/2 (day) | Interval (day) | AUC limit | Trough limit | Shift | Shift (2-comp) |
+| Drug | \(b\) | \(c_{\mathrm{eff}}\) | \(t_{1/2}\) (day) | Interval (day) | AUC limit | Trough limit | Shift | Shift (2-comp) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 0.595 | 0.49 | 23.8 | 21 | 112 | 109 | 2.4 | 4.7 / 2.2 |
 | nivolumab | 0.566 | 0.37 | 19.7 | 14 | 119 | 114 | 4.3 | 3.9 / 2.2 |
@@ -247,7 +247,7 @@ In the sensitivity analysis that changes the ratio \(s\) that matches the flat d
 
 Table 6. \(s\) and the flat-dose exposure band for the doses given in the sources or the existing article. \(s=(D/\tau_\mathrm{flat})/(d\,\mathrm{BW}_\mathrm{ref}/\tau_\mathrm{mg/kg})\) (\(\tau\) is the dosing interval). The value in parentheses for durvalumab is the per-dose ratio that ignores the difference in interval.
 
-| Drug | Flat dose | mg/kg comparator | s | Flat ±20% band (kg) | Flat +10% heavy limit (kg) |
+| Drug | Flat dose | mg/kg comparator | \(s\) | Flat ±20% band (kg) | Flat +10% heavy limit (kg) |
 | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 200 mg Q3W | 2 mg/kg Q3W | 1.30 | 88–174 | 143 |
 | nivolumab | 240 mg Q2W | 3 mg/kg Q2W | 1.00 | 58–119 | 96 |

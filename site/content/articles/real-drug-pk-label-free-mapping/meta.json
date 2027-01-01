@@ -24,6 +24,9 @@
     "summary": "Weighting label-free one-compartment candidates by the PK summaries of 3,079 real drugs: withheld-Cmax prediction, abstention, time courses and calibration."
   },
   "reviewed": {
-    "en": "08ee68e7b5e344c1af3102548fb7f13bf7a8d41c22193f0b9ca5ca3b0edba445"
+    "en": "23ed8c535d2196f755551f6703497f143a63c0f9ed3f84d87718889fbd12a0f8"
+  },
+  "tex": {
+    "Cmax": "C_{\\max}"
   }
 }

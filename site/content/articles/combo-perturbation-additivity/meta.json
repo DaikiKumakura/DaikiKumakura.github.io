@@ -3,7 +3,7 @@
   "category": "note",
   "date": "2026-11-20",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -26,6 +26,6 @@
     "summary": "In 131 double CRISPRa perturbations, the noise-corrected share of the expression change not explained by the sum of single effects had a median of 9%. Most pairs that departed strongly from additivity differed mainly in overall magnitude, which a single scale factor captured, so in these data the room for models to beat the additive baseline is small for most pairs."
   },
   "reviewed": {
-    "en": "1c145c4766e5a8427b52981bfaf57bba49f30daf6f3b451a95f80082440061b5"
+    "en": "dcc03aa2234ee2a1e6018f4be96d58db008d99600aab5aaccccc2b298a4f570e"
   }
 }

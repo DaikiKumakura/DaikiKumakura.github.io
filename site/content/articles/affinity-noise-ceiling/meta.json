@@ -3,7 +3,7 @@
   "category": "note",
   "date": "2026-11-14",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -24,6 +24,10 @@
     "summary": "ChEMBL cross-document IC50 differences yield conditional R² ceiling scenarios, with duplicate handling, assay heterogeneity and calibration limitations."
   },
   "reviewed": {
-    "en": "db2e81f2402ea21f99be2078238ebab2130737cc287461f4862442cfc24f24d5"
+    "en": "dbdbb4ad2833497b8b540133ce662992e5b203b3e95e6c800e30ea1577059543"
+  },
+  "tex": {
+    "IC50": "\\mathrm{IC}_{50}",
+    "R²": "R^{2}"
   }
 }

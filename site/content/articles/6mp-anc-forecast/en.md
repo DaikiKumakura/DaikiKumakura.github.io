@@ -56,9 +56,9 @@ The original three-compartment drug input uses mg and days, with 0.22 times dose
 \dot E=0.019\times9.9216X_c-k_E(BSA)E
 \]
 
-E is a fixed-model output corresponding to 6-TGN, not measured intracellular concentration. I used \(k_E=0.219(BSA/1\,\mathrm{m^2})^{1.16}\) from the day-unit [original Table 2](https://doi.org/10.3389/fphys.2020.00217). Equation 2 instead gives 0.00914, approximately 24-fold different. Multiplying 0.00914 by 24 gives 0.21936, consistent with rounding to 0.219 when converting an hourly coefficient to a daily coefficient. Table 2 explicitly labels its clearance coefficient L/day and the other rates day⁻¹, but Equation 2 gives no time unit. This is consistent with an unconverted hourly value in Equation 2; it is not evidence sufficient to establish the authors’ intended implementation. The calculation therefore remains conditional on the day-unit Table 2. CL, V and F are not estimated from concentrations; BSA is fixed to each patient's first recorded value.
+\(E\) is a fixed-model output corresponding to 6-TGN, not measured intracellular concentration. I used \(k_E=0.219(BSA/1\,\mathrm{m^2})^{1.16}\) from the day-unit [original Table 2](https://doi.org/10.3389/fphys.2020.00217). Equation 2 instead gives 0.00914, approximately 24-fold different. Multiplying 0.00914 by 24 gives 0.21936, consistent with rounding to 0.219 when converting an hourly coefficient to a daily coefficient. Table 2 explicitly labels its clearance coefficient L/day and the other rates day⁻¹, but Equation 2 gives no time unit. This is consistent with an unconverted hourly value in Equation 2; it is not evidence sufficient to establish the authors’ intended implementation. The calculation therefore remains conditional on the day-unit Table 2. CL, V and F are not estimated from concentrations; BSA is fixed to each patient's first recorded value.
 
-The proliferating compartment P, three maturation compartments and circulating ANC N obey:
+The proliferating compartment \(P\), three maturation compartments and circulating ANC \(N\) obey:
 
 \[
 \dot P=k_{tr}P\left[(1-sE)\left(\frac{B}{N}\right)^\gamma-1\right]
@@ -76,7 +76,7 @@ The proliferating compartment P, three maturation compartments and circulating A
 
 Initial drug amounts are zero, \(N(0)=B\), and \(P(0)=T_1(0)=T_2(0)=T_3(0)=2.3765B/k_{tr}\). This assumes model equilibrium rather than measuring initial marrow state.
 
-Population estimation covers B, sensitivity s, maturation rate and feedback exponent. An initial B-and-s random-effect model put sensitivity log SD at its upper bound 1.5. Before examining calibration or evaluation results, I removed sensitivity variability and updated only B:
+Population estimation covers \(B\), sensitivity \(s\), maturation rate and feedback exponent. An initial B-and-s random-effect model put sensitivity \(\log \mathrm{SD}\) at its upper bound 1.5. Before examining calibration or evaluation results, I removed sensitivity variability and updated only \(B\):
 
 \[
 \log B_i=\log B_{pop}+\eta_{B,i},\qquad
@@ -90,10 +90,10 @@ Observation error is log-normal without explicit serial correlation. Patient boo
 | Parameter | Value | Meaning |
 | --- | ---: | --- |
 | baseline | 1.661 | G/L, model baseline ANC |
-| slope | 0.06157 | Inverse scale of modeled E, not measured 6-TGN sensitivity |
-| ktr | 0.1398 | day⁻¹ |
+| slope | 0.06157 | Inverse scale of modeled \(E\), not measured 6-TGN sensitivity |
+| \(k_{\mathrm{tr}}\) | 0.1398 | day⁻¹ |
 | gamma | 1.2 | Dimensionless |
-| omega_baseline | 0.2792 | SD of log B |
+| omega_baseline | 0.2792 | SD of log \(B\) |
 | sigma_log | 0.4946 | Log-residual SD |
 
 No parameter confidence intervals were calculated. Random-effect SD is not estimation SE. Gamma reached its upper bound 1.2 even at the best start; another start gave different sensitivity–feedback combinations. Optimization termination does not establish parameter identification.

@@ -6,7 +6,7 @@ HARMONiは、上皮成長因子受容体（EGFR）変異陽性で第三世代EGF
 
 **表1.** 登録地域別のOS HR。CIは原資料の95%信頼区間。SEは公表区間の対数幅を3.92で割った近似標準誤差。
 
-| Region | Data cutoff | Median follow-up (months) | OS HR (95% CI) | Approx. SE of log HR |
+| Region | Data cutoff | Median follow-up (months) | OS HR (95% CI) | Approx. SE of \(\log \mathrm{HR}\) |
 | --- | --- | ---: | ---: | ---: |
 | North America and Europe | April 2025 | 9.2 | 0.98 (0.55–1.73) | 0.292 |
 | Asia | April 2025 | 32.7 | 0.76 (0.58–0.99) | 0.136 |

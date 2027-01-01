@@ -14,18 +14,18 @@ The 73.0% is an inquiry-level consensus proportion, whereas the stratification b
 
 Four calculations were made.
 
-- Clopper–Pearson exact 95% confidence intervals for the printed proportions, and two-sided exact binomial p values against 50%.
+- Clopper–Pearson exact 95% confidence intervals for the printed proportions, and two-sided exact binomial \(p\) values against 50%.
 - Upper and lower bounds on the preference under blinding, under two assumptions: that the authorship guess influences the choice, or that the choice influences the guess.
 - Intervals from a parametric bootstrap treating each stratum's votes as independent binomials (200,000 replicates, random seed 20261206).
 - A design effect from the ratio of the GEE test statistic to the statistic that treats votes as independent.
 
 ## Reproducing the printed intervals
 
-Every confidence interval in the abstract was reproduced to one decimal place by the Clopper–Pearson method (Table 1). The inquiry-level p values also matched: the two-sided exact binomial p values (0.0076 for 27/37, 0.0081 for 43/64) round to the printed 0.008. For the 65.8% of 114 votes, the exact binomial p value treating votes as independent is 0.00096, about five times smaller than the abstract's GEE value of 0.005.
+Every confidence interval in the abstract was reproduced to one decimal place by the Clopper–Pearson method (Table 1). The inquiry-level \(p\) values also matched: the two-sided exact binomial \(p\) values (0.0076 for 27/37, 0.0081 for 43/64) round to the printed 0.008. For the 65.8% of 114 votes, the exact binomial \(p\) value treating votes as independent is 0.00096, about five times smaller than the abstract's GEE value of 0.005.
 
 Table 1. Proportions in the abstract and recalculated intervals
 
-| Quantity | Count | Proportion | Printed 95% CI | Clopper–Pearson 95% CI | Exact binomial p (vs 50%) |
+| Quantity | Count | Proportion | Printed 95% CI | Clopper–Pearson 95% CI | Exact binomial \(p\) (vs 50%) |
 | --- | --- | --- | --- | --- | --- |
 | Primary cohort, inquiries | 27/37 | 73.0% | 55.9–86.2 | 55.9–86.2 | 0.0076 |
 | All inquiries | 43/64 | 67.2% | 54.3–78.4 | 54.3–78.4 | 0.0081 |
@@ -33,7 +33,7 @@ Table 1. Proportions in the abstract and recalculated intervals
 | LLM identified | 69/84 | 82.1% | 72.3–89.6 | 72.3–89.6 | — |
 | LLM misidentified | 6/30 | 20.0% | 7.7–38.6 | 7.7–38.6 | — |
 
-Note: discriminating votes are votes for one answer (ties excluded). The printed p values are 0.008 for the two inquiry-level rows and 0.005 by GEE for the vote level. — indicates not calculated.
+Note: discriminating votes are votes for one answer (ties excluded). The printed \(p\) values are 0.008 for the two inquiry-level rows and 0.005 by GEE for the vote level. — indicates not calculated.
 
 ## Reading the stratification by authorship guess
 
@@ -61,7 +61,7 @@ The lower-bound assumption has its own gap. If better answers look more human, w
 
 ## Design effect from clustering within inquiries
 
-When several reviewers vote on the same inquiry, the votes are not independent. For the 65.8% of 114 votes, the logit-scale Wald statistic treating votes as independent is 3.31 (two-sided p = 0.00093). The statistic corresponding to the abstract's GEE p value of 0.005 is 2.81, so the squared ratio gives a design effect of 1.39. Allowing for rounding of the printed p value (0.0045–0.0055) gives 1.36–1.42, and a Wald statistic on the probability scale gives 1.60. This calculation assumes that the GEE p value comes from a logit-scale Wald test with robust variance. The abstract does not say whether the GEE variance was computed under the null or at the estimate, or whether the model included reviewer effects, so this value is approximate.
+When several reviewers vote on the same inquiry, the votes are not independent. For the 65.8% of 114 votes, the logit-scale Wald statistic treating votes as independent is 3.31 (two-sided \(p = 0.00093\)). The statistic corresponding to the abstract's GEE \(p\) value of 0.005 is 2.81, so the squared ratio gives a design effect of 1.39. Allowing for rounding of the printed \(p\) value (0.0045–0.0055) gives 1.36–1.42, and a Wald statistic on the probability scale gives 1.60. This calculation assumes that the GEE \(p\) value comes from a logit-scale Wald test with robust variance. The abstract does not say whether the GEE variance was computed under the null or at the estimate, or whether the model included reviewer effects, so this value is approximate.
 
 A design effect of 1.39 means the 114 votes are worth about 82 independent votes. A Clopper–Pearson interval with this effective count is 54.6–76.0%, slightly wider than the abstract's 56.3–74.4%. The abstract's vote-level confidence interval matches a calculation that ignores clustering. Taking the mean of 1.78 votes per inquiry (114/64) as equal across inquiries gives an intraclass correlation of about 0.50, but actual vote counts differ by inquiry, and some inquiries outside the primary cohort presumably have a single vote, so this value is only indicative. The bootstrap intervals in the previous section also treat votes as independent, and their width would be expected to grow by roughly $\sqrt{1.39} = 1.18$.
 
@@ -75,7 +75,7 @@ These calculations show neither that the specialist answers were worse nor that 
 
 ## Limitations
 
-This article uses only the abstract's summary values and has not examined vote-level data or the GEE model. The lower bound depends on the assumption that whether the guess was right is unrelated to answer quality, and the upper bound on the assumptions that the guess does not influence the preference and that the preference would not change if the identification rate (74%) fell. Values between them depend on how the two paths mix. The 9 votes rating the pair equivalent are excluded. The bootstrap intervals ignore clustering within inquiries, and the design effect is back-calculated from a rounded p value. The same decomposition could not be applied to the inquiry-level primary result of 73.0% because the stratified denominators are missing.
+This article uses only the abstract's summary values and has not examined vote-level data or the GEE model. The lower bound depends on the assumption that whether the guess was right is unrelated to answer quality, and the upper bound on the assumptions that the guess does not influence the preference and that the preference would not change if the identification rate (74%) fell. Values between them depend on how the two paths mix. The 9 votes rating the pair equivalent are excluded. The bootstrap intervals ignore clustering within inquiries, and the design effect is back-calculated from a rounded \(p\) value. The same decomposition could not be applied to the inquiry-level primary result of 73.0% because the stratified denominators are missing.
 
 ## Conclusion
 

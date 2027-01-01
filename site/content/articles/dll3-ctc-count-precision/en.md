@@ -110,7 +110,7 @@ No correct side or misclassification probability is assigned at \(p=0.25\).
 
 **Table 3.** Classification mismatch under fixed counts and specified fractions.
 
-| Actual cells counted | p=20% | p=30% | p=24% | p=26% |
+| Actual cells counted | \(p = 20\%\) | \(p = 30\%\) | \(p = 24\%\) | \(p = 26\%\) |
 | --- | ---: | ---: | ---: | ---: |
 | 20 | 37.0% | 23.8% | 54.4% | 37.5% |
 | 100 | 13.1% | 11.4% | 44.5% | 37.2% |
@@ -144,7 +144,7 @@ This convenient overdispersion model assumes exchangeable correlation across all
 
 **Table 4.** Effect of assumed cell correlation.
 
-| Assumed correlation ρ | Mismatch at p=30% with 500 cells |
+| Assumed correlation \(\rho\) | Mismatch at \(p = 30\%\) with 500 cells |
 | --- | ---: |
 | 0.00 | 0.6% |
 | 0.01 | 15.5% |
@@ -173,7 +173,7 @@ Clinical benefit is partial response (PR) plus stable disease (SD). The paper re
 
 Sensitivity and specificity agree with the paper's reported values within rounding (sensitivity 85%, 95% CI 55–98%; specificity 100%, one-sided 97.5% CI 59–100%) ([1](#ref-1)). These describe the original 20 patients, not independent validation. The intervals summarize clinical association when patients are classified using the recorded assay result. That estimand does not require a measurement to equal the latent true fraction exactly. Repeatability after another blood draw or cell classification, and performance of classification by a latent true fraction, are different questions; adding cell-level intervals alone does not evaluate them. Three of the 11 positive patients (P004, P008, P030) have envelopes that, under the stated assumptions, cannot exclude a true fraction below 25% (Table 2, Figure 1). Modeling error relative to latent fractions would require at least raw positive/total counts and information about measurement repeatability, unavailable from this table alone. Cell-level intervals would not validate clinical sensitivity or specificity either. A single treated cohort also cannot establish a biomarker predicting greater benefit relative to another treatment; the paper likewise lists testing against alternative regimens as outstanding ([1](#ref-1)).
 
-A September 2026 preprint relates tissue IHC to tarlatamab outcomes ([9](#ref-9)). According to its abstract, in 54 patients the percentage of IHC-positive cells above versus at or below 75% was associated with time on treatment (10.1 versus 2.9 months, p = 0.036), and median IHC percentages were 80% in patients with PR and 40% in patients with PD. Its measurement target and threshold differ, so it does not externally validate the 25% CTC rule. On the other hand, Mishra et al. report that archival tissue IHC from 18 patients in their cohort was poorly predictive of benefit ([1](#ref-1)), so the two reports disagree on how well tissue IHC predicts outcome. Differences in populations and measurement conditions mean this analysis cannot resolve the disagreement.
+A September 2026 preprint relates tissue IHC to tarlatamab outcomes ([9](#ref-9)). According to its abstract, in 54 patients the percentage of IHC-positive cells above versus at or below 75% was associated with time on treatment (10.1 versus 2.9 months, \(p = 0.036\)), and median IHC percentages were 80% in patients with PR and 40% in patients with PD. Its measurement target and threshold differ, so it does not externally validate the 25% CTC rule. On the other hand, Mishra et al. report that archival tissue IHC from 18 patients in their cohort was poorly predictive of benefit ([1](#ref-1)), so the two reports disagree on how well tissue IHC predicts outcome. Differences in populations and measurement conditions mean this analysis cannot resolve the disagreement.
 
 ## Errors that more cells cannot remove
 
@@ -187,7 +187,7 @@ Three points follow for the 20 classified patients. First, the S3 displayed valu
 
 Conditional on matching main-text patients 17 and 18 to S3 P017 and P018, their envelopes remain below 25%. Patient 18, however, had PD because of new lesions despite target-lesion shrinkage, and is not an example of clinical benefit defined as PR plus SD ([1](#ref-1)). These two cases cannot establish that count error does not affect group separation overall. Antibody recognition, denominator definition and background-cell biases also remain outside the binomial intervals.
 
-For the design of a validation study, the relevant quantity is the number of cells identified as CTCs and scored, not the blood volume. The median normalized count in S3 is 40, and only 5 of 20 patients have at least 200 cells per 20 mL. With independent cells, 200 counts give 4.9% mismatch at p=20% and 5.1% at p=30%, near but not uniformly below 5% (Table 3). At 50 counts, fractions meeting the 5% criterion are also asymmetric around the boundary. At the median of 2 cells/mL, 200 cells correspond arithmetically to 100 mL. This assumes constant concentration and recovery; it does not establish feasible processing of that volume or validate the expected yield. Correlation between cells, meanwhile, does not disappear with more counted cells, and its size cannot be identified without independent repeated measurements from the same patient, which the public table cannot provide.
+For the design of a validation study, the relevant quantity is the number of cells identified as CTCs and scored, not the blood volume. The median normalized count in S3 is 40, and only 5 of 20 patients have at least 200 cells per 20 mL. With independent cells, 200 counts give 4.9% mismatch at \(p = 20\%\) and 5.1% at \(p = 30\%\), near but not uniformly below 5% (Table 3). At 50 counts, fractions meeting the 5% criterion are also asymmetric around the boundary. At the median of 2 cells/mL, 200 cells correspond arithmetically to 100 mL. This assumes constant concentration and recovery; it does not establish feasible processing of that volume or validate the expected yield. Correlation between cells, meanwhile, does not disappear with more counted cells, and its size cannot be identified without independent repeated measurements from the same patient, which the public table cannot provide.
 
 For reading other reports, a claim that compares a fraction with a threshold needs the counted cells (\(k\) and \(n\)) as well as the fraction. A table that shows only normalized values and fractions, like S3, does not allow an interval against the threshold to be built.
 

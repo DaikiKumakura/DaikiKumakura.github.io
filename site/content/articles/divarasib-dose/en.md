@@ -12,12 +12,12 @@ KRAS G12C is a KRAS protein mutation targeted in non-small cell lung cancer (NSC
 
 ## Data used
 
-Table 1. Published aggregate inputs. AUC is area under the concentration–time curve; Cmax is maximum concentration; SD is standard deviation.
+Table 1. Published aggregate inputs. AUC is area under the concentration–time curve; \(C_{\max}\) is maximum concentration; SD is standard deviation.
 
 | Item | Value | Source |
 |---|---|---|
 | Steady-state AUC over 0–24 h at 400 mg | Mean 9,130 ng·h/mL (SD 3,160), 76 patients | Original phase I article, p. 717 |
-| Steady-state Cmax at 400 mg | Mean 657 ng/mL (SD 185) | Same |
+| Steady-state \(C_{\max}\) at 400 mg | Mean 657 ng/mL (SD 185) | Same |
 | Half-life after a single 400-mg dose | 17.6 h (SD 2.7), 4 patients | Same |
 | Median time to maximum concentration | 2.0 h | Same |
 | Confirmed NSCLC responses | All doses 31/58; 400 mg 22/39; below 400 mg 9/19 | Original phase I article, pp. 714–716; counts inferred from n and rounded confirmed-response percentages |
@@ -31,15 +31,15 @@ The steady-state PK summaries pool 76 evaluable patients across tumor types, ass
 
 ## Model and estimation
 
-The oral one-compartment PK model uses first-order absorption and elimination. Apparent clearance is CL/F = 400 mg divided by 9,130 ng·h/mL = 43.8 L/h, assuming dose proportionality, which I did not verify in primary material for 50–400 mg. Individual AUC is lognormal with a 35% coefficient of variation, approximated from SD/mean.
+The oral one-compartment PK model uses first-order absorption and elimination. Apparent clearance is \(\mathrm{CL}/F = 400\) mg divided by 9,130 ng·h/mL = 43.8 L/h, assuming dose proportionality, which I did not verify in primary material for 50–400 mg. Individual AUC is lognormal with a 35% coefficient of variation, approximated from SD/mean.
 
-Half-life and time to peak imply a typical Cmax of 549 ng/mL, 16% below the reported mean. Predicted accumulation is 1.64 versus the reported 1.4. Thus the concentration shape is approximate. Its mismatch does not directly enter an AUC-only response model, but whether AUC adequately represents efficacy-driving exposure is untested.
+Half-life and time to peak imply a typical \(C_{\max}\) of 549 ng/mL, 16% below the reported mean. Predicted accumulation is 1.64 versus the reported 1.4. Thus the concentration shape is approximate. Its mismatch does not directly enter an AUC-only response model, but whether AUC adequately represents efficacy-driving exposure is untested.
 
 Response probability is logistic in steady-state AUC:
 
 $$\mathrm{logit}\,P(\text{response})=a+b\,\ln\frac{AUC}{AUC_{\text{ref}}}$$
 
-Here AUCref is the mean AUC at 400 mg; b = 0 means a constant response probability regardless of exposure. 
+Here \(\mathrm{AUC}_{\mathrm{ref}}\) is the mean AUC at 400 mg; \(b = 0\) means a constant response probability regardless of exposure. 
 
 For each dose group, predicted response is averaged over virtual-patient AUC variability. A binomial likelihood for the two observed groups, 400 mg and below 400 mg, yields a posterior over a fine grid of a and b under a flat prior. Two groups and two parameters leave no independent assessment of goodness of fit. The slope largely reexpresses the observed group difference through the assumed dose mixture.
 
@@ -53,7 +53,7 @@ Table 2. Conditional posterior summaries. Intervals are 95% credible intervals.
 
 | | NSCLC | CRC |
 |---|---|---|
-| Slope b (95% interval) | 0.35 (−0.63–1.50) | 2.15 (0.23–7.10) |
+| Slope \(b\) (95% interval) | 0.35 (−0.63–1.50) | 2.15 (0.23–7.10) |
 | Posterior probability of nonpositive slope | 26% | 0.8% |
 | Predicted response at 200 mg | 51% (35–66%) | 13% (3–32%) |
 | Predicted response at 300 mg | 54% | 25% |

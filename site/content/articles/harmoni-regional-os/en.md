@@ -6,7 +6,7 @@ North America and Europe enrolled 165 patients, and Asia enrolled 273, in distin
 
 **Table 1.** OS HR by region of enrollment. CI is the reported 95% confidence interval. Approximate standard error (SE) is the log width of the reported interval divided by 3.92.
 
-| Region | Data cutoff | Median follow-up (months) | OS HR (95% CI) | Approx. SE of log HR |
+| Region | Data cutoff | Median follow-up (months) | OS HR (95% CI) | Approx. SE of \(\log \mathrm{HR}\) |
 | --- | --- | ---: | ---: | ---: |
 | North America and Europe | April 2025 | 9.2 | 0.98 (0.55–1.73) | 0.292 |
 | Asia | April 2025 | 32.7 | 0.76 (0.58–0.99) | 0.136 |
@@ -17,7 +17,7 @@ The April ratio of HRs (North America and Europe divided by Asia) was 1.29. Trea
 
 ## What extra follow-up added
 
-From April 2025 to June 2026, median follow-up in North America and Europe rose from 9.2 to 23.2 months and the approximate standard error of the log HR fell by about 35%. The June HR for North America and Europe was 0.76, equal after rounding to the locked Asian estimate of 0.76. These estimates use different data cutoffs. The broad interval from the common April cutoff leaves the size of any regional difference poorly constrained.
+From April 2025 to June 2026, median follow-up in North America and Europe rose from 9.2 to 23.2 months and the approximate standard error of the \(\log \mathrm{HR}\) fell by about 35%. The June HR for North America and Europe was 0.76, equal after rounding to the locked Asian estimate of 0.76. These estimates use different data cutoffs. The broad interval from the common April cutoff leaves the size of any regional difference poorly constrained.
 
 ## Data and code availability
 

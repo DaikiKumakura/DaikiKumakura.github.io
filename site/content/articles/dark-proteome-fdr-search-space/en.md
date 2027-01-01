@@ -28,7 +28,7 @@ Table 1. Simulation assumptions.
 | Share of spectra from neither (no true match in the database) | 0.697 |
 | Score of a true match / a wrong candidate | Normal, mean 5 / mean 0 (SD 1) |
 | Canonical candidates per spectrum | 300 |
-| Noncanonical candidates per spectrum | 300 × F, F = 1, 10, 30, 100 |
+| Noncanonical candidates per spectrum | \(300 \times F\), \(F = 1\), 10, 30, 100 |
 | Global FDR target | 1% |
 | Replicates / random seed | 20 / 20261103 |
 
@@ -36,28 +36,28 @@ The "global threshold" is the lowest score at which the combined canonical and n
 
 ## Results
 
-With the global FDR at 1%, both the estimated FDR and the true FDP were about 1.0%, so the overall rate was controlled correctly (Table 2). However, the true FDP among PSMs called novel reached about half: 34.7% for \(F\)=1, 48.3% for 10, 50.5% for 30 and 50.8% for 100 (Figure 1, Table 2). The true FDP of canonical PSMs fell from 0.52% to 0.01%.
+With the global FDR at 1%, both the estimated FDR and the true FDP were about 1.0%, so the overall rate was controlled correctly (Table 2). However, the true FDP among PSMs called novel reached about half: 34.7% for \(F = 1\), 48.3% for 10, 50.5% for 30 and 50.8% for 100 (Figure 1, Table 2). The true FDP of canonical PSMs fell from 0.52% to 0.01%.
 
 ![Figure 1. True false discovery proportion among accepted novel (noncanonical) PSMs against the search-space factor F (mean of 20 replicates, error bars: standard deviation). Solid orange: global threshold (true FDP). Dashed orange: FDR estimated from the same PSMs' own decoys. Blue: threshold set on the novel candidates alone (true FDP). Dotted line: 1%. Parameters are assumptions.](shared/dark-proteome-fdr-search-space/figures/01-subset-fdp-by-search-space.png)
 
-The effect of the breadth of the search space is limited, and the effect of the low prior is large. As \(F\) rose from 1 to 10, the true FDP rose from 34.7% to 48.3%, but above 10 it plateaued at about 50%. Even at \(F\)=1, where the numbers of canonical and novel candidates are equal, the true FDP was 34.7%. In this case wrong candidates fall half and half into the two parts, while only 1% of the true matches lie on the novel side. The rarity of novel peptides is the main cause of the error proportion. Because the global threshold is set to match the overall FDR, it is too lenient when looking at the novel part alone.
+The effect of the breadth of the search space is limited, and the effect of the low prior is large. As \(F\) rose from 1 to 10, the true FDP rose from 34.7% to 48.3%, but above 10 it plateaued at about 50%. Even at \(F = 1\), where the numbers of canonical and novel candidates are equal, the true FDP was 34.7%. In this case wrong candidates fall half and half into the two parts, while only 1% of the true matches lie on the novel side. The rarity of novel peptides is the main cause of the error proportion. Because the global threshold is set to match the overall FDR, it is too lenient when looking at the novel part alone.
 
-When the FDR was estimated from decoys within the novel part alone, the estimate (49.6% for \(F\)=30) nearly matched the true FDP (50.5%). This is because targets and decoys compete under the same conditions within the novel part; it is not an independent check. Setting the threshold at 1% in the novel part alone lowered the true FDP to 0.8–1.7%. In exchange, fewer novel PSMs remained: for \(F\)=30, true novel PSMs fell from 274 (global threshold) to 77 (separate threshold).
+When the FDR was estimated from decoys within the novel part alone, the estimate (49.6% for \(F = 30\)) nearly matched the true FDP (50.5%). This is because targets and decoys compete under the same conditions within the novel part; it is not an independent check. Setting the threshold at 1% in the novel part alone lowered the true FDP to 0.8–1.7%. In exchange, fewer novel PSMs remained: for \(F = 30\), true novel PSMs fell from 274 (global threshold) to 77 (separate threshold).
 
 Table 2. Results by search-space size \(F\) (mean ± standard deviation of 20 replicates).
 
-| F | Global estimated FDR | Global true FDP | Noncanonical accepted (global threshold) | Noncanonical true FDP (global threshold) | True noncanonical PSMs, global threshold | True noncanonical PSMs, separate threshold | Noncanonical true FDP (separate threshold) |
+| \(F\) | Global estimated FDR | Global true FDP | Noncanonical accepted (global threshold) | Noncanonical true FDP (global threshold) | True noncanonical PSMs, global threshold | True noncanonical PSMs, separate threshold | Noncanonical true FDP (separate threshold) |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 1.00% | 1.02% | 647 | 34.7 ± 2.0% | 422 ± 15 | 215 ± 36 | 1.3 ± 0.9% |
-| 10 | 1.00% | 1.03% | 664 | 48.3 ± 2.5% | 342 ± 16 | 118 ± 31 | 0.8 ± 0.8% |
-| 30 | 1.00% | 1.02% | 554 | 50.5 ± 2.3% | 274 ± 13 | 77 ± 32 | 1.4 ± 2.1% |
-| 100 | 1.00% | 1.00% | 422 | 50.8 ± 2.7% | 207 ± 7 | 51 ± 20 | 1.7 ± 2.1% |
+| 1 | 1.00% | 1.02% | 647 | \(34.7 \pm 2.0\%\) | \(422 \pm 15\) | \(215 \pm 36\) | \(1.3 \pm 0.9\%\) |
+| 10 | 1.00% | 1.03% | 664 | \(48.3 \pm 2.5\%\) | \(342 \pm 16\) | \(118 \pm 31\) | \(0.8 \pm 0.8\%\) |
+| 30 | 1.00% | 1.02% | 554 | \(50.5 \pm 2.3\%\) | \(274 \pm 13\) | \(77 \pm 32\) | \(1.4 \pm 2.1\%\) |
+| 100 | 1.00% | 1.00% | 422 | \(50.8 \pm 2.7\%\) | \(207 \pm 7\) | \(51 \pm 20\) | \(1.7 \pm 2.1\%\) |
 
-Changing the prior share of novel peptides moved the error proportion greatly (Figure 2; \(F\)=30, mean of 10 replicates; the baseline 0.3% row differs slightly from the 20-replicate mean in Table 2, 50.3% versus 50.5%). When 0.03% of spectra were novel, the true FDP of novel PSMs at the global threshold was 90.3%; it was 74.8% at 0.1%, 50.3% at 0.3% and 23.6% at 1%. At the separate threshold, the corresponding values were 7.1%, 3.3%, 1.8% and 1.0%; the lower the prior, the further even the separate threshold departed from 1%.
+Changing the prior share of novel peptides moved the error proportion greatly (Figure 2; \(F = 30\), mean of 10 replicates; the baseline 0.3% row differs slightly from the 20-replicate mean in Table 2, 50.3% versus 50.5%). When 0.03% of spectra were novel, the true FDP of novel PSMs at the global threshold was 90.3%; it was 74.8% at 0.1%, 50.3% at 0.3% and 23.6% at 1%. At the separate threshold, the corresponding values were 7.1%, 3.3%, 1.8% and 1.0%; the lower the prior, the further even the separate threshold departed from 1%.
 
 ![Figure 2. Share of spectra from noncanonical peptides and the error proportion among accepted novel PSMs (F = 30, mean of 10 replicates, error bars: standard deviation). Orange: global threshold; blue: threshold set on the novel candidates alone.](shared/dark-proteome-fdr-search-space/figures/02-prior-sensitivity.png)
 
-In a sensitivity analysis varying the score separation and the number of candidates (\(F\)=30, mean of 10 replicates), the true FDP of novel PSMs at the global threshold was again 49–51%. At the separate threshold, the true FDP was 1.0% when the mean score of true matches was 6, 1.8% when it was 5, and 7.6% when it was 4 (with about 10 novel PSMs accepted). With small separation between true and wrong scores, even the separate threshold accepts few PSMs and the error proportion far exceeds 1%.
+In a sensitivity analysis varying the score separation and the number of candidates (\(F = 30\), mean of 10 replicates), the true FDP of novel PSMs at the global threshold was again 49–51%. At the separate threshold, the true FDP was 1.0% when the mean score of true matches was 6, 1.8% when it was 5, and 7.6% when it was 4 (with about 10 novel PSMs accepted). With small separation between true and wrong scores, even the separate threshold accepts few PSMs and the error proportion far exceeds 1%.
 
 ## What validation with synthetic peptides can show
 
@@ -65,7 +65,7 @@ Comparing the spectrum of a synthetic peptide with the observed spectrum support
 
 ## Scope
 
-- All parameters are assumptions, not values from an actual experiment. Changing the prior, the score separation or the number of candidates changes the numbers (the scans are shown above). The 35–51% figure is for a prior of 0.3%; varying the prior from 0.03% to 1% gives 24–90% (\(F\)=30).
+- All parameters are assumptions, not values from an actual experiment. Changing the prior, the score separation or the number of candidates changes the numbers (the scans are shown above). The 35–51% figure is for a prior of 0.3%; varying the prior from 0.03% to 1% gives 24–90% (\(F = 30\)).
 - The simulation is at the PSM level and does not include aggregation of PSMs into peptides or proteins, precursor mass or enzyme constraints, or correlation between scores.
 - Scores were taken as independent and normally distributed. Actual search-engine score distributions and biases from how decoys are built (for example reversal) are not included.
 - The results do not estimate the error rate of any actual study. The numbers from the literature are as described in each paper and were not recalculated here.

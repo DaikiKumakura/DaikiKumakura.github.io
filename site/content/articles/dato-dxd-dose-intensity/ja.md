@@ -44,7 +44,7 @@ PopPK原著は729例、ADC本体9,036点、DXd 9,012点を用いている ([1](#
 
 ### 単位とパラメータ {#_3}
 
-原著の要約にはDXdのCLを2.66 L/dayとする記載があるが、[Table 2, Equation 14 and supplementary code](https://doi.org/10.1002/psp4.70118)は**2.66 L/h**としている。補足コードではADCのCL、Q、Vmaxだけを24で割り、DXdのCLは割っていない。今回もその組合せに従った。
+原著の要約にはDXdのCLを2.66 L/dayとする記載があるが、[Table 2, Equation 14 and supplementary code](https://doi.org/10.1002/psp4.70118)は**2.66 L/h**としている。補足コードではADCのCL、\(Q\)、\(V_{\max}\)だけを24で割り、DXdのCLは割っていない。今回もその組合せに従った。
 
 時間をh、薬物量をµg、容積をLで統一する。濃度µg/Lはng/mLと数値的に等しい。ADC本体は図表でµg/mLへ換算する。
 
@@ -54,20 +54,20 @@ PopPK原著は729例、ADC本体9,036点、DXd 9,012点を用いている ([1](#
 | --- | ---: | --- |
 | ADC linear CL | 0.386 / 24 | L/h |
 | ADC central and peripheral volumes | 3.06, 2.88 | L |
-| ADC Q | 0.422 / 24 | L/h |
-| Nonlinear elimination Vmax | 8,410 / 24 | µg/h |
-| Km | 4,490 | ng/mL |
+| ADC \(Q\) | 0.422 / 24 | L/h |
+| Nonlinear elimination \(V_{\max}\) | 8,410 / 24 | µg/h |
+| \(K_m\) | 4,490 | ng/mL |
 | DXd CL | 2.66 | L/h |
 | DXd volume | 25.1 | L |
 | Formation factor from dose 2 onward | 0.696 | Dimensionless |
-| Formation-factor decay β | 0.259 | h⁻¹, supplementary-code time scale |
-| α and initial payload:intact ratio | 0.25, 4 | Dimensionless |
+| Formation-factor decay \(\beta\) | 0.259 | h⁻¹, supplementary-code time scale |
+| \(\alpha\) and initial payload:intact ratio | 0.25, 4 | Dimensionless |
 
-基準背景は66 kg、男性、62歳、アルブミン 38 g/L、腫瘍径合計66 mm、AST 22 U/L、総ビリルビン 0.4 mg/dL、地域は米国とした。個体間変動ηは0である。これは試験集団の平均的な曲線ではない。主解析は体重90 kg未満なので、臨床の540 mg上限は作用しない。
+基準背景は66 kg、男性、62歳、アルブミン 38 g/L、腫瘍径合計66 mm、AST 22 U/L、総ビリルビン 0.4 mg/dL、地域は米国とした。個体間変動\(\eta\)は0である。これは試験集団の平均的な曲線ではない。主解析は体重90 kg未満なので、臨床の540 mg上限は作用しない。
 
 ### ADC本体とDXdのモデル {#adcdxd}
 
-ADCの中央量をA₁、末梢量をA₂、DXd量をA₃とする。
+ADCの中央量を\(A_{1}\)、末梢量を\(A_{2}\)、DXd量を\(A_{3}\)とする。
 
 \[
 C_1=A_1/V_c,\quad C_2=A_2/V_p,\quad C_3=A_3/V_{DXd}
@@ -115,13 +115,13 @@ CL_{DXd}\propto(WT/66)^{0.298}(ALB/38)^{0.343}
 | 4 mg/kg every 14 days | 6 | 24 mg/kg |
 | 2 mg/kg every 7 days | 12 | 24 mg/kg |
 
-84日時点の次の投与は含めず、その直前で評価する。66 kgでは、どの条件も総量1,584 mgとなる。比較はAUC₀–₈₄と、共通の42–84日間の平均濃度・ピーク、84日投与前濃度とした。42–84日は後半の比較区間であり、厳密な定常状態を証明した区間ではない。
+84日時点の次の投与は含めず、その直前で評価する。66 kgでは、どの条件も総量1,584 mgとなる。比較は\(\mathrm{AUC}_{0\text{–}84}\)と、共通の42–84日間の平均濃度・ピーク、84日投与前濃度とした。42–84日は後半の比較区間であり、厳密な定常状態を証明した区間ではない。
 
 14日間のAUCと21日間のAUCを、そのまま同じ指標として比較しない。平均濃度は各共通区間のAUCを、その区間の長さで割って計算する。
 
 ![同じ総投与量でのADC本体と遊離DXdの濃度推移。基準背景、η=0、投与ごとに時間因子を更新した条件。](shared/dato-dxd-dose-intensity/figures/01-profiles.png)
 
-**図1　代表条件の濃度推移。** 個体間変動ηは0。投与ごとに生成の時間因子を更新した。
+**図1　代表条件の濃度推移。** 個体間変動\(\eta\)は0。投与ごとに生成の時間因子を更新した。
 
 **表5　後半曝露と84日投与前濃度の比**
 
@@ -135,7 +135,7 @@ CL_{DXd}\propto(WT/66)^{0.298}(ALB/38)^{0.343}
 
 **表6　84日までの累積AUC比**
 
-| Schedule | ADC AUC₀–₈₄ ratio | DXd AUC₀–₈₄ ratio |
+| Schedule | ADC \(\mathrm{AUC}_{0\text{–}84}\) ratio | DXd \(\mathrm{AUC}_{0\text{–}84}\) ratio |
 | --- | ---: | ---: |
 | 6 mg/kg q21d | 1.000 | 1.000 |
 | 4 mg/kg q14d | 0.950 | 0.955 |
@@ -170,7 +170,7 @@ D_{total}=CL\,AUC_{0-84}+M_{nonlinear,0-84}
 
 **表7　有限期間ADC AUC差の構成成分**
 
-| Schedule | ADC AUC₀–₈₄ difference | Nonlinear-elimination component | Remaining-mass component |
+| Schedule | ADC \(\mathrm{AUC}_{0\text{–}84}\) difference | Nonlinear-elimination component | Remaining-mass component |
 | --- | ---: | ---: | ---: |
 | 6 mg/kg q21d | 0.0 | -0.0 | -0.0 |
 | 4 mg/kg q14d | -126.3 | -53.8 | -72.5 |
@@ -178,7 +178,7 @@ D_{total}=CL\,AUC_{0-84}+M_{nonlinear,0-84}
 
 基準からの差、単位はµg·day/mL。二つの成分の和がAUC差に一致する。残量の影響を無視して、有限期間AUCの低下を全て消失経路の変化に帰属させない。
 
-これらは84日までの積分値であり、最後の投与後に残る曝露を全て含むAUC∞ではない。線形消失だけの対照では、残量に対応する将来AUCを加えると、全条件で総投与量/CLに一致することも検査した。
+これらは84日までの積分値であり、最後の投与後に残る曝露を全て含む\(\mathrm{AUC}_{\infty}\)ではない。線形消失だけの対照では、残量に対応する将来AUCを加えると、全条件で総投与量/CLに一致することも検査した。
 
 ### 残存ADCからのDXd生成をどう計算するか {#adc}
 
@@ -219,9 +219,9 @@ R_{DXd}^{cohort}(t)=
 
 | Check | Result |
 | --- | --- |
-| Solve equivalent hour/day equations | Maximum metric relative difference 6.3e-11 |
-| Change integration precision and maximum step | Maximum metric relative difference 2.3e-10 |
-| ADC and payload mass accounting | Maximum relative difference 3e-15 |
+| Solve equivalent hour/day equations | Maximum metric relative difference \(6.3 \times 10^{-11}\) |
+| Change integration precision and maximum step | Maximum metric relative difference \(2.3 \times 10^{-10}\) |
+| ADC and payload mass accounting | Maximum relative difference \(3 \times 10^{-15}\) |
 | Four weight/アルブミン-endpoint conditions in [original Figure 4](https://doi.org/10.1002/psp4.70118) | Maximum relative-effect discrepancies: ADC 0.51%, DXd 3.23% |
 
 [原著Figure 4](https://doi.org/10.1002/psp4.70118)の値は、固定効果の分散共分散から抽出したパラメータによる予測の中央値であり、今回の単一固定効果の計算と厳密に同じ対象ではない。この照合は公表モデルとの実装上の整合性確認であって、患者濃度を用いた独立の外部検証ではない。
@@ -241,7 +241,7 @@ R_{DXd}^{cohort}(t)=
 
 ## 考察 {#2026er}
 
-2026年のNSCLC解析では、OSに初回cycleのAUC、PFSにcycleごとのAUCτ、ORRにCavが用いられた。安全性でも、事象によってADCのAUC₁、ADCのCav、DXdのCavが異なっていた ([2](#ref-2))。
+2026年のNSCLC解析では、OSに初回cycleのAUC、PFSにcycleごとの\(\mathrm{AUC}_{\tau}\)、ORRにCavが用いられた。安全性でも、事象によってADCの\(\mathrm{AUC}_{1}\)、ADCのCav、DXdのCavが異なっていた ([2](#ref-2))。
 
 今回の42–84日平均は、事象が起きたcycleまでの平均曝露と同じではない。また、投与間隔を変えると1 cycleの長さも変わる。異なる期間のAUCを直接E–R式へ入れれば、単なる期間の違いを曝露効果と取り違える可能性がある。
 

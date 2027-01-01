@@ -12,19 +12,19 @@ These papers describe the mechanism and the remedies. The question here is quant
 
 ### Simulated trials {#simulated-trials}
 
-Each trial randomized 400 patients with equal probability to relative doses 1, 2 and 4. Patient *i* has a baseline severity S₀ (standard normal; one unit is one SD) that worsens by a patient-specific drift *g* per month (mean 0.04, SD 0.03), so that S(t) = S₀ + *g*t. The relative steady-state concentration C(t) = dose / clearance at monthly visits follows
+Each trial randomized 400 patients with equal probability to relative doses 1, 2 and 4. Patient \(i\) has a baseline severity \(S_{0}\) (standard normal; one unit is one SD) that worsens by a patient-specific drift \(g\) per month (mean 0.04, SD 0.03), so that \(S(t) = S_0 + g\,t\). The relative steady-state concentration \(C(t) = \text{dose}/\text{clearance}\) at monthly visits follows
 
-ln C(t) = ln D − κ S(t) − η, with η ~ N(0, 0.25²),
+\[\ln C(t) = \ln D - \kappa\,S(t) - \eta, \qquad \eta \sim N(0,\,0.25^2)\]
 
-where D is the randomized relative dose, κ is the effect of severity on log clearance, and η is between-patient variability unrelated to severity. Measured concentrations carry a log-scale residual error with SD 0.10. The monthly hazard of death was
+where \(D\) is the randomized relative dose, \(\kappa\) is the effect of severity on \(\log\,\mathrm{clearance}\), and \(\eta\) is between-patient variability unrelated to severity. Measured concentrations carry a log-scale residual error with SD 0.10. The monthly hazard of death was
 
-h(t) = 0.04 · exp(γ S(t) + β ln C(t)),
+\[h(t) = 0.04\,\exp\bigl(\gamma\,S(t) + \beta \ln C(t)\bigr)\],
 
-where γ is the log hazard ratio per unit of severity and β is the true effect of log exposure on the log hazard. The hazard depends on the true concentration, so the drug acts through exposure, which is the effect an E–R analysis aims to estimate. An event occurred in a month with probability 1 − exp(−h(t)), at a time uniform within that month. Patients dropped out independently at 1% per month, and follow-up ended at 24 months. Between 205 and 257 of the 400 patients had an event on average, depending on the scenario (Table 1). The assumed causal structure is shown in Figure 1. A baseline severity marker B = S₀ + noise (SD 0.8; reliability 0.61) stood for an imperfect clinical measure of disease burden available to the analyst; S₀ itself was not.
+where \(\gamma\) is the log hazard ratio per unit of severity and \(\beta\) is the true effect of \(\log\,\mathrm{exposure}\) on the log hazard. The hazard depends on the true concentration, so the drug acts through exposure, which is the effect an E–R analysis aims to estimate. An event occurred in a month with probability \(1 - \exp(-h(t))\), at a time uniform within that month. Patients dropped out independently at 1% per month, and follow-up ended at 24 months. Between 205 and 257 of the 400 patients had an event on average, depending on the scenario (Table 1). The assumed causal structure is shown in Figure 1. A baseline severity marker \(B = S_0 + \text{noise}\) (SD 0.8; reliability 0.61) stood for an imperfect clinical measure of disease burden available to the analyst; \(S_{0}\) itself was not.
 
-**Table 1. Scenarios.** κ = 0.25 raises clearance by 28% per SD of severity. γ = 0.3 and 0.6 raise the hazard of death by 35% and 82% per SD. β = −0.25 corresponds to a hazard ratio of 0.84 per doubling of exposure.
+**Table 1. Scenarios.** \(\kappa = 0.25\) raises clearance by 28% per SD of severity. \(\gamma = 0.3\) and 0.6 raise the hazard of death by 35% and 82% per SD. \(\beta = -0.25\) corresponds to a hazard ratio of 0.84 per doubling of exposure.
 
-| Scenario | Drug effect (β) | Severity effect on hazard (γ) | Other changes |
+| Scenario | Drug effect (\(\beta\)) | Severity effect on hazard (\(\gamma\)) | Other changes |
 | --- | --- | --- | --- |
 | A1 | 0 | 0 | None |
 | A2 | 0 | 0.3 | None |
@@ -33,8 +33,8 @@ where γ is the log hazard ratio per unit of severity and β is the true effect 
 | B2 | −0.25 | 0.3 | None |
 | B3 | −0.25 | 0.6 | None |
 | S1 | 0 | 0.3 | 1,000 patients |
-| S2 | 0 | 0.3 | κ = 0.5 |
-| S3 | 0 | 0.3 | κ = 0.1 |
+| S2 | 0 | 0.3 | \(\kappa = 0.5\) |
+| S3 | 0 | 0.3 | \(\kappa = 0.1\) |
 | S4 | 0 | 0.3 | Marker SD 0.3 (reliability 0.92) |
 | S5 | 0 | 0.3 | Doses 1, 1.5 and 2 (two-fold span) |
 | S6 | 0 | 0.3 | Pharmacokinetic residual error SD 0.3 |
@@ -45,7 +45,7 @@ where γ is the log hazard ratio per unit of severity and β is the true effect 
 
 ### Estimators and metrics {#estimators-and-metrics}
 
-Five Cox models were fitted to every simulated trial. (a) Baseline exposure: ln C at the first visit as the only covariate. (b) The same, adjusted for the noisy marker B. (c) The same, adjusted for the true S₀, which no real analysis has. (d) Time-varying exposure: ln C at the latest monthly visit as a time-dependent covariate. (e) Randomized dose: ln D as the covariate. Because exposure is proportional to dose in this model, the coefficient of ln D estimates β on the same scale. For each model, the hazard ratio per doubling of exposure is exp(coefficient · ln 2). Each scenario used 1,000 trials with seed 20261115 (S5–S10 were run separately with seed 20261116) (the standard error of the mean bias was at most 0.008 on the log-hazard scale). Reported are the mean hazard ratio and the central 95% range of the estimates across trials, the coverage of the 95% Wald interval, and the share of trials in which the model declared a protective effect (z < −1.96, which happens by chance in 2.5% of trials when the true effect is zero). The first four estimators use the observed exposure; the fifth uses only the assigned dose.
+Five Cox models were fitted to every simulated trial. (a) Baseline exposure: \(\ln C\) at the first visit as the only covariate. (b) The same, adjusted for the noisy marker \(B\). (c) The same, adjusted for the true \(S_{0}\), which no real analysis has. (d) Time-varying exposure: \(\ln C\) at the latest monthly visit as a time-dependent covariate. (e) Randomized dose: \(\ln D\) as the covariate. Because exposure is proportional to dose in this model, the coefficient of \(\ln D\) estimates \(\beta\) on the same scale. For each model, the hazard ratio per doubling of exposure is \(\exp(\text{coefficient} \cdot \ln 2)\). Each scenario used 1,000 trials with seed 20261115 (S5–S10 were run separately with seed 20261116) (the standard error of the mean bias was at most 0.008 on the log-hazard scale). Reported are the mean hazard ratio and the central 95% range of the estimates across trials, the coverage of the 95% Wald interval, and the share of trials in which the model declared a protective effect (\(z < -1.96\), which happens by chance in 2.5% of trials when the true effect is zero). The first four estimators use the observed exposure; the fifth uses only the assigned dose.
 
 The framing in the Introduction rests on the abstracts and bibliographic records of the four papers cited there; their full texts were not read. The simulation was run in R 4.5.3 with the survival package 3.8-6 ([5](#ref-5), [6](#ref-6)).
 
@@ -65,21 +65,21 @@ With no drug effect and no severity effect on the hazard (scenario A1), all five
 
 **Figure 2.** Hazard ratio of death per doubling of exposure for each estimator, across 1,000 simulated trials per scenario. Points are means; bars are the central 95% range of the estimates. The dashed line is the true value.
 
-**Table 2. Performance in the main confounded scenarios.** Hazard ratio (HR) per doubling of exposure, mean and central 95% range across 1,000 trials; coverage of the 95% interval; share of trials declaring a protective effect (z < −1.96); mean bias of the coefficient on the log-hazard scale (Monte Carlo standard error, SE).
+**Table 2. Performance in the main confounded scenarios.** Hazard ratio (HR) per doubling of exposure, mean and central 95% range across 1,000 trials; coverage of the 95% interval; share of trials declaring a protective effect (\(z < -1.96\)); mean bias of the coefficient on the log-hazard scale (Monte Carlo standard error, SE).
 
 | Scenario | Estimator | HR per doubling (95% range) | Coverage | Declared protective | Bias (SE) |
 | --- | --- | --- | --- | --- | --- |
-| A2 (no drug effect, γ = 0.3) | Baseline exposure, unadjusted | 0.90 (0.79–1.03) | 62% | 37.6% | −0.156 (0.003) |
+| A2 (no drug effect, \(\gamma = 0.3\)) | Baseline exposure, unadjusted | 0.90 (0.79–1.03) | 62% | 37.6% | −0.156 (0.003) |
 | A2 | Baseline exposure, adjusted for severity marker | 0.96 (0.84–1.10) | 90% | 9.6% | −0.066 (0.003) |
 | A2 | Baseline exposure, adjusted for true severity | 1.00 (0.88–1.15) | 95% | 1.6% | +0.003 (0.003) |
 | A2 | Time-varying exposure | 0.89 (0.78–1.01) | 54% | 45.7% | −0.173 (0.003) |
 | A2 | Randomized dose | 1.00 (0.86–1.16) | 96% | 2.1% | −0.001 (0.004) |
-| A3 (no drug effect, γ = 0.6) | Baseline exposure, unadjusted | 0.82 (0.73–0.93) | 12% | 87.6% | −0.288 (0.003) |
+| A3 (no drug effect, \(\gamma = 0.6\)) | Baseline exposure, unadjusted | 0.82 (0.73–0.93) | 12% | 87.6% | −0.288 (0.003) |
 | A3 | Baseline exposure, adjusted for severity marker | 0.91 (0.80–1.04) | 74% | 26.4% | −0.130 (0.003) |
 | A3 | Baseline exposure, adjusted for true severity | 1.00 (0.88–1.16) | 95% | 2.3% | −0.001 (0.003) |
 | A3 | Time-varying exposure | 0.80 (0.71–0.91) | 8% | 92.5% | −0.317 (0.003) |
 | A3 | Randomized dose | 1.00 (0.87–1.17) | 95% | 2.1% | +0.001 (0.004) |
-| B2 (true HR 0.84, γ = 0.3) | Baseline exposure, unadjusted | 0.76 (0.66–0.87) | 69% | 97.9% | −0.151 (0.003) |
+| B2 (true HR 0.84, \(\gamma = 0.3\)) | Baseline exposure, unadjusted | 0.76 (0.66–0.87) | 69% | 97.9% | −0.151 (0.003) |
 | B2 | Baseline exposure, adjusted for severity marker | 0.80 (0.70–0.93) | 91% | 86.7% | −0.064 (0.003) |
 | B2 | Baseline exposure, adjusted for true severity | 0.84 (0.73–0.98) | 95% | 63.5% | +0.002 (0.003) |
 | B2 | Time-varying exposure | 0.75 (0.66–0.86) | 64% | 98.6% | −0.168 (0.003) |
@@ -89,7 +89,7 @@ When the drug had no effect and severity moderately raised the hazard (A2), base
 
 ![Share of trials declaring a protective effect](shared/exposure-response-severity-clearance/figures/figure-3-decisions.png)
 
-**Figure 3.** Share of 1,000 simulated trials in which each estimator declared a protective exposure effect (z < −1.96). Left: no drug effect (false positives, 2.5% expected by chance). Right: true hazard ratio 0.84 per doubling (power).
+**Figure 3.** Share of 1,000 simulated trials in which each estimator declared a protective exposure effect (\(z < -1.96\)). Left: no drug effect (false positives, 2.5% expected by chance). Right: true hazard ratio 0.84 per doubling (power).
 
 Time-varying exposure was biased more than baseline exposure in all eight scenarios in which severity affected the hazard (A2 −0.173 against −0.156; A3 −0.317 against −0.288; the values for B2 are in Table 2 and those for B3 and S1–S4 are in the companion summary; Monte Carlo SE 0.003 each, unpaired), in the direction of the first-dose finding of Liu and colleagues ([3](#ref-3)). The difference persisted when the severity drift was removed (S8), and no change in clearance caused by the response was simulated. The difference between the two estimators was small beside the bias that both shared.
 
@@ -103,7 +103,7 @@ The randomized-dose analysis was valid without any assumption about severity, bu
 
 ### Sensitivity analyses {#sensitivity}
 
-The bias did not shrink with sample size. With 1,000 patients (S1), the unadjusted baseline analysis was no less biased (−0.158 against −0.156 at 400 patients), so it was wrong more often: it declared a protective effect in 75.0% of trials (37.6% at 400 patients), against 2.5% for the randomized-dose analysis. A larger effect of severity on clearance (κ = 0.5, S2) raised the unadjusted false-positive rate to 81.8%; a smaller one (κ = 0.1, S3) lowered it to 8.9%. A better marker (SD 0.3, reliability 0.92; S4) made the marker-adjusted analysis behave like the true-severity analysis (2.3%). A narrower dose span (S5: doses 1, 1.5 and 2) left the randomized-dose analysis unbiased (0.99) but doubled the SD of its coefficient (0.229 against 0.113 at the four-fold span), while the unadjusted baseline analysis became more biased (−0.339) and declared a protective effect in 69.1% of trials. Larger pharmacokinetic error (SD 0.3; S6) and larger clearance variability unrelated to severity (SD 0.5; S7) lowered the false-positive rate of the unadjusted analysis to 31.4% and 27.6%. Removing the severity drift (S8) left it at 36.3%, and time-varying exposure remained more biased than baseline exposure (−0.179 against −0.163). Changing all four together (S9) left the false-positive rate of the unadjusted baseline analysis at 34.9% (time-varying 38.9%, marker-adjusted 8.7%) and that of the randomized-dose analysis at 3.7%, with an SD of 0.243. With a true hazard ratio of 0.84 per doubling in the same setting (S10), the randomized-dose analysis declared a protective effect in 18.2% of trials, against 94.6% for the unadjusted baseline analysis, whose bias (−0.099) inflated its apparent power.
+The bias did not shrink with sample size. With 1,000 patients (S1), the unadjusted baseline analysis was no less biased (−0.158 against −0.156 at 400 patients), so it was wrong more often: it declared a protective effect in 75.0% of trials (37.6% at 400 patients), against 2.5% for the randomized-dose analysis. A larger effect of severity on clearance (\(\kappa = 0.5\), S2) raised the unadjusted false-positive rate to 81.8%; a smaller one (\(\kappa = 0.1\), S3) lowered it to 8.9%. A better marker (SD 0.3, reliability 0.92; S4) made the marker-adjusted analysis behave like the true-severity analysis (2.3%). A narrower dose span (S5: doses 1, 1.5 and 2) left the randomized-dose analysis unbiased (0.99) but doubled the SD of its coefficient (0.229 against 0.113 at the four-fold span), while the unadjusted baseline analysis became more biased (−0.339) and declared a protective effect in 69.1% of trials. Larger pharmacokinetic error (SD 0.3; S6) and larger clearance variability unrelated to severity (SD 0.5; S7) lowered the false-positive rate of the unadjusted analysis to 31.4% and 27.6%. Removing the severity drift (S8) left it at 36.3%, and time-varying exposure remained more biased than baseline exposure (−0.179 against −0.163). Changing all four together (S9) left the false-positive rate of the unadjusted baseline analysis at 34.9% (time-varying 38.9%, marker-adjusted 8.7%) and that of the randomized-dose analysis at 3.7%, with an SD of 0.243. With a true hazard ratio of 0.84 per doubling in the same setting (S10), the randomized-dose analysis declared a protective effect in 18.2% of trials, against 94.6% for the unadjusted baseline analysis, whose bias (−0.099) inflated its apparent power.
 
 ## Discussion {#article-discussion}
 

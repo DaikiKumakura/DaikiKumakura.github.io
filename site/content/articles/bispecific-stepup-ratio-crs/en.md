@@ -7,7 +7,7 @@ This is an ecological comparison between drugs. Target, disease, tumour burden, 
 Short answers to common questions:
 
 - **Bispecific CRS rates compared:** Any-grade CRS in the US labels ranges from 14–15% for blinatumomab to 76% for talquetamab. Grade ≥3 is generally below 5%.
-- **Teclistamab step-up and CRS:** The label gives 64% (N=448), with grade 3 in 0.2%. First CRS occurred in 37% after step-up dose 1, 32% after step-up dose 2 and 20% after the first treatment dose ([6](#ref-6)).
+- **Teclistamab step-up and CRS:** The label gives 64% (\(N = 448\)), with grade 3 in 0.2%. First CRS occurred in 37% after step-up dose 1, 32% after step-up dose 2 and 20% after the first treatment dose ([6](#ref-6)).
 - **How does step-up dosing reduce CRS risk?** During the first doses, target cells are most abundant and T-cell activation and cytokine release are strongest. The design rationale is that a low starting dose limits the height of the first exposure, while target cells are reduced and the cytokine response weakens before the full dose is reached (see [step-up dosing in the glossary](../glossary/step-up-dosing.html)). A cross-drug comparison cannot demonstrate this mechanism. Within one drug, three-step epcoritamab in follicular lymphoma was reported to cause less CRS than two-step ([12](#ref-12)).
 
 ## What was collected {#methods}

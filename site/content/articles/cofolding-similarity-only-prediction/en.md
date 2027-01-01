@@ -34,11 +34,11 @@ The model is a single-predictor logistic regression in similarity expressed per 
 
 Success rates are 63.5% for AlphaFold3, 56.8% for Chai-1, 55.2% for Protenix and 54.8% for Boltz-1. The share of predictions that are successful and PB-valid is 47.0%, 44.7%, 41.5% and 33.7%, the drop being largest for Boltz-1.
 
-The odds ratio per 10 similarity points is 1.51 to 1.74, so similarity matters strongly for every method (Table 1). Yet the share of the likelihood the regression explains (McFadden's pseudo R²) is only 0.142 to 0.207. The fitted probability of success at similarity 90 is 79.6% to 85.2%, and at similarity 10 it is 6.1% to 17.3%: at neither end is the outcome settled.
+The odds ratio per 10 similarity points is 1.51 to 1.74, so similarity matters strongly for every method (Table 1). Yet the share of the likelihood the regression explains (McFadden's pseudo \(R^{2}\)) is only 0.142 to 0.207. The fitted probability of success at similarity 90 is 79.6% to 85.2%, and at similarity 10 it is 6.1% to 17.3%: at neither end is the outcome settled.
 
-Table 1. Logistic regression on similarity alone (n = 2,364 system ligands)
+Table 1. Logistic regression on similarity alone (\(n = 2{,}364\) system ligands)
 
-| Method | Success rate | Odds ratio per 10 similarity points (95% CI) | Fitted success at similarity 10 (95% CI) | Fitted success at similarity 90 (95% CI) | McFadden R² |
+| Method | Success rate | Odds ratio per 10 similarity points (95% CI) | Fitted success at similarity 10 (95% CI) | Fitted success at similarity 90 (95% CI) | McFadden \(R^{2}\) |
 | --- | --- | --- | --- | --- | --- |
 | AlphaFold3 | 63.5% | 1.51 (1.41–1.64) | 17.3% (12.0–23.1) | 85.2% (81.6–88.2) | 0.142 |
 | Chai-1 | 56.8% | 1.63 (1.52–1.76) | 9.2% (5.9–13.0) | 83.1% (78.9–86.3) | 0.174 |
@@ -49,7 +49,7 @@ Note: Success rate is the share of top-ranked models with r.m.s.d. < 2 Å and LD
 
 ![A, observed success rate per similarity bin with Jeffreys 95% confidence intervals and the fitted logistic curve from similarity alone. B, receiver operating characteristic curves of the cross-validated predicted probabilities. C, mean predicted probability against observed success rate by quintile. AlphaFold3 black circles and solid line, Chai-1 blue squares and dashed line, Protenix orange triangles and dash-dotted line, Boltz-1 green diamonds and dotted line.](shared/cofolding-similarity-only-prediction/figures/figure1.png)
 
-Figure 1. Fit and performance of the similarity-only prediction of success. A, observed success rate per similarity bin (symbols; error bars are Jeffreys 95% confidence intervals) with the fitted logistic curves. B, receiver operating characteristic curves of the probabilities from 5-fold cluster-disjoint cross-validation. C, mean predicted probability and observed success rate by quintile of the cross-validated probability; the grey line is the diagonal. n = 2,364 system ligands.
+Figure 1. Fit and performance of the similarity-only prediction of success. A, observed success rate per similarity bin (symbols; error bars are Jeffreys 95% confidence intervals) with the fitted logistic curves. B, receiver operating characteristic curves of the probabilities from 5-fold cluster-disjoint cross-validation. C, mean predicted probability and observed success rate by quintile of the cross-validated probability; the grey line is the diagonal. \(n = 2{,}364\) system ligands.
 
 ### Discrimination and calibration
 
@@ -57,7 +57,7 @@ Cross-validated AUC is 0.753 to 0.801 (Table 2, Figure 1B). Calibration is good:
 
 The simplest decision rule, calling a prediction successful when similarity is at least 50, gives an accuracy of 68.1% to 72.0% against 54.8% to 63.5% for always answering the majority class, but a specificity of only 44.4% to 48.4%. Many systems above similarity 50 still fail.
 
-Widening the relationship to a 3-knot spline leaves the cross-validated AUC unchanged (the largest difference is for AlphaFold3: 0.759 for the linear logit against 0.753 for the spline), so a linear logit suffices. In the observed bins, however, the lowest similarity bin, 0 to 20 (n = 136), has a higher success rate than the 20 to 40 bin (n = 240) for all four methods (for example 29.4% against 28.8% for AlphaFold3 and 22.1% against 14.6% for Chai-1). The original work notes that the 0 to 20 bin mixes cases with high SuCOS but low pocket coverage with cases of the opposite kind ([1](#ref-1)). From that, I take it that the product form of the metric may be losing information at the low end; that reading is mine, and the original work does not make this assessment.
+Widening the relationship to a 3-knot spline leaves the cross-validated AUC unchanged (the largest difference is for AlphaFold3: 0.759 for the linear logit against 0.753 for the spline), so a linear logit suffices. In the observed bins, however, the lowest similarity bin, 0 to 20 (\(n = 136\)), has a higher success rate than the 20 to 40 bin (\(n = 240\)) for all four methods (for example 29.4% against 28.8% for AlphaFold3 and 22.1% against 14.6% for Chai-1). The original work notes that the 0 to 20 bin mixes cases with high SuCOS but low pocket coverage with cases of the opposite kind ([1](#ref-1)). From that, I take it that the product form of the metric may be losing information at the low end; that reading is mine, and the original work does not make this assessment.
 
 Table 2. Discrimination and calibration
 
@@ -72,7 +72,7 @@ Note: AUC is the area under the receiver operating characteristic curve. Columns
 
 ### Differences between methods concentrate at low similarity
 
-Because the four methods are evaluated on the same 2,364 system ligands, differences in success rate are not explained by differences in what they were asked to predict. The differences concentrate at the low-similarity end. Among the 376 system ligands with similarity below 40, AlphaFold3 succeeds on 29.0% (95% confidence interval 24.6 to 33.7%), against 15.4% (12.1 to 19.3%) for Protenix, 17.3% (13.7 to 21.4%) for Chai-1 and 17.8% (14.2 to 21.9%) for Boltz-1. Among the 674 with similarity of 80 or more the rates converge: 87.7%, 86.5%, 84.9% and 80.6%. The regressions show the same thing, AlphaFold3 having the highest intercept and the smallest slope (Table 1). A likelihood-ratio test rejects a common slope across the four methods (χ² = 19.9, 3 degrees of freedom, p = 0.0002), although that test treats the four predictions of one system ligand as independent and so gives a p value smaller than warranted.
+Because the four methods are evaluated on the same 2,364 system ligands, differences in success rate are not explained by differences in what they were asked to predict. The differences concentrate at the low-similarity end. Among the 376 system ligands with similarity below 40, AlphaFold3 succeeds on 29.0% (95% confidence interval 24.6 to 33.7%), against 15.4% (12.1 to 19.3%) for Protenix, 17.3% (13.7 to 21.4%) for Chai-1 and 17.8% (14.2 to 21.9%) for Boltz-1. Among the 674 with similarity of 80 or more the rates converge: 87.7%, 86.5%, 84.9% and 80.6%. The regressions show the same thing, AlphaFold3 having the highest intercept and the smallest slope (Table 1). A likelihood-ratio test rejects a common slope across the four methods (\(\chi^{2} = 19.9\), 3 degrees of freedom, \(p = 0.0002\)), although that test treats the four predictions of one system ligand as independent and so gives a \(p\) value smaller than warranted.
 
 ### Similarity predicts the outcome better than a method's own confidence
 

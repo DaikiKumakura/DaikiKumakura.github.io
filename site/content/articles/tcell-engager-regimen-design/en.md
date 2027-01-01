@@ -14,8 +14,8 @@ Table 1 summarizes questions and scope.
 
 | Question (QOI) | Metric used here | Scope of the judgment |
 | --- | --- | --- |
-| Is the recalculation of the public model sound? | Cavg, Cmax and Ctrough after the first dose, the first 10 mg dose and at steady state | Implementation consistency and differences from published summaries |
-| What does "efficacy saturates" mean? | Cycle 1 Cavg and the published Emax model | Interpretation and scope of average exposure |
+| Is the recalculation of the public model sound? | \(C_{\mathrm{avg}}\), \(C_{\max}\) and \(C_{\mathrm{trough}}\) after the first dose, the first 10 mg dose and at steady state | Implementation consistency and differences from published summaries |
+| What does "efficacy saturates" mean? | Cycle 1 \(C_{\mathrm{avg}}\) and the published \(E_{\max}\) model | Interpretation and scope of average exposure |
 | How is CRS distributed across doses? | Number of patients with all-grade CRS by observation period | What the summary does and does not show |
 | What changes when the maintenance interval is extended? | Steady-state average, peak and trough; within-patient ratios | PK trade-offs |
 
@@ -31,7 +31,7 @@ Table 2 summarizes sources and type of evidence.
 | --- | --- | --- |
 | FDA multidisciplinary review (2024), Tables 66–67 | Two-compartment PK, IIV, intervals for fixed effects | Published model estimates ([2](#ref-2)) |
 | Original PopPK paper (2025) | 420 patients, 8,509 samples, model and role of covariates | Original analysis of patient data ([3](#ref-3)) |
-| Original exposure–response paper (2025), FDA Table 71 | Efficacy model against Cycle 1 Cavg | Published exposure–response estimates ([2](#ref-2), [4](#ref-4)) |
+| Original exposure–response paper (2025), FDA Table 71 | Efficacy model against Cycle 1 \(C_{\mathrm{avg}}\) | Published exposure–response estimates ([2](#ref-2), [4](#ref-4)) |
 | DeLLphi-301 adverse-event management paper, Figure 2 | CRS counts by period in 133 patients | Published observational summary ([5](#ref-5)) |
 | US label, Section 12.3, Table 17 | Mean concentrations with CV%, dosing conditions | Model-based published summaries ([1](#ref-1)) |
 
@@ -60,14 +60,14 @@ Table 3 summarizes published model parameters.
 | Parameter | Reference value | Published 95% CI |
 | --- | ---: | ---: |
 | CL (L/day) | 0.649 | 0.616–0.682 |
-| Vc (L) | 3.44 | 3.25–3.62 |
-| Q (L/day) | 1.11 | 0.874–1.34 |
-| Vp (L) | 5.06 | 4.40–5.71 |
-| SD of η for CL | 0.437 | 0.364–0.510 |
-| SD of η for Vc | 0.387 | 0.329–0.445 |
-| Correlation of ηCL and ηVc | 0.535 | 0.314–0.755 |
+| \(V_c\) (L) | 3.44 | 3.25–3.62 |
+| \(Q\) (L/day) | 1.11 | 0.874–1.34 |
+| \(V_p\) (L) | 5.06 | 4.40–5.71 |
+| SD of \(\eta\) for CL | 0.437 | 0.364–0.510 |
+| SD of \(\eta\) for \(V_c\) | 0.387 | 0.329–0.445 |
+| Correlation of \(\eta_{\mathrm{CL}}\) and \(\eta_{V_c}\) | 0.535 | 0.314–0.755 |
 
-Source: FDA Tables 66–67 ([2](#ref-2)). The between-subject standard deviations are 0.437 for log CL and 0.387 for log Vc, with a correlation of 0.535. I used them directly as reported in the FDA tables.
+Source: FDA Tables 66–67 ([2](#ref-2)). The between-subject standard deviations are 0.437 for \(\log \mathrm{CL}\) and 0.387 for \(\log V_c\), with a correlation of 0.535. I used them directly as reported in the FDA tables.
 
 \[
 CL_i=0.649\exp(\eta_{CL,i}),\quad
@@ -79,7 +79,7 @@ V_{c,i}=3.44\exp(\eta_{Vc,i}),\quad
 \end{pmatrix}\right).
 \]
 
-Five thousand subjects were generated with the fixed seed `20261005`. All were fixed at the reference covariates (73 kg, White, binding ADA negative), and Q and Vp were fixed. This is not a regeneration of the trial population with the original covariate model for body weight, race and ADA. Residual error is error in observations and was not added to the distribution of latent exposure.
+Five thousand subjects were generated with the fixed seed `20261005`. All were fixed at the reference covariates (73 kg, White, binding ADA negative), and \(Q\) and \(V_p\) were fixed. This is not a regeneration of the trial population with the original covariate model for body weight, race and ADA. Residual error is error in observations and was not added to the distribution of latent exposure.
 
 The comparison was paired: every virtual subject received every regimen. This separates between-subject differences from changes due to the regimen better than comparing two independently generated populations.
 
@@ -99,7 +99,7 @@ Figure 1 shows the initial concentration profiles.
 
 *Figure 1. Initial concentration profiles. The band is the 5th–95th percentile across virtual subjects, not a confidence interval for an estimate.*
 
-Values are in ng/mL. The published value is the label **mean**, the typical value uses η = 0, and the virtual mean is the arithmetic mean of the population fixed at the reference covariates.
+Values are in ng/mL. The published value is the label **mean**, the typical value uses \(\eta = 0\), and the virtual mean is the arithmetic mean of the population fixed at the reference covariates.
 
 Table 4 summarizes comparison with published mean exposure.
 
@@ -107,15 +107,15 @@ Table 4 summarizes comparison with published mean exposure.
 
 | Period | Metric | Published mean | Typical value | Virtual mean |
 | --- | --- | ---: | ---: | ---: |
-| First 1 mg dose, 7 days | Cavg | 106 | 106.6 | 106.8 |
-| Same | Cmax | 314 | 287.6 | 311.6 |
-| Same | Ctrough | 49 | 51.0 | 51.8 |
-| First 10 mg dose, 7 days | Cavg | 1,100 | 1,106.4 | 1,109.4 |
-| Same | Cmax | 3,190 | 2,927.1 | 3,168.0 |
-| Same | Ctrough | 517 | 541.8 | 552.2 |
-| Steady state 10 mg Q2W | Cavg | 1,040 | 1,100.6 | 1,216.3 |
-| Same | Cmax | 3,640 | 3,423.1 | 3,779.0 |
-| Same | Ctrough | 472 | 548.2 | 664.2 |
+| First 1 mg dose, 7 days | \(C_{\mathrm{avg}}\) | 106 | 106.6 | 106.8 |
+| Same | \(C_{\max}\) | 314 | 287.6 | 311.6 |
+| Same | \(C_{\mathrm{trough}}\) | 49 | 51.0 | 51.8 |
+| First 10 mg dose, 7 days | \(C_{\mathrm{avg}}\) | 1,100 | 1,106.4 | 1,109.4 |
+| Same | \(C_{\max}\) | 3,190 | 2,927.1 | 3,168.0 |
+| Same | \(C_{\mathrm{trough}}\) | 517 | 541.8 | 552.2 |
+| Steady state 10 mg Q2W | \(C_{\mathrm{avg}}\) | 1,040 | 1,100.6 | 1,216.3 |
+| Same | \(C_{\max}\) | 3,640 | 3,423.1 | 3,779.0 |
+| Same | \(C_{\mathrm{trough}}\) | 472 | 548.2 | 664.2 |
 
 The virtual mean brings the initial peaks close to the published means. The steady-state trough, however, does not match: it is about 16% higher than the published mean for the typical value and about 41% higher for the virtual mean. Because the covariate distribution of the population and differences in the model and summarization method were not reproduced, not every metric can be said to match.
 
@@ -129,15 +129,15 @@ The published analysis uses the model-estimated Cycle 1 average concentration as
 p(E)=\frac{E_{max}E}{EC_{50}+E},\qquad E=C_{avg,\mathrm{first\ cycle}}.
 \]
 
-The formal estimates were confirmed in the publisher's [Supplementary Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12616239/) ([4](#ref-4)). For ORR, \(E_{max}=0.339\) and \(EC_{50}=57.4\) ng/mL (95% CI 22.5–146); for DCR, \(E_{max}=0.650\) and \(EC_{50}=49.4\) ng/mL (95% CI 20.9–117). No new Emax estimation is attempted without patient-level data.
+The formal estimates were confirmed in the publisher's [Supplementary Table S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12616239/) ([4](#ref-4)). For ORR, \(E_{max}=0.339\) and \(EC_{50}=57.4\) ng/mL (95% CI 22.5–146); for DCR, \(E_{max}=0.650\) and \(EC_{50}=49.4\) ng/mL (95% CI 20.9–117). No new \(E_{\max}\) estimation is attempted without patient-level data.
 
 The comparison is shown in Figure 2.
 
 ![Published Emax models for ORR and DCR. The pale lines are a sensitivity analysis that moves only the endpoints of the published EC50 interval, not a confidence or prediction band.](shared/tcell-engager-regimen-design/figures/04-efficacy.png)
 
-*Figure 2. Published ORR and DCR Emax models. Shading changes only the endpoints of the published EC50 interval; it is not a confidence or prediction band.*
+*Figure 2. Published ORR and DCR \(E_{\max}\) models. Shading changes only the endpoints of the published \(\mathrm{EC}_{50}\) interval; it is not a confidence or prediction band.*
 
-\(E_{90}=9EC_{50}=444.6\) ng/mL is the Cycle 1 Cavg that reaches 90% of the model maximum. It is not the concentration at which DCR reaches 90%; in this model it corresponds to \(0.9\times0.650=58.5\%\). There is also no basis for converting it into a Ctrough threshold for maintenance dosing.
+\(E_{90}=9EC_{50}=444.6\) ng/mL is the Cycle 1 \(C_{\mathrm{avg}}\) that reaches 90% of the model maximum. It is not the concentration at which DCR reaches 90%; in this model it corresponds to \(0.9\times0.650=58.5\%\). There is also no basis for converting it into a \(C_{\mathrm{trough}}\) threshold for maintenance dosing.
 
 The predictions reported in the original paper are shown separately from the recalculated values ([4](#ref-4)).
 
@@ -153,7 +153,7 @@ Table 5 summarizes dose-specific predictions reported by the original model.
 
 These are **predictions of the original model evaluated at the median exposure for each dose**, not observed response rates and not mean response rates in this virtual population. In a nonlinear model, \(p(\operatorname{mean}E)\) and \(\operatorname{mean}p(E)\) generally differ.
 
-The ORR EC50 could not be confirmed from the text extracted from the FDA document, but it was confirmed as 57.4 ng/mL in the publisher's supplementary PDF. This formal estimate was used instead of back-calculating from the three published predictions. The ORR \(E_{90}\) is 516.6 ng/mL. The EC50 intervals of both models are wide, so the approximate saturation point is not treated as a precise threshold.
+The ORR \(\mathrm{EC}_{50}\) could not be confirmed from the text extracted from the FDA document, but it was confirmed as 57.4 ng/mL in the publisher's supplementary PDF. This formal estimate was used instead of back-calculating from the three published predictions. The ORR \(E_{90}\) is 516.6 ng/mL. The \(\mathrm{EC}_{50}\) intervals of both models are wide, so the approximate saturation point is not treated as a precise threshold.
 
 Saturation near 10 mg is consistent with the published interpretation that higher doses add little benefit. It does not, however, demonstrate equivalence of other schedules that produce the same Cycle 1 average exposure. Still less can this concentration or mg dose be transferred directly to another DLL3-targeted drug, which differs in binding, half-life, distribution and mechanism.
 
@@ -185,7 +185,7 @@ The three periods are therefore not tested as three independent groups, and no t
 
 ### Maintenance exposure profiles {#maintenance-the-same-average-exposure-a-different-profile}
 
-The comparator is steady-state 10 mg Q2W. Using the same CL and Vc for each virtual subject, four conditions were compared:
+The comparator is steady-state 10 mg Q2W. Using the same CL and \(V_c\) for each virtual subject, four conditions were compared:
 
 - 10 mg Q3W and 10 mg Q4W: the dose per administration is fixed and the interval is extended.
 - 15 mg Q3W and 20 mg Q4W: the dose per unit time is matched to 10 mg Q2W.
@@ -196,7 +196,7 @@ Table 7 summarizes within-subject maintenance exposure ratios.
 
 <span id="table-7"></span>Table 7. Within-subject maintenance exposure ratios
 
-| Condition | Cavg ratio | Cmax ratio [5–95%] | Ctrough ratio [5–95%] |
+| Condition | \(C_{\mathrm{avg}}\) ratio | \(C_{\max}\) ratio [5–95%] | \(C_{\mathrm{trough}}\) ratio [5–95%] |
 | --- | ---: | ---: | ---: |
 | 10 mg Q2W | 1.000 | 1.000 | 1.000 |
 | 10 mg Q3W | 0.667 | 0.923 [0.857–0.966] | 0.518 [0.434–0.580] |
@@ -216,7 +216,7 @@ This shows that a comparison matched on average exposure narrows the question. A
 
 #### Between-subject variability and estimation uncertainty {#separating-between-subject-variability-from-estimation-uncertainty}
 
-The width in the figure above is IIV based on a fixed Ω, not uncertainty in the parameter estimates. Separately, the ratios were recalculated under 16 conditions combining the endpoints of the published 95% CIs for CL, Vc, Q and Vp. This is a stress test using combinations of endpoints, not a confidence interval reconstructed from the joint distribution of the parameters.
+The width in the figure above is IIV based on a fixed \(\Omega\), not uncertainty in the parameter estimates. Separately, the ratios were recalculated under 16 conditions combining the endpoints of the published 95% CIs for CL, \(V_c\), \(Q\) and \(V_p\). This is a stress test using combinations of endpoints, not a confidence interval reconstructed from the joint distribution of the parameters.
 
 Across the range of the published fixed effects, the direction was maintained: with dose intensity held constant, the average is preserved, the peak rises and the trough falls. Structural uncertainty from assuming a linear two-compartment model, and from omitting time-varying CL or immune responses, is not covered by this sensitivity analysis.
 

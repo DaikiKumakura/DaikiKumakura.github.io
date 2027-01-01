@@ -26,15 +26,15 @@ Here $A_1$ is total central drug amount, free plus complexed; $A_3$ is the subcu
 
 Principal coefficients are:
 
-- CL 0.324 L/day, Vc 4.777 L, Vp 2.83 L, Q 0.225 L/day.
-- F 0.562 and ka 0.287/day.
-- Kd 3.138 nM and baseline sBCMA 6.914 nM.
+- CL 0.324 L/day, \(V_c\) 4.777 L, \(V_p\) 2.83 L, Q 0.225 L/day.
+- F 0.562 and \(k_a\) 0.287/day.
+- \(K_D\) 3.138 nM and baseline sBCMA 6.914 nM.
 
 Covariates follow the published equations:
 
-- Female CL is multiplied by (1−0.492).
-- Vc scales with body weight relative to 71.45 kg to power 1.017.
-- ka scales with age relative to 66 years to power −1.459.
+- Female CL is multiplied by (\(1 - 0.492\)).
+- \(V_c\) scales with body weight relative to 71.45 kg to power 1.017.
+- \(k_a\) scales with age relative to 66 years to power −1.459.
 
 Weight and age were generated from the paper's overall means and standard deviations. Published interindividual CVs, including 100% for CL, were converted to lognormal distributions. sBCMA synthesis $k_{syn}$ was set to give predose steady state.
 
@@ -54,14 +54,14 @@ The regression was estimated under trial conditions including premedication and 
 
 | Endpoint, free elranatamab geometric mean | This implementation | Published | Ratio |
 | --- | --- | --- | --- |
-| Cmax after first full dose, days 8–15 | 4,372 ng/mL | 3,795 ng/mL | 1.15 |
+| \(C_{\max}\) after first full dose, days 8–15 | 4,372 ng/mL | 3,795 ng/mL | 1.15 |
 | Mean concentration over the same interval | 3,570 ng/mL | 3,083 ng/mL | 1.16 |
 | Week-24 mean concentration with weekly dosing, all individuals | 19,380 ng/mL | 32,025 ng/mL | 0.61 |
-| Same endpoint, CL ≤0.3 L/day, 61% of simulated individuals | 31,893 ng/mL | 32,025 ng/mL | 1.00 |
+| Same endpoint, \(\mathrm{CL} \le 0.3\) L/day, 61% of simulated individuals | 31,893 ng/mL | 32,025 ng/mL | 1.00 |
 
 Early exposure was approximately 15% high. The week-24 difference may reflect earlier dropout among nonresponders. The description of [original Supplementary Figure S2](https://doi.org/10.1007/s40262-026-01663-z) excludes simulated individuals with CL above 0.3 L/day after approximately day 84. Applying the same condition brought the results into agreement, but the large excluded fraction limits this to a consistency check.
 
-An initial two-compartment calculation ignoring sBCMA binding gave first-full-dose Cmax 1.88 times the paper's value and was unsuitable. sBCMA binding matters particularly during low-dose exposure.
+An initial two-compartment calculation ignoring sBCMA binding gave first-full-dose \(C_{\max}\) 1.88 times the paper's value and was unsuitable. sBCMA binding matters particularly during low-dose exposure.
 
 At the approved 12 mg starting dose, day-4 concentration had geometric mean 240 ng/mL and 5th–95th percentiles 61–741. Original regression coefficients predicted 51% first-dose CRS, above the observed 43%, whose 95% interval was 36–50%. Main comparisons therefore shift the logistic intercept by −0.37 to match that observation. This shift also absorbs the approximately 15% overprediction of early exposure. Uncertainty calculations include uncertainty in the observed event rate.
 

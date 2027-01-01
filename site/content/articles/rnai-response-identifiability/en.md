@@ -4,7 +4,7 @@ The DeepRNAi developers describe prediction of direct expression changes from RN
 
 Let $Y$ be the base-2 log fold change. For illustration, suppose a direct contribution $D$ and a downstream contribution $S$ add as $Y=D+S$. An observation of $Y=-1$ means the final expression is half the baseline. The following three explanations give the same observation.
 
-| Direct | Downstream | Observed log2 fold change | Observed fold change |
+| Direct | Downstream | Observed \(\log_2\) fold change | Observed fold change |
 | ---: | ---: | ---: | ---: |
 | −1 | 0 | −1 | 1/2 |
 | 0 | −1 | −1 | 1/2 |

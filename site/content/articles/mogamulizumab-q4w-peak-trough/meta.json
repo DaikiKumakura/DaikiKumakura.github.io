@@ -22,6 +22,10 @@
   "publish_at": "2027-01-27T09:00:00+09:00",
   "draft": false,
   "reviewed": {
-    "en": "519acb89ae90b5aa3defcac6f3216e6e05053c775d020107fa7dd8542315c22f"
+    "en": "ab10a70a40aa193eadca6122b0be6c25883fabe48c98288bb804e419fcf7abfe"
+  },
+  "tex": {
+    "Cmax": "C_{\\max}",
+    "Cmin": "C_{\\min}"
   }
 }

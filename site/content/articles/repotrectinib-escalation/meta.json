@@ -25,7 +25,7 @@
     "summary": "An independent Python implementation of published structural equations compares 7-, 14- and 21-day lead-ins. Conditional paired simulations and sensitivity analyses separate cumulative exposure, peak-window effects and late troughs. No patient refitting, NONMEM equivalence or efficacy/safety prediction is claimed."
   },
   "reviewed": {
-    "en": "cf2b0248fb87e5b89b4c0628082091d06dd9d0d32d09e17f7157930e73c7f9c6"
+    "en": "f8b93727e007f335bf354e11b453915777936faa6b70c514f7f1ad5a49d67570"
   },
   "updated": "2026-10-28"
 }

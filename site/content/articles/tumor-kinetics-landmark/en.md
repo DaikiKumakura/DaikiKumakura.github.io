@@ -10,7 +10,7 @@ The context of use is a research decision: whether early tumor assessment needs 
 
 ## Methods {#data-and-what-they-allow}
 
-The `colorectal` and `colorectalLongi` datasets in CRAN frailtypack 3.8.1 contain a random subset of 150 participants from the FFCD 2000–05 trial of sequential versus combination chemotherapy for metastatic colorectal cancer: 906 tumor measurements, 121 deaths ([1](#ref-1), [2](#ref-2), [3](#ref-3)). Tumor size is the sum of lesion diameters after a Box–Cox transform (λ = 0.3); 34 measurements sit at a censoring floor. One participant has a measurement recorded after death and was excluded, as in the [earlier landmark analysis](tumor-dynamics-survival.html) of the same data ([4](#ref-4)).
+The `colorectal` and `colorectalLongi` datasets in CRAN frailtypack 3.8.1 contain a random subset of 150 participants from the FFCD 2000–05 trial of sequential versus combination chemotherapy for metastatic colorectal cancer: 906 tumor measurements, 121 deaths ([1](#ref-1), [2](#ref-2), [3](#ref-3)). Tumor size is the sum of lesion diameters after a Box–Cox transform (\(\lambda = 0.3\)); 34 measurements sit at a censoring floor. One participant has a measurement recorded after death and was excluded, as in the [earlier landmark analysis](tumor-dynamics-survival.html) of the same data ([4](#ref-4)).
 
 [That earlier analysis](tumor-dynamics-survival.html) compared clinical factors with the observed early change at 16 weeks and noted that sparse sampling did not justify individual growth modeling. The measurement counts show where that limitation applies:
 
@@ -40,7 +40,7 @@ P and K each add two terms to C, so the comparison concerns the information in t
 
 The kinetic model is a linear mixed-effects model on the transformed scale with a random intercept and slope (`nlme`, restricted maximum likelihood estimation, REML) ([6](#ref-6)), fitted only to measurements up to the landmark. Population parameters are estimated in the training fold; each held-out patient's individual effects are best linear unbiased predictions computed with those fixed parameters. No measurement after the landmark enters any predictor. A quadratic time term was added only if, by a pre-specified rule, it was both statistically supported and reduced next-measurement error by at least 5%. That rule was met at 24 and 32 weeks, so the quadratic model is reported as an additional comparison. Mechanistic TGI models (Claret- or Stein-type) were not fitted: they need sizes on the original scale, and the floor values and point counts make back-transformed fits unstable.
 
-Validation repeated a death-stratified five-fold split ten times with a fixed seed, averaged each patient's held-out predictions, and formed paired bootstrap intervals over patients. These intervals are conditional on the fitted models and do not include refitting uncertainty. The 16-week clinical and one-point C-indices (0.532 and 0.581) reproduce the earlier analysis exactly, and an independent re-implementation of all primary metrics agreed to within 5 × 10⁻⁹.
+Validation repeated a death-stratified five-fold split ten times with a fixed seed, averaged each patient's held-out predictions, and formed paired bootstrap intervals over patients. These intervals are conditional on the fitted models and do not include refitting uncertainty. The 16-week clinical and one-point C-indices (0.532 and 0.581) reproduce the earlier analysis exactly, and an independent re-implementation of all primary metrics agreed to within \(5 \times 10^{-9}\).
 
 ## Results {#survival-no-added-discrimination}
 
@@ -56,7 +56,7 @@ Table 2 presents the comparison.
 
 <span id="table-2"></span>Table 2. Held-out C-index differences and conditional 95% intervals
 
-| Landmark | One-point vs clinical (P − C) | Linear kinetic vs one-point (K − P) | Quadratic kinetic vs one-point |
+| Landmark | One-point vs clinical (\(P - C\)) | Linear kinetic vs one-point (\(K - P\)) | Quadratic kinetic vs one-point |
 | --- | --- | --- | --- |
 | 16 weeks | +0.049 (−0.006 to +0.105) | +0.004 (−0.018 to +0.028) | — |
 | 24 weeks | +0.036 (−0.026 to +0.100) | +0.007 (−0.022 to +0.037) | +0.001 (−0.036 to +0.037) |

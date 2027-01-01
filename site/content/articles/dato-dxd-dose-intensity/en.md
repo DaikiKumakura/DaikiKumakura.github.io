@@ -44,7 +44,7 @@ DXd here means **unconjugated DXd**, not drug unbound to plasma proteins. Plasma
 
 ### Units and parameters {#_3}
 
-The paper's summary gives DXd clearance as 2.66 L/day, whereas [Table 2, Equation 14 and supplementary code](https://doi.org/10.1002/psp4.70118) use **2.66 L/h**. The code divides only ADC CL, Q and Vmax by 24, without dividing DXd CL. That combination was retained.
+The paper's summary gives DXd clearance as 2.66 L/day, whereas [Table 2, Equation 14 and supplementary code](https://doi.org/10.1002/psp4.70118) use **2.66 L/h**. The code divides only ADC CL, \(Q\) and \(V_{\max}\) by 24, without dividing DXd CL. That combination was retained.
 
 Time is in hours, amounts in µg and volumes in L. Concentrations in µg/L numerically equal ng/mL; ADC figures/tables convert to µg/mL.
 
@@ -54,20 +54,20 @@ Time is in hours, amounts in µg and volumes in L. Concentrations in µg/L numer
 | --- | ---: | --- |
 | ADC linear CL | 0.386 / 24 | L/h |
 | ADC central and peripheral volumes | 3.06, 2.88 | L |
-| ADC Q | 0.422 / 24 | L/h |
-| Nonlinear elimination Vmax | 8,410 / 24 | µg/h |
-| Km | 4,490 | ng/mL |
+| ADC \(Q\) | 0.422 / 24 | L/h |
+| Nonlinear elimination \(V_{\max}\) | 8,410 / 24 | µg/h |
+| \(K_m\) | 4,490 | ng/mL |
 | DXd CL | 2.66 | L/h |
 | DXd volume | 25.1 | L |
 | Formation factor from dose 2 onward | 0.696 | Dimensionless |
-| Formation-factor decay β | 0.259 | h⁻¹, supplementary-code time scale |
-| α and initial payload:intact ratio | 0.25, 4 | Dimensionless |
+| Formation-factor decay \(\beta\) | 0.259 | h⁻¹, supplementary-code time scale |
+| \(\alpha\) and initial payload:intact ratio | 0.25, 4 | Dimensionless |
 
-Reference covariates are 66 kg, male, age 62, albumin 38 g/L, summed tumor diameter 66 mm, AST 22 U/L, total bilirubin 0.4 mg/dL and US region. Random effects η are zero. This is not the trial population's mean curve. Weight is below 90 kg, so the clinical 540 mg cap does not operate in the main calculation.
+Reference covariates are 66 kg, male, age 62, albumin 38 g/L, summed tumor diameter 66 mm, AST 22 U/L, total bilirubin 0.4 mg/dL and US region. Random effects \(\eta\) are zero. This is not the trial population's mean curve. Weight is below 90 kg, so the clinical 540 mg cap does not operate in the main calculation.
 
 ### Connecting intact ADC and DXd {#adcdxd}
 
-Let A₁ and A₂ be central/peripheral ADC amounts and A₃ DXd amount.
+Let \(A_{1}\) and \(A_{2}\) be central/peripheral ADC amounts and \(A_{3}\) DXd amount.
 
 \[
 C_1=A_1/V_c,\quad C_2=A_2/V_p,\quad C_3=A_3/V_{DXd}
@@ -115,7 +115,7 @@ The two exposure systems therefore need not move in the same direction. Covariat
 | 4 mg/kg every 14 days | 6 | 24 mg/kg |
 | 2 mg/kg every 7 days | 12 | 24 mg/kg |
 
-The next dose at day 84 is excluded; evaluation ends immediately before it. Every schedule delivers 1,584 mg at 66 kg. Comparisons use AUC₀–₈₄, mean and peak over days 42–84, and day-84 predose concentration. Days 42–84 are a late window, without proof of exact steady state.
+The next dose at day 84 is excluded; evaluation ends immediately before it. Every schedule delivers 1,584 mg at 66 kg. Comparisons use \(\mathrm{AUC}_{0\text{–}84}\), mean and peak over days 42–84, and day-84 predose concentration. Days 42–84 are a late window, without proof of exact steady state.
 
 AUC over 14 days is not directly compared with AUC over 21 days. Means divide AUC by the same specified window length.
 
@@ -135,7 +135,7 @@ Ratios use identical reference covariates. They are neither population-mean rati
 
 **Table 6. Cumulative AUC ratios through day 84**
 
-| Schedule | ADC AUC₀–₈₄ ratio | DXd AUC₀–₈₄ ratio |
+| Schedule | ADC \(\mathrm{AUC}_{0\text{–}84}\) ratio | DXd \(\mathrm{AUC}_{0\text{–}84}\) ratio |
 | --- | ---: | ---: |
 | 6 mg/kg q21d | 1.000 | 1.000 |
 | 4 mg/kg q14d | 0.950 | 0.955 |
@@ -168,9 +168,9 @@ This is a mass-accounting identity within the model, not a new biological hypoth
 
 **Figure 2. ADC AUC accounting.** Differences are decomposed into nonlinear elimination and mass remaining at day 84.
 
-**Table 7. Components of ADC AUC₀–₈₄ differences**
+**Table 7. Components of ADC \(\mathrm{AUC}_{0\text{–}84}\) differences**
 
-| Schedule | ADC AUC₀–₈₄ difference | Nonlinear-elimination component | Remaining-mass component |
+| Schedule | ADC \(\mathrm{AUC}_{0\text{–}84}\) difference | Nonlinear-elimination component | Remaining-mass component |
 | --- | ---: | ---: | ---: |
 | 6 mg/kg q21d | 0.0 | -0.0 | -0.0 |
 | 4 mg/kg q14d | -126.3 | -53.8 | -72.5 |
@@ -178,7 +178,7 @@ This is a mass-accounting identity within the model, not a new biological hypoth
 
 Units are µg·day/mL relative to reference. Components sum to the AUC difference. Ignoring remaining mass would incorrectly attribute all finite-period differences to elimination pathways.
 
-These are integrals through day 84, not AUC∞ including every post-final-dose contribution. In a linear-elimination control, adding the future AUC associated with remaining mass recovers total dose/CL for all schedules.
+These are integrals through day 84, not \(\mathrm{AUC}_{\infty}\) including every post-final-dose contribution. In a linear-elimination control, adding the future AUC associated with remaining mass recovers total dose/CL for all schedules.
 
 ### Formation clocks for overlapping ADC doses {#adc}
 
@@ -217,9 +217,9 @@ Means stay near reference, while peak reductions change. Remaining-dose treatmen
 
 | Check | Result |
 | --- | --- |
-| Solve equivalent hour/day equations | Maximum metric relative difference 6.3e-11 |
-| Change integration precision and maximum step | Maximum metric relative difference 2.3e-10 |
-| ADC and payload mass accounting | Maximum relative difference 3e-15 |
+| Solve equivalent hour/day equations | Maximum metric relative difference \(6.3 \times 10^{-11}\) |
+| Change integration precision and maximum step | Maximum metric relative difference \(2.3 \times 10^{-10}\) |
+| ADC and payload mass accounting | Maximum relative difference \(3 \times 10^{-15}\) |
 | Four weight/albumin-endpoint conditions in [original Figure 4](https://doi.org/10.1002/psp4.70118) | Maximum relative-effect discrepancies: ADC 0.51%, DXd 3.23% |
 
 Original Figure 4 shows median predictions from parameters sampled using fixed-effect covariance, not exactly the same target as one fixed-effect calculation. Agreement checks implementation against published model results, rather than external validation with patient concentrations.
@@ -237,7 +237,7 @@ Uncertainty from alternative extrapolation rules is absent from these ranges. Ni
 
 ## Discussion {#2026er}
 
-The 2026 NSCLC analysis uses first-cycle AUC for OS, cycle-specific AUCτ for PFS and Cav for ORR. Safety endpoints variously use ADC AUC₁, ADC Cav or DXd Cav ([2](#ref-2)).
+The 2026 NSCLC analysis uses first-cycle AUC for OS, cycle-specific \(\mathrm{AUC}_{\tau}\) for PFS and Cav for ORR. Safety endpoints variously use ADC \(\mathrm{AUC}_{1}\), ADC Cav or DXd Cav ([2](#ref-2)).
 
 The days 42–84 mean differs from average exposure through the event's cycle. Changing interval also changes cycle length. Inserting AUCs covering different durations directly into E–R equations can mistake duration for exposure effects.
 

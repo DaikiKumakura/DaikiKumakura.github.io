@@ -44,7 +44,7 @@ $f_{\mathrm{age}}>1$ なら、その年齢の小児は体重の 0.75 乗から�
 
 表 1. 年齢群ごとの AUC の比と、体重換算で説明できない $CL/F$ の係数
 
-| Age group | Median weight (kg) | BSA (m²) | Dose (mg twice daily) | AUC ratio, allometry only | AUC ratio, EU SmPC Table 8 | Implied CL/F factor |
+| Age group | Median weight (kg) | BSA (m²) | Dose (mg twice daily) | AUC ratio, allometry only | AUC ratio, EU SmPC Table 8 | Implied \(\mathrm{CL}/F\) factor |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 to <3 months | 5.1 | 0.28 | 28 | 2.03 | 4.5 | 0.45 |
 | 3 to <6 months | 6.7 | 0.34 | 34 | 1.99 | 3.2 | 0.62 |

@@ -25,7 +25,7 @@
     "summary": "Three equal-dose weekly schedules are compared with an independent implementation of published PK equations. Weekly AUC is nearly unchanged, while minima and cutoff-dependent low-concentration times differ. Conditional sensitivity simulations do not establish clinical equivalence or predict efficacy, toxicity, or recovery."
   },
   "reviewed": {
-    "en": "82195d1f9ad362eb5d6210e9d0d25caa003021fd77a4bd34e1a1d50150ef4c40"
+    "en": "fc622a86f3ffc939977e792edee78b52ba15b567ed9bacb48561a249d1b5a60f"
   },
   "updated": "2026-10-28"
 }

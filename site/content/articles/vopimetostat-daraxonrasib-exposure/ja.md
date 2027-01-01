@@ -12,19 +12,19 @@ COU（Context of Use）は、公開資料に基づいてPK比較の仮説と次�
 
 ## 4,106という数値の定義を確認する {#4106}
 
-2026年6月8日の公開資料では、Vopimetostat 200 mg＋Daraxonrasib 100 mg、いずれもQDのdose level 1について、Daraxonrasib AUC 4,106 ng·h/mL、n=13、CV 40.5%が示されている。見出しは膵癌と肺癌を含む集団であり、Vopimetostat 250 mg側の別PK集計ではない。[同資料のスライド13、19、20](https://www.sec.gov/Archives/edgar/data/1819133/000119312526260679/d158334dex992.htm)
+2026年6月8日の公開資料では、Vopimetostat 200 mg＋Daraxonrasib 100 mg、いずれもQDのdose level 1について、Daraxonrasib AUC 4,106 ng·h/mL、\(n = 13\)、CV 40.5%が示されている。見出しは膵癌と肺癌を含む集団であり、Vopimetostat 250 mg側の別PK集計ではない。[同資料のスライド13、19、20](https://www.sec.gov/Archives/edgar/data/1819133/000119312526260679/d158334dex992.htm)
 
 表1．公表された併用PKの定義と未確認事項。
 
 | Item | Publicly established | Unconfirmed |
 | --- | --- | --- |
 | Combination | Vopimetostat 200 mg + daraxonrasib 100 mg QD | Separate AUC at 250 mg |
-| PK summary | AUC 4,106, n=13, CV40.5% | Arithmetic/geometric mean and CV definition |
+| PK summary | AUC 4,106, \(n = 13\), CV40.5% | Arithmetic/geometric mean and CV definition |
 | Measurement | Data extracted 2026-05-28 | AUC interval, sampling day, steady-state definition, whole blood/plasma or other matrix |
 | Population | Pancreatic and lung cancer in the relevant section | Composition and individual covariates of 13 PK participants |
 | Monotherapy comparison | Described as comparable to 300 mg alone | Individual comparison with a matched control group |
 
-Daraxonrasibの米国添付文書には、幾何平均Cmax 365 ng/mL、AUC 3,760 ng·h/mLとある。ただし、その段落ではAUCの積分区間や正確な測定時点が明記されていない。したがって、4,106/3,760を確定した曝露比として、さらに用量補正してDDI倍率とすることは避けた。[US prescribing information 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf) ([2](#ref-2))
+Daraxonrasibの米国添付文書には、幾何平均\(C_{\max}\) 365 ng/mL、AUC 3,760 ng·h/mLとある。ただし、その段落ではAUCの積分区間や正確な測定時点が明記されていない。したがって、4,106/3,760を確定した曝露比として、さらに用量補正してDDI倍率とすることは避けた。[US prescribing information 12.3](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000Lbl.pdf) ([2](#ref-2))
 
 2026年10月23日朝（JST）の確認時点では、同日米国東部時間7:30の説明会と10月25日のESMO発表が予告されている。以下はそれらの未発表結果を含めない、日付を固定した解析である。[10/16 presentation announcement](https://tangotx.gcs-web.com/news-releases/news-release-details/tango-therapeutics-present-updated-vopimetostat-rason) ([3](#ref-3))
 
@@ -41,7 +41,7 @@ GM=\frac{AM}{\sqrt{1+CV^2}}
 
 として幾何平均に変換した。算術平均という仮定では、GMは3,805.7 ng·h/mLになる。これは元データから平均の種類を特定した結果ではなく、未報告の定義を変えた感度解析である。
 
-比較用にはFDA審査資料のヒトPopPK係数を再利用した。参照個体は65歳、70 kg、総ビリルビン8 µmol/L、既治療の膵癌で、CL/Fは53.8 L/h、定常相対Fは1−0.357=0.643とする。[FDA審査資料の表59（PDFの242ページ）](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf) ([4](#ref-4))
+比較用にはFDA審査資料のヒトPopPK係数を再利用した。参照個体は65歳、70 kg、総ビリルビン8 µmol/L、既治療の膵癌で、\(\mathrm{CL}/F\)は53.8 L/h、定常相対\(F\)は\(1 - 0.357 = 0.643\)とする。[FDA審査資料の表59（PDFの242ページ）](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf) ([4](#ref-4))
 
 このモデルの100 mg QDの参照定常AUCは、
 
@@ -55,7 +55,7 @@ AUC_{100,ss}=\frac{1000\times100\times0.643}{53.8}
 K=\frac{GM_{combo}}{AUC_{100,ss}}
 \]
 
-と定義した。ここでは、併用AUCもモデルと同じ全血中の同一測定対象の曝露だと仮定するが、スライドからその点も確認できない。Kには集団差、測定対象・条件差、未確認の定義差も入り得るため、臨床DDIの推定値とは呼ばない。
+と定義した。ここでは、併用AUCもモデルと同じ全血中の同一測定対象の曝露だと仮定するが、スライドからその点も確認できない。\(K\)には集団差、測定対象・条件差、未確認の定義差も入り得るため、臨床DDIの推定値とは呼ばない。
 
 表2．集計方法による条件付き曝露スケール。
 
@@ -70,7 +70,7 @@ K=\frac{GM_{combo}}{AUC_{100,ss}}
 
 ![集計方法を変えた場合の条件付きスケール。比較可能な定常24時間AUCを仮定する。](shared/vopimetostat-daraxonrasib-exposure/figures/conditional-scale.png)
 
-図1：点は条件付きK、線は上記の近似的な位置の感度範囲。定義が未確認という問題まで含めた区間ではなく、同等性試験でもない。
+図1：点は条件付き\(K\)、線は上記の近似的な位置の感度範囲。定義が未確認という問題まで含めた区間ではなく、同等性試験でもない。
 
 ## 同じAUCに合う二つのモデル {#auc}
 
@@ -85,28 +85,28 @@ K=\frac{GM_{combo}}{AUC_{100,ss}}
 C(t)=1000A_c/V_c.
 \]
 
-時間h、量mg、濃度ng/mL。濃度は全血中であり、血漿・非結合・腫瘍内濃度へ読み替えない。見かけのPK係数に対し、定常相対Fを入力へ1回だけ適用した。
+時間h、量mg、濃度ng/mL。濃度は全血中であり、血漿・非結合・腫瘍内濃度へ読み替えない。見かけのPK係数に対し、定常相対\(F\)を入力へ1回だけ適用した。
 
 表3．再利用したPK係数と仮想個体の設定。
 
 | Parameter or setting | Value or treatment |
 | --- | --- |
-| CL/F, Vc/F, Q/F, Vp/F | 53.8 L/h, 516 L, 26.1 L/h, 255 L |
-| ka, Tlag | 0.735 /h, 0.305 h |
-| ka effect at ≤160 mg | 2.49-fold from the published categorical equation; no-effect scenario also calculated |
-| η variances, CL, Vc, ka | 0.139, 0.168, 0.847 |
-| CL–Vc η covariance | 0.0949; others assumed 0 |
+| \(\mathrm{CL}/F\), \(V_c/F\), \(Q/F\), \(V_p/F\) | 53.8 L/h, 516 L, 26.1 L/h, 255 L |
+| \(k_a\), Tlag | 0.735 /h, 0.305 h |
+| \(k_a\) effect at ≤160 mg | 2.49-fold from the published categorical equation; no-effect scenario also calculated |
+| \(\eta\) variances, CL, \(V_c\), \(k_a\) | 0.139, 0.168, 0.847 |
+| CL–Vc \(\eta\) covariance | 0.0949; others assumed 0 |
 | Draws and seed | 4,096 paired draws, 20261023 |
 | Covariates and error | Fixed reference covariates, no residual error |
 
-出典は同Table 59。相対Fの初期時間関数が完全には確認できないため、今回は定常状態のみを比較する。個体別係数は\(\theta_i=\theta\exp(\eta_i)\)、ηは上記の共分散を持つ正規分布とし、同じηを全条件に与えた。これは実際の併用集団を復元したものではない。
+出典は同Table 59。相対\(F\)の初期時間関数が完全には確認できないため、今回は定常状態のみを比較する。個体別係数は\(\theta_i=\theta\exp(\eta_i)\)、\(\eta\)は上記の共分散を持つ正規分布とし、同じ\(\eta\)を全条件に与えた。これは実際の併用集団を復元したものではない。
 
 二つの構造シナリオを置く。
 
-1. **入力スケール型**：投与後の相対入力をK倍し、消失・分布係数は変えない。
-2. **CLスケール型**：CL/FをKで割り、入力・分布係数は変えない。
+1. **入力スケール型**：投与後の相対入力を\(K\)倍し、消失・分布係数は変えない。
+2. **CLスケール型**：\(\mathrm{CL}/F\)を\(K\)で割り、入力・分布係数は変えない。
 
-どちらでもAUCはK倍になる。しかし後者では消失の時間スケールも変わる。AUC一つからこの二つは区別できない。これは実際のF上昇やCYP阻害を同定したモデルではなく、**AUCだけでは決まらない波形を調べるための仮想構造**である。相対入力の倍率は絶対Fではない。
+どちらでもAUCは\(K\)倍になる。しかし後者では消失の時間スケールも変わる。AUC一つからこの二つは区別できない。これは実際の\(F\)上昇やCYP阻害を同定したモデルではなく、**AUCだけでは決まらない波形を調べるための仮想構造**である。相対入力の倍率は絶対\(F\)ではない。
 
 Vopimetostatの非臨床公開資料は、治療濃度でのCYP・輸送体DDIリスクを低いと予測している。これも臨床DDIがない証明ではないが、今回のAUCから「強いCYP3A阻害」と断定する根拠にもならない。[TNG462 nonclinical materials, PDF p. 15](https://www.tangotx.com/wp-content/uploads/TNG462-First-time-disclosure-ACS-August-2023.pdf) ([5](#ref-5))
 
@@ -116,20 +116,20 @@ Vopimetostatの非臨床公開資料は、治療濃度でのCYP・輸送体DDI�
 
 表4．同じAUCスケールを持つ構造シナリオの曝露比。
 
-| Combination daraxonrasib | AUC24 ratio | Input-scale Cmax ratio | CL-scale Cmax ratio | Input-scale minimum ratio | CL-scale minimum ratio |
+| Combination daraxonrasib | \(\mathrm{AUC}_{24}\) ratio | Input-scale \(C_{\max}\) ratio | CL-scale \(C_{\max}\) ratio | Input-scale minimum ratio | CL-scale minimum ratio |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 50 mg QD | 0.573 | 0.668 | 0.397 | 0.545 | 1.07 |
 | 75 mg QD | 0.859 | 1.00 | 0.596 | 0.818 | 1.61 |
 | 100 mg QD | 1.15 | 1.34 | 0.794 | 1.09 | 2.14 |
 | 150 mg QD | 1.72 | 2.00 | 1.19 | 1.64 | 3.22 |
 
-表は個体内比の中央値。AUC比に個体差がないのは、全個体に同じKを使い、線形収支で比を取るためである。臨床予測が精密だからではない。最低濃度は24時間内の最小値で、ラグがあるため服薬直前とは限らない。
+表は個体内比の中央値。AUC比に個体差がないのは、全個体に同じ\(K\)を使い、線形収支で比を取るためである。臨床予測が精密だからではない。最低濃度は24時間内の最小値で、ラグがあるため服薬直前とは限らない。
 
-100 mgのAUC比はどちらも1.15だが、Cmax比の中央値は入力型1.34に対しCL型0.794、最低濃度比は1.09に対し2.14となった。入力型のCmax比の5–95パーセンタイルは1.21–1.50、CL型では0.616–1.03である。**AUCを等しくしても、ピーク濃度や最低濃度までそろうとは限らない。**
+100 mgのAUC比はどちらも1.15だが、\(C_{\max}\)比の中央値は入力型1.34に対しCL型0.794、最低濃度比は1.09に対し2.14となった。入力型の\(C_{\max}\)比の5–95パーセンタイルは1.21–1.50、CL型では0.616–1.03である。**AUCを等しくしても、ピーク濃度や最低濃度までそろうとは限らない。**
 
 ![二つの構造シナリオによる、単剤300 mgに対する個体内曝露比。](shared/vopimetostat-daraxonrasib-exposure/figures/paired-exposure.png)
 
-図2：点は中央値、線は条件付き個体差の5–95パーセンタイル。Kの位置の不確実性や、平均の種類の違いはこの線に混ぜていない。両モデルは可能性の例であり、真の波形を挟む上下限でもない。
+図2：点は中央値、線は条件付き個体差の5–95パーセンタイル。\(K\)の位置の不確実性や、平均の種類の違いはこの線に混ぜていない。両モデルは可能性の例であり、真の波形を挟む上下限でもない。
 
 ## 集団の端を見ると候補の違いが見える {#_3}
 
@@ -148,7 +148,7 @@ Vopimetostatの非臨床公開資料は、治療濃度でのCYP・輸送体DDI�
 
 ![同じAUCの二つの濃度波形と、単剤参照分布の端を超える割合。](shared/vopimetostat-daraxonrasib-exposure/figures/shape-and-tails.png)
 
-図3：左は参照共変量、η=0の定常波形。同じAUCなのは100 mg併用の二つのモデル同士であり、単剤300 mg参照のAUCとは異なる。右は平均の種類を変えたAUC分布の比較で、治療域や有害事象発生率を示す図ではない。
+図3：左は参照共変量、\(\eta = 0\)の定常波形。同じAUCなのは100 mg併用の二つのモデル同士であり、単剤300 mg参照のAUCとは異なる。右は平均の種類を変えたAUC分布の比較で、治療域や有害事象発生率を示す図ではない。
 
 この仮定の下では、50 mgは参照より低いAUC側へ多く移り、150 mgは高い側へ多く移る。75 mgと100 mgは、その間を検討する候補になる。ただし、これは安全性・有効性を最適化した用量選択ではない。
 
@@ -159,17 +159,17 @@ Vopimetostatの非臨床公開資料は、治療濃度でのCYP・輸送体DDI�
 | Uncertainty | Calculation | Constraint |
 | --- | --- | --- |
 | Mean/CV definitions | Separate GM/GCV and AM/CV scenarios | Source definitions remain unconfirmed |
-| Small-sample location | Approximate ranges from n=13 | Individual data, missingness and selection unknown |
-| Individual variability | Paired published η distribution | No combination covariate distribution or individual K variation |
+| Small-sample location | Approximate ranges from \(n = 13\) | Individual data, missingness and selection unknown |
+| Individual variability | Paired published \(\eta\) distribution | No combination covariate distribution or individual K variation |
 | Structural profiles | Input versus CL scaling | Does not cover every possible structure |
-| Low-dose absorption | With and without ka effect | Transferability to combination unknown |
+| Low-dose absorption | With and without \(k_a\) effect | Transferability to combination unknown |
 | Dose–AUC relationship | At 100 mg, anchored exponents 0.8, 1 and 1.2 | Not measured combination exponents |
 
-中心シナリオではKを50–150 mgで一定にした。特に50 mgは添付文書が近似的な用量比例性を記す80–300 mgの範囲外である。用量指数の感度は、その外挿を検証済みにするものではない。
+中心シナリオでは\(K\)を50–150 mgで一定にした。特に50 mgは添付文書が近似的な用量比例性を記す80–300 mgの範囲外である。用量指数の感度は、その外挿を検証済みにするものではない。
 
-集計位置の近似範囲を使うだけでも、GM仮定の75 mgのAUC比は0.679–1.087となる。この幅を考えると、中心値から得た87.3 mgを精密な用量推定値として扱うことはできない。また、入力型100 mgで低用量ka効果を外すと、Cmax比の中央値は1.34から1.15へ変わる。AUCだけでなく吸収構造の仮定も波形比較に影響する。
+集計位置の近似範囲を使うだけでも、GM仮定の75 mgのAUC比は0.679–1.087となる。この幅を考えると、中心値から得た87.3 mgを精密な用量推定値として扱うことはできない。また、入力型100 mgで低用量\(k_a\)効果を外すと、\(C_{\max}\)比の中央値は1.34から1.15へ変わる。AUCだけでなく吸収構造の仮定も波形比較に影響する。
 
-公表係数を再構成した単剤300 mgの参照Cmaxは296.7 ng/mLで、ラベルの幾何平均365 ng/mLより低い。集団や集計時点も一致していないため、今回の波形を絶対濃度の検証済み予測とはしない。Kの仮定範囲や個体差を増やしても、未確認のAUC定義や構造の問題は解消されない。
+公表係数を再構成した単剤300 mgの参照\(C_{\max}\)は296.7 ng/mLで、ラベルの幾何平均365 ng/mLより低い。集団や集計時点も一致していないため、今回の波形を絶対濃度の検証済み予測とはしない。\(K\)の仮定範囲や個体差を増やしても、未確認のAUC定義や構造の問題は解消されない。
 
 単回応答は独立のODE解、AUCは数値積分、参照分布の端は対数正規分布の解析解、極値は細かい時間格子と照合した。これは実装検証であり、併用患者での予測検証ではない。
 

@@ -21,7 +21,7 @@ Table 1. The numbers dealt with in this note and their denominators (as printed 
 
 ### The same "86.3" is two different quantities
 
-The value 86.3 appears twice in the preprint. One is the full-process score over ten analysis workflows (VariantAgent 86.3, Claude Code 70.4, Biomni 65.7); the other is the accuracy on 313 published genetic-reasoning questions (270 correct, 86.3%) ([1](#ref-1)). The former applies a rubric of eight dimensions scored 0–100, applied by a large language model (Codex with GPT-5.5), and agreement was checked with three blinded experts who scored five tasks (intraclass correlation coefficient, ICC = 0.91). The latter is the proportion of answers that GPT-5.5 judged correct against reference answers. The preprint itself says these are separate benchmarks that cannot be compared directly. The identical value is a coincidence.
+The value 86.3 appears twice in the preprint. One is the full-process score over ten analysis workflows (VariantAgent 86.3, Claude Code 70.4, Biomni 65.7); the other is the accuracy on 313 published genetic-reasoning questions (270 correct, 86.3%) ([1](#ref-1)). The former applies a rubric of eight dimensions scored 0–100, applied by a large language model (Codex with GPT-5.5), and agreement was checked with three blinded experts who scored five tasks (intraclass correlation coefficient, \(\mathrm{ICC} = 0.91\)). The latter is the proportion of answers that GPT-5.5 judged correct against reference answers. The preprint itself says these are separate benchmarks that cannot be compared directly. The identical value is a coincidence.
 
 ### The denominator of the 82.1% recovery
 

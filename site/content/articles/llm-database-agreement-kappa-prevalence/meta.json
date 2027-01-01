@@ -22,6 +22,10 @@
   "publish_at": "2027-01-31T09:00:00+09:00",
   "draft": false,
   "reviewed": {
-    "en": "0a76e9760b0c0cc23e90287e8a9f31e15adcb07d18aba408bb3c14860d9949d1"
+    "en": "623ded47662f67c573a451a293b1004669f23c51c36ca3d6f610a9b8ad7b1b82"
+  },
+  "tex": {
+    "2×2": "2 \\times 2",
+    "κ": "\\kappa"
   }
 }

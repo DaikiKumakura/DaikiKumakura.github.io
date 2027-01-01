@@ -10,7 +10,7 @@ As the basis for 3 weeks on and 1 week off, the applicant cites reports that syn
 
 Splitting these 540 mg into four doses of 135 mg lowers the peak immediately after each infusion in proportion to the single dose under linear PK. But the fourth dose is also a dose in the rest week. Is its effect settled by saying that the 4-week AUC is the same? AUC is the area under the concentration–time curve.
 
-Optimization of the regimen is also an open issue on the regulatory side. The FDA assessed that the approved dosage is not optimized and said it will require, as a postmarketing requirement, a randomized dosage-comparison trial to evaluate whether an alternative dosage provides comparable activity with a better safety and tolerability profile ([3](#ref-3), PDF p. 88). One reason is that an exposure–safety analysis using Cmax (maximum concentration) as the metric showed positive relationships with Grade ≥3 stomatitis/mucositis and other events across the wide range of 10–319 mg ([3](#ref-3), PDF p. 88). If this relationship is causal and transfers to a new schedule, a distribution that lowers Cmax moves toward lower risk on that side. On the other hand, a distribution that also doses in the rest week moves in the opposite direction from the rationale the applicant gives for the rest week. This article counts how large, in PK terms, these two movements are.
+Optimization of the regimen is also an open issue on the regulatory side. The FDA assessed that the approved dosage is not optimized and said it will require, as a postmarketing requirement, a randomized dosage-comparison trial to evaluate whether an alternative dosage provides comparable activity with a better safety and tolerability profile ([3](#ref-3), PDF p. 88). One reason is that an exposure–safety analysis using \(C_{\max}\) (maximum concentration) as the metric showed positive relationships with Grade ≥3 stomatitis/mucositis and other events across the wide range of 10–319 mg ([3](#ref-3), PDF p. 88). If this relationship is causal and transfers to a new schedule, a distribution that lowers \(C_{\max}\) moves toward lower risk on that side. On the other hand, a distribution that also doses in the rest week moves in the opposite direction from the rationale the applicant gives for the rest week. This article counts how large, in PK terms, these two movements are.
 
 ### Question and comparison conditions {#_1}
 
@@ -36,9 +36,9 @@ The materials whose full text I checked are the prescribing information ([6](#re
 
 ### Implementation of the published model {#_2}
 
-The pharmacokinetics section of the prescribing information lists a volume of distribution of 393 L, clearance of 8 L/h and a half-life of 36 h ([6](#ref-6), section 12.3). The same section states that Cmax and AUC increase dose-proportionally over 10–319 mg and that no accumulation is seen with once-weekly dosing ([6](#ref-6), section 12.3). The linear model here assumes proportionality over this range. A one-compartment model built only from these summary values misses the concentration immediately after infusion by a wide margin. I therefore implemented the four-compartment model published in the FDA review, which is based on 4,238 observations from 605 participants ([3](#ref-3), PDF pp. 86, 227–228). The FDA reproduced the applicant's analysis without significant discordance and judged the model appropriate for deriving individual exposure metrics ([3](#ref-3), PDF p. 239).
+The pharmacokinetics section of the prescribing information lists a volume of distribution of 393 L, clearance of 8 L/h and a half-life of 36 h ([6](#ref-6), section 12.3). The same section states that \(C_{\max}\) and AUC increase dose-proportionally over 10–319 mg and that no accumulation is seen with once-weekly dosing ([6](#ref-6), section 12.3). The linear model here assumes proportionality over this range. A one-compartment model built only from these summary values misses the concentration immediately after infusion by a wide margin. I therefore implemented the four-compartment model published in the FDA review, which is based on 4,238 observations from 605 participants ([3](#ref-3), PDF pp. 86, 227–228). The FDA reproduced the applicant's analysis without significant discordance and judged the model appropriate for deriving individual exposure metrics ([3](#ref-3), PDF p. 239).
 
-Let A1 be the amount in the central compartment and A2, A3 and A4 the amounts in the peripheral compartments. Amounts are in mg, time in h and volumes in L.
+Let \(A_1\) be the amount in the central compartment and \(A_2\), \(A_3\) and A4 the amounts in the peripheral compartments. Amounts are in mg, time in h and volumes in L.
 
 \[
 \frac{dA_1}{dt}=R_{\mathrm{in}}(t)-\frac{CL+Q_2+Q_3+Q_4}{V_1}A_1+
@@ -49,7 +49,7 @@ Let A1 be the amount in the central compartment and A2, A3 and A4 the amounts in
 \qquad C(t)=1000\frac{A_1}{V_1}.
 \]
 
-C is the plasma concentration in ng/mL. Rin is D/0.5 mg/h during the infusion and 0 otherwise. The coefficients were reused from [Table 66](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf#page=236) of the review (PDF page 236, printed page 235) ([3](#ref-3), Table 66). CL is clearance, V is volume and Q is intercompartmental clearance.
+\(C\) is the plasma concentration in ng/mL. Rin is D/0.5 mg/h during the infusion and 0 otherwise. The coefficients were reused from [Table 66](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf#page=236) of the review (PDF page 236, printed page 235) ([3](#ref-3), Table 66). CL is clearance, \(V\) is volume and \(Q\) is intercompartmental clearance.
 
 **Table 2. Published coefficients used**
 
@@ -63,9 +63,9 @@ C is the plasma concentration in ng/mL. Rin is D/0.5 mg/h during the infusion an
 | v3 | 98.1 | 90.1–106 | L |
 | q4 | 0.741 | 0.671–0.812 | L/h |
 | v4 | 279 | 236–322 | L |
-| Variance of ηcl | 0.0507 | Fixed here | log scale |
-| Variance of ηv1 | 0.195 | Fixed here | log scale |
-| Variance of ηq4 | 0.204 | Fixed here | log scale |
+| Variance of \(\eta_{\mathrm{cl}}\) | 0.0507 | Fixed here | log scale |
+| Variance of \(\eta_{\mathrm{v1}}\) | 0.195 | Fixed here | log scale |
+| Variance of \(\eta_{\mathrm{q4}}\) | 0.204 | Fixed here | log scale |
 
 The covariate effect on CL was
 
@@ -74,7 +74,7 @@ CL_i=7.99\left(\frac{WT_i}{70}\right)^{0.246}
 \left(\frac{AST_i}{32}\right)^{-0.124}\exp(\eta_{CL,i})
 \]
 
-where WT is body weight (kg) and AST is aspartate aminotransferase (IU/L). The main analysis fixes 70 kg and AST 32 IU/L, and places log-normal variability with the published variances on V1 and Q4 as well. The original observations, individual estimates and the joint distribution of patient characteristics were not obtained. This is neither a new nonlinear mixed-effects (NLME) estimation nor a reconstruction of the source population.
+where WT is body weight (kg) and AST is aspartate aminotransferase (IU/L). The main analysis fixes 70 kg and AST 32 IU/L, and places log-normal variability with the published variances on \(V_1\) and Q4 as well. The original observations, individual estimates and the joint distribution of patient characteristics were not obtained. This is neither a new nonlinear mixed-effects (NLME) estimation nor a reconstruction of the source population.
 
 Table 2 gives three variances but no covariances. The main analysis assumes independence, and I also examined correlations of −0.5 and +0.5 between CL and Q4. Residual error is not added to the latent exposures.
 
@@ -104,9 +104,9 @@ In the review's model, the central volume is 7.31 L and the sum with the three p
 
 ![Difference between the published model and a simple model that uses 393 L as the central volume.](shared/gedatolisib-rest-week/figures/model-check.png)
 
-**Figure 1.** Left: calculation for a single 180 mg infusion. The dotted line is the labeled mean Cmax (maximum concentration), a summary value and not an observed curve. Right: the tail of the published model after a single dose. Both are calculations for the reference individual (70 kg, AST 32 IU/L, no interindividual variability), and the figure shows neither a threshold nor clinical washout.
+**Figure 1.** Left: calculation for a single 180 mg infusion. The dotted line is the labeled mean \(C_{\max}\) (maximum concentration), a summary value and not an observed curve. Right: the tail of the published model after a single dose. Both are calculations for the reference individual (70 kg, AST 32 IU/L, no interindividual variability), and the figure shows neither a threshold nor clinical washout.
 
-The simple model that uses 393 L as the central volume gave a peak of about 456 ng/mL, whereas the published four-compartment model gave about 14,791 ng/mL for the reference individual. This is about 8% higher than the labeled mean Cmax of 13,700 ng/mL ([6](#ref-6), section 12.3). Because this compares a reference individual with a clinical population mean, it is not called an independent predictive validation. The value for the reference individual also does not equal the population mean that includes interindividual variability; I did not calculate the population mean Cmax in the virtual individuals.
+The simple model that uses 393 L as the central volume gave a peak of about 456 ng/mL, whereas the published four-compartment model gave about 14,791 ng/mL for the reference individual. This is about 8% higher than the labeled mean \(C_{\max}\) of 13,700 ng/mL ([6](#ref-6), section 12.3). Because this compares a reference individual with a clinical population mean, it is not called an independent predictive validation. The value for the reference individual also does not equal the population mean that includes interindividual variability; I did not calculate the population mean \(C_{\max}\) in the virtual individuals.
 
 ### Lower peak, with exposure shifted to week 4 {#4}
 
@@ -140,7 +140,7 @@ Table 4 shows within-individual ratios of 135 mg × 4 to 180 mg × 3 in 2,048 vi
 
 **Table 4. Within-individual ratios in virtual individuals (CL–Q4 correlation 0)**
 
-| 135 mg × 4 / 180 mg × 3 | Median within-individual ratio | 5th–95th percentile |
+| \(135\ \mathrm{mg} \times 4/180\ \mathrm{mg} \times 3\) | Median within-individual ratio | 5th–95th percentile |
 | --- | ---: | --- |
 | Maximum concentration | 0.750 | 0.750–0.750 |
 | Minimum concentration in the cycle | 1.613 | 1.543–1.909 |
@@ -152,7 +152,7 @@ Values are from `outputs/tables/paired-summary.csv`. The peak ratio clusters nea
 
 ![Conditional ratios when the correlation between CL and distribution to the slow peripheral compartment is varied.](shared/gedatolisib-rest-week/figures/paired-sensitivity.png)
 
-**Figure 3.** Points are medians and lines are the 5th–95th percentiles (n = 2,048). The vertical axis is the within-individual ratio of 135 mg × 4 to 180 mg × 3. The correlations are sensitivity conditions for an unpublished covariance, not estimates.
+**Figure 3.** Points are medians and lines are the 5th–95th percentiles (\(n = 2{,}048\)). The vertical axis is the within-individual ratio of 135 mg × 4 to 180 mg × 3. The correlations are sensitivity conditions for an unpublished covariance, not estimates.
 
 The week-4 AUC ratio had a median of about 13.2 (5th–95th percentile about 7.6–25.0) at correlation 0. At −0.5 it was about 13.2 (about 6.7–28.6), and at +0.5 about 13.2 (about 9.0–20.7) (`outputs/tables/paired-summary.csv`). The direction of the effect of redistribution did not change with the correlation, but the width of tail-dependent metrics moved. The three interindividual variabilities and covariates alone do not reproduce the joint distribution of real patients.
 
@@ -172,7 +172,7 @@ Values are from `outputs/tables/fixed-parameter-sensitivity.csv`. This is neithe
 
 The half-lives obtained from the eigenvalues of the four-compartment model were about 0.27, 1.78, 27.7 and 286 h. The slowest mathematical phase does not match the labeled 36 h. The slowest eigenvalue of a multiphase model is not automatically identified with the elimination half-life observed clinically. The terminal half-life is a quantity governed by the extent of distribution as well as by clearance, and it contributes to accumulation and the time to equilibrium ([8](#ref-8)). The materials I checked do not state from which interval of the observed time series the labeled 36 h was obtained.
 
-The review describes the clinical AUC of 21,400 ng·h/mL as a steady-state 0–168 h value ([3](#ref-3), PDF p. 40). In the reference condition of the implemented model, the 168 h AUC of each of weeks 1–3 was about 21,870–22,277 ng·h/mL, which is of the same order but not identical. The source does not give a value for a specific week or for the same reference individual, so this too is not used as independent validation. The single-dose AUC∞ of about 22,528 ng·h/mL should not be compared directly with the 168 h AUC.
+The review describes the clinical AUC of 21,400 ng·h/mL as a steady-state 0–168 h value ([3](#ref-3), PDF p. 40). In the reference condition of the implemented model, the 168 h AUC of each of weeks 1–3 was about 21,870–22,277 ng·h/mL, which is of the same order but not identical. The source does not give a value for a specific week or for the same reference individual, so this too is not used as independent validation. The single-dose \(\mathrm{AUC}_{\infty}\) of about 22,528 ng·h/mL should not be compared directly with the 168 h AUC.
 
 In particular, low concentrations during the rest period depend on the slow compartments and on the carryover assumption. Because this is not an analysis that revalidated the tail against re-obtained observed time series, these concentrations do not allow calculation of how many days until the pharmacological effect disappears or the mucosa recovers.
 
@@ -182,13 +182,13 @@ In particular, low concentrations during the rest period depend on the slow comp
 
 With weekly 135 mg dosing, the peak fell while week-4 exposure increased. The number of doses per cycle also rose from three to four. The difference from the current 3-weeks-on, 1-week-off regimen cannot be expressed by the peak alone.
 
-An ASCO 2026 abstract reported that in PopPK and exposure analyses pooling phase 1b, phase 3 and other trials, using Cmax, Cmin and cumulative first-cycle AUC, no clear relationship was found with change in tumor size, progression-free survival or best overall response, and no statistically significant and/or clinically relevant relationship was found with safety endpoints. It concluded that the current 180 mg, 3-weeks-on/1-week-off schedule is supported ([4](#ref-4)). The FDA also assessed the exposure–response for efficacy as flat but asked for cautious interpretation because the data come from a single dose level ([3](#ref-3), PDF p. 98). For safety, in an analysis using Cmax, the FDA reported positive relationships over the wide range of 10–319 mg with Grade ≥3 stomatitis/mucositis, any-grade nausea and vomiting, and Grade ≥3 events leading to dose reduction or discontinuation ([3](#ref-3), PDF pp. 88, 258). The FDA also stated that some safety endpoints that were significant in the pooled analysis were not significant within the individual arms of CELC-G-301 ([3](#ref-3), PDF p. 245). The abstract and the FDA statements differ in dose range, exposure metric and treatment of strata, and do not reach the same conclusion. Because I checked only the abstract, the cause of the difference cannot be identified. However, the absence of a clear association does not mean that a rest week is unnecessary.
+An ASCO 2026 abstract reported that in PopPK and exposure analyses pooling phase 1b, phase 3 and other trials, using \(C_{\max}\), \(C_{\min}\) and cumulative first-cycle AUC, no clear relationship was found with change in tumor size, progression-free survival or best overall response, and no statistically significant and/or clinically relevant relationship was found with safety endpoints. It concluded that the current 180 mg, 3-weeks-on/1-week-off schedule is supported ([4](#ref-4)). The FDA also assessed the exposure–response for efficacy as flat but asked for cautious interpretation because the data come from a single dose level ([3](#ref-3), PDF p. 98). For safety, in an analysis using \(C_{\max}\), the FDA reported positive relationships over the wide range of 10–319 mg with Grade ≥3 stomatitis/mucositis, any-grade nausea and vomiting, and Grade ≥3 events leading to dose reduction or discontinuation ([3](#ref-3), PDF pp. 88, 258). The FDA also stated that some safety endpoints that were significant in the pooled analysis were not significant within the individual arms of CELC-G-301 ([3](#ref-3), PDF p. 245). The abstract and the FDA statements differ in dose range, exposure metric and treatment of strata, and do not reach the same conclusion. Because I checked only the abstract, the cause of the difference cannot be identified. However, the absence of a clear association does not mean that a rest week is unnecessary.
 
 The PK model here contains neither the onset nor the recovery of events such as stomatitis. Whether exposure shifted into week 4 would impede recovery or contribute to maintaining efficacy was not calculated, and no clinical superiority of weekly 135 mg is shown. Within the materials I checked, I found no report that calculated week-by-week exposure when the same total dose is given in a different distribution. This article provides only the minimal PK numbers that fill that gap.
 
 ### Exposure differences that cycle AUC cannot distinguish {#implications}
 
-An exposure–response analysis that uses cycle AUC as its exposure metric cannot distinguish the two distributions in this article. For the same individual the ratio of cycle AUC is 1.000, whereas the maximum concentration is 0.75-fold, the minimum concentration in the cycle is about 1.6-fold and the week-4 AUC is about 13-fold. To evaluate a difference in distribution, one must therefore first decide which exposure metric determines the response. In the FDA's analysis showing a relationship between Cmax and safety ([3](#ref-3)), a distribution that lowers Cmax moves toward lower risk if the relationship is causal and transfers to the new schedule. In the applicant's hypothesis that bases efficacy on the existence of a rest week ([3](#ref-3)), a distribution that increases week-4 exposure moves in the opposite direction. The two grounds point in opposite directions, and PK alone does not decide which prevails.
+An exposure–response analysis that uses cycle AUC as its exposure metric cannot distinguish the two distributions in this article. For the same individual the ratio of cycle AUC is 1.000, whereas the maximum concentration is 0.75-fold, the minimum concentration in the cycle is about 1.6-fold and the week-4 AUC is about 13-fold. To evaluate a difference in distribution, one must therefore first decide which exposure metric determines the response. In the FDA's analysis showing a relationship between \(C_{\max}\) and safety ([3](#ref-3)), a distribution that lowers \(C_{\max}\) moves toward lower risk if the relationship is causal and transfers to the new schedule. In the applicant's hypothesis that bases efficacy on the existence of a rest week ([3](#ref-3)), a distribution that increases week-4 exposure moves in the opposite direction. The two grounds point in opposite directions, and PK alone does not decide which prevails.
 
 The assessment that the exposure–response for efficacy is flat is based on the spread of exposure within the trial population on 3 weeks on and 1 week off ([3](#ref-3), PDF p. 98). In this calculation, the week-4 exposure of 135 mg × 4 is about 13-fold that of 180 mg × 3 in the same individual (5th–95th percentile 7.6–25.0). This within-individual ratio and the spread of between-individual exposure are different quantities; their magnitudes were not compared. Carrying this flat relationship over to a distribution that also doses in week 4 and reading it as "efficacy does not change" is therefore not supported within the scope of this article.
 
@@ -202,7 +202,7 @@ Linearity assumes the dose proportionality over 10–319 mg shown in the prescri
 
 ## Conclusion {#article-conclusion}
 
-In the virtual conditions from the published PopPK model, redistributing 540 mg per 28 days as 135 mg × 4 lowered the peak by about 25%, while the share of cycle AUC in week 4 rose from about 1.9% to 25%. The equal cycle AUC is a mass balance of the linear model and does not mean that rest-week exposure is preserved. Because of this difference, an exposure–response analysis that uses cycle AUC as its only exposure metric cannot distinguish the two distributions. Which distribution is better depends on whether Cmax or rest-week exposure determines the response, and the materials I checked do not settle this. This conclusion depends on the published coefficients, on the interindividual variability assumed independent, and on the carryover assumption. Recovery from stomatitis, efficacy and the superiority of either regimen lie outside the scope of this PK calculation.
+In the virtual conditions from the published PopPK model, redistributing 540 mg per 28 days as 135 mg × 4 lowered the peak by about 25%, while the share of cycle AUC in week 4 rose from about 1.9% to 25%. The equal cycle AUC is a mass balance of the linear model and does not mean that rest-week exposure is preserved. Because of this difference, an exposure–response analysis that uses cycle AUC as its only exposure metric cannot distinguish the two distributions. Which distribution is better depends on whether \(C_{\max}\) or rest-week exposure determines the response, and the materials I checked do not settle this. This conclusion depends on the published coefficients, on the interindividual variability assumed independent, and on the carryover assumption. Recovery from stomatitis, efficacy and the superiority of either regimen lie outside the scope of this PK calculation.
 
 ## Data and code availability {#_5}
 

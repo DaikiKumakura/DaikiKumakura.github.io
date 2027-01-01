@@ -8,7 +8,7 @@ At the highest observed concentration, baseline-subtracted signals from chronica
 
 The source study generated acutely stimulated effector cells (Teff) and chronically stimulated cells (Tex) from human CD8-positive T cells expressing a MART-1-specific T-cell receptor (TCR). The same CHOK1SV-TYRP1 target cells (expressing tyrosinase-related protein 1) and the T cell bispecific antibody (TCB) huTyrp1-TCB were used to measure cytolytic activity at 48 hours. [The original Figure 6b](https://pmc.ncbi.nlm.nih.gov/articles/PMC12382474/#f0006) reports relative luminescence units per second (RLU/s) for two healthy donors. Each symbol represents the mean of technical duplicates; these duplicates are not additional biological donors ([1](#ref-1)).
 
-The question is whether an EC50 shift alone describes the Teff–Tex difference, or whether a response-ceiling difference is also needed. The context of use is interpretation and concentration selection within this assay. It does not determine patient dose escalation or treatment holidays.
+The question is whether an \(\mathrm{EC}_{50}\) shift alone describes the Teff–Tex difference, or whether a response-ceiling difference is also needed. The context of use is interpretation and concentration selection within this assay. It does not determine patient dose escalation or treatment holidays.
 
 Only the filled MART-1 Teff and Tex symbols were read: five positive concentrations per state and donor, or 20 means in total. Untransduced Teff and control-TCB curves were not pooled with them. The zero-concentration symbol for each curve supplied its baseline. Concentrations were also read from the logarithmic axis and are approximate readings, not the original preparation records.
 
@@ -70,7 +70,7 @@ Subtracting the same zero-concentration reading from all points introduces a sha
 
 The lower Tex than Teff signal at the upper observed concentrations, and the large error reduction when ceilings are state specific, indicate a difference that is difficult to summarize as a rightward shift alone. The close agreement between the observed highest-concentration ratio and the full-data fitted ceiling ratio is expected because the fit includes that highest-concentration point; it is not independent confirmation. A finite concentration range does not establish the true infinite-concentration maximum. Behavior outside that range remains unmeasured.
 
-This distinction matters when asking whether more drug restores a response. In these two donors, increasing concentration through the observed maximum did not bring Tex to the matched Teff luminescence signal. That does not establish that patient dose escalation is ineffective, and T-cell functional recovery was not measured here. The supported conclusion is narrower: summarizing a weak concentration response by EC50 alone can omit a response difference at the upper end of the measured concentration range.
+This distinction matters when asking whether more drug restores a response. In these two donors, increasing concentration through the observed maximum did not bring Tex to the matched Teff luminescence signal. That does not establish that patient dose escalation is ineffective, and T-cell functional recovery was not measured here. The supported conclusion is narrower: summarizing a weak concentration response by \(\mathrm{EC}_{50}\) alone can omit a response difference at the upper end of the measured concentration range.
 
 ## Data and code availability
 

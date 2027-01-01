@@ -48,7 +48,7 @@ Even with ten measurements in every design, their allocation changes the rank of
 
 **Table 1　Observation-time allocation and local information**
 
-| Allocation of ten measurements | Information matrix rank | Local information about log k accounting for uncertain amplitude |
+| Allocation of ten measurements | Information matrix rank | Local information about log \(k\) accounting for uncertain amplitude |
 |---|---:|---:|
 | All at time zero | 1 | 0 |
 | All at time one | 1 | 0 |

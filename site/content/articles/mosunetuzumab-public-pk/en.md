@@ -43,7 +43,7 @@ Table 2 summarizes these quantities and conditions.
 | Source | Main use | Location |
 | --- | --- | --- |
 | Supplement of the PopPK paper (cts13825) | Structural equations, NONMEM implementation, competitive binding, exposure summaries based on actual patients | Equation 1, Table S2, final model code |
-| Supplement of the E–R paper (cpt3445) | Final fixed effects, Ω, RO–CRS regression | Tables S3, S12 |
+| Supplement of the E–R paper (cpt3445) | Final fixed effects, \(\Omega\), RO–CRS regression | Tables S3, S12 |
 | LUNSUMIO intravenous product information | Dosing days, infusion durations, exposure values by cycle | Dosage and Administration, Clinical Pharmacology |
 
 The supplements were obtained from the Europe PMC open archive. What is published here are original figures, calculation code and results, not reproductions of figures or tables from the papers. The sources and the SHA-256 of each file are recorded in the [source manifest](shared/mosunetuzumab-public-pk/results/source_manifest.json).
@@ -78,12 +78,12 @@ Table 3 summarizes these quantities and conditions.
 
 | Parameter | Typical value | Published 95% CI | Unit |
 | --- | --- | --- | --- |
-| CLbase | 1.08 | 0.962–1.20 | L/day |
-| CLss | 0.584 | 0.561–0.607 | L/day |
+| \(\mathrm{CL}_{\mathrm{base}}\) | 1.08 | 0.962–1.20 | L/day |
+| \(\mathrm{CL}_{\mathrm{ss}}\) | 0.584 | 0.561–0.607 | L/day |
 | HLtrans | 16.3 | 14.026–18.6 | day |
-| V1 | 5.49 | 5.221–5.76 | L |
-| V2 | 6.17 | 5.729–6.61 | L |
-| Q | 1.46 | 1.354–1.57 | L/day |
+| \(V_1\) | 5.49 | 5.221–5.76 | L |
+| \(V_2\) | 6.17 | 5.729–6.61 | L |
+| \(Q\) | 1.46 | 1.354–1.57 | L/day |
 
 The fixed effects are the final estimates in [Table S3 of the E–R supplement](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1002/cpt.3445) ([3](#ref-3)). Care was taken not to read the initial values in the NONMEM code as final estimates.
 
@@ -95,7 +95,7 @@ This decrease in CL is an empirical representation that reproduces the time depe
 
 The base calculation was fixed at the reference condition: male, body weight 78 kg, albumin 39 g/L and tumor SPD 2,970 mm² (square root 54.5 mm). This is not a population built by estimating the distribution of patient characteristics.
 
-IIV was implemented as \(\eta\sim N(0,\Omega)\), \(\theta_i=\theta_{typ}\exp(\eta_i)\). With the parameter order CLbase, V1, CLss, HLtrans, V2, the matrix used was as follows. No IIV was placed on Q.
+IIV was implemented as \(\eta\sim N(0,\Omega)\), \(\theta_i=\theta_{typ}\exp(\eta_i)\). With the parameter order \(\mathrm{CL}_{\mathrm{base}}\), \(V_1\), \(\mathrm{CL}_{\mathrm{ss}}\), HLtrans, \(V_2\), the matrix used was as follows. No IIV was placed on \(Q\).
 
 \[
 \Omega=\begin{pmatrix}
@@ -107,7 +107,7 @@ IIV was implemented as \(\eta\sim N(0,\Omega)\), \(\theta_i=\theta_{typ}\exp(\et
 \end{pmatrix}
 \]
 
-Because the symbol column for the CLbase–V1 covariance in Table S3 is inconsistent, the row names were also checked against the order of the random-effect block in the NONMEM code. Ω was confirmed to be positive definite, and 2,000 patients were generated with random seed 20261002. Estimation uncertainty in Ω itself and measurement error were not added.
+Because the symbol column for the \(\mathrm{CL}_{\mathrm{base}}\)–V1 covariance in Table S3 is inconsistent, the row names were also checked against the order of the random-effect block in the NONMEM code. \(\Omega\) was confirmed to be positive definite, and 2,000 patients were generated with random seed 20261002. Estimation uncertainty in \(\Omega\) itself and measurement error were not added.
 
 ### Dosing conditions and numerical checks {#analysis-conditions-and-numerical-checks}
 
@@ -127,7 +127,7 @@ Table 4 summarizes these quantities and conditions.
 
 When the interval is changed, **both of the first two intervals are changed, and later dosing days are moved relative to the first 60 mg dose**. The second 60 mg dose is 7 days after the first 60 mg dose, and the first 30 mg dose 28 days after it. With this definition, the shorter-interval condition also includes a 30 mg dose by day 35, whereas in the reference condition that dose falls on day 42. This schedule difference enters the comparison of AUC over a fixed 0–42 days.
 
-The ODE was solved with a fourth-order Runge–Kutta method in 15-minute steps aligned with infusion start and end times, and AUC was integrated with the trapezoidal rule. Compared with 7.5-minute steps, the first Cmax, the concentration before 60 mg and AUC differed by less than 0.01%. The 42-day AUC was also calculated with an independent adaptive-step solver (SciPy `solve_ivp`) with the intervals split at each event. The values were 125.082680 and 125.082679 µg·day/mL, a numerical difference too small to affect the conclusions.
+The ODE was solved with a fourth-order Runge–Kutta method in 15-minute steps aligned with infusion start and end times, and AUC was integrated with the trapezoidal rule. Compared with 7.5-minute steps, the first \(C_{\max}\), the concentration before 60 mg and AUC differed by less than 0.01%. The 42-day AUC was also calculated with an independent adaptive-step solver (SciPy `solve_ivp`) with the intervals split at each event. The values were 125.082680 and 125.082679 µg·day/mL, a numerical difference too small to affect the conclusions.
 
 These checks verify the implementation and numerical calculation. They are not model validation with new clinical data.
 
@@ -141,7 +141,7 @@ The public RO model was implemented as follows, with all units in µg/mL.
 RO(t)=100\frac{C_M(t)}{C_M(t)+K_{D,M}+\frac{K_{D,M}}{K_{D,R}}C_R(t)+\frac{K_{D,M}}{K_{D,G}}C_G(t)}
 \]
 
-Here M is mosunetuzumab, R is rituximab (RTX) and G is obinutuzumab (OBI), with \(K_{D,M}=10.2\), \(K_{D,R}=0.675\) and \(K_{D,G}=0.600\) µg/mL. RTX and OBI decline from their starting concentrations with half-lives of 24 and 28 days. Following the [RO equation and implementation in the PopPK supplement](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1111/cts.13825), starting concentrations are not held constant over 42 days ([2](#ref-2)).
+Here \(M\) is mosunetuzumab, \(R\) is rituximab (RTX) and G is obinutuzumab (OBI), with \(K_{D,M}=10.2\), \(K_{D,R}=0.675\) and \(K_{D,G}=0.600\) µg/mL. RTX and OBI decline from their starting concentrations with half-lives of 24 and 28 days. Following the [RO equation and implementation in the PopPK supplement](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1111/cts.13825), starting concentrations are not held constant over 42 days ([2](#ref-2)).
 
 The RO equation is an approximation of CD20 occupancy based on competitive binding. RO calculated from blood concentration is not equated with occupancy in tumor tissue or with a direct measurement of T-cell activation.
 
@@ -161,7 +161,7 @@ This distinction matters. If a later 60 mg dose determines the maximum RO, chang
 
 #### Two assumptions about anti-CD20 {#two-assumptions-about-anti-cd20}
 
-First, PK was fixed and only competitive binding was changed. Next, the CLbase covariate effect of baseline anti-CD20 in the public PK model was also applied. In the published implementation, the covariate term is \([\log(ACD20)/\log(500)]^{-0.573}\), with baseline anti-CD20 in ng/mL.
+First, PK was fixed and only competitive binding was changed. Next, the \(\mathrm{CL}_{\mathrm{base}}\) covariate effect of baseline anti-CD20 in the public PK model was also applied. In the published implementation, the covariate term is \([\log(ACD20)/\log(500)]^{-0.573}\), with baseline anti-CD20 in ng/mL.
 
 For the binding condition with no residual drug, the reference value of 500 ng/mL was used in the covariate calculation. This is a reference condition in this analysis to avoid taking the log of 0, not a full reproduction of the original NONMEM imputation of missing values without patient data. The lower-bound handling in the code is not interpreted as a validated rule for patients below the limit of quantification in general.
 
@@ -180,16 +180,16 @@ Table 5 summarizes these quantities and conditions.
 | Metric and unit | Published geometric mean | Recalculated typical value | Difference (%) |
 | --- | --- | --- | --- |
 | Cycle 1 AUC: µg·day/mL | 35.2 | 34.80 | -1.14 |
-| Cycle 1 Cmax: µg/mL | 11.1 | 10.66 | -4.00 |
+| Cycle 1 \(C_{\max}\): µg/mL | 11.1 | 10.66 | -4.00 |
 | Concentration at end of Cycle 1 interval: µg/mL | 2.6 | 2.59 | -0.42 |
 | AUC 0–42: µg·day/mL | 126 | 125.08 | -0.73 |
 | Cycle 4 AUC: µg·day/mL | 52.9 | 52.70 | -0.38 |
 
 Reference values are based on the [product information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ef0cf38-101c-4681-98fe-c05dc9ead443) and [Table S2 of the PopPK supplement](https://ascpt.onlinelibrary.wiley.com/doi/suppl/10.1111/cts.13825). For the end-of-interval reference, 2.6 µg/mL, also given in [Table 10 of the 2025 FDA label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761263s006lbl.pdf), was used ([1](#ref-1), [2](#ref-2), [4](#ref-4)).
 
-AUC and end-of-interval concentration were close, but Cycle 1 Cmax differed by about −4.0%.  Because Cmax also depends on infusion duration, the infusion was not treated as an instantaneous bolus.
+AUC and end-of-interval concentration were close, but Cycle 1 \(C_{\max}\) differed by about −4.0%.  Because \(C_{\max}\) also depends on infusion duration, the infusion was not treated as an instantaneous bolus.
 
-Moreover, the published values are geometric means of model-predicted exposure in the patient population, a different statistic from the typical curve with reference covariates and η = 0 calculated here. This is not a reproduction using the same individual patient parameters and covariate distribution as the publication. **This closeness is reference material confirming the consistency of the implementation; it does not mean independent external validation or reproduction of the patient population.**
+Moreover, the published values are geometric means of model-predicted exposure in the patient population, a different statistic from the typical curve with reference covariates and \(\eta = 0\) calculated here. This is not a reproduction using the same individual patient parameters and covariate distribution as the publication. **This closeness is reference material confirming the consistency of the implementation; it does not mean independent external validation or reproduction of the patient population.**
 
 ### Regimen comparison within the same virtual patients {#result-2-regimen-comparison-within-the-same-virtual-patients}
 
@@ -199,7 +199,7 @@ Table 6 summarizes these quantities and conditions.
 
 <span id="table-6"></span>Table 6. Paired percentage changes in exposure
 
-| Change | First Cmax | Concentration before first 60 mg | AUC 0–42 |
+| Change | First \(C_{\max}\) | Concentration before first 60 mg | AUC 0–42 |
 | --- | --- | --- | --- |
 | First dose 1 → 0.5 mg | -50.0% | -11.0% | -0.4% |
 | First dose 1 → 2 mg | +100.0% | +22.1% | +0.8% |
@@ -214,7 +214,7 @@ Table 6 summarizes these quantities and conditions.
 
 #### The first and second doses mainly move near-term exposure {#the-first-and-second-doses-mainly-move-near-term-exposure}
 
-Under the same time-dependent CL, this PK model is linear in the dosing input. The first Cmax, measured before any other dose, is therefore proportional to the first dose: −50% at 0.5 mg and +100% at 2 mg. This exact proportionality is a property of the model, not a clinical proportional relationship for CRS.
+Under the same time-dependent CL, this PK model is linear in the dosing input. The first \(C_{\max}\), measured before any other dose, is therefore proportional to the first dose: −50% at 0.5 mg and +100% at 2 mg. This exact proportionality is a property of the model, not a clinical proportional relationship for CRS.
 
 Reducing the second dose to 1 mg changed the median concentration just before the first 60 mg dose by about −39%, and increasing it to 4 mg by about +78%. On the other hand, changing only the first or second dose changed the 42-day AUC by about −0.9% to +1.7%. In cumulative exposure, the later 60 mg doses contribute most.
 
@@ -234,7 +234,7 @@ Each of the six fixed effects was replaced in turn with the lower and upper boun
 
 *Figure 3. A local sensitivity analysis with the other parameters fixed. The conditions and values for each point are published as CSV. Original calculation.*
 
-The largest absolute changes were about 4.9% for the first Cmax, about 7.9% for the concentration before 60 mg and about 3.9% for the 42-day AUC. The changes in peak from changing the first dose, and in pre-dose concentration from changing the second dose or interval, are larger than this local fixed-effect sensitivity.
+The largest absolute changes were about 4.9% for the first \(C_{\max}\), about 7.9% for the concentration before 60 mg and about 3.9% for the 42-day AUC. The changes in peak from changing the first dose, and in pre-dose concentration from changing the second dose or interval, are larger than this local fixed-effect sensitivity.
 
 This is not a conclusion common to all metrics, however. The difference in 42-day AUC from changing only the first or second dose can be smaller than this parameter sensitivity. These CIs also cannot assess misspecification of the structural model or missing patient characteristics.
 
@@ -248,15 +248,15 @@ Table 7 summarizes these quantities and conditions.
 
 | Metric | Median | 2.5th–97.5th percentile |
 | --- | --- | --- |
-| First Cmax (µg/mL) | 0.175 | 0.096–0.333 |
+| First \(C_{\max}\) (µg/mL) | 0.175 | 0.096–0.333 |
 | Concentration before first 60 mg (µg/mL) | 0.101 | 0.032–0.191 |
 | AUC 0–42 (µg·day/mL) | 123.830 | 55.519–193.473 |
 
-Absolute exposure varies, but in the paired analysis the direction of the effects of changing the second dose or the interval was maintained. However, this population fixes the reference covariates and reflects only Ω; it does not reproduce the joint distribution of real patients' body weight, tumor burden, albumin, residual anti-CD20 and IIV. It has not been validated as the exposure distribution of a patient population.
+Absolute exposure varies, but in the paired analysis the direction of the effects of changing the second dose or the interval was maintained. However, this population fixes the reference covariates and reflects only \(\Omega\); it does not reproduce the joint distribution of real patients' body weight, tumor burden, albumin, residual anti-CD20 and IIV. It has not been validated as the exposure distribution of a patient population.
 
 ### From PK to RO and CRS {#result-4-from-pk-to-ro-and-from-ro-to-crs}
 
-The binding-only condition was compared with the condition that also changes the CLbase covariate. Table 8 and Figure 4 show the outputs.
+The binding-only condition was compared with the condition that also changes the \(\mathrm{CL}_{\mathrm{base}}\) covariate. Table 8 and Figure 4 show the outputs.
 
 <span id="table-8"></span>Table 8. Sensitivity to residual anti-CD20 conditions
 
@@ -271,7 +271,7 @@ The binding-only condition was compared with the condition that also changes the
 
 *Figure 4. A sensitivity analysis for the reference regimen in a typical patient. The lines connecting points are for ease of comparison, not continuous dose–response curves between drugs. The CRS equation output is not an individual risk prediction. Original calculation.*
 
-Under these conditions, the difference due to competitive binding in the RO equation was larger than the difference due to applying the CLbase covariate. There is, however, no basis for mixing the four concentration conditions into a population in equal proportions, or for taking the table in this article as the incidence in real patients.
+Under these conditions, the difference due to competitive binding in the RO equation was larger than the difference due to applying the \(\mathrm{CL}_{\mathrm{base}}\) covariate. There is, however, no basis for mixing the four concentration conditions into a population in equal proportions, or for taking the table in this article as the incidence in real patients.
 
 In particular, even as RO approaches 0, the regression output is about 6.7%. This is a property of the intercept, not a number that independently demonstrates residual pharmacological risk. The probability a simple equation produces includes the effects of the original analysis population and conditions.
 
@@ -285,7 +285,7 @@ Table 9 summarizes these quantities and conditions.
 | --- | --- | --- |
 | PK implementation | Independently implemented the structural equations and dosing events and confirmed numerical consistency | External validation with new patient data |
 | Dose comparison | Exposure changes within the same model and the same patient parameters | A guarantee that the model has the same clinical accuracy after the change |
-| Uncertainty | Local fixed-effect sensitivity and individual differences based on Ω | A full predictive distribution integrating fixed effects, covariates and model structure |
+| Uncertainty | Local fixed-effect sensitivity and individual differences based on \(\Omega\) | A full predictive distribution integrating fixed effects, covariates and model structure |
 | RO–CRS | How much results depend on assumptions about residual drug and the regression | Population CRS incidence for a modified regimen, individual risk, the optimal regimen |
 
 Patient-level PK observations, the joint distribution of covariates and residual anti-CD20 concentrations, and data linking CRS timing with dosing history were not available from the public materials used here. There are also no data to check whether the original RO–CRS relationship transports to hypothetical 3.5-day or 14-day intervals.

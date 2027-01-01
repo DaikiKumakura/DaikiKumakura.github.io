@@ -30,7 +30,7 @@ For each age group, body weight and height (below 24 months, recumbent length) a
 
 ### Dose-reduction levels
 
-The dose-reduction levels in Table 1 of each of the US prescribing information and the European SmPC (adults and BSA ≥1 m²: 75 mg and 50 mg twice daily, then 100 mg once daily; below 1 m²: 75, 50 and 25 mg/m² twice daily) were converted to daily doses for BSA from 0.3 to 2.0 m² ([1](#ref-1), [2](#ref-2)). The European SmPC also has a column for patients below 3 months, with a single reduction level of 25 mg/m² twice daily ([2](#ref-2)).
+The dose-reduction levels in Table 1 of each of the US prescribing information and the European SmPC (adults and \(\mathrm{BSA} \ge 1\) m²: 75 mg and 50 mg twice daily, then 100 mg once daily; below 1 m²: 75, 50 and 25 mg/m² twice daily) were converted to daily doses for BSA from 0.3 to 2.0 m² ([1](#ref-1), [2](#ref-2)). The European SmPC also has a column for patients below 3 months, with a single reduction level of 25 mg/m² twice daily ([2](#ref-2)).
 
 ## Results
 
@@ -44,7 +44,7 @@ Table 1 shows the ratios and implied factors by age group.
 
 Table 1. AUC ratios by age group and the $CL/F$ factor not explained by body-weight scaling
 
-| Age group | Median weight (kg) | BSA (m²) | Dose (mg twice daily) | AUC ratio, allometry only | AUC ratio, EU SmPC Table 8 | Implied CL/F factor |
+| Age group | Median weight (kg) | BSA (m²) | Dose (mg twice daily) | AUC ratio, allometry only | AUC ratio, EU SmPC Table 8 | Implied \(\mathrm{CL}/F\) factor |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 to <3 months | 5.1 | 0.28 | 28 | 2.03 | 4.5 | 0.45 |
 | 3 to <6 months | 6.7 | 0.34 | 34 | 1.99 | 3.2 | 0.62 |

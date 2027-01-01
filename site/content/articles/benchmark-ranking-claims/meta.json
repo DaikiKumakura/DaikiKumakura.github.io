@@ -4,7 +4,7 @@
   "date": "2026-11-18",
   "publish_at": "2026-11-18T13:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -26,6 +26,6 @@
     "summary": "A Japanese note that reads three 2026 ranking claims side by side with five questions (blinding, official leaderboard, uncertainty, conflict of interest, baselines) and shows from published figures how different \"first place\" can mean."
   },
   "reviewed": {
-    "en": "b84a3bf3fabb686b4a467bf5c47afca3772ba50970f2c2a9d11b501b07429ed8"
+    "en": "f78f1dcd43b7f7f8be86bb0e08f7b21bfc9c318384cf39b8389196a1809ab0b8"
   }
 }

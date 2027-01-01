@@ -4,7 +4,7 @@ DeepRNAiの開発報告では、RNA干渉（RNAi）による直接的な発現�
 
 発現量の対数2倍数変化を $Y$ とする。説明用に直接の寄与 $D$ と下流の寄与 $S$ が加算されるモデル $Y=D+S$ を置く。$Y=-1$ は処理後の発現量が基準の半分という観測である。次の三つは同じ観測を与える。
 
-| Direct | Downstream | Observed log2 fold change | Observed fold change |
+| Direct | Downstream | Observed \(\log_2\) fold change | Observed fold change |
 | ---: | ---: | ---: | ---: |
 | −1 | 0 | −1 | 1/2 |
 | 0 | −1 | −1 | 1/2 |

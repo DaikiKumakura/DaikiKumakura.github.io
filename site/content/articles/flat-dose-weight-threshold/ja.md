@@ -85,7 +85,7 @@ English version: [Is there a body-weight threshold for flat dosing?](https://dai
 
 表1．解析に使ったCLの体重指数と原資料の集団の体重範囲。SE：標準誤差。CI：95%区間（ブートストラップまたは原資料の報告）。BWref：基準体重。「not reported」は区間がなくRSEだけが報告されていることを示す。体重範囲は原資料が報告した最小値と最大値で、5パーセンタイルと95パーセンタイルはすべてNOT AVAILABLE（原資料の本文に記載なし）だった。
 
-| Drug | b | SE (derived) | 95% CI (reported) | BWref (kg) | Source weight min–max (kg) |
+| Drug | \(b\) | SE (derived) | 95% CI (reported) | BWref (kg) | Source weight min–max (kg) |
 | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 0.595 | 0.047 | 0.506–0.686 | 76.8 | NOT AVAILABLE |
 | nivolumab | 0.566 | 0.046 | 0.479–0.658 | 80 | NOT AVAILABLE |
@@ -175,7 +175,7 @@ English version: [Is there a body-weight threshold for flat dosing?](https://dai
 
 ![各抗体の下限側と上限側の限界体重とその95%区間を、固定用量とmg/kg用量の2枚で示す。](shared/flat-dose-weight-threshold/figures/fig4_threshold_weights_forest.png)
 
-図4．±20% の限界体重（kg）。三角が下限側、四角が上限側の限界（乱数の中央値）、横線が \(b\) の不確実性だけによる95%区間、黒い菱形が基準体重。抗体は \(b\) の昇順（下から上）で、ラベルの b は CL の体重指数。
+図4．±20% の限界体重（kg）。三角が下限側、四角が上限側の限界（乱数の中央値）、横線が \(b\) の不確実性だけによる95%区間、黒い菱形が基準体重。抗体は \(b\) の昇順（下から上）で、ラベルの \(b\) は CL の体重指数。
 
 デルタ法の区間と乱数の区間は近かったが、乱数の区間は上限側へ非対称になった。デルタ法と乱数の区間幅の相対差は最大11%だった。原資料の区間がある7種類では、区間の両端を式 (3) へ代入した値も乱数の区間と近かった（pembrolizumabの固定用量の上限側は106–119 kg）。固定用量の上限側で区間が最も広かったのはavelumab（126–168 kg）、最も狭かったのはipilimumab（107–114 kg）で、下限側で最も狭かったのもipilimumab（60–63 kg）である。
 
@@ -185,7 +185,7 @@ English version: [Is there a body-weight threshold for flat dosing?](https://dai
 
 表4．体重だけに由来するAUC（または平均濃度）のばらつき（\(\sigma=0.198\)）。\(P(b<0.5)\) は、報告された標準誤差だけに基づく正規近似の確率で、モデル構造や試験間の違いによる不確実性は含まない。「Lower variance (point estimate)」は \(b\) の点推定による判定である。
 
-| Drug | b | P(b<0.5) | CV flat (%) | CV mg/kg (%) | Lower variance (point estimate) |
+| Drug | \(b\) | \(P(b < 0.5)\) | CV flat (%) | CV mg/kg (%) | Lower variance (point estimate) |
 | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 0.595 | 0.022 | 11.8 | 8.0 | mg/kg |
 | nivolumab | 0.566 | 0.074 | 11.2 | 8.6 | mg/kg |
@@ -221,7 +221,7 @@ cemiplimabとdostarlimabは、点推定が0.5に近く、\(b<0.5\) の確率が0
 
 表5．固定用量の上限側の限界体重（曝露比0.8、kg）。\(c_\mathrm{eff}\)：\(V\) の実効的な体重指数（\(V_\mathrm{ss}(2\,\mathrm{BW}_\mathrm{ref})/V_\mathrm{ss}(\mathrm{BW}_\mathrm{ref})\) の底2の対数）。\(t_{1/2}\)：近似での半減期。Shift：AUCの限界からトラフの限界を引いた値。Shift (2-comp)：2コンパートメント（tislelizumabは3）のボーラスモデルでの同じ差で、コンパートメント間クリアランスが体重に対して一定の場合 / \(x^{b}\) で変化する場合。cemiplimabの \(c_\mathrm{eff}\) はBMIを含めた正味の値。
 
-| Drug | b | c_eff | t1/2 (day) | Interval (day) | AUC limit | Trough limit | Shift | Shift (2-comp) |
+| Drug | \(b\) | \(c_{\mathrm{eff}}\) | \(t_{1/2}\) (day) | Interval (day) | AUC limit | Trough limit | Shift | Shift (2-comp) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 0.595 | 0.49 | 23.8 | 21 | 112 | 109 | 2.4 | 4.7 / 2.2 |
 | nivolumab | 0.566 | 0.37 | 19.7 | 14 | 119 | 114 | 4.3 | 3.9 / 2.2 |
@@ -247,7 +247,7 @@ cemiplimabの \(V\) の体重指数は、\(V_\mathrm{ss}\) に対して報告さ
 
 表6．原資料または既存記事に記載された用量での \(s\) と固定用量の曝露帯。\(s=(D/\tau_\mathrm{flat})/(d\,\mathrm{BW}_\mathrm{ref}/\tau_\mathrm{mg/kg})\)（\(\tau\) は投与間隔）。durvalumabの括弧内は、投与間隔の違いを無視した1回あたりの比。
 
-| Drug | Flat dose | mg/kg comparator | s | Flat ±20% band (kg) | Flat +10% heavy limit (kg) |
+| Drug | Flat dose | mg/kg comparator | \(s\) | Flat ±20% band (kg) | Flat +10% heavy limit (kg) |
 | --- | --- | --- | --- | --- | --- |
 | pembrolizumab | 200 mg Q3W | 2 mg/kg Q3W | 1.30 | 88–174 | 143 |
 | nivolumab | 240 mg Q2W | 3 mg/kg Q2W | 1.00 | 58–119 | 96 |

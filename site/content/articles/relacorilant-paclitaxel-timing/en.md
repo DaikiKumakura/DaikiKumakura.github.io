@@ -6,7 +6,7 @@ Relacorilant antagonizes the glucocorticoid receptor (GR). Its effects on taxane
 
 Two pharmacokinetic questions arise: how much the combination changes paclitaxel exposure, and how relacorilant concentrations change before and after the infusion. Observations addressing the first question do not necessarily predict the interaction after changing the timing of the second drug.
 
-I reanalyzed published aggregate PK from the phase II trial and used relacorilant PopPK coefficients in the FDA review to quantify this distinction. **Dose-normalized paclitaxel AUC₀–₆ was 1.66 times as high with intermittent combination therapy as with monotherapy. Shifting the same nine relacorilant doses by 24 hours changed parent-drug concentrations at infusion without changing cycle AUC.**
+I reanalyzed published aggregate PK from the phase II trial and used relacorilant PopPK coefficients in the FDA review to quantify this distinction. **Dose-normalized paclitaxel \(\mathrm{AUC}_{0\text{–}6}\) was 1.66 times as high with intermittent combination therapy as with monotherapy. Shifting the same nine relacorilant doses by 24 hours changed parent-drug concentrations at infusion without changing cycle AUC.**
 
 Sources were checked on October 22, 2026. Timing changes here are research comparisons using public information, not proposed changes to clinical treatment.
 
@@ -24,15 +24,15 @@ The phase II study included intermittent relacorilant, continuous relacorilant, 
 
 **Table 1.** Published aggregate paclitaxel PK by treatment arm.
 
-| Arm | Relacorilant | Nab-paclitaxel | Paclitaxel Cmax: geometric mean (geometric CV), n | Paclitaxel AUC₀–₆: geometric mean (geometric CV), n |
+| Arm | Relacorilant | Nab-paclitaxel | Paclitaxel \(C_{\max}\): geometric mean (geometric CV), \(n\) | Paclitaxel \(\mathrm{AUC}_{0\text{–}6}\): geometric mean (geometric CV), \(n\) |
 | --- | --- | --- | --- | --- |
 | Monotherapy | None | 100 mg/m² | 1,038 ng/mL (96.3%), 49 | 1,964 ng·h/mL (83.4%), 43 |
 | Intermittent combination | 150 mg the day before, on, and after infusion | 80 mg/m² | 1,574 ng/mL (88.8%), 50 | 2,606 ng·h/mL (70.4%), 33 |
 | Continuous combination | 100 mg daily | 80 mg/m² | 1,639 ng/mL (88.1%), 40 | 2,689 ng·h/mL (66.4%), 28 |
 
-All arms used nab-paclitaxel on Days 1, 8, and 15 of 28-day cycles. These concentrations and AUCs concern paclitaxel, not the relacorilant calculations below. The different sample sizes for Cmax and AUC preclude treating them as two measurements from identical sets of individuals.
+All arms used nab-paclitaxel on Days 1, 8, and 15 of 28-day cycles. These concentrations and AUCs concern paclitaxel, not the relacorilant calculations below. The different sample sizes for \(C_{\max}\) and AUC preclude treating them as two measurements from identical sets of individuals.
 
-Intensive samples were collected before dosing and 1, 2, 4, and 6 hours after dosing on Cycle 1 Day 15. The analysis includes treated participants with evaluable PK, not every randomized participant ([4](#ref-4), Supplementary Methods pp. 5, 8). Aggregate tables cannot establish the representativeness of evaluable participants or differences in missingness between arms, and individual covariate adjustment is unavailable. The approximate intervals below correct for neither selection nor missingness. Observed Cmax also need not capture the true peak. This trial analysis and the later periodic steady-state model involve different dosing histories and different drugs; they do not validate each other under matched conditions.
+Intensive samples were collected before dosing and 1, 2, 4, and 6 hours after dosing on Cycle 1 Day 15. The analysis includes treated participants with evaluable PK, not every randomized participant ([4](#ref-4), Supplementary Methods pp. 5, 8). Aggregate tables cannot establish the representativeness of evaluable participants or differences in missingness between arms, and individual covariate adjustment is unavailable. The approximate intervals below correct for neither selection nor missingness. Observed \(C_{\max}\) also need not capture the true peak. This trial analysis and the later periodic steady-state model involve different dosing histories and different drugs; they do not validate each other under matched conditions.
 
 I estimated ratios of dose-normalized geometric means. For geometric mean \(G_g\) and nab-paclitaxel dose \(D_g\) in arm \(g\),
 
@@ -50,7 +50,7 @@ The 95% interval is \(\exp\{\log\widehat R_g\pm1.96SE\}\). These approximate int
 
 **Table 2.** Dose-normalized ratios versus monotherapy.
 
-| Combination versus monotherapy | Cmax (approximate 95% interval) | AUC₀–₆ (approximate 95% interval) |
+| Combination versus monotherapy | \(C_{\max}\) (approximate 95% interval) | \(\mathrm{AUC}_{0\text{–}6}\) (approximate 95% interval) |
 | --- | --- | --- |
 | Intermittent | 1.90 (1.39–2.58) | 1.66 (1.22–2.25) |
 | Continuous | 1.97 (1.42–2.74) | 1.71 (1.25–2.34) |
@@ -59,9 +59,9 @@ The 95% interval is \(\exp\{\log\widehat R_g\pm1.96SE\}\). These approximate int
 
 **Figure 1.** Dose-normalized paclitaxel geometric-mean ratios and approximate 95% intervals calculated from endpoint-specific aggregate phase II results.
 
-These values agree with the approximately twofold dose-normalized Cmax and 1.7-fold AUC increases in the current label ([2](#ref-2)). They come from the same trial, however, and are not an independent validation. Dividing by dose is also a descriptive comparison, not proof of dose proportionality between 80 and 100 mg/m².
+These values agree with the approximately twofold dose-normalized \(C_{\max}\) and 1.7-fold AUC increases in the current label ([2](#ref-2)). They come from the same trial, however, and are not an independent validation. Dividing by dose is also a descriptive comparison, not proof of dose proportionality between 80 and 100 mg/m².
 
-**AUC₀–₆ is a partial AUC, not AUC∞.** Inverting its ratio as a clearance ratio would confuse distribution and sampling-window effects with elimination changes. Two aggregate PK endpoints cannot identify a time-dependent model connecting relacorilant concentration, CYP inhibition, and paclitaxel concentration.
+**\(\mathrm{AUC}_{0\text{–}6}\) is a partial AUC, not \(\mathrm{AUC}_{\infty}\).** Inverting its ratio as a clearance ratio would confuse distribution and sampling-window effects with elimination changes. Two aggregate PK endpoints cannot identify a time-dependent model connecting relacorilant concentration, CYP inhibition, and paclitaxel concentration.
 
 ## Calculating relacorilant exposure timing {#relacorilant}
 
@@ -90,13 +90,13 @@ Amounts are in mg, volumes in L, and time in h. The apparent parameters \(CL,V_c
 
 | Parameter | Input for fed conditions | Interpretation |
 | --- | --- | --- |
-| CL/F | 46.7 L/h | Published final value |
-| Vc/F | 220 L | Published final value |
-| Q/F | 45.0 L/h | Published final value |
-| Vp/F | 850 L | Published final value |
-| ka | 0.775 h⁻¹ | Published fed value |
-| D₁ | 1.66 h | Published fed value |
-| Frel | 2.13 | Fed relative to fasting; not absolute F |
+| \(\mathrm{CL}/F\) | 46.7 L/h | Published final value |
+| \(V_c/F\) | 220 L | Published final value |
+| \(Q/F\) | 45.0 L/h | Published final value |
+| \(V_p/F\) | 850 L | Published final value |
+| \(k_a\) | 0.775 h⁻¹ | Published fed value |
+| \(D_{1}\) | 1.66 h | Published fed value |
+| Frel | 2.13 | Fed relative to fasting; not absolute \(F\) |
 
 Because I could not establish the original covariate centering and correlation structure, BMI and age multipliers were fixed at 1. This is a conditional reconstruction, not an identified “average patient” or a complete reproduction of the original PopPK analysis. I use fed administration to match the current regimen and do not compare switching to fasting administration.
 
@@ -104,11 +104,11 @@ The implementation convolves inputs through the eigendecomposition of the linear
 
 ### Agreement with published concentration summaries {#_2}
 
-Starting with zero drug, three fed 150 mg doses 24 hours apart produced a third-dose Cmax of **767 ng/mL** at **2.72 hours** after that dose. The label reports third-dose Cmax of 720 ng/mL and median Tmax of 2.5 hours ([2](#ref-2)).
+Starting with zero drug, three fed 150 mg doses 24 hours apart produced a third-dose \(C_{\max}\) of **767 ng/mL** at **2.72 hours** after that dose. The label reports third-dose \(C_{\max}\) of 720 ng/mL and median \(T_{\max}\) of 2.5 hours ([2](#ref-2)).
 
-The Cmax difference was +6.5%. This compares a fixed-condition model with a population summary, not individual-level external validation. I could not establish the integration window for the label AUC of 5,686 ng·h/mL in this check, so I did not treat it as the same endpoint as the calculated 48–72-hour AUC of 6,194 ng·h/mL or score their difference as an error. No parameters were retuned to match the summaries.
+The \(C_{\max}\) difference was +6.5%. This compares a fixed-condition model with a population summary, not individual-level external validation. I could not establish the integration window for the label AUC of 5,686 ng·h/mL in this check, so I did not treat it as the same endpoint as the calculated 48–72-hour AUC of 6,194 ng·h/mL or score their difference as an error. No parameters were retuned to match the summaries.
 
-The phase II Supplementary Table S3 also reports relacorilant PK in the intermittent arm: C1D15 Cmax of 668 ng/mL and AUC₀–₂₄ of 3,668 ng·h/mL ([4](#ref-4)). Applying the first-cycle dosing history and integrating the same infusion-day 24-hour window gave 744 ng/mL and 5,742 ng·h/mL, respectively, 11.3% and 56.5% above the published geometric means. Although fixed values and population geometric means are different quantities, the AUC discrepancy is substantial. Covariates, food conditions, and individual records could not be matched, leaving its cause unresolved. **This reconstruction has not been validated for absolute exposure.** The ratios below are sensitivities within the model, not predictions of changed patient dosing times with established accuracy.
+The phase II Supplementary Table S3 also reports relacorilant PK in the intermittent arm: C1D15 \(C_{\max}\) of 668 ng/mL and \(\mathrm{AUC}_{0\text{–}24}\) of 3,668 ng·h/mL ([4](#ref-4)). Applying the first-cycle dosing history and integrating the same infusion-day 24-hour window gave 744 ng/mL and 5,742 ng·h/mL, respectively, 11.3% and 56.5% above the published geometric means. Although fixed values and population geometric means are different quantities, the AUC discrepancy is substantial. Covariates, food conditions, and individual records could not be matched, leaving its cause unresolved. **This reconstruction has not been validated for absolute exposure.** The ratios below are sensitivities within the model, not predictions of changed patient dosing times with established accuracy.
 
 ## Shifting the same nine doses by 24 hours {#924}
 
@@ -154,9 +154,9 @@ Continuous dosing has a larger total dose and 2.07 times the reference cycle AUC
 
 ## Conditional simulation of 4,096 individuals {#4096}
 
-I used published IIV values of 54% for CL, 40% for Vc, 30% for Vp, 62% for fed ka, 59% for D₁, and 31% for fed relative F ([5](#ref-5)). Treating these as CVs, I converted them using \(\omega^2=\log(1+CV^2)\) and generated \(\theta_i=\theta\exp(\eta_i)\) from independent normal draws \(\eta\).
+I used published IIV values of 54% for CL, 40% for \(V_c\), 30% for \(V_p\), 62% for fed \(k_a\), 59% for \(D_{1}\), and 31% for fed relative \(F\) ([5](#ref-5)). Treating these as CVs, I converted them using \(\omega^2=\log(1+CV^2)\) and generated \(\theta_i=\theta\exp(\eta_i)\) from independent normal draws \(\eta\).
 
-This does not reconstruct the full original Ω matrix or joint covariate distribution. It is a conditional sensitivity analysis using published variability, not a virtual cohort established to represent actual patients. There is no residual error; the same draws are paired across all four conditions. Fixed-effect estimation uncertainty is also excluded. Intervals below are between-individual 5th–95th percentiles, not confidence intervals for estimated parameters.
+This does not reconstruct the full original \(\Omega\) matrix or joint covariate distribution. It is a conditional sensitivity analysis using published variability, not a virtual cohort established to represent actual patients. There is no residual error; the same draws are paired across all four conditions. Fixed-effect estimation uncertainty is also excluded. Intervals below are between-individual 5th–95th percentiles, not confidence intervals for estimated parameters.
 
 **Table 6.** Paired within-individual exposure ratios relative to Intermittent.
 
@@ -170,9 +170,9 @@ This does not reconstruct the full original Ω matrix or joint covariate distrib
 
 **Figure 3.** Parent-drug exposure ratios paired within the same conditional individuals. Points show medians; lines show between-individual 5th–95th percentiles.
 
-Cycle AUC ratios have no variability because the shared CL and relative F cancel. This does not imply predictions of this precision for real individuals.
+Cycle AUC ratios have no variability because the shared CL and relative \(F\) cancel. This does not imply predictions of this precision for real individuals.
 
-For structural sensitivity, I varied D₁ over 0.5–3 h, ka over 0.4–1.2 h⁻¹, and CL and Vp separately over 0.75–1.25 times their published central values. These ranges are exploratory conditions, not confidence intervals. Six-hour AUC ratios were 1.04–1.07 for Early and 0.88–0.92 for Late, retaining direction over these ranges. They do not encompass the full uncertainty of a population with correlated effects.
+For structural sensitivity, I varied \(D_{1}\) over 0.5–3 h, \(k_a\) over 0.4–1.2 h⁻¹, and CL and \(V_p\) separately over 0.75–1.25 times their published central values. These ranges are exploratory conditions, not confidence intervals. Six-hour AUC ratios were 1.04–1.07 for Early and 0.88–0.92 for Late, retaining direction over these ranges. They do not encompass the full uncertainty of a population with correlated effects.
 
 ## Parent half-life is not the recovery half-life of an interaction {#_3}
 

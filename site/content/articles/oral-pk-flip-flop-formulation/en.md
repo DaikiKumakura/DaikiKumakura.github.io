@@ -14,7 +14,7 @@ I set absorption to 1.2 h⁻¹ in both models and left the other parameters, inc
 
 **Table 1.** Calculated values after a single 100 mg dose.
 
-| Scenario | Tmax (h) | Cmax (mg/L) | Concentration at 8 h (mg/L) | AUC to infinity (mg·h/L) |
+| Scenario | \(T_{\max}\) (h) | \(C_{\max}\) (mg/L) | Concentration at 8 h (mg/L) | AUC to infinity (mg·h/L) |
 | --- | ---: | ---: | ---: | ---: |
 | Original A or B | 2.012 | 1.672 | 0.630 | 12.500 |
 | Faster absorption A | 1.792 | 1.747 | 0.605 | 12.500 |

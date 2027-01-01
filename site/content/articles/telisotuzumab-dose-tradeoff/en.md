@@ -45,11 +45,11 @@ Table 2. ADC model inputs from Tables 47 and 48 of the FDA review ([3](#ref-3)).
 | Parameter | Value |
 |---|---:|
 | CL | 1.34 L/day |
-| Vc | 3.44 L |
-| Q | 1.21 L/day |
-| Vp | 2.41 L |
+| \(V_c\) | 3.44 L |
+| \(Q\) | 1.21 L/day |
+| \(V_p\) | 2.41 L |
 | Log-scale interindividual variance of CL | 0.0946 |
-| Log-scale interindividual variance of Vc | 0.0268 |
+| Log-scale interindividual variance of \(V_c\) | 0.0268 |
 
 The last two entries are variances of log-scale random effects, not coefficients of variation themselves. They correspond to reported CVs of 31.5% and 16.5%. I generated 4096 paired random effects and reused each pair across all dosing conditions. Residual error and fixed-effect estimation uncertainty were not included.
 
@@ -60,7 +60,7 @@ CL_i=1.34\,r^{-0.970}e^{\eta_{CL,i}},\qquad
 V_{c,i}=3.44\,r^{-0.464}e^{\eta_{V,i}}.
 \]
 
-The ratios \(r=0.75,1,1.10\) are not converted to actual g/L. Other covariate multipliers are fixed at one, and the CL and Vc random effects are independent in this conditional population. It does not reproduce the joint distribution of weight, age, ancestry and disease characteristics in patients, or estimate a causal effect of changing albumin.
+The ratios \(r=0.75,1,1.10\) are not converted to actual g/L. Other covariate multipliers are fixed at one, and the CL and \(V_c\) random effects are independent in this conditional population. It does not reproduce the joint distribution of weight, age, ancestry and disease characteristics in patients, or estimate a causal effect of changing albumin.
 
 ## Early reduction and later recovery of exposure
 
@@ -114,7 +114,7 @@ Table 4. Mean model probabilities in the conditional virtual population.
 |---|---:|---:|
 | Fixed 1.9 | 34.63% | 12.02% |
 | Fixed 1.6 | 27.13% | 6.51% |
-| Difference (1.9−1.6) | 7.49 percentage points | 5.50 percentage points |
+| Difference (\(1.9 - 1.6\)) | 7.49 percentage points | 5.50 percentage points |
 
 The paper also reports dose-specific simulations, but they use different exposure metrics and the original covariate distribution. Matching those numbers was not the validation target. I checked coefficients, units and numerical methods here; independent patient-level predictive validation was unavailable.
 

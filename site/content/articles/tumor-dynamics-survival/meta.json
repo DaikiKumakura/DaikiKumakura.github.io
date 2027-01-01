@@ -3,7 +3,7 @@
   "category": "note",
   "date": "2026-10-04",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -19,7 +19,7 @@
     }
   },
   "reviewed": {
-    "ja": "7c1490ec125f6564df84a2c3ae3065606fabc1d435d665e84aefa4faedeebbf3"
+    "ja": "1b0e8a04b27aa8a519473a37d7261e03e6eebde45764efdbbf7cc374f5a04cbe"
   },
   "updated": "2026-10-27"
 }

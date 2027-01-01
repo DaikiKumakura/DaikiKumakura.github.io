@@ -25,12 +25,12 @@ Table 1. Response rates in ALKOVE-1 (counts reconstructed from the label values)
 
 | Population | Responders/N | ORR (95% CI) | One-sided exact p vs true ORR 20% | vs 30% |
 | --- | --- | --- | --- | --- |
-| 1 prior ALK TKI (alectinib) | 33/67 | 49.3% (36.8–61.8) | 8.2 × 10⁻⁸ | 0.00073 |
+| 1 prior ALK TKI (alectinib) | 33/67 | 49.3% (36.8–61.8) | \(8.2 \times 10^{-8}\) | 0.00073 |
 | 2+ prior ALK TKIs and platinum | 49/155 | 31.6% (24.4–39.6) | 0.00043 | 0.36 |
 | Intracranial, 1 prior (alectinib) | 11/20 | 55.0% (31.5–76.9) | 0.00056 | 0.017 |
 | Intracranial, 2+ prior and platinum | 14/53 | 26.4% (15.3–40.3) | 0.16 | 0.76 |
-| ALK G1202R, 1 prior (alectinib) | 10/13 | 76.9% (46.2–95.0) | 1.6 × 10⁻⁵ | 0.00065 |
-| ALK G1202R, 2+ prior and platinum | 25/35 | 71.4% (53.7–85.4) | 7.3 × 10⁻¹¹ | 5.2 × 10⁻⁷ |
+| ALK G1202R, 1 prior (alectinib) | 10/13 | 76.9% (46.2–95.0) | \(1.6 \times 10^{-5}\) | 0.00065 |
+| ALK G1202R, 2+ prior and platinum | 25/35 | 71.4% (53.7–85.4) | \(7.3 \times 10^{-11}\) | \(5.2 \times 10^{-7}\) |
 
 Note: ORR, overall response rate (the label's term). CI, Clopper–Pearson exact 95% confidence interval. Intracranial response was assessed by BICR per modified RECIST v1.1; the denominator is patients with measurable CNS metastases at baseline who had not received brain radiation within 2 months before study entry ([1](#ref-1)). The 20% and 30% values are illustrative thresholds.
 

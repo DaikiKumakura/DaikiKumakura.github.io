@@ -24,7 +24,7 @@ Table 1. Reports covered and information used.
 
 Some values come from the sources' own statements rather than from recalculation of public data: "64 hours", "42 countries", "211 designs, being 180 chosen by Claude plus 31 added later with Claude's help", and "3 replicates in the pooled screen". "5 of 48 for IL11" is the Pythia Labs preprint's statement ([2](#ref-2)). All other hit counts and intervals were calculated by `analysis.py` from fixed versions of the public data.
 
-The sources checked on October 30, 2026 were: the full Anthropic page; the abstract of the Bits to Binders preprint; and the relevant main-text parts of version 1 of the Pythia Labs preprint (Sections 2.3 and 2.5.1, the Figure 1 legend and Section 5.16), which I read myself. The Pythia-1 main-text numbers have not been confirmed by a third party. I did not check the report PDF that Anthropic cites, nor the Pythia Labs statement that 12 of the 31 soluble-target binders have single- to double-digit nM KD. The Bits to Binders main text was not used to check the numbers here.
+The sources checked on October 30, 2026 were: the full Anthropic page; the abstract of the Bits to Binders preprint; and the relevant main-text parts of version 1 of the Pythia Labs preprint (Sections 2.3 and 2.5.1, the Figure 1 legend and Section 5.16), which I read myself. The Pythia-1 main-text numbers have not been confirmed by a third party. I did not check the report PDF that Anthropic cites, nor the Pythia Labs statement that 12 of the 31 soluble-target binders have single- to double-digit nM \(K_D\). The Bits to Binders main text was not used to check the numbers here.
 
 ## Methods
 
@@ -32,7 +32,7 @@ The sources checked on October 30, 2026 were: the full Anthropic page; the abstr
 
 **Bits to Binders:** From the public pooled-selection results (counting sequences enriched under CAR-T proliferation), the number of "Up" designs (FDR below 0.05, where FDR is the false discovery rate, and enrichment above twofold) was reproduced: 707, matching the report. Counts were redone with other thresholds and denominators. The number of "Down" calls (change opposite to enrichment) was also counted as an observation in the opposite direction. Differences in hit rate between teams were tested with a chi-square test that assumes independent designs.
 
-**Claude:** In the public table, counts were redone under other criteria using per-laboratory results. KD is the dissociation constant, a measure of binding strength; smaller means tighter binding. Binding was measured by methods such as surface plasmon resonance (SPR). Counts by KD threshold are designs called hits at Adaptyv Bio whose mean KD (arithmetic mean) was at or below the threshold.
+**Claude:** In the public table, counts were redone under other criteria using per-laboratory results. \(K_D\) is the dissociation constant, a measure of binding strength; smaller means tighter binding. Binding was measured by methods such as surface plasmon resonance (SPR). Counts by \(K_D\) threshold are designs called hits at Adaptyv Bio whose mean \(K_D\) (arithmetic mean) was at or below the threshold.
 
 **Pythia-1:** Only numbers written in the paper were used. Per-design results could not be confirmed.
 
@@ -81,7 +81,7 @@ The right panel of Figure 2 recounts Anthropic's public table under different cr
 
 Figure 2. Hit rate by definition of a hit (95% Wilson intervals). Left: Bits to Binders (12,000 designs, one target). Right: Claude scorpion-toxin campaign (211 designs, 5 toxins). The horizontal axis is the hit rate (%).
 
-According to the dataset description, the published criteria have four conditions ([5](#ref-5)): (1) a hit against the toxin at both laboratories in every replicate; (2) every main-screen KD at 1 µM or tighter; (3) a fitted maximum response (Rmax) at Twist Bioscience within the theoretical value; (4) no signal against the unrelated protein CLEC12A. LqhIII was measured only at Adaptyv Bio, so it requires a hit there plus conditions (2) and (4). The 17 under the "published criteria" are the count in the public table's binder-assignment column (`binder_against`); this analysis did not independently reproduce condition (3) from the input table. "Published criteria" below refers to these 17.
+According to the dataset description, the published criteria have four conditions ([5](#ref-5)): (1) a hit against the toxin at both laboratories in every replicate; (2) every main-screen \(K_D\) at 1 µM or tighter; (3) a fitted maximum response (\(R_{\max}\)) at Twist Bioscience within the theoretical value; (4) no signal against the unrelated protein CLEC12A. LqhIII was measured only at Adaptyv Bio, so it requires a hit there plus conditions (2) and (4). The 17 under the "published criteria" are the count in the public table's binder-assignment column (`binder_against`); this analysis did not independently reproduce condition (3) from the input table. "Published criteria" below refers to these 17.
 
 Table 3 shows counts and rates under different criteria.
 
@@ -89,7 +89,7 @@ Table 3. Claude's 211 toxin-binder designs: hits and hit rates under different c
 
 | Criterion | Hits | Hit rate (95% interval) |
 | --- | ---: | ---: |
-| Published criteria (from the `binder_against` column; both laboratories, all replicates, KD 1 µM or tighter, Rmax condition, CLEC12A negative) | 17 | 8.1% (5.1–12.5%) |
+| Published criteria (from the `binder_against` column; both laboratories, all replicates, \(K_D\) 1 µM or tighter, \(R_{\max}\) condition, CLEC12A negative) | 17 | 8.1% (5.1–12.5%) |
 | Binding at both laboratories (no other criteria) | 34 | 16.1% (11.8–21.7%) |
 | Binding at one laboratory (Twist) | 39 | 18.5% (13.8–24.3%) |
 | Binding at one laboratory (Adaptyv) | 41 | 19.4% (14.7–25.3%) |
@@ -98,22 +98,22 @@ Table 3. Claude's 211 toxin-binder designs: hits and hit rates under different c
 
 Notes: LqhIII was measured only at Adaptyv Bio, so the denominators for "Twist", "Adaptyv" and "both" are all 211 but LqhIII is treated asymmetrically. The 39 "Twist" hits are not the laboratory's own call but a call from a fixed rule that Anthropic applied afterwards ([5](#ref-5)); the 62 including "weak or ambiguous" follow the same rule. The main range is 8.1–23.2%; 29.4% is a reference value for an extended criterion. The intervals assume independent designs and do not include uncertainty from prior selection or from grouping by toxin and design set.
 
-- **KD thresholds:** Among Adaptyv results, 6 designs (2.8%) had mean KD at or below 10 nM, 23 (10.9%) at or below 100 nM, and 35 (16.6%) at or below 1 µM.
+- **\(K_D\) thresholds:** Among Adaptyv results, 6 designs (2.8%) had mean \(K_D\) at or below 10 nM, 23 (10.9%) at or below 100 nM, and 35 (16.6%) at or below 1 µM.
 - **Design type:** Grouped by the number of toxins targeted at design, single-toxin designs (60) gave 11 hits (18.3%, 10.6–29.9%), two- or three-toxin designs (60) gave 5 (8.3%), and designs for all five (91) gave 1 (1.1%). Even for designs made against several toxins, the criteria were met for one toxin only, consistent with Anthropic's statement ([1](#ref-1)).
 - **By toxin:** Cn2 7, AaH II 4, AaH I 4, LqhIII 2, Ts-1 0.
-- **KD at the two laboratories:** Of the 17, 15 had KD from both laboratories (the 2 LqhIII designs have one laboratory only); the two laboratories' values differed by a median of 2.0-fold and a maximum of 50.6-fold. The stricter the KD threshold, the more the laboratory difference matters.
+- **\(K_D\) at the two laboratories:** Of the 17, 15 had \(K_D\) from both laboratories (the 2 LqhIII designs have one laboratory only); the two laboratories' values differed by a median of 2.0-fold and a maximum of 50.6-fold. The stricter the \(K_D\) threshold, the more the laboratory difference matters.
 
-**What the controls do:** Four designs had a binding call at both laboratories for more than one toxin. One of them (AaHII-B4) was excluded for Ts-1 by the Rmax condition and is counted among the 17 as an AaH II binder. The other three also bound the unrelated protein CLEC12A in both Twist runs. Without a control, a design that "sticks to anything" would be counted as a hit. The published criteria have the effect of excluding this type of design.
+**What the controls do:** Four designs had a binding call at both laboratories for more than one toxin. One of them (AaHII-B4) was excluded for Ts-1 by the \(R_{\max}\) condition and is counted among the 17 as an AaH II binder. The other three also bound the unrelated protein CLEC12A in both Twist runs. Without a control, a design that "sticks to anything" would be counted as a hit. The published criteria have the effect of excluding this type of design.
 
 ### Pythia-1: different criteria, and no per-design hit rate
 
 The numbers in the main text are as follows ([2](#ref-2)); they have not been confirmed by a third party.
 - **Targets and tests:** 22 targets (15 soluble, 7 GPCR). At most 48 selected designs were tested per target (6 for CCR8).
-- **Targets with hits:** 8 of 15 soluble targets, with 31 binders (12 of them with single- to double-digit nM KD; this 12 is unchecked). All 7 GPCR targets, with 18 binders.
+- **Targets with hits:** 8 of 15 soluble targets, with 31 binders (12 of them with single- to double-digit nM \(K_D\); this 12 is unchecked). All 7 GPCR targets, with 18 binders.
 - **Example by target:** IL11, 5 of 48.
-- **Criteria:** For soluble targets, the primary hit was a bio-layer interferometry (BLI) response above 0.06 nm at 150 s; a confirmed binder had KD below 5 µM in five-concentration BLI. For GPCRs, a flow-cytometry z-score above 10 (confirmation: EC50 below 1 µM).
+- **Criteria:** For soluble targets, the primary hit was a bio-layer interferometry (BLI) response above 0.06 nm at 150 s; a confirmed binder had \(K_D\) below 5 µM in five-concentration BLI. For GPCRs, a flow-cytometry z-score above 10 (confirmation: \(\mathrm{EC}_{50}\) below 1 µM).
 
-Counts are made from at most 48 pre-filtered designs, under a definition looser than Claude's (KD 1 µM or tighter, two laboratories, all replicates, controls). Per-design hit rates cannot be calculated here because the number tested per target is unknown. Target-level success (8 of 15 targets) is a different quantity from a per-design hit rate.
+Counts are made from at most 48 pre-filtered designs, under a definition looser than Claude's (\(K_D\) 1 µM or tighter, two laboratories, all replicates, controls). Per-design hit rates cannot be calculated here because the number tested per target is unknown. Target-level success (8 of 15 targets) is a different quantity from a per-design hit rate.
 
 ### Six conditions that differ among the three reports
 
@@ -124,7 +124,7 @@ Table 4. Six conditions that differ among the three reports.
 | Condition | Bits to Binders | Claude | Pythia-1 |
 | --- | --- | --- | --- |
 | Assay | Enrichment under CAR-T proliferation (pooled) | SPR (2 laboratories, some BLI) | BLI, flow cytometry |
-| Threshold | FDR below 0.05, enrichment above 2-fold | KD 1 µM or tighter | Response above 0.06 nm, KD below 5 µM |
+| Threshold | FDR below 0.05, enrichment above 2-fold | \(K_D\) 1 µM or tighter | Response above 0.06 nm, \(K_D\) below 5 µM |
 | Replication | 3 replicates in the pool | Binding in all replicates | Five BLI concentrations (a concentration series, not replicates) |
 | Controls or opposite-direction comparison | Down calls; not a calibrated negative control | CLEC12A, OVA | Not confirmed in the main text |
 | Prior selection | Depends on the team | 180 chosen by Claude plus 31 added later with Claude's help | After narrowing to at most 48 |

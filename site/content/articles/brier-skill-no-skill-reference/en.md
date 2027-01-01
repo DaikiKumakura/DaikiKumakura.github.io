@@ -28,7 +28,7 @@ This result does not contradict the abstract's conclusion. The abstract itself r
 
 ## Paper 6088: are the AUROC and AUPRC compatible?
 
-Paper 6088 predicted death within 30 days of induction from diagnostic blood counts and other variables in 1,293 patients with acute myeloid leukaemia at 15 institutions. In a secondary analysis of leave-one-center-out validation, restricted to 4 institutions and 371 patients (22 deaths) that met conditions such as at least five early deaths, the model with added institution-level baseline mortality had AUROC 0.709 ± 0.042, AUPRC 0.436, sensitivity 72.7% and specificity 67.3% (2).
+Paper 6088 predicted death within 30 days of induction from diagnostic blood counts and other variables in 1,293 patients with acute myeloid leukaemia at 15 institutions. In a secondary analysis of leave-one-center-out validation, restricted to 4 institutions and 371 patients (22 deaths) that met conditions such as at least five early deaths, the model with added institution-level baseline mortality had AUROC \(0.709 \pm 0.042\), AUPRC 0.436, sensitivity 72.7% and specificity 67.3% (2).
 
 The prevalence of 0.059 (22/371) is the AUPRC reference, and 0.436 is 7.4 times it. AUROC 0.709, by contrast, is moderate discrimination; from 22 deaths and 349 survivors, the Hanley–McNeil normal-approximation 95% CI is 0.585–0.833. At the threshold with sensitivity 72.7% (16/22) and specificity 67.3% (235/349), 16 of the 130 positives died, a precision of only 12.3%.
 

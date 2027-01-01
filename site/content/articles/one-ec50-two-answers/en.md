@@ -4,7 +4,7 @@ XTX500 is the unmasked version of XTX501, a PD-1–targeted interleukin-2 (IL-2)
 
 I get two answers for the well. The signal stays at 50% of maximum, or it falls to 17%. The difference comes from what I assume the intact drug does once it binds.
 
-## What the EC50 leaves out
+## What the \(\mathrm{EC}_{50}\) leaves out
 
 I used a simple concentration–response model for the normalized signal \(S\).
 
@@ -12,7 +12,7 @@ I used a simple concentration–response model for the normalized signal \(S\).
 S=\frac{A}{A+E(1+cM/K)}
 \]
 
-Here \(A\) is the local active concentration and \(M\) the intact masked concentration. I used the reported XTX500 EC50 of 0.168 nM for \(E\), assuming XTX500 approximates the cleavage product. For \(K\), I used the reported PD-1 binding dissociation constant of XTX501, 0.165 nM ([1](#ref-1)). That gives me a concentration scale. The binding assay alone cannot tell me how much signaling I lose.
+Here \(A\) is the local active concentration and \(M\) the intact masked concentration. I used the reported XTX500 \(\mathrm{EC}_{50}\) of 0.168 nM for \(E\), assuming XTX500 approximates the cleavage product. For \(K\), I used the reported PD-1 binding dissociation constant of XTX501, 0.165 nM ([1](#ref-1)). That gives me a concentration scale. The binding assay alone cannot tell me how much signaling I lose.
 
 At \(c=0\), intact drug has no effect on the signal. At \(c=1\), I assume full competition in this equation. I chose 0.660 nM because it is four times \(K\). With \(A=E\), the signal is then \(1/(2+4c)\).
 
@@ -74,7 +74,7 @@ On day 7, I would see 0.23 and 0.26. A week later, I would see 0.19 and 0.006. B
 
 I would repeat the XTX500 curve on PD-1–positive CD8 T cells with several fixed concentrations of intact XTX501. I would also measure both forms during the assay. If the mask comes off in the well, the active concentration changes and the experiment answers a different question.
 
-At 0.660 nM intact drug, the two models predict an apparent EC50 of 0.168 or 0.840 nM. A shift in the curve would tell me more about competition than another estimate of the EC50 for XTX500 alone. I would still need local concentrations of both forms before using the model to compare clinical doses. The signal here says nothing directly about tumor shrinkage.
+At 0.660 nM intact drug, the two models predict an apparent \(\mathrm{EC}_{50}\) of 0.168 or 0.840 nM. A shift in the curve would tell me more about competition than another estimate of the \(\mathrm{EC}_{50}\) for XTX500 alone. I would still need local concentrations of both forms before using the model to compare clinical doses. The signal here says nothing directly about tumor shrinkage.
 
 [Results for 101 settings (CSV)](shared/one-ec50-two-answers/comparison.csv) · [Model code](shared/one-ec50-two-answers/simulation.js) · [Regional inputs](shared/one-ec50-two-answers/tissue.js)
 

@@ -4,7 +4,7 @@
   "date": "2026-10-20",
   "publish_at": "2026-10-20T09:00:00+09:00",
   "draft": false,
-  "math": false,
+  "math": true,
   "version": "1.0",
   "author": "Daiki Kumakura",
   "locales": {
@@ -36,7 +36,7 @@
     "summary": "Re-implemented population PK models for pembrolizumab and nivolumab were applied to a public adult weight distribution. Fixed doses let trough exposure fall below the trial-tested range most often in heavy patients, weight-based doses in the first interval of light patients; the verdict on extended intervals depends on how the range is defined. No dose is recommended."
   },
   "reviewed": {
-    "en": "c3e78ddacc93364787daad894f2ef4942c3295033d0e82240c575fae1bb3cd5c"
+    "en": "47934f41f31530e2762b3405accd0057843010c4598a941ad9bfbcff27db582f"
   },
   "updated": "2026-10-28",
   "r_feed": true

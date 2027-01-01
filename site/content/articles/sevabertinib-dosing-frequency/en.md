@@ -29,7 +29,7 @@ The FDA cardiac review grouped 20 mg TAB BID and 40 mg LSF QD as having similar 
 
 If relative bioavailability and absorption differ between liquid and tablet, changing formulation and frequency simultaneously mixes two effects. Similar exposure must therefore specify whether it means AUC, maximum concentration or minimum concentration.
 
-The exploratory relative-bioavailability analysis reported a tablet/liquid AUC0–24 geometric least-squares mean ratio of 1.5545, with a 90% confidence interval of 1.0746–2.2485. This is an aggregate result from an existing analysis, not individual concentration data ([4](#ref-4), PDF pp. 117–118).
+The exploratory relative-bioavailability analysis reported a tablet/liquid \(\mathrm{AUC}_{0\text{–}24}\) geometric least-squares mean ratio of 1.5545, with a 90% confidence interval of 1.0746–2.2485. This is an aggregate result from an existing analysis, not individual concentration data ([4](#ref-4), PDF pp. 117–118).
 
 Let \(r_F\) denote liquid/tablet relative bioavailability. I used an aggregate log-ratio likelihood:
 
@@ -44,7 +44,7 @@ y\sim N(-\log r_F,s^2).
 
 The one-parameter maximum-likelihood estimate was **0.643**, with a log-normal aggregate-approximation 90% interval of **0.445–0.931**. Its magnitude is close to the published PopPK liquid relative bioavailability of 0.639.
 
-The directly observed contrast is nevertheless a finite-window AUC ratio. Interpreting it as an F ratio assumes that dosing conditions, clearance and the fraction captured in 0–24 hours do not materially distort the ratio. The aggregate comparison and PopPK also share study information, so their proximity is not independent external validation. A single ratio cannot identify absorption rate or individual clearance.
+The directly observed contrast is nevertheless a finite-window AUC ratio. Interpreting it as an \(F\) ratio assumes that dosing conditions, clearance and the fraction captured in 0–24 hours do not materially distort the ratio. The aggregate comparison and PopPK also share study information, so their proximity is not independent external validation. A single ratio cannot identify absorption rate or individual clearance.
 
 ## Reconstructing the public PopPK model {#poppk}
 
@@ -68,7 +68,7 @@ At dosing, \(D F_{rel,i}\) is added to the first absorption compartment. With ab
 \qquad C(t)=\frac{A_c(t)}{V_c^*}.
 \]
 
-Asterisks denote apparent coefficients normalized to the reference tablet bioavailability. Absolute F is not known. Calculations use mg, hours and liters, with concentrations converted to ng/mL.
+Asterisks denote apparent coefficients normalized to the reference tablet bioavailability. Absolute \(F\) is not known. Calculations use mg, hours and liters, with concentrations converted to ng/mL.
 
 **Table 2. Published coefficients used in the reconstruction.**
 
@@ -78,7 +78,7 @@ Asterisks denote apparent coefficients normalized to the reference tablet bioava
 | \(CL^*\) | 3.09 L/h | Reference apparent clearance |
 | \(V_c^*,V_p^*\) | 30.0, 20.4 L | Apparent central and peripheral volumes |
 | \(Q^*\) | 0.634 L/h | Intercompartmental clearance |
-| Liquid relative F | 0.639 | Main liquid input; 0.643 and its interval assessed separately |
+| Liquid relative \(F\) | 0.639 | Main liquid input; 0.643 and its interval assessed separately |
 | Liquid absorption-rate multiplier | 1.491 | Faster absorption for liquid than tablet |
 | \(\Omega_{ka},\Omega_{CL},\Omega_F\) | 0.330, 0.135, 0.0936 | Log-normal between-individual variances |
 
@@ -91,7 +91,7 @@ F_{rel,i}=F_{form}
 \quad CL_i^*=3.09e^{\eta_{CL}},\quad k_{a,i}=k_{a,form}e^{\eta_{ka}}.
 \]
 
-Because this is relative F, it need not be truncated to 0–1 as if it were absolute bioavailability. The main simulation fixes reference covariates and generates random effects for 4096 virtual individuals. Unreported correlations are assumed to be 0; a sensitivity analysis sets the Ka–CL correlation to ±0.5. These are individuals conditional on stated assumptions, not a reconstruction of the full joint patient-covariate distribution. Residual measurement error is not added to true-exposure variability.
+Because this is relative \(F\), it need not be truncated to 0–1 as if it were absolute bioavailability. The main simulation fixes reference covariates and generates random effects for 4096 virtual individuals. Unreported correlations are assumed to be 0; a sensitivity analysis sets the \(k_a\)–CL correlation to ±0.5. These are individuals conditional on stated assumptions, not a reconstruction of the full joint patient-covariate distribution. Residual measurement error is not added to true-exposure variability.
 
 ## Comparing the same 24-hour AUC window {#24auc}
 
@@ -105,56 +105,56 @@ Thus, equal 24-hour AUC for 20 mg BID and 40 mg QD follows from the model struct
 
 The label's AUC of **6640 ng·h/mL** for 20 mg BID corresponds to **0–12 hours**, as verified in the FDA review ([4](#ref-4)). Comparing it directly with a 40 mg QD 0–24-hour AUC would mix exposure windows ([2](#ref-2), Section 12.3).
 
-The reference individual had AUC0–12 of 6472 ng·h/mL and Cmax of 868 ng/mL. These are close to the label's population means of 6640 and 902, but a reference individual and a population mean are different quantities. Main-implementation steady-state Tmax was 1.25 hours. The label's approximately 2 hours is a single-dose median, so this is not a direct like-for-like validation.
+The reference individual had \(\mathrm{AUC}_{0\text{–}12}\) of 6472 ng·h/mL and \(C_{\max}\) of 868 ng/mL. These are close to the label's population means of 6640 and 902, but a reference individual and a population mean are different quantities. Main-implementation steady-state \(T_{\max}\) was 1.25 hours. The label's approximately 2 hours is a single-dose median, so this is not a direct like-for-like validation.
 
-I also checked the formulation Cmax ratio, which was not used to estimate F. Under equal 20 mg single doses to the reference individual, the reconstructed tablet/liquid AUC0–24 ratio was 1.562, but the Cmax ratio was 1.519, below even the reported aggregate Cmax ratio's 90% interval of 1.5822–3.2563 around 2.2699. That interval describes uncertainty in an aggregate least-squares mean ratio, not a formal goodness-of-fit criterion for an individual prediction. It nevertheless exposes a discrepancy that AUC alone misses. Six absorption stages did not resolve it. Because the original aggregate dosing and background conditions are not fully reconstructed, the discrepancy cannot be attributed solely to absorption-stage count.
+I also checked the formulation \(C_{\max}\) ratio, which was not used to estimate F. Under equal 20 mg single doses to the reference individual, the reconstructed tablet/liquid \(\mathrm{AUC}_{0\text{–}24}\) ratio was 1.562, but the \(C_{\max}\) ratio was 1.519, below even the reported aggregate \(C_{\max}\) ratio's 90% interval of 1.5822–3.2563 around 2.2699. That interval describes uncertainty in an aggregate least-squares mean ratio, not a formal goodness-of-fit criterion for an individual prediction. It nevertheless exposes a discrepancy that AUC alone misses. Six absorption stages did not resolve it. Because the original aggregate dosing and background conditions are not fully reconstructed, the discrepancy cannot be attributed solely to absorption-stage count.
 
-The reconstruction therefore does not reproduce the formulation peak contrast merely by matching AUC. Subsequent Cmax and Cmin comparisons are conditional on this absorption implementation. Agreement with an average steady-state BID Cmax does not validate peaks after changing regimens. Diagnostics are saved in `outputs/consistency.json` and `outputs/tables/aggregate-consistency.csv`.
+The reconstruction therefore does not reproduce the formulation peak contrast merely by matching AUC. Subsequent \(C_{\max}\) and \(C_{\min}\) comparisons are conditional on this absorption implementation. Agreement with an average steady-state BID \(C_{\max}\) does not validate peaks after changing regimens. Diagnostics are saved in `outputs/consistency.json` and `outputs/tables/aggregate-consistency.csv`.
 
 ![Steady-state parent-drug profiles at the same 40 mg daily dose.](shared/sevabertinib-dosing-frequency/figures/01-profiles.png)
 
-**Figure 1.** Reconstructed 24-hour reference-individual profiles, not observed concentration curves. TAB denotes tablets, LSF liquid, BID every 12 hours and QD every 24 hours. Reference conditions are 61 kg, ALB/PROT=0.56 and zero random effects. The following values come from this run.
+**Figure 1.** Reconstructed 24-hour reference-individual profiles, not observed concentration curves. TAB denotes tablets, LSF liquid, BID every 12 hours and QD every 24 hours. Reference conditions are 61 kg, \(\mathrm{ALB}/\mathrm{PROT} = 0.56\) and zero random effects. The following values come from this run.
 
 **Table 3. Steady-state exposure in the reference individual.**
 
-| Regimen | AUC0–24 (ng·h/mL) | Cmax (ng/mL) | Cmin (ng/mL) | Cmax/Cmin |
+| Regimen | \(\mathrm{AUC}_{0\text{–}24}\) (ng·h/mL) | \(C_{\max}\) (ng/mL) | \(C_{\min}\) (ng/mL) | \(C_{\max}/C_{\min}\) |
 | --- | ---: | ---: | ---: | ---: |
 | 20 mg TAB BID | 12945 | 868 | 300 | 2.89 |
 | 40 mg TAB QD | 12945 | 1349 | 166 | 8.11 |
 | 40 mg LSF QD | 8272 | 886 | 105 | 8.43 |
 
-Cmin is the minimum within a dosing cycle. With delayed absorption, it need not equal the concentration immediately before dosing.
+\(C_{\min}\) is the minimum within a dosing cycle. With delayed absorption, it need not equal the concentration immediately before dosing.
 
-Among tablet regimens, once-daily dosing widens the peak-to-minimum difference. For liquid QD, lower relative F brings the peak close to tablet BID while leaving AUC lower. This calculation does not establish that FDA exposure grouping was erroneous; it makes explicit which exposure metric and formulation are being compared.
+Among tablet regimens, once-daily dosing widens the peak-to-minimum difference. For liquid QD, lower relative \(F\) brings the peak close to tablet BID while leaving AUC lower. This calculation does not establish that FDA exposure grouping was erroneous; it makes explicit which exposure metric and formulation are being compared.
 
 ## Within-individual differences and estimation uncertainty {#_3}
 
 ![Paired exposure ratios for tablet QD and liquid QD versus tablet BID in 4096 virtual individuals.](shared/sevabertinib-dosing-frequency/figures/02-paired-ratios.png)
 
-**Figure 2.** Paired ratios in 4096 conditional virtual individuals. Points are medians and lines are 5th–95th percentiles, not confidence intervals. All individuals have the same covariates. Uncertainty in estimated liquid F is excluded from these lines.
+**Figure 2.** Paired ratios in 4096 conditional virtual individuals. Points are medians and lines are 5th–95th percentiles, not confidence intervals. All individuals have the same covariates. Uncertainty in estimated liquid \(F\) is excluded from these lines.
 
 **Table 4. Within-individual ratios relative to 20 mg TAB BID.**
 
 | Ratio relative to 20 mg TAB BID | Median | 5th–95th percentile of paired ratios |
 | --- | ---: | ---: |
-| 40 mg TAB QD: AUC0–24 | 1.000 | 1.000–1.000 |
-| Same: Cmax | 1.551 | 1.333–1.796 |
-| Same: Cmin | 0.553 | 0.389–0.727 |
-| 40 mg LSF QD: AUC0–24 | 0.639 | 0.639–0.639 |
-| Same: Cmax | 1.022 | 0.867–1.203 |
-| Same: Cmin | 0.348 | 0.244–0.461 |
+| 40 mg TAB QD: \(\mathrm{AUC}_{0\text{–}24}\) | 1.000 | 1.000–1.000 |
+| Same: \(C_{\max}\) | 1.551 | 1.333–1.796 |
+| Same: \(C_{\min}\) | 0.553 | 0.389–0.727 |
+| 40 mg LSF QD: \(\mathrm{AUC}_{0\text{–}24}\) | 0.639 | 0.639–0.639 |
+| Same: \(C_{\max}\) | 1.022 | 0.867–1.203 |
+| Same: \(C_{\min}\) | 0.348 | 0.244–0.461 |
 
-The liquid AUC ratio is 0.639 for everyone because formulation relative F is fixed across individuals. This is not clinical evidence that formulation-switch effects lack variability.
+The liquid AUC ratio is 0.639 for everyone because formulation relative \(F\) is fixed across individuals. This is not clinical evidence that formulation-switch effects lack variability.
 
-Varying the aggregate-estimated relative F over 0.445–0.931 changed reference-individual 40 mg LSF QD AUC0–24 to 5757–12046 ng·h/mL and Cmax to 617–1290 ng/mL. These are sensitivity ranges for F alone, not joint PopPK-parameter uncertainty or prediction intervals for new patients.
+Varying the aggregate-estimated relative \(F\) over 0.445–0.931 changed reference-individual 40 mg LSF QD \(\mathrm{AUC}_{0\text{–}24}\) to 5757–12046 ng·h/mL and \(C_{\max}\) to 617–1290 ng/mL. These are sensitivity ranges for \(F\) alone, not joint PopPK-parameter uncertainty or prediction intervals for new patients.
 
-Additional sensitivity analyses in 512 individuals, using five or six absorption stages and Ka–CL correlations of −0.5, 0 or 0.5, yielded median tablet QD/BID Cmax ratios of 1.547–1.552 and Cmin ratios of 0.551–0.557. The direction persisted, but this does not exclude effects of food, adherence timing or other absorption structures.
+Additional sensitivity analyses in 512 individuals, using five or six absorption stages and \(k_a\)–CL correlations of −0.5, 0 or 0.5, yielded median tablet QD/BID \(C_{\max}\) ratios of 1.547–1.552 and \(C_{\min}\) ratios of 0.551–0.557. The direction persisted, but this does not exclude effects of food, adherence timing or other absorption structures.
 
 Changing body weight individually to 48 or 80 kg and ALB/PROT to 0.49 or 0.63 leaves regimen ratios unchanged in this multiplicative-F model because the common factor cancels. Covariates are not thereby clinically irrelevant; the equation simply contains no covariate–regimen interaction.
 
 ## An AUC-only E–R model cannot select dosing frequency {#aucer}
 
-The FDA review includes the applicant's exploratory Emax relationship between best tumor response (BTR) and AUC. Its published point estimates give:
+The FDA review includes the applicant's exploratory \(E_{\max}\) relationship between best tumor response (BTR) and AUC. Its published point estimates give:
 
 \[
 g(AUC)=\frac{-58.635\ AUC_{0-24,ss}}{4000+AUC_{0-24,ss}}.
@@ -164,15 +164,15 @@ This describes tumor-diameter change versus AUC in the existing D/D1 subgroup; I
 
 ![Aggregate relative-F estimate and the published AUC-only BTR mapping.](shared/sevabertinib-dosing-frequency/figures/03-formulation-er.png)
 
-**Figure 3.** Left: relative F estimated from the formulation AUC ratio, with its aggregate-approximation 90% interval; the diamond is the published PopPK point estimate. This is not a meta-analysis of two independent studies. Right: a mathematical mapping of simulated AUC through the published BTR function, not a clinical prediction after regimen change. The two tablet-regimen symbols overlap.
+**Figure 3.** Left: relative \(F\) estimated from the formulation AUC ratio, with its aggregate-approximation 90% interval; the diamond is the published PopPK point estimate. This is not a meta-analysis of two independent studies. Right: a mathematical mapping of simulated AUC through the published BTR function, not a clinical prediction after regimen change. The two tablet-regimen symbols overlap.
 
-Because tablet BID and QD have equal AUC, the function returns equal values for every virtual individual, although Cmin approximately halves and Cmax rises approximately 1.55-fold. Equal E–R output does not establish equal clinical efficacy. An AUC-only predictor has no mechanism for distinguishing concentration fluctuation at equal AUC.
+Because tablet BID and QD have equal AUC, the function returns equal values for every virtual individual, although \(C_{\min}\) approximately halves and \(C_{\max}\) rises approximately 1.55-fold. Equal E–R output does not establish equal clinical efficacy. An AUC-only predictor has no mechanism for distinguishing concentration fluctuation at equal AUC.
 
 The label describes associations of higher exposure with diarrhea and rash ([2](#ref-2)). I do not convert a peak difference directly into an adverse-event-rate difference. Public parent-drug PK alone cannot determine the efficacy consequences of lower minimum concentrations or the tolerability consequences of higher peaks.
 
 ## Discussion {#_4}
 
-With the same tablet daily dose, changing frequency preserved 24-hour AUC while altering peaks and minima. Introducing liquid QD also changed relative F and therefore AUC. These are different comparisons and cannot be combined into a single frequency effect.
+With the same tablet daily dose, changing frequency preserved 24-hour AUC while altering peaks and minima. Introducing liquid QD also changed relative \(F\) and therefore AUC. These are different comparisons and cannot be combined into a single frequency effect.
 
 Existing AUC-only E–R information cannot evaluate concentration-profile differences at equal AUC. This analysis demonstrates neither preserved efficacy nor improved safety after changing frequency.
 
@@ -182,9 +182,9 @@ Inputs record their sources, tables and PDF pages. Python code regenerates relat
 
 Run `analysis/run_analysis.py` for analysis and `python -m unittest discover -s analysis -p "test_*.py" -q` for verification. Tables are in `outputs/tables/`, estimates in `outputs/fit.json` and checks in `outputs/verification.json`.
 
-The maximum relative difference between numerically integrated 24-hour AUC and mass-balance AUC was 0.012%. Halving the reference BID time step changed Cmax by 0.014%. Ten tests passed, covering periodic steady state, agreement with an independent ODE calculation, exposure windows, formulation F, covariate cancellation, structural E–R equality and single-dose diagnostics. These verify calculations, not external validity in patient data.
+The maximum relative difference between numerically integrated 24-hour AUC and mass-balance AUC was 0.012%. Halving the reference BID time step changed \(C_{\max}\) by 0.014%. Ten tests passed, covering periodic steady state, agreement with an independent ODE calculation, exposure windows, formulation \(F\), covariate cancellation, structural E–R equality and single-dose diagnostics. These verify calculations, not external validity in patient data.
 
-I did not use individual concentrations, a joint patient-covariate distribution or the original executable model. Only parent-drug plasma PK is represented, excluding metabolites, intratumoral concentrations and time-varying target binding. Formulation F is a conditional approximation from aggregate AUC0–24. It cannot establish efficacy or safety equivalence or identify an optimal regimen.
+I did not use individual concentrations, a joint patient-covariate distribution or the original executable model. Only parent-drug plasma PK is represented, excluding metabolites, intratumoral concentrations and time-varying target binding. Formulation \(F\) is a conditional approximation from aggregate \(\mathrm{AUC}_{0\text{–}24}\). It cannot establish efficacy or safety equivalence or identify an optimal regimen.
 
 ## Data and code availability {#article-availability}
 

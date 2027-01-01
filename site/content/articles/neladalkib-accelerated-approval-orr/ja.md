@@ -25,12 +25,12 @@
 
 | Population | Responders/N | ORR (95% CI) | One-sided exact p vs true ORR 20% | vs 30% |
 | --- | --- | --- | --- | --- |
-| 1 prior ALK TKI (alectinib) | 33/67 | 49.3% (36.8–61.8) | 8.2 × 10⁻⁸ | 0.00073 |
+| 1 prior ALK TKI (alectinib) | 33/67 | 49.3% (36.8–61.8) | \(8.2 \times 10^{-8}\) | 0.00073 |
 | 2+ prior ALK TKIs and platinum | 49/155 | 31.6% (24.4–39.6) | 0.00043 | 0.36 |
 | Intracranial, 1 prior (alectinib) | 11/20 | 55.0% (31.5–76.9) | 0.00056 | 0.017 |
 | Intracranial, 2+ prior and platinum | 14/53 | 26.4% (15.3–40.3) | 0.16 | 0.76 |
-| ALK G1202R, 1 prior (alectinib) | 10/13 | 76.9% (46.2–95.0) | 1.6 × 10⁻⁵ | 0.00065 |
-| ALK G1202R, 2+ prior and platinum | 25/35 | 71.4% (53.7–85.4) | 7.3 × 10⁻¹¹ | 5.2 × 10⁻⁷ |
+| ALK G1202R, 1 prior (alectinib) | 10/13 | 76.9% (46.2–95.0) | \(1.6 \times 10^{-5}\) | 0.00065 |
+| ALK G1202R, 2+ prior and platinum | 25/35 | 71.4% (53.7–85.4) | \(7.3 \times 10^{-11}\) | \(5.2 \times 10^{-7}\) |
 
 注：ORR は overall response rate（奏効率、添付文書の表記）。CI は Clopper–Pearson の正確な 95% 信頼区間。頭蓋内奏効は修正 RECIST v1.1 による BICR 判定で、ベースラインに測定可能な中枢神経系転移があり、登録前 2 か月以内に脳への放射線治療を受けていない患者が分母である ([1](#ref-1))。20% と 30% は説明のための仮の閾値。
 

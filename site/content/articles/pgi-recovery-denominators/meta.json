@@ -1,7 +1,7 @@
 {
   "source_language": "ja",
   "category": "essay",
-  "math": false,
+  "math": true,
   "author": "Daiki Kumakura",
   "version": "1.0",
   "locales": {
@@ -22,6 +22,6 @@
   "publish_at": "2026-12-08T13:00:00+09:00",
   "draft": false,
   "reviewed": {
-    "en": "3bc339a43021b6ee824b9083c68e78d00c7635a03e79fcfd271e2ccde63ff51b"
+    "en": "a789ba115810f563c3f82d20a3910b19e73baf8756186d931fc50b32380c8302"
   }
 }

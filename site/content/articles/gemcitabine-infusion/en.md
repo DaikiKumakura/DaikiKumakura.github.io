@@ -32,7 +32,7 @@ A 2020 multiscale PBPK study instead combines pancreatic-cancer-cell metabolic i
 
 | Compartment | Calculated here | Not directly established |
 |---|---|---|
-| Plasma | Gemcitabine AUC and Cmax | Activation, tumor exposure or efficacy |
+| Plasma | Gemcitabine AUC and \(C_{\max}\) | Activation, tumor exposure or efficacy |
 | PBMC | Relative dFdCTP exposure under published equations | Tumor dFdCTP or clinical benefit |
 | Tumor | Not calculated | PBMC results cannot substitute for tumor values |
 
@@ -46,11 +46,11 @@ Reference conditions were body surface area 1.76 m², age 70 and the paper's ref
 
 | Parameter | Value | Original source |
 |---|---|---|
-| Plasma total CL, central V, Q, peripheral V | 425 L/h, 114 L, 10.1 L/h, 101 L | [Table 2](https://doi.org/10.1038/bjc.2013.738) |
+| Plasma total CL, central \(V\), \(Q\), peripheral \(V\) | 425 L/h, 114 L, 10.1 L/h, 101 L | [Table 2](https://doi.org/10.1038/bjc.2013.738) |
 | PBMC formation CL | 0.061 or 0.118 L/h | [Table 4](https://doi.org/10.1038/bjc.2013.738) |
 | PBMC elimination CL, central V | 0.00131 L/h, 0.005 L | Table 4 |
-| PBMC peripheral compartment 1 Q, V | 0.206 L/h, 0.0288 L | Table 4 |
-| PBMC peripheral compartment 2 Q, V | 0.00126 L/h, 0.0877 L | Table 4 |
+| PBMC peripheral compartment 1 \(Q\), \(V\) | 0.206 L/h, 0.0288 L | Table 4 |
+| PBMC peripheral compartment 2 \(Q\), \(V\) | 0.00126 L/h, 0.0877 L | Table 4 |
 
 Writing plasma concentrations as \(C_c,C_p\) and PBMC central/peripheral concentrations as \(M_c,M_j\), amount equations are
 
@@ -80,19 +80,19 @@ Internal amounts use gemcitabine-equivalent mg: a common scaling of molar amount
 
 **Table 3. Equal-dose infusion comparisons under fixed effects**
 
-| Infusion duration | Rate mg/m²/min | Plasma AUC∞ mg·h/L | Plasma Cmax mg/L | PBMC AUC∞ ratio | PBMC AUC0–72 ratio | PBMC Cmax ratio |
+| Infusion duration | Rate mg/m²/min | Plasma \(\mathrm{AUC}_{\infty}\) mg·h/L | Plasma \(C_{\max}\) mg/L | PBMC \(\mathrm{AUC}_{\infty}\) ratio | PBMC \(\mathrm{AUC}_{0\text{–}72}\) ratio | PBMC \(C_{\max}\) ratio |
 | --- | --- | --- | --- | --- | --- | --- |
 | 30 min | 33.33 | 4.141 | 6.892 | 1.000 | 1.000 | 1.000 |
 | 60 min | 16.67 | 4.141 | 3.961 | 1.934 | 1.933 | 1.920 |
 | 100 min | 10.00 | 4.141 | 2.429 | 1.934 | 1.930 | 1.892 |
 
-All values are calculations with fixed effects. Intracellular ratios use 30 minutes as reference. AUC∞ runs from infusion initiation through complete elimination; AUC0–72 uses the same 72-hour window after initiation. The latter differs from the paper's sampling endpoint 72 hours after infusion completion.
+All values are calculations with fixed effects. Intracellular ratios use 30 minutes as reference. \(\mathrm{AUC}_{\infty}\) runs from infusion initiation through complete elimination; \(\mathrm{AUC}_{0\text{–}72}\) uses the same 72-hour window after initiation. The latter differs from the paper's sampling endpoint 72 hours after infusion completion.
 
 ![Plasma and PBMC profiles after equal-dose infusions of different duration](shared/gemcitabine-infusion/figures/01-timecourse.png)
 
 **Figure 1. Plasma and PBMC time courses.** Left: plasma gemcitabine. Right: PBMC dFdCTP normalized to the 30-minute-condition peak. Time axes differ. The right panel uses published infusion-rate categories and does not predict tumor exposure or efficacy.
 
-Plasma peaks fall as infusion lengthens. Plasma AUC∞ is identical because a linear constant-clearance model with complete elimination implies
+Plasma peaks fall as infusion lengthens. Plasma \(\mathrm{AUC}_{\infty}\) is identical because a linear constant-clearance model with complete elimination implies
 
 \[
 AUC_{plasma,\infty}=\frac{Dose}{CL}
@@ -127,27 +127,27 @@ A diagnostic scenario fixed formation clearance at 0.061 L/h regardless of durat
 
 **Figure 2. Formation-clearance assumptions.** Blue uses published rate categories; gold fixes formation clearance. Plasma AUC is equal throughout. The fixed-clearance scenario is an assumption change identifying the source of the difference, not a clinically validated alternative model.
 
-Fixing formation clearance also equalized intracellular AUC∞. The gain does not emerge from continuous mechanistic calculations of transport and phosphorylation: **it reflects the formation-clearance contrast associated with infusion-rate categories**. That observational association cannot identify a causal effect of duration alone.
+Fixing formation clearance also equalized intracellular \(\mathrm{AUC}_{\infty}\). The gain does not emerge from continuous mechanistic calculations of transport and phosphorylation: **it reflects the formation-clearance contrast associated with infusion-rate categories**. That observational association cannot identify a causal effect of duration alone.
 
-The model places 60 and 100 minutes in the same category, so extending between them adds no AUC∞. Peaks and finite-window AUC differ slightly; increasing duration does not imply progressively greater activation.
+The model places 60 and 100 minutes in the same category, so extending between them adds no \(\mathrm{AUC}_{\infty}\). Peaks and finite-window AUC differ slightly; increasing duration does not imply progressively greater activation.
 
 ### Category boundary and extrapolated tails {#_3}
 
 ![Infusion-rate boundary and dependence on the PBMC exposure tail](shared/gemcitabine-infusion/figures/03-boundary-and-tail.png)
 
-**Figure 3. Boundary and tail scenarios.** Left: AUC ratio by duration. At 1,000 mg/m², 40 minutes corresponds to 25 mg/m²/min. Right: fractions of AUC∞ captured by each time in the 30-minute condition when only PBMC elimination clearance is set to its published bootstrap lower bound, estimate or upper bound. These are not confidence intervals.
+**Figure 3. Boundary and tail scenarios.** Left: AUC ratio by duration. At 1,000 mg/m², 40 minutes corresponds to 25 mg/m²/min. Right: fractions of \(\mathrm{AUC}_{\infty}\) captured by each time in the 30-minute condition when only PBMC elimination clearance is set to its published bootstrap lower bound, estimate or upper bound. These are not confidence intervals.
 
 The discontinuity around 40 minutes is imposed by the categorical equation, not discovery of an optimal duration. Whether actual formation changes abruptly across that boundary cannot be determined by this calculation.
 
-In the 30-minute condition, PBMC AUC through 24 hours was 43.9% of AUC∞ and through 72 hours was 63.5%. These fractions are model integrals, not patient measurements verifying the proportions.
+In the 30-minute condition, PBMC AUC through 24 hours was 43.9% of \(\mathrm{AUC}_{\infty}\) and through 72 hours was 63.5%. These fractions are model integrals, not patient measurements verifying the proportions.
 
-AUC∞ partly extrapolates beyond observation. Integrals within a short sampling window and those including a long extrapolated tail require separate interpretation; the latter depend on elimination and distribution assumptions.
+\(\mathrm{AUC}_{\infty}\) partly extrapolates beyond observation. Integrals within a short sampling window and those including a long extrapolated tail require separate interpretation; the latter depend on elimination and distribution assumptions.
 
 Fifty-four scenarios varied marginal bootstrap bounds from original Tables 2 and 4 one at a time. Combining low- and high-rate formation-clearance bounds produced corner AUC ratios of 0.70–5.73. These mechanically combine two marginal ranges and are not a 95% interval for the ratio. The original joint bootstrap distribution would be needed. No independent virtual-patient sampling was presented as a clinical predictive interval.
 
 ### Numerical implementation checks {#_6}
 
-Matrix-exponential solutions were checked against an independent ODE solver. Finite-time integrals plus residual-amount tails agreed with analytic AUC∞. Six tests covered fixed formation clearance, continuity at infusion completion, the rate boundary and prevention of double counting. Article values and figures were generated by `analysis/run_analysis.py` and CSV outputs.
+Matrix-exponential solutions were checked against an independent ODE solver. Finite-time integrals plus residual-amount tails agreed with analytic \(\mathrm{AUC}_{\infty}\). Six tests covered fixed formation clearance, continuity at infusion completion, the rate boundary and prevention of double counting. Article values and figures were generated by `analysis/run_analysis.py` and CSV outputs.
 
 ## Discussion {#_4}
 

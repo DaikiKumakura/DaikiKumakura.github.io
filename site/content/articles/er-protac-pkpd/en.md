@@ -101,7 +101,7 @@ The steady-state degradation at a constant concentration is
 D_{ss}(C)=\frac{k_D(C)}{k_{deg}+k_D(C)}
 \]
 
-In the high-concentration limit it becomes \(k_{max}/(k_{deg}+k_{max})\). The maximal degradation of this model therefore does not need to be estimated as a separate free parameter. Also, \(K_{50}\) here is **the concentration giving half the maximal induced degradation rate**, which is not the same as an experimentally measured "24-hour DC50". Measured degradation depends on exposure time and target turnover as well as on concentration.
+In the high-concentration limit it becomes \(k_{max}/(k_{deg}+k_{max})\). The maximal degradation of this model therefore does not need to be estimated as a separate free parameter. Also, \(K_{50}\) here is **the concentration giving half the maximal induced degradation rate**, which is not the same as an experimentally measured "24-hour \(\mathrm{DC}_{50}\)". Measured degradation depends on exposure time and target turnover as well as on concentration.
 
 When the drug effect has disappeared completely, the target recovers as
 

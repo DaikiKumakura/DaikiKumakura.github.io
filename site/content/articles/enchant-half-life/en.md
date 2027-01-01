@@ -23,13 +23,13 @@ The comparison benchmark uses a scaffold split, grouping structurally similar mo
 Inputs are three TDC-distributed files ([6](#ref-6)):
 
 - Half-life: 667 drugs, representing terminal half-lives after human intravenous administration compiled by Obach and colleagues ([7](#ref-7)). The fixed TDC test set has 135 drugs, leaving 532 for training/validation.
-- Steady-state distribution volume, Vss: 1,130 drugs from Lombardo and colleagues, in L/kg ([8](#ref-8)).
+- Steady-state distribution volume, \(V_{\mathrm{ss}}\): 1,130 drugs from Lombardo and colleagues, in L/kg ([8](#ref-8)).
 
 Collapsing stereoisomers and salts to parent compounds left 658 half-life compounds. Nine duplicate groups had median absolute log-half-life difference 0.16, approximately 1.4-fold, and maximum 0.64, approximately 4.3-fold. Murcko scaffolds formed 444 groups, including 365 singletons; the largest, a benzene-only framework, contained 57 compounds. The 135 fixed-test drugs had no parent-compound overlap with the 532 training/validation drugs. The half-life and volume datasets shared 621 compounds.
 
 ## How certain is the difference between 0.74 and 0.58? {#3-074058}
 
-For 135 test drugs, approximate 95% intervals were 0.64–0.82 for Spearman 0.74 and 0.44–0.69 for 0.58, using Fisher z with the Bonett–Wright standard error ([9](#ref-9)). Because the white paper does not specify evaluation size, I also calculated intervals for all 667 drugs: 0.70–0.78 and 0.52–0.63. Cross-validation predictions are dependent, so actual intervals for that setting would be wider.
+For 135 test drugs, approximate 95% intervals were 0.64–0.82 for Spearman 0.74 and 0.44–0.69 for 0.58, using Fisher \(z\) with the Bonett–Wright standard error ([9](#ref-9)). Because the white paper does not specify evaluation size, I also calculated intervals for all 667 drugs: 0.70–0.78 and 0.52–0.63. Cross-validation predictions are dependent, so actual intervals for that setting would be wider.
 
 Paired evaluation on the same test set can estimate a difference more precisely. I assumed correlations between the two sets of predicted ranks and calculated approximate dependent-correlation difference intervals using Zou's method ([10](#ref-10)). That method is based on Pearson-correlation theory and is applied approximately to Spearman here.
 
@@ -46,7 +46,7 @@ None of these assumed cases readily supports a zero difference. With 135 drugs, 
 
 ![Correlation uncertainty, split baselines, learning curves, and predictability of PK quantities](shared/enchant-half-life/figures/half_life_analysis.png)
 
-**Figure 1.** (a) Spearman 95% intervals for 0.74 and 0.58 by test-drug count; dashed line marks the 135-drug TDC test set. (b) Test Spearman for nearest neighbors, random forest, and a logP-only rule across 30 random and scaffold splits; horizontal bars are means, diamonds are fixed-test TDC results, and the dashed line is 0.58. (c) Fixed-test Spearman by training-drug count, mean ± standard deviation over 100 subsamples per size; the rightmost point uses all 532 drugs and the dotted line is the logP rule. (d) Random-forest test Spearman for half-life, measured Vss, and derived CL over 10 scaffold splits, mean ± standard deviation.
+**Figure 1.** (a) Spearman 95% intervals for 0.74 and 0.58 by test-drug count; dashed line marks the 135-drug TDC test set. (b) Test Spearman for nearest neighbors, random forest, and a logP-only rule across 30 random and scaffold splits; horizontal bars are means, diamonds are fixed-test TDC results, and the dashed line is 0.58. (c) Fixed-test Spearman by training-drug count, mean ± standard deviation over 100 subsamples per size; the rightmost point uses all 532 drugs and the dotted line is the logP rule. (d) Random-forest test Spearman for half-life, measured \(V_{\mathrm{ss}}\), and derived CL over 10 scaffold splits, mean ± standard deviation.
 
 Outputs: `results/summary.json`, `results/split_baselines.csv`, and `results/learning_curve.csv`.
 
@@ -108,24 +108,24 @@ For few-drug claims, a useful reference here is therefore **approximately 0.25�
 
 ## What does half-life prediction capture? {#6}
 
-Terminal half-life depends on terminal distribution volume Vz and clearance: t½ = ln2 × Vz / CL. For the 621 shared compounds, I substituted Vss and calculated CL = ln2 × Vss / t½. This is **derived CL**, not measured clearance. Since Vz is often larger than Vss, it tends to underestimate actual CL by the factor Vss/Vz. Half-life measurement error also propagates directly into the derived quantity.
+Terminal half-life depends on terminal distribution volume \(V_z\) and clearance: \(t_{1/2} = \ln 2 \times V_z/\mathrm{CL}\). For the 621 shared compounds, I substituted \(V_{\mathrm{ss}}\) and calculated \(\mathrm{CL} = \ln 2 \times V_{\mathrm{ss}}/t_{1/2}\). This is **derived CL**, not measured clearance. Since \(V_z\) is often larger than \(V_{\mathrm{ss}}\), it tends to underestimate actual CL by the factor \(V_{\mathrm{ss}}/V_z\). Half-life measurement error also propagates directly into the derived quantity.
 
 The log-half-life variance decomposes algebraically:
 
-- var(log t½) = 0.37, var(log Vss) = 0.40, var(log derived CL) = 0.42, and covariance of log Vss and log derived CL = 0.23, corresponding to correlation 0.55.
-- Subtracting the covariance from each component variance assigns 47% of log-half-life variance to Vss and 53% to derived CL; they sum to 100% by identity.
+- \(\operatorname{var}(\log t_{1/2}) = 0.37\), \(\operatorname{var}(\log V_{ss}) = 0.40\), \(\operatorname{var}(\log \mathrm{CL}_{\text{derived}}) = 0.42\), and covariance of \(\log V_{\mathrm{ss}}\) and log derived \(\mathrm{CL} = 0.23\), corresponding to correlation 0.55.
+- Subtracting the covariance from each component variance assigns 47% of log-half-life variance to \(V_{\mathrm{ss}}\) and 53% to derived CL; they sum to 100% by identity.
 
-Positive correlation between volume and clearance makes half-life variance, 0.37, much smaller than the sum of the individual variances, 0.82. Some positive correlation is mechanically induced because CL was derived using Vss. Measured clearance is needed to establish the biological relationship.
+Positive correlation between volume and clearance makes half-life variance, 0.37, much smaller than the sum of the individual variances, 0.82. Some positive correlation is mechanically induced because CL was derived using \(V_{\mathrm{ss}}\). Measured clearance is needed to establish the biological relationship.
 
 **Table 5.** Random-forest prediction of PK quantities over 10 scaffold splits.
 
 | Predicted quantity | Test Spearman, mean and standard deviation |
 | --- | ---: |
-| Vss, measured | 0.68 (0.05) |
+| \(V_{\mathrm{ss}}\), measured | 0.68 (0.05) |
 | Derived CL | 0.51 (0.08) |
 | Half-life | 0.44 (0.10) |
 
-Measured Vss was easier to predict from structure. Predictability of derived CL partly inherits that of Vss, so these results do not establish that actual clearance is difficult to predict. They show that half-life ranks were harder to predict than Vss ranks. A high half-life Spearman cannot identify whether volume or clearance was predicted correctly.
+Measured \(V_{\mathrm{ss}}\) was easier to predict from structure. Predictability of derived CL partly inherits that of \(V_{\mathrm{ss}}\), so these results do not establish that actual clearance is difficult to predict. They show that half-life ranks were harder to predict than \(V_{\mathrm{ss}}\) ranks. A high half-life Spearman cannot identify whether volume or clearance was predicted correctly.
 
 For dosing, AUC equals the product of bioavailability and dose divided by CL, whereas half-life influences interval and accumulation. A model predicting half-life primarily through volume could still mispredict exposure. That is an inference from PK relationships, not a result demonstrated by this analysis.
 
@@ -152,7 +152,7 @@ python half_life_analysis.py
 - The custom scaffold procedure follows a reviewer-provided description of TDC group-size thresholds and filling order rather than directly using TDC code. Random-number generation differs, and I did not compare validation/test allocation conditions against PyTDC source. Test sizes were 132–133. Murcko scaffolds were generated from the largest salt-stripped fragment, differing from TDC preprocessing.
 - Thirty repartitions repeatedly use the same 658 compounds; they are not independent experiments. Intervals describe repartition variability, not population inferential intervals.
 - The leaderboard best of 0.576 comes from third-party aggregation. I did not verify the official leaderboard.
-- Derived CL assumes Vz is close to Vss, although Vz is generally somewhat larger, and incorporates half-life measurement error. Measured clearance is available in the Obach and Lombardo supplements but was not used here.
+- Derived CL assumes \(V_z\) is close to \(V_{\mathrm{ss}}\), although \(V_z\) is generally somewhat larger, and incorporates half-life measurement error. Measured clearance is available in the Obach and Lombardo supplements but was not used here.
 - Acid/base classification uses coarse substructure rules without pKa. Collapsing stereoisomers to parent compounds removes distinctions between enantiomers with different PK.
 - The five-drug sign-constrained regression assumes PK-informed signs; it does not establish performance attainable without prior knowledge.
 - Obach data compile literature studies with heterogeneous half-life definitions and measurement conditions.

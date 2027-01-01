@@ -18,7 +18,7 @@ Abdelmotalebらの研究では、関連するCD3結合クローンをhigh・inte
 
 **表1．** 解析対象の標的側親和性と原著図。TA：標的抗原（tumor antigen）。
 
-| Target and line | Tumor-antigen KD | Label | Original figure |
+| Target and line | Tumor-antigen \(K_D\) | Label | Original figure |
 | --- | ---: | --- | --- |
 | FOLR1, SK-OV-3 | Approximately 57 nM | TA high | Figure 1 |
 | FOLR1, SK-OV-3 | Approximately 1,000 nM | TA low | Figure 2 |
@@ -121,13 +121,13 @@ FOLR1・TA highのintermedは細胞傷害シグナル0.8に達した時点のTNF
 \right]
 \]
 
-傾き \(h\) は0.5・1・2へ固定し、それぞれ増分係数 \(a\) とEC50の二つを最小二乗で推定した。ここでも領域の探索は観測濃度内だけとする。EC50はこの経験式の形状パラメータであり、細胞傷害機構の定数ではない。
+傾き \(h\) は0.5・1・2へ固定し、それぞれ増分係数 \(a\) と\(\mathrm{EC}_{50}\)の二つを最小二乗で推定した。ここでも領域の探索は観測濃度内だけとする。\(\mathrm{EC}_{50}\)はこの経験式の形状パラメータであり、細胞傷害機構の定数ではない。
 
 この式は単調な増加を仮定する。高濃度で観測値が下がる場合やhook effectは表せないため、観測点をつなぐ方法と同じ結果になるとは限らない。
 
 **表4．** 補間とHill形状による候補濃度域の幅。
 
-| Condition and CD3 molecule | Point interpolation | Hill h=0.5 | Hill h=1 | Hill h=2 |
+| Condition and CD3 molecule | Point interpolation | Hill \(h = 0.5\) | Hill \(h = 1\) | Hill \(h = 2\) |
 | --- | ---: | ---: | ---: | ---: |
 | FOLR1, TA high, intermed | 0 | 0.04 | 0.13 | 0.12 |
 | CEACAM5, TA high, intermed | 0 | 0.01 | 0.34 | 0.63 |
@@ -135,9 +135,9 @@ FOLR1・TA highのintermedは細胞傷害シグナル0.8に達した時点のTNF
 
 数値は領域幅を \(\log_{10}(C_{\mathrm{upper}}/C_{\mathrm{lower}})\) で表したもの。0.52は約3.3倍の濃度幅に相当する。0は幅のある領域が残らないことを表す。
 
-滑らかな式を使うことで、補間では残らなかった領域が現れる。これはHillモデルの方が正しいことを示さない。96個の感度用フィットのうち29個ではEC50が観測濃度範囲外となった。特に反応が弱い系列や飽和を確認できない系列で、精密なEC50を得たとは扱えない。
+滑らかな式を使うことで、補間では残らなかった領域が現れる。これはHillモデルの方が正しいことを示さない。96個の感度用フィットのうち29個では\(\mathrm{EC}_{50}\)が観測濃度範囲外となった。特に反応が弱い系列や飽和を確認できない系列で、精密な\(\mathrm{EC}_{50}\)を得たとは扱えない。
 
-逆に、EC50が観測範囲内に入っただけでも識別できたとは言えない。個々の推定値を親和性の優劣の根拠にせず、候補領域のモデル依存性を確認するために使った。
+逆に、\(\mathrm{EC}_{50}\)が観測範囲内に入っただけでも識別できたとは言えない。個々の推定値を親和性の優劣の根拠にせず、候補領域のモデル依存性を確認するために使った。
 
 ![補間・Hill形状・比較基準による候補濃度域の変化](shared/tce-affinity-cytokine-window/figures/03-assumption-sensitivity.png)
 

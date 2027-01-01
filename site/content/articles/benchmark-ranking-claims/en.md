@@ -24,9 +24,9 @@ Table 2. Top three activity entries.
 
 | Rank | Entry | MAE (reported ± width) |
 |---|---|---|
-| 1 | matcha-croissant | 0.4061 ± 0.0280 |
-| 2 | AIDD-LiLab | 0.4092 ± 0.0281 |
-| 3 | AIDD-LiLab-Aggressive | 0.4104 ± 0.0282 |
+| 1 | matcha-croissant | \(0.4061 \pm 0.0280\) |
+| 2 | AIDD-LiLab | \(0.4092 \pm 0.0281\) |
+| 3 | AIDD-LiLab-Aggressive | \(0.4104 \pm 0.0282\) |
 
 The inspected post calls these bootstrap widths without defining the ± convention. Tier 1 contains 28 entries, ranks 1–28. The first–second gap is 0.0031, approximately 0.11 times the first width of 0.0280 (`results/summary.json`). That ratio is not a significance test; tier judgments come from the organizer.
 

@@ -12,7 +12,7 @@ I independently implemented the joint IV/SC model in the EMA assessment ([2](#re
 
 | Item | Definition |
 | --- | --- |
-| Question | How do SC/IV AUC and trough ratios differ under the PALOMA-3 schedule and public model? How do F correction, absorption and covariates affect comparison? |
+| Question | How do SC/IV AUC and trough ratios differ under the PALOMA-3 schedule and public model? How do \(F\) correction, absorption and covariates affect comparison? |
 | Intended use | Research interpretation of PK bridging and reproducible public-model endpoints, not individual administration or selection of a new SC dose |
 | Analysis | ODE calculation with estimated parameters; no new fitting, individual NLME or trial reanalysis |
 
@@ -29,11 +29,11 @@ The model helps explain existing bridging evidence. Units, dosing events, mass b
 | IV SmPC ([3](#ref-3)) | Initial 350 mg, next-day remainder and infusion rates | PALOMA-3 schedule takes priority over other indications or regions |
 | 2026 PALOMA report ([4](#ref-4)) | SC development and alternative-interval context | No Q3W or Q4W simulation here |
 
-The joint model used 1,026 participants and 21,860 quantifiable concentrations. Original individual concentrations and joint covariate distributions were unavailable. PALOMA-3 overlaps model-development studies, so the comparison is not independent external validation. The SmPC F geometric mean of 0.666 summarizes individual estimates; it is not interchangeable with structural reference F=0.683.
+The joint model used 1,026 participants and 21,860 quantifiable concentrations. Original individual concentrations and joint covariate distributions were unavailable. PALOMA-3 overlaps model-development studies, so the comparison is not independent external validation. The SmPC \(F\) geometric mean of 0.666 summarizes individual estimates; it is not interchangeable with structural reference \(F = 0.683\).
 
 ## Model equations {#_3}
 
-Time is hours, amounts mg and volumes liters. Concentrations in mg/L equal µg/mL numerically. F times the SC dose enters an absorption compartment after lag ALAG; IV enters centrally at its infusion rate.
+Time is hours, amounts mg and volumes liters. Concentrations in mg/L equal µg/mL numerically. \(F\) times the SC dose enters an absorption compartment after lag ALAG; IV enters centrally at its infusion rate.
 
 \[
 C_1=A_1/V_1,\qquad C_2=A_2/V_2
@@ -52,22 +52,22 @@ C_1=A_1/V_1,\qquad C_2=A_2/V_2
 \frac{dA_2}{dt}=Q(C_1-C_2)
 \]
 
-F is already included in the depot amount and is not applied again. Elimination combines linear and parallel Michaelis–Menten components.
+\(F\) is already included in the depot amount and is not applied again. Elimination combines linear and parallel Michaelis–Menten components.
 
 **Table 3. Reference structural parameters.**
 
 | Parameter | Reference | Unit |
 | --- | ---: | --- |
-| F | 0.683 | — |
+| \(F\) | 0.683 | — |
 | \(k_a\) | 0.0172 | h⁻¹ |
 | ALAG | 8.44 | h |
 | CL | 0.00889 | L/h |
 | \(V_1,V_2\) | 2.63, 2.41 | L |
-| Q | 0.0373 | L/h |
+| \(Q\) | 0.0373 | L/h |
 | \(V_{max}\) | 0.751 | mg/h |
 | \(K_m\) | 18.4 | µg/mL |
 
-These are reference-covariate fixed effects from [EMA Table 4](https://www.ema.europa.eu/en/documents/variation-report/rybrevant-h-c-005454-x-0014-epar-assessment-report-variation_en.pdf), not averages of individual estimates. Published covariate equations use S=1 for men and 0 for women:
+These are reference-covariate fixed effects from [EMA Table 4](https://www.ema.europa.eu/en/documents/variation-report/rybrevant-h-c-005454-x-0014-epar-assessment-report-variation_en.pdf), not averages of individual estimates. Published covariate equations use \(S = 1\) for men and 0 for women:
 
 \[
 F=\operatorname{expit}\{\operatorname{logit}(0.683)-0.0363(BMI-24)\}
@@ -87,7 +87,7 @@ V_1=2.63(WT/60)^{0.421}(1+0.121S),\qquad
 V_2=2.41(WT/60)^{0.421}
 \]
 
-WT is kg, ALB g/L and Age years. Reference conditions are 60 kg, BMI 24, age 63, female and ALB 40 g/L, with random effects η fixed at zero. This is neither an average trial participant nor a population-average curve.
+WT is kg, ALB g/L and Age years. Reference conditions are 60 kg, BMI 24, age 63, female and ALB 40 g/L, with random effects \(\eta\) fixed at zero. This is neither an average trial participant nor a population-average curve.
 
 ## Schedule and evaluation windows {#_4}
 
@@ -100,7 +100,7 @@ PALOMA-3 uses 28-day cycles and concomitant lazertinib, but only amivantamab con
 | <80 kg | 1050 mg | 1600 mg |
 | ≥80 kg | 1400 mg | 2240 mg |
 
-Cycle 1 doses occur on Days 1, 8, 15 and 22; later cycles on Days 1 and 15. The initial IV dose is split into 350 mg on Day 1 and the remainder on Day 2. Relative to t=0 at treatment initiation, Cycle 2 Day 1 predose is 672 h and Cycle 4 Day 1 predose 2016 h.
+Cycle 1 doses occur on Days 1, 8, 15 and 22; later cycles on Days 1 and 15. The initial IV dose is split into 350 mg on Day 1 and the remainder on Day 2. Relative to \(t = 0\) at treatment initiation, Cycle 2 Day 1 predose is 672 h and Cycle 4 Day 1 predose 2016 h.
 
 \[
 AUC_{C2,D1-D15}=\int_{672}^{1008}C_1(t)\,dt
@@ -108,7 +108,7 @@ AUC_{C2,D1-D15}=\int_{672}^{1008}C_1(t)\,dt
 
 AUC units mg·h/L equal µg·h/mL numerically. Troughs are predose values. Integration is split at SC lag and IV infusion events.
 
-Infusions assume 250 mL and uninterrupted SmPC rates: the initial 350 mg uses 50 mL/h for two hours then 75 mL/h; the 60 kg Day-2 infusion uses the same rates. Week 2 uses 85 mL/h and later infusions 125 mL/h. Halved and doubled durations explore unmodeled interruptions or rate changes. SC injection over minutes is approximated as instantaneous depot administration followed by absorption. Cmax is not used to declare clinical equivalence.
+Infusions assume 250 mL and uninterrupted SmPC rates: the initial 350 mg uses 50 mL/h for two hours then 75 mL/h; the 60 kg Day-2 infusion uses the same rates. Week 2 uses 85 mL/h and later infusions 125 mL/h. Halved and doubled durations explore unmodeled interruptions or rate changes. SC injection over minutes is approximated as instantaneous depot administration followed by absorption. \(C_{\max}\) is not used to declare clinical equivalence.
 
 ## Matching F-adjusted input does not match profiles {#f}
 
@@ -118,7 +118,7 @@ At the same reference background I compared IV 1050 mg, SC 1600 mg, SC 1050 mg a
 
 **Figure 1.** Reference-background IV/SC concentration profiles.
 
-F×1600/1050 gives a systemic-input ratio of 1.041, not the finite-window AUC ratio. Delayed absorption, nonlinear elimination and drug remaining from earlier doses prevent equating input matching with trough matching.
+\(F \times 1600/1050\) gives a systemic-input ratio of 1.041, not the finite-window AUC ratio. Delayed absorption, nonlinear elimination and drug remaining from earlier doses prevent equating input matching with trough matching.
 
 Even SC 1050/F mg, which matches systemic input, gave Cycle 2 AUC ratio 1.031, Cycle 2 trough ratio 1.139 and Cycle 4 trough ratio 1.169. Results are in `outputs/tables/input-controls.csv`. F×Dose/CL would describe interval AUC for linear PK at adequate steady state; parallel nonlinear elimination and induction-period endpoints preclude direct use here.
 
@@ -136,7 +136,7 @@ Even SC 1050/F mg, which matches systemic input, gave Cycle 2 AUC ratio 1.031, C
 | Cycle 2 Day 1 trough | 1.191 | 1.145 (1.040–1.261) | 160 / 142 |
 | Cycle 4 Day 1 trough | 1.233 | 1.427 (1.266–1.610) | 98 / 98 |
 
-Outputs are in `outputs/tables/trial-context.csv`. The Cycle 4 discrepancy prevents claiming full reproduction of population PK. A fixed-background η=0 ratio need not equal a GMR estimated from different participants. Covariates, variability, actual dosing histories, evaluable-patient selection and model limitations could contribute, but their contributions cannot be separated. The difference is not termed an observed-data prediction-error rate.
+Outputs are in `outputs/tables/trial-context.csv`. The Cycle 4 discrepancy prevents claiming full reproduction of population PK. A fixed-background \(\eta = 0\) ratio need not equal a GMR estimated from different participants. Covariates, variability, actual dosing histories, evaluable-patient selection and model limitations could contribute, but their contributions cannot be separated. The difference is not termed an observed-data prediction-error rate.
 
 Only 98 participants per arm contributed observed Cycle 4 troughs; EMA reports evaluability of 46.7–47.6%. A hybrid assessment combining observations and predictions included SC 157 and IV 134, GMR 1.417 with 90% CI 1.294–1.551; SC 59 and IV 36 values were model-supplemented ([2](#ref-2), Table 11). The table and figure above use observed-only assessments.
 
@@ -154,7 +154,7 @@ At 60 kg and BMI 35, ratios were 0.915 for Cycle 2 AUC, 1.011 for Cycle 2 trough
 
 ## Numerical accuracy and model uncertainty {#_7}
 
-Nine structural parameters were varied individually to estimate ±1.96×SE using published RSE, with all others fixed. Covariate-coefficient uncertainty was excluded. This is not a joint parameter confidence region or a 95% prediction interval.
+Nine structural parameters were varied individually to estimate ±\(1.96 \times \mathrm{SE}\) using published RSE, with all others fixed. Covariate-coefficient uncertainty was excluded. This is not a joint parameter confidence region or a 95% prediction interval.
 
 **Table 6. One-at-a-time fixed-effect sensitivity.**
 
@@ -164,7 +164,7 @@ Nine structural parameters were varied individually to estimate ±1.96×SE using
 | Cycle 2 trough | 1.191 | 1.149–1.234 |
 | Cycle 4 trough | 1.233 | 1.182–1.283 |
 
-Tighter integration tolerances changed primary endpoints by at most 1.2×10⁻⁹ relatively. Mass-balance relative discrepancies were at most 6.3×10⁻¹⁶, comparing systemic input with depot/distribution amounts plus cumulative elimination. These check implementation, not fit to patients; outputs are in `outputs/verification.json`.
+Tighter integration tolerances changed primary endpoints by at most \(1.2 \times 10^{-9}\) relatively. Mass-balance relative discrepancies were at most \(6.3 \times 10^{-16}\), comparing systemic input with depot/distribution amounts plus cumulative elimination. These check implementation, not fit to patients; outputs are in `outputs/verification.json`.
 
 A structural control omitting Cycle 1 Days 8, 15 and 22 in both routes, retaining initial IV Day-2 splitting and subsequent Q2W dosing from Cycle 2 Day 1, gave Cycle 2 AUC ratio 0.927 and trough ratio 1.333. It illustrates dosing-history dependence, not a clinically recommended schedule.
 

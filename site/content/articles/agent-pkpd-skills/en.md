@@ -30,11 +30,11 @@ Three features were not controlled. First, both conditions likely inherited my g
 
 ![Parameter estimates relative to my analysis and changes in held-out prediction error](shared/agent-pkpd-skills/figures/agent_runs.png)
 
-Figure 1. (a) Major estimates relative to my weight-adjusted reference: CL/F 0.136 L/h, V/F 7.92 L, IC50 1.15 mg/L and kout 0.0514 /h. Error bars are agent-reported 95% intervals of different types: FOCEi bootstrap for S1/S2, bootstrap refitted with SAEM for N1, and asymptotic intervals for N2. My reference fit had optimization warnings and no interval. N2's V/F is the sum V1+Vp from its two-compartment model, without an interval. The gray band marks ±20%. (b) Mean subject-level RMSE differences, in PCA percentage points, between concentration-informed and population predictions, with 95% intervals. Negative values favor concentration information.
+Figure 1. (a) Major estimates relative to my weight-adjusted reference: \(\mathrm{CL}/F\) 0.136 L/h, \(V/F\) 7.92 L, \(\mathrm{IC}_{50}\) 1.15 mg/L and \(k_{\mathrm{out}}\) 0.0514 /h. Error bars are agent-reported 95% intervals of different types: FOCEi bootstrap for S1/S2, bootstrap refitted with SAEM for N1, and asymptotic intervals for N2. My reference fit had optimization warnings and no interval. N2's \(V/F\) is the sum \(V_1 + V_p\) from its two-compartment model, without an interval. The gray band marks ±20%. (b) Mean subject-level RMSE differences, in PCA percentage points, between concentration-informed and population predictions, with 95% intervals. Negative values favor concentration information.
 
 Outputs: `results/comparison.csv` and `results/rubric.csv`.
 
-FOCEi and SAEM are nonlinear mixed-effects estimation methods. The objective function value (OFV) measures lack of fit. For nested models fitted to identical data under regular conditions, an improvement of about 3.84 is often used when adding one parameter. That approximation does not transfer directly to cases such as a variance component on a zero boundary. A turnover model represents delayed action by inhibition of clotting-factor production while factors disappear at rate kout.
+FOCEi and SAEM are nonlinear mixed-effects estimation methods. The objective function value (OFV) measures lack of fit. For nested models fitted to identical data under regular conditions, an improvement of about 3.84 is often used when adding one parameter. That approximation does not transfer directly to cases such as a variance component on a zero boundary. A turnover model represents delayed action by inhibition of clotting-factor production while factors disappear at rate \(k_{\mathrm{out}}\).
 
 ### Data inspection
 
@@ -42,7 +42,7 @@ All runs identified the 32-person, 515-row structure; missing baseline PCA for I
 
 Treatment of zeros differed. S2 retained them and checked exclusion in sensitivity analysis; the other three excluded them. S1 attempted a censored-data sensitivity fit, but estimation did not move, leaving it inconclusive.
 
-Only S1 and S2 explicitly described CL/F and V/F as apparent parameters because dosing was oral. The skill requests that distinction, but two versus two observations cannot distinguish its effect from chance.
+Only S1 and S2 explicitly described \(\mathrm{CL}/F\) and \(V/F\) as apparent parameters because dosing was oral. The skill requests that distinction, but two versus two observations cannot distinguish its effect from chance.
 
 ### PK models
 
@@ -52,15 +52,15 @@ Within S1 and N1, excluding zero concentrations, lag improved OFV by about 80 an
 
 One error was absent from the agent's report. S2 labeled a comparison model “lag time, weight adjusted”, yet its OFV was 393.49, almost identical to my no-lag model's 393.52. The code merely defined `tlag` without attaching lag to the model. rxode2's `linCmt()` ignored it. My check confirmed exactly identical concentrations with and without the variable, although S2 reported an estimate and standard error for it. Its final model used the correct specification, so final estimates were unaffected.
 
-CL/F estimates were 0.132–0.134 L/h, 1–3% below my 0.136 L/h. V/F estimates were 8.02–8.09 L, 1–2% above my 7.92 L; N2's value sums two compartment volumes.
+\(\mathrm{CL}/F\) estimates were 0.132–0.134 L/h, 1–3% below my 0.136 L/h. \(V/F\) estimates were 8.02–8.09 L, 1–2% above my 7.92 L; N2's value sums two compartment volumes.
 
 ### PK/PD models
 
 All runs captured PCA declining later than concentration and chose turnover models. Three compared direct-effect models; N1 compared only an effect-compartment alternative.
 
-The main difference was whether to estimate the inhibition-curve Hill coefficient. Estimating it improved OFV by 7.5–17.9 in three runs. S2 and N2 selected estimated slopes of 1.20 and 1.28; their IC50 values, 1.39 and 1.49 mg/L, were 21–30% above my 1.15. S1 fixed the slope at one because IC50 became poorly determined, explicitly disclosing that this was a post-result choice. The data supported a steeper curve than slope one, prompting my later revision.
+The main difference was whether to estimate the inhibition-curve Hill coefficient. Estimating it improved OFV by 7.5–17.9 in three runs. S2 and N2 selected estimated slopes of 1.20 and 1.28; their \(\mathrm{IC}_{50}\) values, 1.39 and 1.49 mg/L, were 21–30% above my 1.15. S1 fixed the slope at one because \(\mathrm{IC}_{50}\) became poorly determined, explicitly disclosing that this was a post-result choice. The data supported a steeper curve than slope one, prompting my later revision.
 
-All kout estimates, 0.050–0.055 /h, resembled my 0.0514 /h.
+All \(k_{\mathrm{out}}\) estimates, 0.050–0.055 /h, resembled my 0.0514 /h.
 
 ### Answering the prediction question
 
@@ -100,7 +100,7 @@ Regulatory analyses additionally require a prespecified plan, versioning and aud
 
 The experiment has substantial limits. Two runs per condition do not estimate skill effects. Only one model family, shared with my assistant, was tested. Workspace restrictions were instructional, and the familiar teaching dataset may have appeared in training. Scoring was unblinded. Planned reruns of all agent scripts, taking several hours overall, were not performed; I instead checked report numbers against outputs, the 24-hour cutoff and major model specifications. The inspection can miss errors. Runs were concurrent on one computer; N1 reported seeing other R process names while saying it did not inspect their contents.
 
-My version 1.0 reference itself had optimization warnings, and agents sometimes selected better-fitting structures. Revised version 1.2 estimates without weight adjustment were CL/F 0.134 L/h, V/F 8.03 L, IC50 1.46 mg/L, Hill slope 1.28 and kout 0.0495 /h; Figure 1 does not use them as its reference. One public single-dose dataset does not measure general PK/PD competence.
+My version 1.0 reference itself had optimization warnings, and agents sometimes selected better-fitting structures. Revised version 1.2 estimates without weight adjustment were \(\mathrm{CL}/F\) 0.134 L/h, \(V/F\) 8.03 L, \(\mathrm{IC}_{50}\) 1.46 mg/L, Hill slope 1.28 and \(k_{\mathrm{out}}\) 0.0495 /h; Figure 1 does not use them as its reference. One public single-dose dataset does not measure general PK/PD competence.
 
 ## Data and code availability
 

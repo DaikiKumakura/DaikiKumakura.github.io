@@ -1,6 +1,6 @@
 ## 要旨 {#article-abstract}
 
-薬剤固有のデータが揃う前にも公開臨床薬理情報から投与法の問いを検討できるが、根拠の限界は明示する必要がある。タルラタマブの共変量を基準値に固定した2コンパートメントモデルを再構築し、公表された個体間変動を反映した5,000人の仮想被験者を生成し、公表ORR・DCRのEmaxパラメータを用いた。重複患者を含む3つのCRS集計期間について、9つの一般化Bayesモデル・感度条件を検討した。14のstep-up投与法と定常状態の維持投与も比較した。これとは別の仮想モデルでは、単位を正規化したモデルで制約を満たす条件、測定の近似的な意思決定価値、PK・サイトカインの採血設計を計算した。初期平均曝露は添付文書の要約値に近かったが、定常トラフは十分に一致しなかった。曝露履歴モデルと投与回カテゴリーのモデルはいずれも3つのCRS集計を説明し、サンプリング診断が良好でも曝露履歴の効果が減衰する時間尺度は事前分布に依存した。同じ用量強度は平均曝露を保ったがピークとトラフを変えた。仮想シナリオでpriming測定には価値があったものの、その順位は効用と測定の仮定に依存した。局所情報量の計算では、初期の採血だけではクリアランス（CL）の推定精度が低かった。公開根拠から測定要件へつなぐ再実行可能な解析であり、臨床の最適投与法を特定したものではない。個人別臨床データは使わず、CRS外挿と仮想測定の順位は検証済み臨床予測ではない。
+薬剤固有のデータが揃う前にも公開臨床薬理情報から投与法の問いを検討できるが、根拠の限界は明示する必要がある。タルラタマブの共変量を基準値に固定した2コンパートメントモデルを再構築し、公表された個体間変動を反映した5,000人の仮想被験者を生成し、公表ORR・DCRの\(E_{\max}\)パラメータを用いた。重複患者を含む3つのCRS集計期間について、9つの一般化Bayesモデル・感度条件を検討した。14のstep-up投与法と定常状態の維持投与も比較した。これとは別の仮想モデルでは、単位を正規化したモデルで制約を満たす条件、測定の近似的な意思決定価値、PK・サイトカインの採血設計を計算した。初期平均曝露は添付文書の要約値に近かったが、定常トラフは十分に一致しなかった。曝露履歴モデルと投与回カテゴリーのモデルはいずれも3つのCRS集計を説明し、サンプリング診断が良好でも曝露履歴の効果が減衰する時間尺度は事前分布に依存した。同じ用量強度は平均曝露を保ったがピークとトラフを変えた。仮想シナリオでpriming測定には価値があったものの、その順位は効用と測定の仮定に依存した。局所情報量の計算では、初期の採血だけではクリアランス（CL）の推定精度が低かった。公開根拠から測定要件へつなぐ再実行可能な解析であり、臨床の最適投与法を特定したものではない。個人別臨床データは使わず、CRS外挿と仮想測定の順位は検証済み臨床予測ではない。
 
 ## 背景と目的 {#article-introduction}
 
@@ -32,7 +32,7 @@
 | --- | --- | --- |
 | FDA tarlatamab review, [Tables 66–67](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/761344Orig1s000MultidisciplineR.pdf) ([5](#ref-5)) | Structural PK and IIV | Reference parameters do not recover the trial covariate distribution |
 | Tarlatamab PopPK ([6](#ref-6)) and label [Table 17](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782) ([7](#ref-7)) | Model context and exposure benchmarks | Benchmarks are model-derived means, not raw observations |
-| Formal tarlatamab E–R, [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) ([8](#ref-8)) | ORR/DCR Emax | Patient-level dosing records and outcomes unavailable |
+| Formal tarlatamab E–R, [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) ([8](#ref-8)) | ORR/DCR \(E_{\max}\) | Patient-level dosing records and outcomes unavailable |
 | DeLLphi-301 AE-management [Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11775405/) ([9](#ref-9)) | 54/133, 39/133, 10/133 all-grade CRS | Repeated subjects; windows are 7, 7, and 14 days |
 | Epcoritamab RTTE analysis ([10](#ref-10)) | Structural comparison | Grade ≥2 CRS, CD20 disease, SC administration; no numeric parameter transfer |
 | Teclistamab modeling ([11](#ref-11)) | Example of a pharmacologic exposure margin | Different molecule, endpoint and responder population |
@@ -49,7 +49,7 @@
 \dot A_p=QA_c/V_c-QA_p/V_p,\qquad C=A_c/V_c.
 \]
 
-点滴時間は1時間である。FDA資料の値はCL=0.649 L/day、Vc=3.44 L、Vp=5.06 L、Q=1.11 L/dayである ([5](#ref-5))。基準は73 kg、White、結合性抗薬物抗体（ADA）陰性とする。CLとVcは対数正規分布に従い、ηの標準偏差は0.437と0.387、相関は0.535とした。これらは**標準偏差と相関**であり、変動係数として再変換する値ではない。モデルが予測する曝露に測定誤差を含む残差は加えていない。
+点滴時間は1時間である。FDA資料の値は\(\mathrm{CL} = 0.649\) L/day、\(V_c = 3.44\) L、\(V_p = 5.06\) L、\(Q = 1.11\) L/dayである ([5](#ref-5))。基準は73 kg、White、結合性抗薬物抗体（ADA）陰性とする。CLとVcは対数正規分布に従い、\(\eta\)の標準偏差は0.437と0.387、相関は0.535とした。これらは**標準偏差と相関**であり、変動係数として再変換する値ではない。モデルが予測する曝露に測定誤差を含む残差は加えていない。
 
 点滴の解析解を、行列指数、AUCの数値積分、反復投与時の蓄積と照合した。基準の終末相半減期は約11.2日である。5,000人全員の共変量は基準値に保ち、投与法間で同じ被験者を使った。2コンパートメントの**構造**の再現であり、試験全体の共変量分布や実際の投与履歴の再現ではない。
 
@@ -61,17 +61,17 @@
 
 | Period | Metric | Published mean | Virtual mean | Difference |
 | --- | --- | ---: | ---: | ---: |
-| First 1 mg | Cavg | 106 | 106.2 | +0.2% |
-| First 1 mg | Cmax | 314 | 308.1 | −1.9% |
-| First 1 mg | Ctrough | 49 | 51.6 | +5.4% |
-| First 10 mg | Cavg | 1,100 | 1,103.4 | +0.3% |
-| First 10 mg | Cmax | 3,190 | 3,132.8 | −1.8% |
-| First 10 mg | Ctrough | 517 | 550.0 | +6.4% |
-| Steady Q2W | Cavg | 1,040 | 1,211.7 | +16.5% |
-| Steady Q2W | Cmax | 3,640 | 3,742.4 | +2.8% |
-| Steady Q2W | Ctrough | 472 | 662.5 | +40.4% |
+| First 1 mg | \(C_{\mathrm{avg}}\) | 106 | 106.2 | +0.2% |
+| First 1 mg | \(C_{\max}\) | 314 | 308.1 | −1.9% |
+| First 1 mg | \(C_{\mathrm{trough}}\) | 49 | 51.6 | +5.4% |
+| First 10 mg | \(C_{\mathrm{avg}}\) | 1,100 | 1,103.4 | +0.3% |
+| First 10 mg | \(C_{\max}\) | 3,190 | 3,132.8 | −1.8% |
+| First 10 mg | \(C_{\mathrm{trough}}\) | 517 | 550.0 | +6.4% |
+| Steady Q2W | \(C_{\mathrm{avg}}\) | 1,040 | 1,211.7 | +16.5% |
+| Steady Q2W | \(C_{\max}\) | 3,640 | 3,742.4 | +2.8% |
+| Steady Q2W | \(C_{\mathrm{trough}}\) | 472 | 662.5 | +40.4% |
 
-図2と表2に示した定常トラフの不一致があるため、添付文書の集団曝露を完全に再現したとは扱えない。η=0でも対応する差は約+16%あり、IIVを加えると平均は変わる。典型値と集団平均を一致させる比較では、この違いを隠してしまう。モデル内の相対比較は計算できるが、この照合だけから絶対的な閾値の主張はできない。
+図2と表2に示した定常トラフの不一致があるため、添付文書の集団曝露を完全に再現したとは扱えない。\(\eta = 0\)でも対応する差は約+16%あり、IIVを加えると平均は変わる。典型値と集団平均を一致させる比較では、この違いを隠してしまう。モデル内の相対比較は計算できるが、この照合だけから絶対的な閾値の主張はできない。
 
 出典は体重、ADA、人種の影響を報告している ([5](#ref-5), [6](#ref-6))。別の共変量範囲の計算では、公表された比例係数を使い、体重の線形形式と指数形式の両方を検討した。正確な体重関数を独立に確認できていないためである。これらは仮定と表示し、完全な共変量モデルの再現とは呼ばない。
 
@@ -83,15 +83,15 @@
 p(E)=E_{max}E/(EC_{50}+E),\qquad E=C_{avg,\mathrm{first\ cycle}}.
 \]
 
-[原著Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111)は、ORRのEmax=0.339、EC50=57.4 ng/mL（95% CI 22.5–146）、DCRのEmax=0.650、EC50=49.4 ng/mL（20.9–117）と報告する ([8](#ref-8))。再構築した有効性の計算は原著の推定値を用いた。
+[原著Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111)は、ORRの\(E_{\max} = 0.339\)、\(\mathrm{EC}_{50} = 57.4\) ng/mL（95% CI 22.5–146）、DCRの\(E_{\max} = 0.650\)、\(\mathrm{EC}_{50} = 49.4\) ng/mL（20.9–117）と報告する ([8](#ref-8))。再構築した有効性の計算は原著の推定値を用いた。
 
 ![公表ORR・DCR曲線と再構築した曝露位置](shared/tcell-engager-decision-framework/figures/03-efficacy.png)
 
-**図3　公表Emaxモデル。** 縦線は共通の1 mg→目標量→目標量の投与法から再構築した第1サイクルCavg中央値で、観測集団の曝露中央値ではない。曲線は点推定であり予測帯ではない。
+**図3　公表\(E_{\max}\)モデル。** 縦線は共通の1 mg→目標量→目標量の投与法から再構築した第1サイクル\(C_{\mathrm{avg}}\)中央値で、観測集団の曝露中央値ではない。曲線は点推定であり予測帯ではない。
 
 図3の3/10/100 mgの再構築中央値でORRは28.2/31.7/33.7%、原著の報告は26.2/31.4/33.6%だった。DCRは55.3/61.4/64.6%、原著は52.0/60.8/64.5%だった ([8](#ref-8))。共通投与法と基準共変量集団では、元の統合された実投与記録を再構築できない。再現したのは**関数**であり、すべての集団予測の厳密な一致は主張しない。
 
-E90=9×EC50はモデル最大値の90%を意味し、奏効率90%ではない。この第1サイクル平均曝露の関係も、そのプラトーも、維持トラフの閾値にはならない。新しい投与法へ移した応答モデルは探索計算であり、有効性の同等性を実証しない。全投与法についてEC50区間端点を一つずつ変えた感度結果を`results/efficacy-sensitivity.csv`に含めたが、Emax・EC50の同時事後分布は伝播していない。
+\(E_{90} = 9 \times \mathrm{EC}_{50}\)はモデル最大値の90%を意味し、奏効率90%ではない。この第1サイクル平均曝露の関係も、そのプラトーも、維持トラフの閾値にはならない。新しい投与法へ移した応答モデルは探索計算であり、有効性の同等性を実証しない。全投与法について\(\mathrm{EC}_{50}\)区間端点を一つずつ変えた感度結果を`results/efficacy-sensitivity.csv`に含めたが、\(E_{\max}\)・\(\mathrm{EC}_{50}\)の同時事後分布は伝播していない。
 
 ### CRS集計が示すモデル上の問題 {#crs-summaries}
 
@@ -115,17 +115,17 @@ H_{ik}=\sum_{m<k}\frac{x_{im}}{r+x_{im}}
 \qquad p_{ik}=\operatorname{logit}^{-1}(\alpha+\beta\log x_{ik}-\gamma H_{ik}).
 \]
 
-共変量を基準値に固定した256人の仮想被験者について、予測確率を平均した。Hは現象論的な曝露履歴の状態であり、確立された免疫寛容ではない。その効果は、測定されていない期間差を吸収しうる。
+共変量を基準値に固定した256人の仮想被験者について、予測確率を平均した。\(H\)は現象論的な曝露履歴の状態であり、確立された免疫寛容ではない。その効果は、測定されていない期間差を吸収しうる。
 
 **表3　履歴モデルの基準事前分布**
 
 | Parameter | Baseline prior | Interpretation |
 | --- | --- | --- |
-| α | Normal(logit(0.4), 1.5²) | Exploratory baseline log-odds |
-| log β | Normal(log(0.43), 0.7²) | Assumed positive acute slope; not an external estimate |
-| log γ | Normal(log(2), 0.7²) | Assumed attenuation strength |
-| log TH | Normal(log(20), 0.8²) | Assumed history timescale, days |
-| log r | Normal(log(0.1), 1.5²) | Assumed dimensionless saturation scale |
+| \(\alpha\) | \(\mathrm{Normal}(\operatorname{logit}(0.4),\ 1.5^{2})\) | Exploratory baseline log-odds |
+| \(\log \beta\) | \(\mathrm{Normal}(\log(0.43),\ 0.7^{2})\) | Assumed positive acute slope; not an external estimate |
+| \(\log \gamma\) | \(\mathrm{Normal}(\log(2),\ 0.7^{2})\) | Assumed attenuation strength |
+| log TH | \(\mathrm{Normal}(\log(20),\ 0.8^{2})\) | Assumed history timescale, days |
+| log r | \(\mathrm{Normal}(\log(0.1),\ 1.5^{2})\) | Assumed dimensionless saturation scale |
 
 同じ患者が複数期間に含まれるため、3つの二項尤度の積から結合尤度は復元できない。代わりに、探索的な**べき複合尤度**を使った。
 
@@ -134,7 +134,7 @@ q(\theta\mid y)\propto p(\theta)
 \left\{\prod_{k=1}^3\mathrm{Binomial}(y_k;133,\bar p_k(\theta))\right\}^{w},\quad w=0.5.
 \]
 
-感度解析はw=0.25と1で行った。重みを下げても未知の依存は解決せず、仮定した情報量への感度を調べるに留まる。得られる区間は一般化事後区間であり、校正された患者リスクの信頼区間ではない。
+感度解析は\(w = 0.25\)と1で行った。重みを下げても未知の依存は解決せず、仮定した情報量への感度を調べるに留まる。得られる区間は一般化事後区間であり、校正された患者リスクの信頼区間ではない。
 
 正の傾きの曝露単独モデル、傾きを制約しない曝露単独モデル、投与回カテゴリー、連続履歴モデル、広い事前分布、速い・遅い履歴条件を当てはめた。各条件でNUTSの4チェーン、調整1,500回、保存1,200回/チェーンを使った。9条件すべてで最大R-hatは1.008未満、最小bulk ESSは816超、発散はゼロだった。この診断はサンプリングの評価であり、モデルの識別性の証明ではない。
 
@@ -152,7 +152,7 @@ q(\theta\mid y)\propto p(\theta)
 | D8–14 | 29.3% | 27.2% | 29.3% | 28.5% |
 | D15–28 | 7.5% | 27.5% | 8.2% | 8.4% |
 
-図5・表4は期間別の適合を示し、図6は曝露履歴の効果が減衰する時間尺度の事前依存とチェーンを示す。各期間のCRS発症者数をモデルから再生成した結果を`results/crs-ppc.csv`に保存した。各期間は適合確率を条件としてシミュレーションし、期間間の未知の結合依存を復元していない。カテゴリーと履歴の両モデルで集計を説明でき、履歴モデルを唯一の機序として選べない。基準履歴モデルの中央値（90%区間）はβ=0.334（0.121–0.751）、γ=2.38（1.42–4.42）、TH=24.1日（8.3–81.0）、r=0.088（0.0087–0.549）だった。
+図5・表4は期間別の適合を示し、図6は曝露履歴の効果が減衰する時間尺度の事前依存とチェーンを示す。各期間のCRS発症者数をモデルから再生成した結果を`results/crs-ppc.csv`に保存した。各期間は適合確率を条件としてシミュレーションし、期間間の未知の結合依存を復元していない。カテゴリーと履歴の両モデルで集計を説明でき、履歴モデルを唯一の機序として選べない。基準履歴モデルの中央値（90%区間）は\(\beta = 0.334\)（0.121–0.751）、\(\gamma = 2.38\)（1.42–4.42）、\(\mathrm{TH} = 24.1\)日（8.3–81.0）、\(r = 0.088\)（0.0087–0.549）だった。
 
 事前分布の中心を5日と60日にすると、TH区間は約4.7–29.1日と17.6–231.5日へ動く。3つの集計への妥当な当てはまりから、20日の適応定数が確立されたとは言えない。
 
@@ -204,24 +204,24 @@ P(E)=E^{h_p}/(P_{50}^{h_p}+E^{h_p}).
 
 ![同じ仮想被験者内での維持曝露比](shared/tcell-engager-decision-framework/figures/07-maintenance.png)
 
-**図8　維持曝露の比。** 中央値とIIVの5–95%範囲。用量強度を等しくするとCavgは保たれるが、15 mg・3週ごとではピークが約38%増え、トラフが約22%減る。20 mg・4週ごとでは約78%増、約40%減となる。PK比較であり有効性同等の主張ではない。
+**図8　維持曝露の比。** 中央値とIIVの5–95%範囲。用量強度を等しくすると\(C_{\mathrm{avg}}\)は保たれるが、15 mg・3週ごとではピークが約38%増え、トラフが約22%減る。20 mg・4週ごとでは約78%増、約40%減となる。PK比較であり有効性同等の主張ではない。
 
-別の根拠連鎖の例として、teclistamabでは推定トラフ中央値20.4、14.4、11.7 µg/mLをex-vivo細胞傷害EC90,maxの6.039 µg/mLと比べた ([11](#ref-11))。算術的な余裕は3.38、2.38、1.94となる。閾値の出典は患者5人の骨髄検体で、切替解析も奏効例を対象とする。普遍的なTCE閾値や全患者の十分条件ではない。タルラタマブに同様の検証済み維持曝露の余裕を導入したわけではない。
+別の根拠連鎖の例として、teclistamabでは推定トラフ中央値20.4、14.4、11.7 µg/mLをex-vivo細胞傷害\(\mathrm{EC}_{90}\),maxの6.039 µg/mLと比べた ([11](#ref-11))。算術的な余裕は3.38、2.38、1.94となる。閾値の出典は患者5人の骨髄検体で、切替解析も奏効例を対象とする。普遍的なTCE閾値や全患者の十分条件ではない。タルラタマブに同様の検証済み維持曝露の余裕を導入したわけではない。
 
 ### 単位を正規化したモデルで制約を満たす条件 {#molecule-feasibility}
 
 単回急速静注を繰り返すと仮定した別の1コンパートメントモデルを定義した。正規化TDCC E90を1、機能的治療域（TI）をサイトカインE50/TDCC E90とする。単位はタルラタマブのmgへ換算できず、臨床CRS尤度を当てはめたモデルでもない。
 
-用量D、容積尺度V、間隔τ、消失k=ln2/半減期について次式を使う。
+用量\(D\)、容積尺度\(V\)、間隔\(\tau\)、消失\(k=\ln 2/t_{1/2}\)（\(t_{1/2}\)は半減期）について次式を使う。
 
 \[
 C_{max,ss}=\frac{D/V}{1-e^{-k\tau}},\quad
 C_{trough,ss}=C_{max,ss}e^{-k\tau},\quad C_{avg,ss}=\frac{D}{Vk\tau}.
 \]
 
-正規化用量1/2/4/8、間隔3/7/14/21/28日、priming割合0.03/0.1/0.3/0.5、7日間隔のprimingを1回または2回とする160通りの候補投与法を使った。仮想免疫刺激はS(C)=C/(cytokine E50+C)、再刺激時はexp(−γH)で抑制するとした。P50=0.3、γ=2、履歴半減期10日は仮定である。残存薬物のピークと過去の各priming投与を含め、最悪の初期刺激スコアを保持した。
+正規化用量1/2/4/8、間隔3/7/14/21/28日、priming割合0.03/0.1/0.3/0.5、7日間隔のprimingを1回または2回とする160通りの候補投与法を使った。仮想免疫刺激は\(S(C)=\dfrac{C}{E_{50,\mathrm{cytokine}}+C}\)、再刺激時はexp(−γH)で抑制するとした。\(P_{50} = 0.3\)、\(\gamma = 2\)、履歴半減期10日は仮定である。残存薬物のピークと過去の各priming投与を含め、最悪の初期刺激スコアを保持した。
 
-図9に示すTI=1–100、半減期1–21日の各条件で500人を用い、半減期のlog標準偏差0.35、容積0.30とした。90%以上がtrough/E90>1、80%以上が初期刺激限度未満、80%以上がpriming応答限度を満たす場合だけ成立とした。例示用の制約である。
+図9に示す\(\mathrm{TI} = 1\text{–}100\)、半減期1–21日の各条件で500人を用い、半減期のlog標準偏差0.35、容積0.30とした。90%以上が\(\text{trough}/E_{90} > 1\)、80%以上が初期刺激限度未満、80%以上がpriming応答限度を満たす場合だけ成立とした。例示用の制約である。
 
 ![3つの制約条件での仮想薬剤の成立領域](shared/tcell-engager-decision-framework/figures/08-feasibility.png)
 
@@ -231,18 +231,18 @@ C_{trough,ss}=C_{max,ss}e^{-k\tau},\quad C_{avg,ss}=\frac{D}{Vk\tau}.
 
 測定の目的は、定義した判断を変える、または安定させることである。そこで、パラメータ分散の減少を情報価値と呼ぶのではなく、期待効用を計算した。
 
-正規化有効性E、刺激S、priming指標P、維持余裕M、priming回数N、間隔τを使う。
+正規化有効性\(E\)、刺激\(S\)、priming指標\(P\)、維持余裕\(M\)、priming回数\(N\)、間隔\(\tau\)を使う。
 
 \[
 U=E-w_S S-w_P\max(0.8-P,0)
 -w_M\frac{\max(1-M,0)}{1+\max(1-M,0)}-0.02N-0.02(7/\tau).
 \]
 
-E=Cavg/(Cavg+E90/9)に仮定した標的密度の倍率を含めた。重みは無次元の選好であり健康効用ではない。(wS,wP,wM)=(1,1,0.3)、(2,1,0.3)、(1,2,0.6)の3条件を比べた。
+\(E = C_{\mathrm{avg}}/(C_{\mathrm{avg}} + E_{90}/9)\)に仮定した標的密度の倍率を含めた。重みは無次元の選好であり健康効用ではない。(wS,wP,wM)=(1,1,0.3)、(2,1,0.3)、(1,2,0.6)の3条件を比べた。
 
 半減期、TDCC E90、サイトカインE50、priming P50、履歴半減期、履歴強度、標的密度係数、容積尺度に、独立な対数正規の不確実性を置いた。中央値とlog標準偏差は`data/generic-assumptions.json`に記録した。学習用と評価用にそれぞれ独立に生成した6,000標本により、同じ標本で条件付き判断を選び評価することを避けた。
 
-完全情報の期待価値（EVPI）はE[maxa U(a,θ)]−E[U(a0,θ)]で推定する。部分情報では1パラメータまたは誤差を含む対数測定を12区間に分け、学習標本から区間ごとに投与法を選び、標本外で評価した。これは**区間化したEVPPI/EVSIの近似**であり、厳密な事後積分ではない。測定のlog誤差標準偏差0.15と0.40も仮定である。
+完全情報の期待価値（EVPI）は\(E[\max_a U(a,\theta)]-E[U(a_0,\theta)]\)で推定する。部分情報では1パラメータまたは誤差を含む対数測定を12区間に分け、学習標本から区間ごとに投与法を選び、標本外で評価した。これは**区間化したEVPPI/EVSIの近似**であり、厳密な事後積分ではない。測定のlog誤差標準偏差0.15と0.40も仮定である。
 
 ![3つの効用条件での近似測定価値](shared/tcell-engager-decision-framework/figures/09-information-value.png)
 
@@ -263,11 +263,11 @@ E=Cavg/(Cavg+E90/9)に仮定した標的密度の倍率を含めた。重みは�
 
 ### PKとサイトカインの採血設計 {#sampling-design}
 
-log(CL,Vc,Q,Vp)の局所Fisher情報量を、独立な対数濃度誤差標準偏差0.30を仮定して計算した。0/7/14日に1→10→10 mgを投与する濃度を使う。残差標準偏差は**設計用の仮定値**であり、FDAの報告残差ではない。情報量は1人あたりで、定量下限未満（BLQ）、ランダム効果、脱落、機会間変動を含まない。投与前のゼロ濃度は対数情報に寄与しない。
+\(\log(\mathrm{CL},\ V_c,\ Q,\ V_p)\)の局所Fisher情報量を、独立な対数濃度誤差標準偏差0.30を仮定して計算した。0/7/14日に1→10→10 mgを投与する濃度を使う。残差標準偏差は**設計用の仮定値**であり、FDAの報告残差ではない。情報量は1人あたりで、定量下限未満（BLQ）、ランダム効果、脱落、機会間変動を含まない。投与前のゼロ濃度は対数情報に寄与しない。
 
 **表7　PK採血と局所情報量**
 
-| Design | Postdose sampling times | Reference SE log(CL) |
+| Design | Postdose sampling times | Reference SE \(\log(\mathrm{CL})\) |
 | --- | --- | ---: |
 | Sparse early | 1/6/24 h, day 7 | 85.16 |
 | Intermediate early | 1/4/8/24/48 h, day 7 | 12.49 |
@@ -275,13 +275,13 @@ log(CL,Vc,Q,Vp)の局所Fisher情報量を、独立な対数濃度誤差標準�
 | Sparse + late | Sparse plus days 14 and 28 | 0.324 |
 | Dense + late | Dense plus days 14 and 28 | 0.278 |
 
-図11・表7の7日と14日の採血はその日の点滴前である。初期設計の極端に大きい値は悪条件性を示し、その範囲では局所近似を利用可能な精度予測として扱えない。QとVpを固定すれば問題を人為的に易しくしてしまう。CL倍率0.5と3.33も検討したが、2コンパートメント系を通じて終末相半減期が変わるので、半減期そのものの倍率ではない。
+図11・表7の7日と14日の採血はその日の点滴前である。初期設計の極端に大きい値は悪条件性を示し、その範囲では局所近似を利用可能な精度予測として扱えない。\(Q\)とVpを固定すれば問題を人為的に易しくしてしまう。CL倍率0.5と3.33も検討したが、2コンパートメント系を通じて終末相半減期が変わるので、半減期そのものの倍率ではない。
 
 ![採血情報量と仮想サイトカインピークの捕捉](shared/tcell-engager-decision-framework/figures/10-sampling.png)
 
-**図11　採血設計。** 左は3つのCL条件でのlog(CL)標準誤差で、初期採血を密にするだけでは不十分だった。右は仮想サイトカイン条件でのピーク捕捉であり、観測した臨床動態ではない。
+**図11　採血設計。** 左は3つのCL条件での\(\log(\mathrm{CL})\)標準誤差で、初期採血を密にするだけでは不十分だった。右は仮想サイトカイン条件でのピーク捕捉であり、観測した臨床動態ではない。
 
-サイトカインはピーク時刻を2–12時間の一様分布、応答をexp{−0.5[log(t/tpeak)/0.6]²}と仮定し、測定誤差は置かなかった。真のピークの80%以上を捉えたシミュレーションの割合は、0/6/24時間で49.2%、0/2/6/12/24時間で89.6%、0/2/4/6/12/24時間で100%だった。最後の100%は滑らかな仮定曲線と時刻範囲によるもので、臨床のピーク捕捉を保証しない。実際の採血推奨へ使う前には、動態と測定ノイズへの感度が必要である。
+サイトカインはピーク時刻を2–12時間の一様分布、応答を\(\exp\{-0.5\,[\log(t/t_{\mathrm{peak}})/0.6]^2\}\)と仮定し、測定誤差は置かなかった。真のピークの80%以上を捉えたシミュレーションの割合は、0/6/24時間で49.2%、0/2/6/12/24時間で89.6%、0/2/4/6/12/24時間で100%だった。最後の100%は滑らかな仮定曲線と時刻範囲によるもので、臨床のピーク捕捉を保証しない。実際の採血推奨へ使う前には、動態と測定ノイズへの感度が必要である。
 
 ## 考察 {#article-discussion}
 
@@ -318,7 +318,7 @@ PKの置換だけでは不十分で、サイトカイン放出を誘導する活
 | --- | --- | --- |
 | Two-compartment reference implementation is internally consistent | Robust mathematical check | Independent solution, integration and accumulation checks |
 | Label population exposure is completely recovered | Unsupported | Steady trough mean remains approximately 40% high |
-| Formal Emax saturates over increasing exposure | Reconstructed, conditional on source model | Parameters verified in [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) |
+| Formal \(E_{\max}\) saturates over increasing exposure | Reconstructed, conditional on source model | Parameters verified in [Supplementary Table S1](https://doi.org/10.1158/1078-0432.30618111) |
 | One positive monotone exposure term fits the CRS ordering | Unsupported under tested assumptions | Category/history terms or a negative slope fit better |
 | Clinical biological adaptation is established | Unsupported | Sparse overlapping aggregates and unmeasured period changes |
 | Equal dose intensity preserves average, not waveform | Robust within the linear PK structure | Analytical identity and paired simulation |

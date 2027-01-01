@@ -12,7 +12,7 @@ Of the initial 90 patients, 56 switched and 34 did not. Of the 65 with a reporte
 | Equal counts | 34/56 | 34/56 | 0.0 percentage points |
 | Most initial infections | 56/56 | 34/56 | −39.3 percentage points |
 
-Table 1 shows that the descriptive difference among the same 56 people could be positive or negative. This range follows from the published counts. This is an arithmetic bound. The report also gives 72 of 90 patients with an infection overall ([slide 13](https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2025/ash-onc/efficacy-and-safety-of-talquetamab-teclistamab-in-patients-with-relapsedrefractory-multiple-myeloma.pdf#page=13)). If those 72 are the union of the two groups of infected patients under the same definitions and windows, 27 patients appear in both periods. The upper bound among switchers is then 27 + (56 − 34) = 49. The conditional difference ranges from −26.8 to +5.4 percentage points.
+Table 1 shows that the descriptive difference among the same 56 people could be positive or negative. This range follows from the published counts. This is an arithmetic bound. The report also gives 72 of 90 patients with an infection overall ([slide 13](https://www.jnjmedicalconnect.com/media/attestation/congresses/oncology/2025/ash-onc/efficacy-and-safety-of-talquetamab-teclistamab-in-patients-with-relapsedrefractory-multiple-myeloma.pdf#page=13)). If those 72 are the union of the two groups of infected patients under the same definitions and windows, 27 patients appear in both periods. The upper bound among switchers is then \(27 + (56 - 34) = 49\). The conditional difference ranges from −26.8 to +5.4 percentage points.
 
 ## Aligning the observation periods and eligibility
 

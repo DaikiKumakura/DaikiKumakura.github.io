@@ -32,6 +32,11 @@
   "publish_at": "2026-12-13T13:00:00+09:00",
   "draft": false,
   "reviewed": {
-    "en": "45e4c2b1d9a2b44d523706edbb1621f07548ed1b7356ed05c02bd43ff0ef2305"
+    "en": "a82ba7b9c619d147ea30193075982774d8ef2eca06b9786b96a1650f3cc46ee1"
+  },
+  "tex": {
+    "b < 0.5": "b < 0.5",
+    "b = 0.5": "b = 0.5",
+    "log AUC": "\\log \\mathrm{AUC}"
   }
 }

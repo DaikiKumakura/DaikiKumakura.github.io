@@ -26,6 +26,6 @@
     "summary": "Retrospective time-extrapolation benchmark using 54 aggregate means in two 5T4/CD3 cell-line assays. Early-only estimation and lag selection are compared with carry-forward and linear baselines. Lag sensitivity, reading uncertainty and unavailable donor linkage constrain measurement-shortening claims."
   },
   "reviewed": {
-    "en": "139b421d79e6ed883807e83f6866effd24ce92dec8a2047bf155b7ff8110d5d5"
+    "en": "e709b9a13d25e9e0795d92d4aaf77d8130552ae72dfde7ff13c56be5a2557de6"
   }
 }

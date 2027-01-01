@@ -73,7 +73,7 @@ The comparison was not reduced beforehand to one primary hypothesis: intervals f
 
 ## Results
 
-### With N as the clock, the three states become triangular
+### With \(N\) as the clock, the three states become triangular
 
 The right-hand sides of \(dR/dt\) and \(dM/dt\) have a factor of \(N\) to the first power (confirmed by symbolic computation; the list of checks is in the companion material).
 
@@ -163,14 +163,14 @@ The reduced models were applied to the conditions of [Figure 3 of the thesis](ht
 
 **Table 1.** Reduced models applied to the parameter set of the thesis figure (relative sup error against the original model, \(T=4000\) min).
 
-| Model | Start | err N | err R |
+| Model | Start | err \(N\) | err R |
 | --- | --- | --- | --- |
-| Lite-S (\(\nu=a_2/a_1\)) | M0 = 0 | 0.442 | 0.182 |
-| Lite-Q, zero order | M0 = 0 | 0.513 | 0.050 |
-| Lite-Q, first order | M0 = 0 | 0.561 | 0.059 |
-| Lite-W | M0 = 0 | 0.661 | 0.080 |
-| Lite-Q, zero order | M0 = M*(R0) | 0.069 | 0.015 |
-| Lite-Q, first order | M0 = M*(R0) | 0.070 | 0.008 |
+| Lite-S (\(\nu=a_2/a_1\)) | \(M_{0} = 0\) | 0.442 | 0.182 |
+| Lite-Q, zero order | \(M_{0} = 0\) | 0.513 | 0.050 |
+| Lite-Q, first order | \(M_{0} = 0\) | 0.561 | 0.059 |
+| Lite-W | \(M_{0} = 0\) | 0.661 | 0.080 |
+| Lite-Q, zero order | \(M_0 = M^*(R_0)\) | 0.069 | 0.015 |
+| Lite-Q, first order | \(M_0 = M^*(R_0)\) | 0.070 | 0.008 |
 
 From \(M_0=0\) every reduction gave 44–66% error in \(N\) (the maximum absolute error up to \(T=4000\) min divided by the maximum of \(N\) of the three-state model). Lite-Q fell to 7% when started from \(M_0=M^*(R_0)\), but the three-state reference solution of that row is also different (the maximum of \(N\) is 0.83, not 1.24), so it is not a comparison on the same trajectory. The time-scale ratio is small (\(\varepsilon=0.13\)), but the error from \(M_0=0\) is probably a lag caused by the initial boundary layer. The small density \(N_0=0.1\) may have contributed, which was not confirmed in this example. In this example \(R\) falls only from 100 to 49, and the Lite-S row also depends on the choice \(\nu=a_2/a_1\). The numerical example of the original does not lie in the region where the reductions can be used. Whether a reduction can be used depends on the initial condition as well as on the parameters.
 
@@ -193,16 +193,16 @@ Lite-M replaces the linear substrate uptake with a saturating form \(u(R)=v_{\ma
 
 The identifiability of the three-state model was evaluated locally around the parameters of the thesis figure (\(h\) fixed, seven parameters estimated). The observation noise was assumed to have a standard deviation of 2% of the maximum of each observed variable (an assumption). The common logarithm of the condition number of the Fisher information matrix was 8.7 when only \(N\) was observed in a single curve, 6.9 for \(N\) and \(R\), and 4.5 for \(N\) and \(M\) (Table 2). With \(N\) alone, the linearised relative standard deviations were 24 for \(a_2\) and 80 for \(b_2\), far above 1, that is, practically undetermined within the local approximation (these numbers are only a guide from linearisation). Fitting three initial substrate levels jointly lowered the common logarithm of the condition number to 5.6, and adding observations of \(N\) and \(M\) brought the relative standard deviation of \(a_2\) to 0.9%. The real-data analysis of the original used three series (cell density, substrate and metabolite; [1](#ref-1)), a situation different from \(N\) alone.
 
-**Table 2.** Local practical identifiability of the original model (7 free parameters; noise SD = 2% of each observed maximum; relative SD is a fraction of the parameter value).
+**Table 2.** Local practical identifiability of the original model (7 free parameters; noise \(\mathrm{SD} = 2\%\) of each observed maximum; relative SD is a fraction of the parameter value).
 
-| Design | Observed | log10 condition number | Relative SD of a2 | Relative SD of c | Relative SD of b2 |
+| Design | Observed | \(\log_{10}\) condition number | Relative SD of a2 | Relative SD of \(c\) | Relative SD of b2 |
 | --- | --- | --- | --- | --- | --- |
-| single R0 | N | 8.65 | 24.1 | 21.7 | 80.2 |
-| single R0 | N+R | 6.94 | 0.704 | 1.85 | 9.36 |
-| single R0 | N+M | 4.53 | 0.048 | 0.092 | 0.465 |
-| three R0 | N | 5.58 | 0.243 | 0.381 | 1.85 |
-| three R0 | N+R | 5.61 | 0.211 | 0.317 | 1.62 |
-| three R0 | N+M | 4.22 | 0.009 | 0.034 | 0.144 |
+| single \(R_0\) | \(N\) | 8.65 | 24.1 | 21.7 | 80.2 |
+| single \(R_0\) | N+R | 6.94 | 0.704 | 1.85 | 9.36 |
+| single \(R_0\) | N+M | 4.53 | 0.048 | 0.092 | 0.465 |
+| three \(R_0\) | \(N\) | 5.58 | 0.243 | 0.381 | 1.85 |
+| three \(R_0\) | N+R | 5.61 | 0.211 | 0.317 | 1.62 |
+| three \(R_0\) | N+M | 4.22 | 0.009 | 0.034 | 0.144 |
 
 In the profile likelihood of \(c\) (one noise realisation; a grid of 15 points of \(\log_{10}c\); re-estimation of the other parameters with at most 80 function evaluations per point), when only \(N\) was observed at a single initial substrate level, the range with \(\Delta\chi^2\le3.84\) extended from the lower end of the grid (\(\log_{10}c=-3.5\)) to \(-1.14\), so \(c\) was undetermined over more than two decades around the true value of \(-2\). With \(N\) alone but three simultaneous initial levels it was \([-2.21,-2.0]\), and adding observations of \(M\) (single initial level) left only the single grid point of the true value. For \(N\) and \(M\), \(\chi^2\) was not monotone, and the re-estimation may include points that did not converge. This analysis rests on a local approximation and one noise realisation and is not a determination of structural identifiability. Implications for the Lite models on real data are inferences from this result.
 
@@ -222,8 +222,8 @@ Table 3 shows the results, Figure 7 the RMSE ratio to Monod, Figure 8 the relati
 | Monod + K | 5 | 0.84 (0.75–0.93); 13/16 | 0.91 (0.84–1.00); 9/16 | 1.05 (0.98–1.18); 11/16 | 1.23 (1.06–1.47); 5/16 | 26 |
 | Lite-W | 6 | 1.88 (1.68–2.08); 0/16 | not run | 1.74 (1.12–2.46); 2/16 | 1.40 (1.06–1.87); 5/16 | 20 |
 | Lite-M | 7 | 0.70 (0.60–0.81); 16/16 | 0.77 (0.63–0.92); 13/16 | 1.06 (0.74–1.37); 5/16 | 1.02 (0.80–1.27); 9/16 | 100 |
-| Lite-M (alpha = 1) | 6 | 0.71 (0.61–0.81); 16/16 | 0.78 (0.67–0.91); 13/16 | 1.04 (0.72–1.40); 5/16 | 1.00 (0.79–1.22); 9/16 | 29 |
-| Lite-M (alpha = 0) | 6 | 0.81 (0.72–0.88); 15/16 | 0.89 (0.81–0.98); 11/16 | 0.92 (0.71–1.16); 13/16 | 1.15 (0.95–1.41); 7/16 | 20 |
+| Lite-M (\(\alpha = 1\)) | 6 | 0.71 (0.61–0.81); 16/16 | 0.78 (0.67–0.91); 13/16 | 1.04 (0.72–1.40); 5/16 | 1.00 (0.79–1.22); 9/16 | 29 |
+| Lite-M (\(\alpha = 0\)) | 6 | 0.81 (0.72–0.88); 15/16 | 0.89 (0.81–0.98); 11/16 | 0.92 (0.71–1.16); 13/16 | 1.15 (0.95–1.41); 7/16 | 20 |
 | Lite-S | 10 | 0.91 (0.81–1.02); 10/16 | not run | 1.85 (1.22–2.74); 4/16 | 1.39 (1.01–1.93); 6/16 | 230 |
 | Lite-Q | 11 | 1.51 (1.29–1.73); 1/16 | not run | 2.94 (1.75–4.70); 3/16 | 1.47 (1.05–2.07); 6/16 | 303 |
 | Logistic+reg | 42 | 1.73 (1.12–3.29); 2/16 | not run | 1.16 (0.80–1.62); 5/16 | 1.92 (1.34–2.83); 4/16 | 1 |
@@ -231,7 +231,7 @@ Table 3 shows the results, Figure 7 the RMSE ratio to Monod, Figure 8 the relati
 | Richards+reg | 56 | 1.25 (1.14–1.41); 1/16 | not run | 1.20 (0.84–1.63); 5/16 | 1.90 (1.29–2.84); 4/16 | 1 |
 | Baranyi+reg | 56 | 1.34 (1.18–1.54); 3/16 | not run | 1.47 (0.94–2.22); 4/16 | 1.86 (1.26–2.82); 6/16 | 1 |
 
-Note: Hill-Monod is the Hill-type generalised Monod; Monod + K is Monod with density limit; Lite-M (alpha = 1) and Lite-M (alpha = 0) are ablations of Lite-M; +reg denotes the phenomenological models fitted per concentration with regression for unused concentrations; Interpolation 1 and 2 are the first and second interpolation splits; High and Low extrapolation are the extrapolations to higher and lower concentrations. Parameters are the numbers of free parameters (median over splits for the per-concentration models). Interpolation 2 was run for some models only. Fit time is the median per strain and split and includes the Monod fit used for the nested start in Hill-Monod, Monod + K, Lite-M and the ablations. Ratios below 1 mean a smaller error than Monod.
+Note: Hill-Monod is the Hill-type generalised Monod; Monod + K is Monod with density limit; Lite-M (\(\alpha = 1\)) and Lite-M (\(\alpha = 0\)) are ablations of Lite-M; +reg denotes the phenomenological models fitted per concentration with regression for unused concentrations; Interpolation 1 and 2 are the first and second interpolation splits; High and Low extrapolation are the extrapolations to higher and lower concentrations. Parameters are the numbers of free parameters (median over splits for the per-concentration models). Interpolation 2 was run for some models only. Fit time is the median per strain and split and includes the Monod fit used for the nested start in Hill-Monod, Monod + K, Lite-M and the ablations. Ratios below 1 mean a smaller error than Monod.
 
 In the first interpolation split, the RMSE of Lite-M was 0.70 times that of Monod (95% interval 0.60–0.81) and smaller in all 16 strains. The median was 0.008 OD (Monod 0.014, Monod with density limit 0.010, Hill 0.012). The direct ratio to Monod with density limit was 0.83 (0.74–0.92, 14/16 strains) and to the Hill type 0.76 (0.65–0.88, 14/16 strains); the intervals did not include 1. In the second split, with the held-out concentrations shifted by one, Lite-M gave 0.77 times Monod (0.63–0.92, 13/16), 0.84 times Monod with density limit (0.74–0.94, 13/16) and 0.81 times the Hill type (0.67–0.97, 10/16). Lite-S was comparable to Monod (0.91, 0.81–1.02), while Lite-W (1.88) and Lite-Q (1.51) were worse. The phenomenological models fitted per concentration with regression were worse than Monod (1.25 to 2.05). This holds for this regression scheme (\(K\) linear in concentration, other parameters at the median), and the parameter counts of 42 and 56 in the table exceed the roughly five regression coefficients used for prediction.
 

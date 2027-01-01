@@ -41,7 +41,7 @@ The primary comparison retains three quantities:
 
 These quantities answer different questions. A hazard ratio does not become an absolute risk difference by subtraction. A Kaplan–Meier survival estimate is not a binomial proportion with the randomized count as its denominator. Toxicity proportions from a subset cannot be silently given the efficacy population's denominator.
 
-For neuropathy, each arm's binomial Wilson interval was computed and combined using a component-based interval for the risk difference. For a positive difference d = p6 − p3, its lower limit is d minus the square root of (p6 − L6)² + (U3 − p3)²; the upper limit uses (U6 − p6)² + (p3 − L3)². These intervals describe sampling uncertainty among observed safety participants. They do not account for selecting the safety subset ([2](#ref-2)).
+For neuropathy, each arm's binomial Wilson interval was computed and combined using a component-based interval for the risk difference. For a positive difference \(d = p_{6} - p_{3}\), its lower limit is \(d\) minus the square root of \((p_{6} - L_{6})^{2} + (U_{3} - p_{3})^{2}\); the upper limit uses \((U_{6} - p_{6})^{2} + (p_{3} - L_{3})^{2}\). These intervals describe sampling uncertainty among observed safety participants. They do not account for selecting the safety subset ([2](#ref-2)).
 
 ## Results {#reconstructed-results}
 
@@ -53,9 +53,9 @@ For neuropathy, each arm's binomial Wilson interval was computed and combined us
 
 | Quantity | Estimate | 95% interval | Interpretation |
 | --- | ---: | ---: | --- |
-| Three-year DFS difference, 3 − 6 months | −0.4 percentage points | −2.6 to +1.8 | Published survival estimate; both small loss and gain remain compatible |
-| Grade ≥2 neuropathy reduction, 6 − 3 months | 33.4 percentage points | 26.9 to 39.5 | Recomputed in participants with available grades |
-| Grade ≥3 neuropathy reduction, 6 − 3 months | 12.1 percentage points | 8.0 to 16.3 | Recomputed from the maximum-grade table |
+| Three-year DFS difference, \(3 - 6\) months | −0.4 percentage points | −2.6 to +1.8 | Published survival estimate; both small loss and gain remain compatible |
+| Grade ≥2 neuropathy reduction, \(6 - 3\) months | 33.4 percentage points | 26.9 to 39.5 | Recomputed in participants with available grades |
+| Grade ≥3 neuropathy reduction, \(6 - 3\) months | 12.1 percentage points | 8.0 to 16.3 | Recomputed from the maximum-grade table |
 
 Figure 1 and Table 2 show that the derived toxicity differences are large compared with the observed efficacy difference, but the comparison is not a patient-level trade-off. The efficacy and safety endpoints are measured on different populations and time scales.
 
@@ -89,7 +89,7 @@ A potentially attractive endpoint is the probability of being disease-free at th
 
 Similarly, the covariance of the two treatment-effect estimates is unknown. Estimating the probability of positive net benefit would require assumptions about how the two effect estimates vary together. This analysis therefore does not generate that probability or label one schedule “optimal.”
 
-As a purely hypothetical preference calculation, suppose both marginal differences could be transported to one population and define benefit as DFS probability plus w times avoided grade ≥2 neuropathy. At the point estimates, −0.004 + w×0.3342 changes sign at **w=0.0120**. Replacing the point efficacy loss with the largest loss in the reported DFS interval moves that arithmetic threshold to **0.0778**. These numbers are not preference estimates, confidence limits for a utility, or recommendations. Their purpose is to make the required valuation and transport assumptions visible.
+As a purely hypothetical preference calculation, suppose both marginal differences could be transported to one population and define benefit as DFS probability plus \(w\) times avoided grade ≥2 neuropathy. At the point estimates, \(-0.004 + w \times 0.3342\) changes sign at **\(w = 0.0120\)**. Replacing the point efficacy loss with the largest loss in the reported DFS interval moves that arithmetic threshold to **0.0778**. These numbers are not preference estimates, confidence limits for a utility, or recommendations. Their purpose is to make the required valuation and transport assumptions visible.
 
 ### Limits of aggregate benefit–risk {#implications-for-model-informed-development}
 

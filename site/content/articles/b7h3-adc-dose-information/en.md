@@ -41,7 +41,7 @@ U_d(w)=p_d-wq_d,\qquad
 
 The weight \(w\) specifies a hypothetical response-equivalent penalty for an additional severe-TEAE participant. A weight of one values an additional response and an additional severe-TEAE participant equally in this scalar criterion. It is **not an elicited patient preference, a QALY weight, or a valuation of death**.
 
-For each endpoint and arm, a binomial likelihood with Beta(1,1) prior gives
+For each endpoint and arm, a binomial likelihood with \(\mathrm{Beta}(1,\ 1)\) prior gives
 
 \[
 p\mid x,n\sim \operatorname{Beta}(x+1,n-x+1).
@@ -72,13 +72,13 @@ Here \(D\) is the existing aggregate evidence and \(Y\) contains hypothetical ne
 
 ![Posterior endpoint probabilities by randomized dose cohort](shared/b7h3-adc-dose-information/figures/endpoint-evidence.png)
 
-*Figure 1. Original calculations from the audited Part 1 counts. Dots and squares show posterior means; bars show 95% equal-tail credible intervals under Beta(1,1) priors. Every interval refers to a marginal endpoint.*
+*Figure 1. Original calculations from the audited Part 1 counts. Dots and squares show posterior means; bars show 95% equal-tail credible intervals under \(\mathrm{Beta}(1,\ 1)\) priors. Every interval refers to a marginal endpoint.*
 
 Figure 1 and Table 1 show the endpoint evidence. The posterior response difference was **+27.4 percentage points**, with a 95% credible interval of **+7.9 to +46.0**. The severe-TEAE difference was **+6.2 points**, with an interval of **−14.0 to +26.3**. These are new model-based estimates, not trial-reported confidence intervals.
 
 **Table 2. Utility comparisons by hypothetical weight**
 
-| Hypothetical weight | Mean ΔU | 95% credible interval | P(ΔU > 0) | Descriptive 0.80 rule |
+| Hypothetical weight | Mean \(\Delta U\) | 95% credible interval | \(P(\Delta U > 0)\) | Descriptive 0.80 rule |
 | --- | ---: | --- | ---: | --- |
 | 0 | 0.275 | 0.079 to 0.460 | 0.997 | 12 mg/kg leaning |
 | 1 | 0.212 | −0.066 to 0.487 | 0.932 | 12 mg/kg leaning |
@@ -116,7 +116,7 @@ For an independent check, I simulated 60,000 future trials per design. At weight
 
 #### Joint response and harm outcomes {#joint-response-and-harm-outcomes}
 
-The public margins do not reveal whether responders were the same participants who experienced severe TEAEs. I constructed three compatible joint tables in each arm: minimum overlap, overlap nearest marginal independence, and maximum overlap. Each was assigned a Dirichlet prior of 0.5 per cell. The marginal posteriors remain the primary Beta(1,1)-updated distributions, isolating the joint assumption's effect.
+The public margins do not reveal whether responders were the same participants who experienced severe TEAEs. I constructed three compatible joint tables in each arm: minimum overlap, overlap nearest marginal independence, and maximum overlap. Each was assigned a Dirichlet prior of 0.5 per cell. The marginal posteriors remain the primary \(\mathrm{Beta}(1,\ 1)\)-updated distributions, isolating the joint assumption's effect.
 
 At weight two and +50/arm, estimated EVSI per 100 future subjects was **2.77**, **1.62**, and **0.32**, respectively. The corresponding Monte Carlo standard errors were **0.028**, **0.019**, and **0.006**. These errors measure simulation precision within an assumed table; they do not quantify uncertainty about the unknown table. The extrema are identification stress tests, not estimates of clinical dependence.
 
@@ -130,7 +130,7 @@ At weight two and +50/arm:
 | --- | ---: | --- |
 | Primary severe-TEAE model | 1.62 | Marginal independence |
 | Jeffreys prior | 1.63 | Prior sensitivity |
-| Symmetric Beta(4,4) prior | 1.57 | Stronger regularization |
+| Symmetric \(\mathrm{Beta}(4,\ 4)\) prior | 1.57 | Stronger regularization |
 | AE-associated discontinuation as harm | 2.02 | Different criterion; not the same weight interpretation |
 | All-grade adjudicated ILD as harm | 0.23 | Inadequate as a standalone severity valuation |
 | 20% independent future evaluability loss | 1.39 | 40 informative participants/arm instead of 50 |

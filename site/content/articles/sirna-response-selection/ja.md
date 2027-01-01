@@ -12,7 +12,7 @@ Ginkgo Datapointsの2026年OTSポスターを見て、気になったのはこ�
 
 発表は、4標的に対する80本のsiRNAをHepG2細胞へ導入し、DRUG-seqで転写応答を測ったものだ。濃度は0.1、0.316、1、3.16、10、31.6 nM。実験表にはライブラリ条件の反復数が6とあり、未処置、導入試薬、非標的siRNA、PPIBを狙う陽性対照も置いている。14枚の384ウェルプレートを用いたと説明されている。[ポスター第2節](https://euphsfcyogalqiqsawbo.supabase.co/storage/v1/object/public/admin-dynamic/uploads/1791896492506-Ginkgo%20Datapoints_2026%20OTS%20Poster_smarter%20siRNA%20candidate%20profiling.pdf)
 
-標的への効果は、同じプレートの導入試薬対照に対するDESeq2のlog2 fold changeで示される。DRUG-seqは標的と同時に多数の遺伝子を測るため、標的の抑制が同程度の候補でも、ほかの遺伝子の転写応答を比べられる。
+標的への効果は、同じプレートの導入試薬対照に対するDESeq2の\(\log_2\) fold changeで示される。DRUG-seqは標的と同時に多数の遺伝子を測るため、標的の抑制が同程度の候補でも、ほかの遺伝子の転写応答を比べられる。
 
 第5節には、Gene Bを狙うE0052、E0058、E0061の例がある。標的への作用が似ていても、ほかの遺伝子の濃度応答は一致しない。これが、この発表を候補選択の話として読む理由だ。
 

@@ -47,7 +47,7 @@ Planned enrollment often includes other parts such as dose escalation, expansion
 
 ### Probability of correct selection
 
-With n patients in each of two arms, true ORRs p and p + Δ, and the arm with more responders chosen (ties split evenly), I computed the probability of choosing the better arm exactly from binomial distributions. The base ORR was 30%, with 20% and 40% as sensitivity cases. No random numbers were used except for the vertical jitter of points in the figure (seed 20261206).
+With \(n\) patients in each of two arms, true ORRs \(p\) and \(p + \Delta\), and the arm with more responders chosen (ties split evenly), I computed the probability of choosing the better arm exactly from binomial distributions. The base ORR was 30%, with 20% and 40% as sensitivity cases. No random numbers were used except for the vertical jitter of points in the figure (seed 20261206).
 
 ## Results
 
@@ -55,7 +55,7 @@ With n patients in each of two arms, true ORRs p and p + Δ, and the arm with mo
 
 The main estimate comes from the 24 single-stage studies, in which enrollment divided by arms estimates patients per arm directly. Their median was 43 patients per arm (interquartile range 30–59, range 12–114) (Figure 1A). In the 21 studies with other parts the median was 37, and across all 45 it was 40 (interquartile range 24–59). Of the 24 single-stage studies, 8 (33%) planned 30 or fewer per arm and 12 (50%) 40 or fewer. Industry led 46 of the 50 studies; 24 were phase 2, 16 phase 1/2, 6 phase 1 and 4 phase 2/3. Forty-four compared two doses and one compared three.
 
-Two studies needed judgement. NCT07774520 has three arms (lazertinib 240 mg without magnesium, 240 mg with magnesium, and 160 mg with magnesium); only the last two differ solely in dose. Its primary aim is prevention of peripheral neuropathy. It lists a planned enrollment of 1173, whereas its summary states 177 patients; I divided 177 by the three registered arms (59 per arm). NCT07895355 has six arms: two pairs of RC148 doses, each pair with a fixed combination regimen and differing only in RC148 dose, plus two comparators. Because each pair differs only in dose, I classified it as DOSE, with 412 / 6 = 69 per arm. The combination drugs and their doses differ between the pairs.
+Two studies needed judgement. NCT07774520 has three arms (lazertinib 240 mg without magnesium, 240 mg with magnesium, and 160 mg with magnesium); only the last two differ solely in dose. Its primary aim is prevention of peripheral neuropathy. It lists a planned enrollment of 1173, whereas its summary states 177 patients; I divided 177 by the three registered arms (59 per arm). NCT07895355 has six arms: two pairs of RC148 doses, each pair with a fixed combination regimen and differing only in RC148 dose, plus two comparators. Because each pair differs only in dose, I classified it as DOSE, with \(412/6 = 69\) per arm. The combination drugs and their doses differ between the pairs.
 
 As sensitivity analyses, restricting to studies with randomisation explicitly stated gave a median of 37 per arm across the 19 computable studies (interquartile range 21–60) and 30 in the 9 single-stage ones (interquartile range 20–59). Removing NCT07895355 from the single-stage set gave a median of 40 across 23 studies. None exceeded the main estimate of 43.
 
@@ -65,13 +65,13 @@ Table 2 gives the probabilities at the single-stage quartiles (rounded to 30, 43
 
 Table 2. Probability of choosing the better dose (base ORR 30%)
 
-| True ORR difference | n = 30 per arm | n = 43 | n = 59 | n for 80% | n for 90% | Single-stage trials reaching 90% |
+| True ORR difference | \(n = 30\) per arm | \(n = 43\) | \(n = 59\) | \(n\) for 80% | \(n\) for 90% | Single-stage trials reaching 90% |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 points | 79.1% | 83.5% | 87.3% | 33 | 75 | 3/24 |
 | 15 points | 88.5% | 92.5% | 95.5% | 15 | 35 | 16/24 |
 | 20 points | 94.4% | 97.2% | 98.7% | 9 | 20 | 21/24 |
 
-Note: n is patients per arm. Ties in responder counts were split evenly.
+Note: \(n\) is patients per arm. Ties in responder counts were split evenly.
 
 With a true difference of 20 points, nearly all registered sizes pick the better dose with probability above 90%. With 10 points, the median of 43 gives 83.5%, so the worse dose is picked about one time in six. Reaching 90% needs 75 per arm, which only 3 of the 24 single-stage studies plan (Figure 1B). With a base ORR of 20%, 90% needs 62 per arm; with 40%, 82.
 

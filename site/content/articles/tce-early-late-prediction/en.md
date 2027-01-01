@@ -12,7 +12,7 @@ The endpoint is in-vitro cytotoxicity, not clinical effects, dosing intervals or
 
 Yuan and colleagues analyze T-cell activation and tumor-cell effects of a 5T4×CD3 antibody using quantitative systems pharmacology (QSP). Their study includes 14 cell lines, but [the original Figure 3](https://doi.org/10.1208/s12248-026-01259-2) provides observed 24-, 48- and 72-hour values for only MDA-MB-231 and MDA-MB-468 ([1](#ref-1)).
 
-Nine concentrations have all three times in each line: 0.0000176, 0.0000878, 0.000439, 0.0022, 0.011, 0.0549, 0.274, 1.37 and 6.86 nM. All use an effector-to-target (E:T) ratio of 4:1 and DuoBody-CD3×5T4 with CD3-binding KD of 683 nM.
+Nine concentrations have all three times in each line: 0.0000176, 0.0000878, 0.000439, 0.0022, 0.011, 0.0549, 0.274, 1.37 and 6.86 nM. All use an effector-to-target (E:T) ratio of 4:1 and DuoBody-CD3×5T4 with CD3-binding \(K_D\) of 683 nM.
 
 **Table 1.** Inputs and exclusions.
 
@@ -60,7 +60,7 @@ The small concentration-dependent model is
 
 Concentration \(C\) is in nM, time \(t\) and lag \(\tau\) in hours, and \(k_{\max}\) in inverse hours. With an assumed 100% ceiling and initially \(\tau=0\), I fit \(k_{\max}\) and \(EC_{50}\) separately for each line. The nine concentrations at two early times receive equal weight in least-squares fitting.
 
-Here \(EC_{50}\) is the concentration at which the model's rate is half its maximum, not the EC50 of the 72-hour concentration-response curve or binding KD. Nor is \(k_{\max}\) an individual T cell's killing rate.
+Here \(EC_{50}\) is the concentration at which the model's rate is half its maximum, not the \(\mathrm{EC}_{50}\) of the 72-hour concentration-response curve or binding \(K_D\). Nor is \(k_{\max}\) an individual T cell's killing rate.
 
 I then fix lag at every integer hour from 0 through 47, refitting the two coefficients each time. The selected lag minimizes error at 24 and 48 hours, not error at 72 hours.
 
@@ -128,7 +128,7 @@ Some source observations are already positive at 24 hours. Extreme lags miss tho
 
 ## Digitization sensitivity does not justify omitting measurements
 
-The source image is 685×370 pixels, with a particularly small right panel. Two pixels correspond to approximately 3.5 pp in MDA-MB-231 and 5.2 pp in MDA-MB-468.
+The source image is \(685 \times 370\) pixels, with a particularly small right panel. Two pixels correspond to approximately 3.5 pp in MDA-MB-231 and 5.2 pp in MDA-MB-468.
 
 I calculate 128 fixed-seed reading scenarios within ±2 pixels, keeping the selected lag fixed and refitting coefficients. This separates reading sensitivity from the lag uncertainty examined above.
 
