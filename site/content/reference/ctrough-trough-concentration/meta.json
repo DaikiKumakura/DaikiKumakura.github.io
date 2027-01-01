@@ -18,7 +18,7 @@
       "faq": [
         {
           "q": "Are Ctrough and Cmin the same?",
-          "a": "Not necessarily. If the measured concentrations during an interval are 4, 10 and 5 mg/L, with 5 mg/L just before the next dose, observed Cmin is 4 mg/L and Ctrough is 5 mg/L."
+          "a": "Not always. Take a hypothetical oral drug at steady state with delayed absorption: 5 mg/L at dosing, 4 mg/L one hour later, a peak of 10 mg/L, then 5 mg/L again just before the next dose. Ctrough is 5 mg/L and Cmin is 4 mg/L."
         },
         {
           "q": "Why does a longer dosing interval lower the trough at the same average exposure?",
@@ -38,7 +38,7 @@
       "faq": [
         {
           "q": "CtroughとCminは同じですか。",
-          "a": "常に同じとは限りません。投与間隔内の測定値が順に4、10、5 mg/Lで、最後の5 mg/Lが次回投与直前の値なら、観測されたCminは4 mg/L、Ctroughは5 mg/Lです。"
+          "a": "常に同じとは限りません。吸収の開始が遅れる経口薬の定常状態を仮に考えます。濃度が投与時に5 mg/L、1時間後に4 mg/L、ピークで10 mg/L、次回投与直前に再び5 mg/Lなら、Ctroughは5 mg/L、Cminは4 mg/Lです。"
         },
         {
           "q": "平均曝露が同じでも、投与間隔を延ばすとなぜトラフが下がるのですか。",

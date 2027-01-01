@@ -1,6 +1,10 @@
 ## Definition
 
-At steady state, **Ctrough,ss** is the end-of-interval value. A pre-dose sample taken early may not represent that time. **Cmin,ss** depends on the entire profile. With sparse samples, the smallest observed value can exceed the true minimum.
+**Ctrough** (trough concentration) is the drug concentration immediately before the next dose. **Cmin** is the lowest concentration anywhere in the dosing interval. At steady state they are written **Ctrough,ss** and **Cmin,ss**.
+
+They coincide when the concentration falls steadily until the next dose, as after an IV bolus. They can differ when absorption is delayed: the concentration keeps falling after the dose until the drug starts to be absorbed, so the minimum comes shortly after dosing.
+
+Sampling matters too. A pre-dose sample taken early may not represent the end of the interval, and with sparse samples the smallest observed value can exceed the true minimum.
 
 ## How it differs from other exposure measures
 
@@ -11,7 +15,7 @@ At steady state, **Ctrough,ss** is the end-of-interval value. A pre-dose sample 
 
 ## Why the dosing interval matters
 
-In the linear IV bolus example above, if the interval is lengthened while the average exposure is kept the same, the peak rises and the trough falls. In the [simulation of anti-PD-1 regimens](../writing/fixed-vs-weight-dosing-en.html), 400 mg every 6 weeks of pembrolizumab had nearly the same average concentration as 200 mg every 3 weeks, but a lower trough. Whether the trough or the average concentration is the right criterion depends on the exposure–response relationship, which that analysis does not settle. The [tarlatamab analysis](../writing/tcell-engager-regimen-design-en.html) shows the same direction for an interval change at constant dose intensity.
+With repeated IV boluses in a linear one-compartment model at steady state, lengthening the interval at the same average exposure raises the peak and lowers the trough. In the [simulation of anti-PD-1 regimens](../writing/fixed-vs-weight-dosing-en.html), 400 mg every 6 weeks of pembrolizumab had nearly the same average concentration as 200 mg every 3 weeks, but a lower trough. Whether the trough or the average concentration is the right criterion depends on the exposure–response relationship, which that analysis does not settle. The [tarlatamab analysis](../writing/tcell-engager-regimen-design-en.html) shows the same direction for an interval change at constant dose intensity.
 
 ## Related terms
 

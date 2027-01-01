@@ -33,6 +33,8 @@ for (const [ref, query, expected] of [
   assert.equal(events.length, expected ? 1 : 0);
   if (expected) assert.equal(events[0][1], 'ai_referral_' + expected);
   assert.doesNotMatch(JSON.stringify(referral.context.window.dataLayer), /private-id/);
+  const sent = referral.context.window.dataLayer.find(x => x[0] === 'config')[2].page_referrer;
+  assert.equal(sent, ref ? new URL(ref).origin + '/' : '');
   assert.equal(page('denied', undefined, false, ref, query).tags.length, 0);
 }
 const fresh = page();

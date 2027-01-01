@@ -1,6 +1,6 @@
 ## Same rate, different explanations
 
-In the Monod model, the fraction of the maximum specific growth rate is **S / (Kₛ + S)**, where S is substrate concentration. In the logistic model the corresponding fraction is **1 − X / K**, where X is biomass and K is carrying capacity.
+In the Monod model, the fraction of the maximum specific growth rate is **S / (Kₛ + S)**, where S is substrate concentration and Kₛ is the half-saturation constant, the substrate concentration that gives half the maximum rate. In the logistic model the corresponding fraction is **1 − X / K**, where X is biomass and K is carrying capacity.
 
 | Condition | Fraction of maximum rate |
 |---|---:|

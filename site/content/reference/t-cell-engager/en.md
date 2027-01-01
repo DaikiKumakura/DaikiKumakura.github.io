@@ -14,7 +14,7 @@ Strong T-cell activation can cause [cytokine release syndrome](cytokine-release-
 
 ## Step-up schedules in US labels
 
-The table lists the step-up schedules of the CD3 bispecific antibodies approved in the US, as written in the US prescribing information on DailyMed (read on 2026-12-06). It is a summary for comparison, not dosing guidance: premedication, monitoring and the conditions for delaying a dose are in each label.
+The table lists the step-up schedules of the CD3 bispecific antibodies approved in the US, as written in the US prescribing information on DailyMed (checked on 2027-01-01). It is a summary for comparison, not dosing guidance: premedication, monitoring and the conditions for delaying a dose are in each label.
 
 | Drug (target) | Step-up doses | First full dose | Hospitalization in the label |
 |---|---|---|---|
@@ -23,7 +23,7 @@ The table lists the step-up schedules of the CD3 bispecific antibodies approved 
 | Glofitamab (CD20) | Obinutuzumab C1D1; 2.5 mg C1D8, 10 mg C1D15 | 30 mg C2D1 | 24 h after the 2.5 mg dose |
 | Epcoritamab (CD20), DLBCL | 0.16 mg C1D1, 0.8 mg C1D8 | 48 mg C1D15 | Assess after the first 48 mg dose |
 | Epcoritamab (CD20), FL | 0.16 mg, 0.8 mg, 3 mg on C1D1, D8, D15 | 48 mg C1D22 | Assess after the first 48 mg dose |
-| Teclistamab (BCMA) | 0.06 mg/kg day 1, 0.3 mg/kg day 4 | 1.5 mg/kg day 7 | 48 h after each step-up dose |
+| Teclistamab (BCMA) | 0.06 mg/kg day 1, 0.3 mg/kg day 3 (2–4 days after the first dose) | 1.5 mg/kg day 7 | 48 h after each step-up dose |
 | Elranatamab (BCMA) | 12 mg day 1, 32 mg day 4 | 76 mg day 8 | 48 h after the first, 24 h after the second |
 | Linvoseltamab (BCMA) | 5 mg day 1, 25 mg day 8 | 200 mg day 15 | 24 h after each step-up dose |
 | Talquetamab (GPRC5D), weekly | 0.01 mg/kg day 1, 0.06 mg/kg day 4 | 0.4 mg/kg day 7 | 48 h after each step-up dose |

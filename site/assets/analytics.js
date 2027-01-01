@@ -9,10 +9,10 @@
   let loaded = false;
   function remember(value) { try { localStorage.setItem(key, value); } catch (_) { /* Session-only choice if storage is unavailable. */ } }
   function choice() { try { return localStorage.getItem(key); } catch (_) { return null; } }
-  function cleanUrl(value) {
-    try { const url = new URL(value); return /^https?:$/.test(url.protocol) ? url.origin + url.pathname : ''; } catch (_) { return ''; }
+  function cleanUrl(value, hostOnly) {
+    try { const url = new URL(value); return /^https?:$/.test(url.protocol) ? url.origin + (hostOnly ? '/' : url.pathname) : ''; } catch (_) { return ''; }
   }
-  // Only fixed service names leave the browser. Ignore free-text campaign values.
+  // The event sends a fixed service name. Free-text campaign values are ignored.
   function aiSource() {
     const hosts = new Map([
       ['chatgpt.com', 'chatgpt'], ['chat.openai.com', 'chatgpt'],
@@ -35,12 +35,13 @@
     window.gtag('consent', 'update', {analytics_storage: 'granted'});
     window.gtag('js', new Date());
     const source = aiSource();
+    // For AI services send the referring host only: GA4 can attribute the visit, and no conversation path is sent.
     window.gtag('config', id, {
       allow_google_signals: false,
       allow_ad_personalization_signals: false,
       cookie_expires: 60 * 60 * 24 * 90,
       page_location: location.origin + location.pathname,
-      page_referrer: source ? '' : cleanUrl(document.referrer)
+      page_referrer: cleanUrl(document.referrer, Boolean(source))
     });
     if (source) window.gtag('event', 'ai_referral_' + source, {page_path: location.pathname});
     const script = document.createElement('script');
