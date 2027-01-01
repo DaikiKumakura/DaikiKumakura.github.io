@@ -1,97 +1,115 @@
-# Daiki Kumakura — portfolio
+# Daiki Kumakura — research portfolio
 
-[Website](https://daikikumakura.github.io/) · One site with full Japanese and English versions of each article, linked to each other.
+[Website](https://daikikumakura.github.io/) · [Blog archive](https://daikikumakura.github.io/blog/archive/) · [Glossary and tools](https://daikikumakura.github.io/reference.html) · [Astro 編集ガイド（日本語）](web/README.md)
 
-The home page, CV, Research, Blog, Publications, Packages and Talks are built with Astro in `web/` and laid over the pages that `site/` generates; see [web/README.md](web/README.md) (in Japanese). Build everything with `bash web/build.sh --strict-translations`. The former `profile.html`, `publication.html`, `activity.html`, `software.html` and `writing.html` redirect to the new pages.
+This repository builds Daiki Kumakura’s research portfolio, articles, reference pages and software guides. Python generates the content in `site/dist/`. Astro builds the portfolio sections in `web/dist/`. The [integration script](web/tools/overlay.py) combines them in **`site/dist/`**, the directory published to GitHub Pages.
 
-## Where to edit
+## Build and preview
 
-```text
-site/
-  content/site.json    Profile, software, publications and activities
-  content/articles/   Your Markdown articles (created when needed)
-  assets/             Shared CSS and favicon
-  templates/          Shared page layouts
-  static/             Legacy resources and Google verification file
-  fixtures/           Article samples used only by tests
-  build.py, seo.py     Static-site generator and search metadata
-  test_*.py           Build, link and metadata checks
-.github/workflows/    Test, build and deploy to GitHub Pages
-```
-
-Edit `site/content/site.json` for existing records. Push to `main`; GitHub Actions tests the source and deploys the generated site. **Do not maintain or commit generated HTML.** Build output is ignored at `site/dist/`. Pages settings use **GitHub Actions**, not branch publishing.
-
-The navigation is CV, Research, Blog, Publications, Packages and Talks. The canonical home URL is `/`; `/home.html` redirects there.
-
-## Add an article
-
-```sh
-python -m pip install -r site/requirements.txt
-python site/build.py new article-slug --lang en --title "Article title"
-```
-
-Use `--lang ja` for Japanese. Edit the generated Markdown and `meta.json` in `site/content/articles/article-slug/`. Set `draft` to `false` when ready. Categories are `tutorial`, `note`, `essay` (blog), and `paper` (not peer reviewed). The URL is `/writing/article-slug.html`. Working papers also appear under Publication.
-
-An original in one language is enough. A Japanese original may add `"english": {"title": ..., "summary": ...}` to `meta.json`; it is shown as a short English summary on the article and on the Profile page, and used in search metadata. List articles on the Profile page under `analysis_topics` in `site.json`; unpublished or scheduled articles appear only once they are live. Optional translations share code and figures in `shared/`; after reviewing one, run `python site/build.py review-translation article-slug --lang en` (or `ja`). Tests use their own fixtures, never your draft directory.
-
-## Search results and social previews
-
-Publication records use their existing `publication.html#<id>` anchors. An optional `summary` in a publication record appears on the page, in its structured data and in both language-model indexes. Keep the summary consistent with the DOI record and the publication type. The extended index also includes each software entry's status, description, limitations, resources and citation link where available.
-
-- **Search-result text.** A locale in `meta.json` may add `seo_title` (up to about 60 half-width cells; Japanese characters count twice, and no site name is appended) and `seo_description` (up to about 160 characters). They change only the page `<title>`, the meta and Open Graph text; the heading and the structured-data headline keep the full title. Editing them does not unreview a translation. Every build prints `seo_warnings` for titles or descriptions that search engines would cut, and for articles without a card. The warnings are advisory.
-- **Social card.** `site/content/articles/<slug>/og.png` (1200×630) is published as `writing/og/<slug>.png` together with its article, never earlier, and is used for `og:image`. Without it the first figure is used, which LinkedIn may crop. Make cards with `python site/make_og_cards.py <slug>` or `--live` (needs Pillow; an SVG figure is rendered with Microsoft Edge). Pages without an article use `assets/og-default.png` (`--default`).
-- **Software pages.** A `software` entry in `site.json` that has `slug`, `headline` and a 60–160 character `summary` gets `software/<slug>.html` (description, installation, status and links). Optional `related_articles` connect both pages once the article is live. The Software list links to the detail page, and the sitemap and `llms.txt` list it.
-- **Software list in two languages.** `software.html` is the English list and `software-ja.html` the Japanese one, tied by `hreflang`, the sitemap and `llms.txt`. Every `software` entry needs `ja.status`, `ja.description` and `ja.note`; the build stops without them. The pages of single tools (`software/<slug>.html`) are English only.
-- **Tools, glossary and catalogs.** A folder `site/content/reference/<slug>/` with `meta.json`, `en.md` and `ja.md` (both languages are required) becomes `tools/`, `glossary/` or `catalog/<slug>.html` (English) and `<slug>-ja.html`, depending on `kind` (`tool`, `term`, `catalog`). Each locale needs `title`, `summary`, `seo_title` and `seo_description`; `faq` (question and answer pairs) becomes an FAQ section and `FAQPage` data; `related_articles` appear only once live. All of them are listed on `reference.html`, the sitemap and `llms.txt`. The anti-PD-1 exposure explorer (`tools/anti-pd1-exposure.html`) only looks up numbers computed by the article's analysis: `python site/make_tool_data.py` regenerates `site/assets/tools/anti-pd1-exposure-data.json` from the article's companion zip, and `site/test_tool_data.py` checks it against the article's table.
-- **Writing index in two languages.** `writing.html` lists every article with its English title and summary and `writing-ja.html` lists them in Japanese, so no list mixes the two. Each entry links to the other language, an article without an English version appears with an "in Japanese" note (and its English summary), and the two pages are tied by `hreflang`, `x-default`, the sitemap and `llms.txt`. The home page's recent writing is English.
-- **APA reference lists.** Reference-list entries are written in APA 7 style (numbered in order of first citation, as in the text). The build lists any entry without an APA date in parentheses, such as `(2026)` or `(n.d.)`, among the `seo_warnings`; the article citation, publication and software citations are also APA.
-- **Citation tags and glossary links.** Every article carries `citation_*` and Dublin Core `DC.*` meta tags (title, author, date, language, DOIs of the cited works) that reference managers and Google Scholar read, and lists the glossary pages that name it in `related_articles` (also as `mentions` in its structured data).
-- **Image sitemap and the About page.** The sitemap lists each article's figures (`<image:image>`) so that they can appear in image search. `content/reference/about-these-analyses/` (kind `policy`, published as `about/`) states the scope, sources, checks and correction practice and is linked from every page's footer and from `reference.html`.
-- **For language models.** `llms.txt` is a short index and `llms-full.txt` holds the English text of every reference page with its questions and answers, plus the summary and key findings of every article. `robots.txt` names the AI search and assistant crawlers explicitly (all are allowed), and every page allows full snippets (`max-snippet:-1`). The IndexNow notification after each deploy also includes the URLs of the package documentation sites.
-- **Feeds.** `feed.xml` keeps each article in its original language (unchanged, as registered with the search engines). `feed-en.xml` and `feed-ja.xml` carry titles and summaries in one language each and link to that language's page; an article without a version in that language stays in the feed in its original language. All three are advertised in every page's `<head>` and in `robots.txt`.
-- **Hidden articles.** Rescheduling a published article makes its URL return 404 until it is live again. The workflow warns about this (`site/check_dropped_urls.py`); it does not block the deploy.
-
-## Scheduled articles
-
-Set `publish_at` in `meta.json` to a timezone-aware timestamp, for example `2026-10-04T09:00:00+09:00`, and set `date` to its local calendar date. Set `draft` to `false` only after review. Production builds omit the article, its shared files, and sitemap entry until that time. Preview builds include it and remain noindex.
-
-GitHub-hosted Actions rebuilds at 09:07 and 09:37 JST, with an hourly catch-up at minute 17. Source, figures and downloads must already be pushed to `main`; no local computer, browser or Codex session needs to remain running. Every successful build includes all eligible articles, so a missed run is recovered by the next successful run. After deployment, a separate job checks the live article URLs and sitemap against the exact uploaded artifact, retrying for CDN propagation; failures are visible in Actions. IndexNow notification follows that check.
-
-GitHub can delay or drop scheduled runs; neither exact-time publication nor availability during a GitHub outage is guaranteed. Manual workflow dispatch remains available. Public repositories with 60 days of no repository activity can have scheduled workflows disabled by GitHub; check/re-enable Actions before a new long-term schedule. Source files in this public repository are visible before the website publication time; scheduling does not make them confidential.
-
-## Preview and check
-
-Python 3.11 or newer:
+Run these commands from the repository root in Bash. The [Pages workflow](.github/workflows/pages.yml) uses Python 3.12 and Node.js 22. Use a current Node.js 22 release (22.19.0 or later) with npm.
 
 ```sh
 python -m pip install -r site/requirements.txt
 npm ci --prefix web
-python -m unittest discover -s site -q
+python -B -m unittest discover -s site -q
 bash web/build.sh --strict-translations
-python web/tools/check.py
+python -B web/tools/check.py
 python -m http.server 8000 --bind 127.0.0.1 --directory site/dist
 ```
 
-Open `http://localhost:8000/`. To include drafts locally, use `python site/build.py --preview`; preview pages are marked noindex. Production deployment always rebuilds without drafts. No build tools run in the visitor's browser.
+Open `http://127.0.0.1:8000/`. Run one build at a time to avoid mixing output from different builds. Keep generated HTML out of Git.
 
-## Preserved URLs
+To inspect drafts and scheduled articles locally, run `python -B site/build.py --preview`. This replaces the integrated output with the Python preview, marked `noindex`. Rebuild with `bash web/build.sh --strict-translations` before checking the full site.
 
-Old URLs that still appear in search results redirect to the current pages (`LEGACY_REDIRECTS` in `site/build.py`):
+## Where to edit
 
-- `ja/` and `en/` section pages → corresponding English pages
-- `about.html`, `cv.html`, `research.html` → `profile.html`
-- `publications.html`, `publication_jpn.html` → `publication.html`
-- `activities.html` → `activity.html`, `education.html` → `activity.html#teaching`
-- `gallery.html`, `link.html`, `japanese.html` → `writing.html` or the home page
+| Content | Source |
+| --- | --- |
+| Home, CV, Research, Blog, Publications, Packages and Talks | [Astro pages](web/src/pages/) and [shared navigation](web/src/data/site.ts) |
+| Articles, translations, figures and downloads | [Article folders](site/content/articles/) |
+| Glossary, tools, catalogs and editorial policy | [Reference folders](site/content/reference/) |
+| Publication and software records | [site.json](site/content/site.json) and the [Astro data sync](web/tools/data.py) |
+| Article layouts, styles and consent controls | [Templates](site/templates/) and [assets](site/assets/) |
+| Content generation and search metadata | [build.py](site/build.py) and [seo.py](site/seo.py) |
 
-GitHub Pages cannot send HTTP 301, so each redirect is an instant meta refresh with a canonical link and a visible fallback link. Redirect pages are not in the sitemap. `/article/article_00.html` stays retired.
+## Write and translate an article
 
-The sitemap contains canonical content pages only. Keep the Bing verification tag in `site/templates/base.html` and the Google file in `site/static/`. Structured identity/publication metadata comes from the same source as visible content. Search rankings and AI citations are not guaranteed.
+Create a draft using a lowercase, hyphenated slug. This example starts with an English original.
+
+```sh
+python -B site/build.py new article-slug --lang en --title "Article title"
+```
+
+1. Edit `site/content/articles/article-slug/en.md` and `meta.json`. Choose `tutorial`, `note`, `essay` or `paper` (a working paper). Place shared code, figures and downloads in `shared/`.
+2. Add `ja.md` and a `locales.ja` entry with a title and summary. Compare the text, equations, numbers and qualifications in both versions. For mathematical notation, set `math` to `true` and use `\(...\)` or `\[...\]` in the body. Map symbols in titles, summaries and key findings through `tex` in the metadata.
+3. Record the review using the **translation** language. For a Japanese original, reverse `en` and `ja` in this example.
+
+```sh
+python -B site/build.py review-translation article-slug --lang ja
+```
+
+The review fingerprint covers the original text, its locale metadata except `seo_title` and `seo_description`, and shared files. Review the translation again after changes. Strict builds reject stale reviews. Check edits to the translation itself manually.
+
+The original is served at `/writing/<slug>.html`. A translation adds `-ja` or `-en` before `.html`. Each citation uses the title and URL of the displayed version. Keep existing slugs stable.
+
+### Schedule publication
+
+Set `draft` to `false` after review. To delay publication, set `publish_at` to a timestamp with a time zone, such as `2027-01-12T09:00:00+09:00`, and set `date` to the same local date. Without `publish_at`, a non-draft is eligible immediately. Moving an existing article into the future takes its URL offline until it becomes eligible again.
+
+**Source files, figures and downloads are public as soon as they are pushed to this repository.** Scheduling only controls inclusion in the built site.
+
+Published slugs in [the topic list](web/src/pages/blog/_topics.txt) appear in Archive. Others appear in Posts. The home page links to the three most recent articles across both lists, with translations where available. The Japanese index is `/writing-ja.html`.
+
+## Reference pages and research records
+
+- **Reference pages.** Add `meta.json`, `en.md` and `ja.md` under `site/content/reference/<slug>/`. Set `updated` and provide `title`, `summary`, `seo_title` and `seo_description` in both locales. Optional `faq` entries supply questions and answers. Use `related_articles` for relevant article slugs. Links appear when the articles are public.
+- **URLs.** The `kind` values `term`, `tool`, `catalog` and `policy` select `/glossary/`, `/tools/`, `/catalog/` and `/about/` respectively. English uses `<slug>.html` and Japanese uses `<slug>-ja.html`. Assign glossary topics in `REFERENCE_TOPICS` in [build.py](site/build.py).
+- **Tool data.** `python -B site/make_tool_data.py` extracts the anti-PD-1 exposure explorer’s data from the companion ZIP. [The data test](site/test_tool_data.py) checks the values against the article table.
+- **Publications.** Link to `/publications/#<id>`. Keep summaries consistent with the DOI record and publication type. The article category `paper` does not add a publication record.
+- **Software.** Provide the slug, headline, summary, links and Japanese status, description and note in `site.json`. The package lists are `/packages/` and `/software-ja.html`. Detail pages use `/software/<slug>.html`. Use `related_articles` to connect software and articles.
+
+## Discovery and privacy
+
+- **Search and citations.** Optional article fields `seo_title` and `seo_description` customize search previews while preserving the visible heading. Check `seo_warnings` for length, missing social cards and reference formatting. Use APA-style references in citation order. Keep localized canonical URLs, language alternates and citation metadata consistent.
+- **Social cards.** Place a 1200 × 630 `og.png` in the article folder. The build falls back to the first figure or the site card. [make_og_cards.py](site/make_og_cards.py) accepts a slug, `--live` or `--default` and uses Pillow and, for SVG rendering, Microsoft Edge.
+- **Indexes.** `sitemap.xml` and `sitemap-pages.xml` describe the same portfolio pages. `sitemap_index.xml` combines the latter with documentation sitemaps listed in `EXTRA_SITEMAPS`. Keep the Bing verification tag and the Google verification file in [static assets](site/static/).
+- **Feeds and text exports.** `feed.xml` uses the original language. `feed-en.xml` and `feed-ja.xml` prefer the requested language. `feed-r.xml` includes full English articles marked `r_feed`. `llms.txt` and `llms-full.txt` provide short and expanded text indexes.
+- **Analytics.** After consent, [analytics.js](site/assets/analytics.js) uses known referrers or allowed campaign sources for `ai_referral_*` events. These events count identifiable visits. Citation counts require separate reports. Keep the [privacy notice](site/templates/privacy.html) and [consent tests](site/test_analytics.cjs) in sync.
+
+## Deploy and verify
+
+Before pushing, run the full build and compare the result with the live site. These checks need network access.
+
+```sh
+python -B web/tools/check.py --live
+python -B site/check_dropped_urls.py
+```
+
+The first check flags disappearing non-article URLs. The second warns about missing live articles. Review those warnings even though the workflow allows deployment to continue.
+
+A push to `main` triggers the [Pages workflow](.github/workflows/pages.yml). It also supports manual runs and schedules builds at 09:07, 09:37, 13:07, 13:37, 18:07 and 18:37 JST, plus an hourly run at minute 17. Publication occurs at the next successful eligible build. Scheduled times are approximate.
+
+After deployment, the workflow compares live article URLs and the sitemap with the uploaded artifact, then checks for changes to notify IndexNow. Check the run and the affected live pages. Notification does not guarantee indexing.
+
+### Existing URLs and rollback
+
+[Python](site/build.py) and the [Astro overlay](web/tools/overlay.py) preserve older links using redirect pages with canonical and fallback links. Redirect pages stay out of the sitemap.
+
+| Former URL | Destination |
+| --- | --- |
+| `/home.html` | `/` |
+| `/about.html`, `/cv.html`, `/profile.html` | `/cv/` |
+| `/research.html` | `/research/` |
+| `/publications.html`, `/publication_jpn.html`, `/publication.html` | `/publications/` |
+| `/activities.html`, `/activity.html` | `/talks/` |
+| `/gallery.html`, `/link.html`, `/writing.html` | `/blog/archive/` |
+| `/software.html` | `/packages/` |
+| `/japanese.html` | `/index.html` |
+
+Legacy `/ja/` and `/en/` section pages also redirect. `/education.html` points to `/talks/#teaching`, but the current Talks page has no matching anchor. `/article/article_00.html` remains retired.
+
+To roll back, revert the relevant commit, rebuild and verify the deployment and live URLs. Preserve shared Git history.
 
 ## Third-party artwork
 
-The favicon is a downloaded, self-hosted asset with a permissive license. Its exact source and license terms are recorded in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). Keep that file with the asset when replacing or redistributing it.
-
-## Restore an earlier version
-
-Revert the relevant commit and let Actions rebuild. Do not rewrite shared history. The source-only migration follows commit `c100985bb567f79c161826ae3a29341ad5d08d8e`; returning to that older branch-published version also requires restoring the Pages source setting. Verify the deployment and live URLs after a rollback.
+The self-hosted favicon’s source and license are recorded in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Keep the notice with the asset.
