@@ -11,6 +11,7 @@
 {% if english %}<section class="abstract" lang="en" aria-labelledby="english-summary"><h2 id="english-summary">Summary in English</h2><p><strong>{{ english.title }}</strong></p><p>{{ english.summary }}</p><p class="meta">The full article is in Japanese.</p></section>{% endif %}
 {% if draft %}<p class="notice">{{ ui.draft_notice }}</p>{% endif %}
 {% if category == 'paper' %}<p class="notice">{{ ui.unreviewed }}</p>{% endif %}
+{% if method %}<p class="meta method-badge">{{ ('作り方: ' if lang == 'ja' else 'How this was made: ') ~ ({'self-fit':('データへの当てはめ' if lang == 'ja' else 'model fitted to data'),'published-model':('公表モデルのシミュレーション' if lang == 'ja' else 'simulation of a published model'),'audit':('公開情報の検証' if lang == 'ja' else 'audit of public reports'),'simulation':('仮定値によるシミュレーション・数値例' if lang == 'ja' else 'simulation or worked example with assumed values'),'ai-assisted':('AI支援による下書き・解析' if lang == 'ja' else 'AI-assisted drafting and analysis')}.get(method, method)) }}</p>{% endif %}
 {% if stale %}<p class="notice">{{ ui.stale }}</p>{% endif %}
 {% if toc %}<details><summary>{{ ui.toc }}</summary>{{ toc|safe }}</details>{% endif %}
 {{ body|safe }}
@@ -20,6 +21,7 @@
 <h2 id="related-software">{{ '関連ソフトウェア' if lang == 'ja' else 'Related software' }}</h2>
 <ul>{% for sw in related_software %}<li><a href="{{ root }}software/{{ sw.slug }}.html"{% if lang == 'ja' %} hreflang="en"{% endif %}>{{ sw.id }}</a> — {{ sw.ja.list_description if lang == 'ja' else sw.list_description }}</li>{% endfor %}</ul>
 </section>{% endif %}
+<p class="notice disclaimer">{% if lang == 'ja' %}個人の見解であり、所属組織を代表しません。公開情報とシミュレーションのみに基づき、医療上の助言ではありません。用量・用法に関する記述を臨床判断に使わないでください。記事内の「レビュー」はAIによる自己点検を含み、人間の査読ではありません。{% else %}Personal views; not those of any employer. Based only on public information and simulation, and not medical advice. Do not use statements about dose or regimen for clinical decisions. Any “review” mentioned includes AI-based self-checks and is not human peer review.{% endif %}</p>
 <p><a href="{{ root }}{{ writing_index }}">{{ '記事一覧へ' if lang == 'ja' else ui.back }}</a></p>
 <aside class="cite" lang="en" aria-labelledby="cite-this"><p id="cite-this">Cite this article</p>{% set citation_text, citation_url = cite.rsplit(' ', 1) %}<p>{{ citation_text }} <a href="{{ citation_url }}">{{ citation_url }}</a></p></aside>
 </article>
