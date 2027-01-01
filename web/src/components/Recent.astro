@@ -1,0 +1,6 @@
+---
+// ホームの最新記事。Posts と Archive を合わせた新しい3本（tools/data.py）。題名だけを並べ、要約は載せない
+import { full, long } from '../data/site';
+type V = { title: string; url: string }; interface Props { list: { slug: string; date: string; en?: V; ja?: V }[] }
+---
+<ul>{Astro.props.list.map((a) => { const v = (a.en ?? a.ja)!; return <li class="row new"><time class="when" datetime={a.date}>{long(a.date)}</time><div><a class="ti" href={full(v.url)} lang={a.en ? undefined : 'ja'}>{v.title}</a></div>{a.en && a.ja && <a class="ja" lang="ja" href={full(a.ja.url)} aria-label={`日本語：${a.ja.title}`}>日本語</a>}</li>; })}</ul>

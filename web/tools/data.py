@@ -1,8 +1,10 @@
 # 新しいページのデータを、公開サイトの元データ（site/）から作る。python site/build.py の後に python web/tools/data.py
 # archive.json: これまでの記事。src/pages/blog/_topics.txt の分類で並べる。posts.json: topics.txt にない記事（これから書く記事）
-# どちらも、今回のビルドで実際に出力された記事だけを載せる。だから予約記事は、公開日が来るまで題名も出ない
+# recent.json: 両方を合わせて、公開日時の新しい順に3本。ホームに載せる
+# どれも、今回のビルドで実際に出力された記事だけを載せる。だから予約記事は、公開日が来るまで題名も出ない
 import json, pathlib, re, sys
-web = pathlib.Path(__file__).resolve().parents[1]; site = web.parent / 'site'; dist, data = site / 'dist', web / 'src/data'
+from datetime import datetime
+web = pathlib.Path(__file__).resolve().parents[1]; site = web.parent / 'site'; dist, data = site / 'dist', web / 'src/data'; sys.path.insert(0, str(site)); import build
 load = lambda p: json.loads(p.read_text(encoding='utf-8'))
 pages = web / 'src/pages'
 publications = pages / 'publications/_publications.json'
@@ -20,15 +22,16 @@ posts, live = [], 0
 for f in (site / 'content/articles').glob('*/meta.json'):
     m, s = load(f), f.parent.name
     if m.get('draft') or not (dist / f'writing/{s}.html').is_file(): continue
-    r = {'slug': s, 'date': m['date'], 'at': m.get('publish_at') or m['date']}
+    r = {'slug': s, 'date': m['date'], 'at': build.published_at(m).isoformat()}
     for c in m['locales']: r[c] = {'title': m['locales'][c]['title'], 'summary': m['locales'][c]['summary'], 'url': f"writing/{s}{'' if c == m['source_language'] else '-' + c}.html"}
     if s in place: place[s]['list'].append(r); live += 1; [r[c].pop('summary') for c in m['locales']]
     else: posts.append(r)
-order = lambda xs: sorted(xs, key=lambda r: (r['at'], r['slug']), reverse=True)
+order = lambda xs: sorted(xs, key=lambda r: (datetime.fromisoformat(r['at']), r['slug']), reverse=True)
 for t in topics:
     for p in t['parts']: p['list'] = order(p['list'])
     t['parts'] = [p for p in t['parts'] if p['list']]
 save(data / 'archive.json', [t for t in topics if t['parts']]); save(data / 'posts.json', order(posts))
+save(data / 'recent.json', order(posts + [r for t in topics for p in t['parts'] for r in p['list']])[:3])
 
 # 論文：日付は _publications.json に手で書いた細かい日付を優先し、site.json に増えた論文は自動で足す
 S = load(site / 'content/site.json'); known = {p['url']: p for p in load(publications)}; pubs = []

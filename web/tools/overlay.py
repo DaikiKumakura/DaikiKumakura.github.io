@@ -61,8 +61,8 @@ for f in D.rglob('*.html'):
 # 新しいページの更新日は、そのページのファイルを最後にコミットした日。履歴が浅い写しでは正しい日が出ないので書かない
 git = lambda *a: subprocess.run(['git', '-C', str(web), *a], capture_output=True, text=True, encoding='utf-8').stdout.strip()
 deep = git('rev-parse', '--is-shallow-repository') == 'false'; changed = lambda *p: git('log', '-1', '--format=%cs', '--', *(f'src/pages/{x}' for x in p)) if deep else ''
-latest = max((p['date'] for p in build.read_json(web / 'src/data/posts.json')), default='')
-updated = {'': max(latest, changed('_home', 'cv', 'research', 'publications', 'packages')), 'blog/': max(latest, changed('blog/index.astro')), **{u: changed(u) for u in ('cv/', 'research/', 'publications/', 'packages/', 'talks/')}}
+latest = lambda name: max((p['date'] for p in build.read_json(web / f'src/data/{name}.json')), default='')
+updated = {'': max(latest('recent'), changed('_home', 'cv', 'research', 'publications', 'packages')), 'blog/': max(latest('posts'), changed('blog/index.astro')), **{u: changed(u) for u in ('cv/', 'research/', 'publications/', 'packages/', 'talks/')}}
 for f in [*D.glob('*.xml'), *D.glob('llms*.txt')]:
     s = new(read(f))
     if f.name in ('sitemap.xml', 'sitemap-pages.xml'):

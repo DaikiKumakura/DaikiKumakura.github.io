@@ -6,3 +6,4 @@ flat/
 # 毎回のビルドで作る
 src/data/archive.json
 src/data/posts.json
+src/data/recent.json

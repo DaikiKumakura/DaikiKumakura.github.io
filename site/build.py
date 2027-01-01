@@ -140,6 +140,10 @@ def fingerprint(folder, meta):
         digest.update(path.read_bytes().replace(b'\r\n', b'\n'))
     return digest.hexdigest()
 
+def published_at(meta):
+    # Date-only articles use midnight JST, consistently with the Atom feed.
+    return datetime.fromisoformat(meta.get('publish_at') or meta['date']+'T00:00:00+09:00')
+
 def load_articles(content, preview=False, now=None):
     now = now or datetime.now(timezone.utc)
     if now.tzinfo is None:
@@ -188,10 +192,7 @@ def load_articles(content, preview=False, now=None):
         revision = fingerprint(folder, meta)
         stale = {lang: lang != meta['source_language'] and meta.get('reviewed', {}).get(lang) != revision for lang in meta['locales']}
         entries.append(dict(meta=meta, folder=folder, slug=folder.name, stale=stale))
-    # Date-only articles use midnight JST, consistently with the Atom feed.
-    return sorted(entries, key=lambda a: (
-        datetime.fromisoformat(a['meta'].get('publish_at') or a['meta']['date']+'T00:00:00+09:00'),
-        a['slug']), reverse=True)
+    return sorted(entries, key=lambda a: (published_at(a['meta']), a['slug']), reverse=True)
 
 TEX_WORDS = {'alpha': 'α', 'beta': 'β', 'gamma': 'γ', 'delta': 'δ', 'Delta': 'Δ', 'epsilon': 'ε', 'varepsilon': 'ε', 'eta': 'η', 'theta': 'θ', 'kappa': 'κ',
              'lambda': 'λ', 'mu': 'μ', 'pi': 'π', 'rho': 'ρ', 'sigma': 'σ', 'Sigma': 'Σ', 'sum': 'Σ', 'tau': 'τ', 'phi': 'φ', 'varphi': 'φ', 'Phi': 'Φ', 'omega': 'ω',

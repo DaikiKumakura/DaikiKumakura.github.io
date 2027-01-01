@@ -26,8 +26,8 @@
 | Packages | `packages/_packages.json` に並び、要約、補足 `note`、例 `example`（名前とURL）。 |
 | Talks | `talks/_talks.json`、`_organized.json`、`_outreach.json` を手で更新する。 |
 
-- 記事本文と予約は `site/content/articles/` で管理。分類表にない新規記事だけが公開時にPostsとホームに出る。Postsが空でもArchiveへの案内を表示する。
-- 論文とパッケージの追加は `site/content/site.json` から。`web/tools/data.py` が既存の補足を保持して同期する。記事一覧の `web/src/data/{posts,archive}.json` は生成物。直接編集しない。
+- 記事本文と予約は `site/content/articles/` で管理。分類表にない新規記事だけが公開時にPostsに出る。ホームの最新3本は、PostsとArchiveを合わせて `web/tools/data.py` が選び、`src/components/Recent.astro` が並べる。Postsが空でもArchiveへの案内を表示する。
+- 論文とパッケージの追加は `site/content/site.json` から。`web/tools/data.py` が既存の補足を保持して同期する。記事一覧の `web/src/data/{posts,archive,recent}.json` は生成物。直接編集しない。
 - 氏名、メニュー、外部リンクは `web/src/data/site.ts` にまとめている。
 - 見た目は `src/styles/global.css`（全体）と `src/styles/articles.css`（記事など）、動きは `src/scripts/smooth.ts`。
 - **スマホのメニュー**：760px以下で氏名と Menu の1行にたたむ。HTML標準の popover だけで開閉するので、JSが動かなくても、記事や404でも使える。popover のない古いブラウザでは一覧のまま出る。
