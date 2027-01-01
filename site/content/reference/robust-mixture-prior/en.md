@@ -16,3 +16,7 @@ The [analysis of borrowing an existing drug's dose comparison](../writing/borrow
 - With 40 patients per arm the conflict was hardly detected, so the mixture prior did not protect automatically. A borrowing weight of 0.25 to 0.5 kept the loss within 1 point.
 
 The existing drug's [sotorasib dose comparison](../writing/sotorasib-dose-comparison-en.html) is one of the two inputs.
+
+## References
+
+- [Schmidli et al. Robust meta-analytic-predictive priors in clinical trials with historical control information. Biometrics. 2014.](https://doi.org/10.1111/biom.12242)

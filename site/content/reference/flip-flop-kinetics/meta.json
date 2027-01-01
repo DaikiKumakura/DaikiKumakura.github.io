@@ -7,8 +7,8 @@
     "en": {
       "title": "Flip-flop kinetics",
       "summary": "With slow absorption, the terminal slope after extravascular dosing can primarily reflect absorption.",
-      "seo_title": "Flip-flop kinetics",
-      "seo_description": "With slow absorption, the terminal slope after extravascular dosing can primarily reflect absorption.",
+      "seo_title": "Flip-flop kinetics: when absorption sets half-life",
+      "seo_description": "What flip-flop kinetics means (ka < k), why the terminal half-life then reflects absorption, and how to recognize it without intravenous data.",
       "faq": [
         {
           "q": "How can absorption and elimination be distinguished?",

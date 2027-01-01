@@ -9,3 +9,7 @@ Sponsors are encouraged to compare more than one dose, with randomized dose-find
 ## On this site
 
 The [sotorasib analysis](../writing/sotorasib-dose-comparison-en.html) uses the arm-level data of a randomized 960 mg versus 240 mg comparison and shows how the choice depends on the weight given to benefit and harm. The [ifinatamab deruxtecan analysis](../writing/b7h3-adc-dose-information.html) asks whether another dose comparison would be informative, and the [borrowing analysis](../writing/borrowing-prior-dose-selection-en.html) asks how much of an existing drug's dose comparison a new drug can borrow. None of them recommends a dose.
+
+## References
+
+- [FDA Oncology Center of Excellence. Project Optimus.](https://www.fda.gov/about-fda/oncology-center-excellence/project-optimus)

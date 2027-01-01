@@ -15,3 +15,7 @@
 ## 示せないこと
 
 公表値と一致することは、モデルを正しく作り直せたことを示す。新しい患者集団や新しい投与方式を予測するモデルとして妥当かどうかは、別のことである。[mosunetuzumabの再実装](../writing/mosunetuzumab-public-pk.html)はこの2点を分けて扱い、[抗PD-1抗体の用量方式の解析](../writing/fixed-vs-weight-dosing.html)は、2つのモデルを再実装して独立の計算と照合している。
+
+## 参照
+
+- [FDA. Population Pharmacokinetics. 2022.](https://www.fda.gov/media/128793/download)

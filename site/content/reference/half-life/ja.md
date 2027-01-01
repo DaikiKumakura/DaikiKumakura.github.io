@@ -11,3 +11,7 @@
 ## このサイトでは
 
 抗体の半減期は週のオーダーなので、[抗PD-1抗体の解析](../writing/fixed-vs-weight-dosing.html)では、定常状態にあるよう、52週以降の曝露を評価した。[tarlatamabの解析](../writing/tcell-engager-regimen-design.html)は、用量強度を一定にして間隔を比べ、半減期に対する間隔の長さが、ピークとトラフの動きを決める。[定常状態](steady-state-ja.html)も参照。
+
+## 参照
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

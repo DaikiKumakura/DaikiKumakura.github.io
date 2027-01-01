@@ -15,3 +15,7 @@ For linear PK it is reached after about four to five [half-lives](half-life.html
 ## On this site
 
 The [anti-PD-1 analysis](../writing/fixed-vs-weight-dosing-en.html) evaluates the first dosing interval starting on or after day 364, to be at steady state, and the [tarlatamab analysis](../writing/tcell-engager-regimen-design-en.html) compares regimens by their steady-state average, peak and trough.
+
+## References
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

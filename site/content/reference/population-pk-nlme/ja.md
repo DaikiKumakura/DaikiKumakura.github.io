@@ -17,3 +17,8 @@
 - [疎なPK採血](sparse-pk-sampling-ja.html)
 - [母集団PKのη縮小](eta-shrinkage-ja.html)
 - [定量下限未満（BLQ）のPKデータ](below-quantification-limit-ja.html)
+
+## 参照
+
+- [FDA. Population Pharmacokinetics. 2022.](https://www.fda.gov/media/128793/download)
+- [Mould & Upton. Basic Concepts in Population Modeling, Simulation, and Model-Based Drug Development—Part 2. CPT Pharmacometrics Syst Pharmacol. 2013.](https://doi.org/10.1038/psp.2013.14)

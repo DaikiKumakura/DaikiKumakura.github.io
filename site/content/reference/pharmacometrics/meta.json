@@ -1,6 +1,6 @@
 {
   "kind": "term",
-  "updated": "2026-11-11",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
     "nimotuzumab-poppk",
@@ -9,15 +9,35 @@
   "locales": {
     "en": {
       "title": "Pharmacometrics",
-      "summary": "Uses quantitative models of drug exposure, response and variability to support drug development decisions.",
-      "seo_title": "Pharmacometrics",
-      "seo_description": "Uses quantitative models of drug exposure, response and variability to support drug development decisions."
+      "summary": "Pharmacometrics is the field that uses quantitative models of drug exposure, response and variability to support drug development decisions.",
+      "seo_title": "What is pharmacometrics? Methods and uses",
+      "seo_description": "What pharmacometrics is, how it differs from pharmacokinetics, its main methods from population PK to trial simulation, and the software used.",
+      "faq": [
+        {
+          "q": "What is the difference between pharmacometrics and pharmacokinetics?",
+          "a": "Pharmacokinetics studies how drug concentration changes in the body. Pharmacometrics is broader: it uses pharmacokinetic, pharmacodynamic, disease and trial models, with statistics, to support decisions such as dose selection."
+        },
+        {
+          "q": "What software is used in pharmacometrics?",
+          "a": "Common tools for population models are NONMEM, Monolix and the R package nlmixr2; rxode2 and mrgsolve simulate ODE-based models in R, and Stan is used for Bayesian estimation."
+        }
+      ]
     },
     "ja": {
       "title": "薬理計量学（Pharmacometrics）",
-      "summary": "薬物曝露・反応・ばらつきを数理モデルで表し、医薬品開発の判断に使う。",
+      "summary": "ファーマコメトリクス（薬理計量学）は、薬物曝露・反応・ばらつきを数理モデルで表し、医薬品開発の判断に使う分野である。",
       "seo_title": "薬理計量学（Pharmacometrics）",
-      "seo_description": "ファーマコメトリクスとは何か。薬物の曝露・反応・個人差を数理モデルで表し、用量選択や試験デザインなど医薬品開発の判断に使う分野を説明する。"
+      "seo_description": "ファーマコメトリクスとは何か。薬物の曝露・反応・個人差を数理モデルで表し、用量選択や試験デザインなど医薬品開発の判断に使う分野を説明する。",
+      "faq": [
+        {
+          "q": "ファーマコメトリクスと薬物動態学は、どう違いますか。",
+          "a": "薬物動態学は体内の薬物濃度の変化を扱います。ファーマコメトリクスはより広く、薬物動態、薬力学、疾患、試験のモデルと統計を使い、用量選択などの判断を支えます。"
+        },
+        {
+          "q": "ファーマコメトリクスでは、どのソフトウェアを使いますか。",
+          "a": "母集団モデルではNONMEM、Monolix、Rのnlmixr2がよく使われます。Rのrxode2とmrgsolveは常微分方程式モデルのシミュレーションに、Stanはベイズ推定に使われます。"
+        }
+      ]
     }
   }
 }

@@ -15,7 +15,7 @@
       "title": "Why do mRNA counts in single cells spread more than a Poisson distribution? A transcriptional bursting model and the limits of identification",
       "summary": "A transcriptional bursting model was compared with a variance about four times the mean in single-cell mRNA counts and checked against the original measurements. Snapshots of the mean and variance cannot identify the burst frequency and the speed of mRNA loss separately.",
       "seo_description": "Single-molecule counts in E. coli (Golding et al., 2005): variance / mean equals the burst size, yet distributions differ greatly at the same mean.",
-      "seo_title": "Transcriptional bursting and mRNA count variance"
+      "seo_title": "Transcriptional bursting and the Fano factor of mRNA"
     }
   },
   "date": "2026-12-07",

@@ -7,8 +7,8 @@
     "en": {
       "title": "Physiologically based pharmacokinetics (PBPK)",
       "summary": "PBPK represents drug movement through tissues using physiology and drug-specific properties.",
-      "seo_title": "Physiologically based pharmacokinetics (PBPK)",
-      "seo_description": "PBPK represents drug movement through tissues using physiology and drug-specific properties.",
+      "seo_title": "PBPK modeling: what it is and what it needs",
+      "seo_description": "What physiologically based pharmacokinetic (PBPK) modeling is, the tissue balance equation with Kp, its inputs, and how a prediction is tested.",
       "faq": [
         {
           "q": "What data are needed to predict a DDI?",

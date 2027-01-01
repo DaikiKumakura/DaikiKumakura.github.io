@@ -7,8 +7,8 @@
     "en": {
       "title": "Toxicokinetics (TK)",
       "summary": "Toxicokinetics measures systemic exposure in toxicity studies and relates it to dose, duration and observed findings.",
-      "seo_title": "Toxicokinetics (TK)",
-      "seo_description": "Toxicokinetics measures systemic exposure in toxicity studies and relates it to dose, duration and observed findings.",
+      "seo_title": "Toxicokinetics (TK) vs pharmacokinetics",
+      "seo_description": "What toxicokinetics measures in toxicity studies, how it differs from pharmacokinetics, and what a more than proportional AUC increase tells.",
       "faq": [
         {
           "q": "Which exposure should be compared across species?",

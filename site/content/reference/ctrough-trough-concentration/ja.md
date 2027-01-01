@@ -16,3 +16,7 @@
 ## 関連する用語
 
 [投与間隔の表記（Q2W、Q3W、Q4W）](dosing-interval-notation-ja.html)、[固定用量と体重換算用量](fixed-vs-weight-based-dosing-ja.html)。
+
+## 参照
+
+- [FDA. Exposure–Response Relationships: Study Design, Data Analysis, and Regulatory Applications. 2003.](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/exposure-response-relationships-study-design-data-analysis-and-regulatory-applications)

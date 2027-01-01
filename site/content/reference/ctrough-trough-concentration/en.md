@@ -16,3 +16,7 @@ If the interval is lengthened while the average exposure is kept the same, the p
 ## Related terms
 
 [Dosing interval notation (Q2W, Q3W, Q4W)](dosing-interval-notation.html) and [fixed versus weight-based dosing](fixed-vs-weight-based-dosing.html).
+
+## References
+
+- [FDA. Exposure–Response Relationships: Study Design, Data Analysis, and Regulatory Applications. 2003.](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/exposure-response-relationships-study-design-data-analysis-and-regulatory-applications)

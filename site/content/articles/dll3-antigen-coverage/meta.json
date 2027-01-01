@@ -17,7 +17,7 @@
     "en": {
       "title": "Comparing B7-H3 and SEZ6 as additional targets alongside DLL3",
       "summary": "Reanalysis of public SCLC coexpression tables compares additional RNA coverage from B7-H3 and SEZ6 across samples and cohorts, with bootstrap uncertainty and no protein or efficacy inference.",
-      "seo_title": "DLL3, B7-H3 and SEZ6: sample-specific RNA coverage",
+      "seo_title": "DLL3 with SEZ6 or B7-H3 in SCLC: RNA coverage",
       "seo_description": "Reanalysis of public SCLC coexpression tables: additional DLL3 RNA coverage from B7-H3 or SEZ6 by sample, with bootstrap uncertainty and no efficacy inference."
     }
   },

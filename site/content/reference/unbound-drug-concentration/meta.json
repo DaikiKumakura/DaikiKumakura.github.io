@@ -1,20 +1,32 @@
 {
   "kind": "term",
-  "updated": "2026-11-11",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [],
   "locales": {
     "en": {
       "title": "Unbound drug concentration",
-      "summary": "Unbound concentration is the fraction of total drug concentration that is free of binding in the sampled matrix.",
-      "seo_title": "Unbound drug concentration",
-      "seo_description": "Unbound concentration is the fraction of total drug concentration that is free of binding in the sampled matrix."
+      "summary": "Unbound (free) concentration is the concentration of drug that is not bound to proteins or other components of the sampled matrix.",
+      "seo_title": "Unbound (free) drug concentration and fu",
+      "seo_description": "What unbound drug concentration and fraction unbound (fu) mean, with a worked conversion from total concentration, and its limits in tissue.",
+      "faq": [
+        {
+          "q": "How do I convert total to unbound concentration?",
+          "a": "Multiply the total concentration by the fraction unbound: 20 mg/L with a fraction unbound of 0.05 gives 1 mg/L. The fraction must come from the same matrix and concentration range."
+        }
+      ]
     },
     "ja": {
       "title": "非結合型薬物濃度",
       "summary": "非結合型薬物濃度は、測定した試料中で結合していない薬物の濃度である。",
       "seo_title": "非結合型薬物濃度",
-      "seo_description": "非結合型薬物濃度とは何か。血漿タンパク質に結合していない薬物の濃度の意味と、総濃度との違い、薬効や相互作用の評価での使い方を説明する。"
+      "seo_description": "非結合型薬物濃度とは何か。血漿タンパク質に結合していない薬物の濃度の意味と、総濃度との違い、薬効や相互作用の評価での使い方を説明する。",
+      "faq": [
+        {
+          "q": "総濃度から非結合型濃度は、どう計算しますか。",
+          "a": "総濃度に非結合型分率を掛けます。20 mg/Lで分率0.05なら1 mg/Lです。分率は、同じ試料の種類と濃度範囲で求めた値を使います。"
+        }
+      ]
     }
   }
 }

@@ -7,8 +7,8 @@
     "en": {
       "title": "Eta shrinkage in PopPK",
       "summary": "Individual random-effect estimates can cluster toward zero when the data carry little information about each patient.",
-      "seo_title": "Eta shrinkage in PopPK",
-      "seo_description": "Individual random-effect estimates can cluster toward zero when the data carry little information about each patient.",
+      "seo_title": "Eta shrinkage in population PK: formula and limits",
+      "seo_description": "What eta shrinkage is, its formula 1 − SD(η̂)/ω, the usual 20–30% flag, and why covariate plots of shrunken estimates can mislead.",
       "faq": [
         {
           "q": "Why does shrinkage matter for covariate plots?",

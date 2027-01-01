@@ -16,6 +16,11 @@
 | Q4W | 4週ごと |
 | Q6W | 6週ごと |
 
+## 読み違えやすい表記
+
+- **Q2WとBIW：** Q2Wは2週ごと、BIWは週2回である。英語のbiweeklyは両方の意味で使われるため、間隔を言葉で書く。
+- **QDとQOD：** 互いに読み違えられるため、どちらも処方・指示での[Joint Commissionの使用禁止略語](https://www.jointcommission.org/facts_about_do_not_use_list/)に入っている。「1日1回」「隔日」と書く。
+
 ## 抗体医薬の例
 
 - pembrolizumab：200 mg Q3W、または400 mg Q6W。

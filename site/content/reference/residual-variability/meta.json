@@ -7,8 +7,8 @@
     "en": {
       "title": "Residual variability in population PK",
       "summary": "Residual variability describes the difference between a concentration measurement and its individual model prediction.",
-      "seo_title": "Residual variability in population PK",
-      "seo_description": "Residual variability describes the difference between a concentration measurement and its individual model prediction.",
+      "seo_title": "Residual variability: additive and proportional error",
+      "seo_description": "What residual variability means in population PK, how additive and proportional error differ, and when simulations should include it.",
       "faq": [
         {
           "q": "Should residual error be added when simulating individual AUC?",

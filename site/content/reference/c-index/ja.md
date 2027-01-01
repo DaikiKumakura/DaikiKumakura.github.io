@@ -11,3 +11,7 @@
 ## このサイトでは
 
 [早期の腫瘍変化と生存の解析](../writing/tumor-dynamics-survival-ja.html)は、16週に[ランドマーク](landmark-analysis-ja.html)を置いた。128人で、早期の腫瘍変化を加えると、別のデータでのC-indexは0.532から0.581に上がったが、向上幅の区間はゼロを含み、較正は弱いままだった。この解析は、代替評価項目や判断の規則ではなく、さらなる検討の候補という結論にとどめている。
+
+## 参照
+
+- [Harrell, Lee & Mark. Multivariable prognostic models. Stat Med. 1996.](https://doi.org/10.1002/%28SICI%291097-0258%2819960229%2915:4%3C361::AID-SIM168%3E3.0.CO;2-4)

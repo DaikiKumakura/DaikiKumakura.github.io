@@ -14,3 +14,7 @@
 ## ソフトウェア
 
 [pkident](../software/pkident.html)は、採血設計ごとの期待標準誤差を計算し、どの測定を足せば役に立つかを示し、nlmixr2の当てはめの尤度プロファイルを有界か平らかに分類する。判定は仮定したパラメータ値の近くで成り立つもので、集団の設計は扱わない。[構造的識別可能性](structural-identifiability-ja.html)も参照。
+
+## 参照
+
+- [Raue et al. Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics. 2009.](https://doi.org/10.1093/bioinformatics/btp358)

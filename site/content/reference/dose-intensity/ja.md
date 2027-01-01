@@ -9,3 +9,7 @@
 ## このサイトでは
 
 [tarlatamabの解析](../writing/tcell-engager-regimen-design.html)は、用量強度を一定にして投与方式を比べ、公表された固定効果の範囲で向きが同じことを示している。平均は保たれ、ピークが上がり、トラフが下がる。平均をそろえるだけで間隔をどこまで決められるかを問うている。[要約値の解析](../writing/tarlatamab-summary-pk.html)は、公表された値が何を決めるかを問う。
+
+## 参照
+
+- [Hryniuk & Bush. The importance of dose intensity in chemotherapy of metastatic breast cancer. J Clin Oncol. 1984.](https://doi.org/10.1200/JCO.1984.2.11.1281)

@@ -14,3 +14,7 @@ A confidence interval can be read from the profile as the range where twice the 
 ## On this site
 
 The R package [pkident](../software/pkident.html) classifies the likelihood profiles of nlmixr2 fits as bounded or flat, to tell whether a flat profile is a property of the model or of the data. The [nimotuzumab analysis](../writing/nimotuzumab-poppk-en.html) asks how complex a model the data can support.
+
+## References
+
+- [Raue et al. Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics. 2009.](https://doi.org/10.1093/bioinformatics/btp358)

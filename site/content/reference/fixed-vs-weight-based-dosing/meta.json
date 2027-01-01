@@ -1,6 +1,6 @@
 {
   "kind": "term",
-  "updated": "2026-11-22",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
     "flat-dose-weight-threshold",
@@ -35,6 +35,10 @@
         {
           "q": "Why are some drugs still dosed by body weight?",
           "a": "The choice rests on population PK and exposure–response evidence for each drug. Weight-based dosing is also common where body weight varies widely, such as in children, and where the evidence supports it."
+        },
+        {
+          "q": "How do weight-based dosing options compare with fixed-dose biologic treatments?",
+          "a": "For most monoclonal antibodies in oncology, a review of body-weight effects on clearance and volume found fixed dosing justified on pharmacokinetic grounds. Simulations show that which option gives less variable exposure depends on how strongly body weight affects the drug."
         }
       ]
     },
@@ -63,6 +67,10 @@
         {
           "q": "体重換算で投与される薬が今もあるのはなぜですか。",
           "a": "薬ごとに、母集団PKと曝露反応の根拠に基づいて選びます。体重のばらつきが大きい小児などで、根拠が支持する場合にも、体重換算が使われます。"
+        },
+        {
+          "q": "抗体医薬では、体重換算と固定用量のどちらがよいですか。",
+          "a": "がん領域の抗体の多くでは、クリアランスと分布容積への体重の影響を調べた総説が、固定用量は薬物動態の面から妥当としています。曝露のばらつきがどちらで小さくなるかは、体重がその薬の動態にどれだけ影響するかで変わります。"
         }
       ]
     }

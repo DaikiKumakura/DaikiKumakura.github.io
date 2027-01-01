@@ -7,8 +7,8 @@
     "en": {
       "title": "Interoccasion variability",
       "summary": "Interoccasion variability represents changes in an individual PK parameter between prespecified occasions.",
-      "seo_title": "Interoccasion variability",
-      "seo_description": "Interoccasion variability represents changes in an individual PK parameter between prespecified occasions.",
+      "seo_title": "Interoccasion variability (IOV) in population PK",
+      "seo_description": "What interoccasion variability is, how it differs from inter-individual variability, and why ignoring it inflates other variance estimates.",
       "faq": [
         {
           "q": "How does IOV differ from residual error?",

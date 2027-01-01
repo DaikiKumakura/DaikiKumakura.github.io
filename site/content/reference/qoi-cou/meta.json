@@ -1,6 +1,6 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
     "zongertinib-weight-dosing",
@@ -12,7 +12,7 @@
     "en": {
       "title": "Question of interest (QOI) and context of use (COU)",
       "summary": "QOI is the specific question a modeling analysis answers; COU is how the result will be used. Stating both before the analysis keeps the claim within what the data support.",
-      "seo_title": "Question of interest (QOI) and context of use (COU)",
+      "seo_title": "QOI and COU: question of interest and context of use",
       "seo_description": "What question of interest (QOI) and context of use (COU) mean in model-informed drug development, why to state them first, with examples.",
       "faq": [
         {

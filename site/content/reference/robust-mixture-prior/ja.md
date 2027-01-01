@@ -16,3 +16,7 @@
 - 1群40例では食い違いがほとんど検出されず、混合事前分布は自動では守ってくれなかった。借用の重みを0.25〜0.5にすると、損は1ポイント以内に収まった。
 
 入力の1つは、[sotorasibの用量比較](../writing/sotorasib-dose-comparison.html)である。
+
+## 参照
+
+- [Schmidli et al. Robust meta-analytic-predictive priors in clinical trials with historical control information. Biometrics. 2014.](https://doi.org/10.1111/biom.12242)

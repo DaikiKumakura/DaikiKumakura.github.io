@@ -7,8 +7,8 @@
     "en": {
       "title": "Exposure margins in toxicology",
       "summary": "An exposure margin compares exposure at a defined nonclinical dose with exposure under a specified human regimen.",
-      "seo_title": "Exposure margins in toxicology",
-      "seo_description": "An exposure margin compares exposure at a defined nonclinical dose with exposure under a specified human regimen.",
+      "seo_title": "Exposure margin (safety margin) in toxicology",
+      "seo_description": "How an exposure margin is calculated from animal and human AUC, with a worked fourfold example, and why it is not a safety threshold by itself.",
       "faq": [
         {
           "q": "Can a Cmax margin be compared directly with an AUC margin?",

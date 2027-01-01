@@ -22,3 +22,9 @@ pembrolizumabとnivolumabの公表モデルを、成人の体重分布に当て�
 [曝露エクスプローラー](../tools/anti-pd1-exposure-ja.html)で、これらの数値を体重別に調べられる。方法と限界は[記事](../writing/fixed-vs-weight-dosing.html)にある。
 
 関連：[Ctrough（トラフ濃度）](ctrough-trough-concentration-ja.html)、[投与間隔の表記（Q2W、Q3W、Q4W）](dosing-interval-notation-ja.html)。
+
+## 参照
+
+- [Bai et al. A Guide to Rational Dosing of Monoclonal Antibodies. Clin Pharmacokinet. 2012.](https://doi.org/10.2165/11596370-000000000-00000)
+- [Hendrikx et al. Fixed Dosing of Monoclonal Antibodies in Oncology. Oncologist. 2017.](https://doi.org/10.1634/theoncologist.2017-0167)
+- [FDA. Pharmacokinetic-Based Criteria for Supporting Alternative Dosing Regimens of PD-1 or PD-L1 Blocking Antibodies. 2022.](https://www.fda.gov/media/151745/download)

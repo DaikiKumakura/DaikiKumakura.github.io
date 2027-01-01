@@ -1,20 +1,40 @@
 {
   "kind": "term",
-  "updated": "2026-11-11",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [],
   "locales": {
     "en": {
       "title": "Noncompartmental analysis (NCA)",
       "summary": "NCA calculates PK summaries from sampled concentrations and dosing records without specifying a compartmental structure.",
-      "seo_title": "Noncompartmental analysis (NCA)",
-      "seo_description": "NCA calculates PK summaries from sampled concentrations and dosing records without specifying a compartmental structure."
+      "seo_title": "Noncompartmental analysis (NCA): AUC, Cmax and λz",
+      "seo_description": "How noncompartmental analysis obtains Cmax, AUC and terminal half-life from sampled concentrations, and where sparse sampling makes it unreliable.",
+      "faq": [
+        {
+          "q": "What is the difference between NCA and compartmental analysis?",
+          "a": "NCA computes AUC, Cmax and the terminal slope directly from the sampled concentrations. Compartmental analysis fits a model with parameters such as clearance and volume, so it can simulate other doses and schedules."
+        },
+        {
+          "q": "Why does NCA need rich sampling?",
+          "a": "Cmax is the largest sampled value and AUC is integrated between samples, so gaps near the peak or in the terminal phase bias or blur the result."
+        }
+      ]
     },
     "ja": {
       "title": "ノンコンパートメント解析（NCA）",
       "summary": "NCAは、コンパートメント構造を定めず、測定濃度と投与記録からPK指標を求める。",
       "seo_title": "ノンコンパートメント解析（NCA）",
-      "seo_description": "NCAは、コンパートメント構造を定めず、測定濃度と投与記録からPK指標を求める。"
+      "seo_description": "NCAは、コンパートメント構造を定めず、測定濃度と投与記録からPK指標を求める。",
+      "faq": [
+        {
+          "q": "NCAとコンパートメント解析は、どう違いますか。",
+          "a": "NCAは、測定濃度からAUC、Cmax、終末相の傾きを直接計算します。コンパートメント解析はクリアランスや分布容積をもつモデルを当てはめるため、別の用量や投与間隔をシミュレーションできます。"
+        },
+        {
+          "q": "NCAには、なぜ多くの採血点が必要ですか。",
+          "a": "Cmaxは測定値の最大で、AUCは測定点の間を積分して求めるためです。ピーク付近や終末相に測定がないと、結果が偏ったり不確かになったりします。"
+        }
+      ]
     }
   }
 }

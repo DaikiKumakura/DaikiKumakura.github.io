@@ -13,3 +13,7 @@
 ## このサイトでは
 
 再実装したpembrolizumabのモデルは、体重の指数がクリアランスで0.595、分布容積で0.489、nivolumabのモデルは0.566と0.597である。[抗PD-1抗体の解析](../writing/fixed-vs-weight-dosing.html)は、その結果を示している。固定用量では重い患者のトラフが下がり、体重換算用量では軽い患者の初回間隔のトラフが下がる。感度解析では、指数を95%区間の両端に動かしている。[固定用量と体重換算用量](fixed-vs-weight-based-dosing-ja.html)、[クリアランス](clearance-cl-ja.html)も参照。
+
+## 参照
+
+- [Anderson & Holford. Mechanism-Based Concepts of Size and Maturity in Pharmacokinetics. Annu Rev Pharmacol Toxicol. 2008.](https://doi.org/10.1146/annurev.pharmtox.48.113006.094708)

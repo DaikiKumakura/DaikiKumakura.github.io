@@ -13,3 +13,7 @@ Plasma concentration and effect are not in step. Peak effect comes after the pea
 ## On this site
 
 The [warfarin PK/PD analysis](../writing/warfarin-pkpd.html) uses a turnover-type response in which the turnover rate delays the response even when the plasma concentration changes promptly. The [degrader analysis](../writing/er-protac-pkpd-en.html) links a drug's PK to its effect on the target protein level through turnover, and asks whether maximal degradation alone can set the dosing interval.
+
+## References
+
+- [Dayneka, Garg & Jusko. Comparison of four basic models of indirect pharmacodynamic responses. J Pharmacokinet Biopharm. 1993.](https://doi.org/10.1007/BF01061691)

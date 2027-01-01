@@ -14,3 +14,7 @@
 ## このサイトでは
 
 Rパッケージ[pkident](../software/pkident.html)は、nlmixr2の当てはめの尤度プロファイルを、有界か平らかに分類し、平らなプロファイルが、モデルの性質かデータの性質かを見分ける。[nimotuzumabの解析](../writing/nimotuzumab-poppk.html)は、データがどこまで複雑なモデルを支えられるかを問う。
+
+## 参照
+
+- [Raue et al. Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics. 2009.](https://doi.org/10.1093/bioinformatics/btp358)

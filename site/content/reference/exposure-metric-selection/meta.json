@@ -9,8 +9,8 @@
     "en": {
       "title": "Choosing an exposure metric",
       "summary": "The exposure metric and time window should match the biological question and outcome timing.",
-      "seo_title": "Choosing an exposure metric",
-      "seo_description": "The exposure metric and time window should match the biological question and outcome timing.",
+      "seo_title": "Cmax, Ctrough or AUC: choosing an exposure metric",
+      "seo_description": "How to choose between Cmax, Ctrough, AUC and average concentration from the mechanism and the timing of the outcome, before seeing the data.",
       "faq": [
         {
           "q": "When should Cmax be compared with AUC or trough?",

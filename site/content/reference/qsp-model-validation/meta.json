@@ -7,8 +7,8 @@
     "en": {
       "title": "QSP model verification and validation",
       "summary": "Verification checks the implementation. Validation assesses whether model predictions reproduce relevant observations for the intended use.",
-      "seo_title": "QSP model verification and validation",
-      "seo_description": "Verification checks the implementation. Validation assesses whether model predictions reproduce relevant observations for the intended use.",
+      "seo_title": "QSP model verification and validation (V&V)",
+      "seo_description": "How verification, calibration and validation of a mechanistic pharmacology model differ, and how the evidence scales with the decision it supports.",
       "faq": [
         {
           "q": "Can calibration data validate a new regimen?",

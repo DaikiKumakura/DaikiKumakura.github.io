@@ -7,8 +7,8 @@
     "en": {
       "title": "Tumor growth inhibition (TGI) models",
       "summary": "TGI models describe longitudinal tumor measurements and the effects of treatment on growth or shrinkage.",
-      "seo_title": "Tumor growth inhibition (TGI) models",
-      "seo_description": "TGI models describe longitudinal tumor measurements and the effects of treatment on growth or shrinkage.",
+      "seo_title": "Tumor growth inhibition (TGI) models and survival",
+      "seo_description": "What tumor growth inhibition models describe, which metrics link tumor size to overall survival, and how dropout can distort the link.",
       "faq": [
         {
           "q": "Can a tumor-size model directly predict overall survival?",

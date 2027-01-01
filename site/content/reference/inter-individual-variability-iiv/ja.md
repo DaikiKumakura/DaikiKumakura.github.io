@@ -13,3 +13,8 @@ IIVは、パラメータの患者間の違いを表す。**残差誤差**は、�
 ## このサイトでは
 
 再実装したpembrolizumabのモデルは、クリアランスのIIVが38% CV、分布容積が21% CVで、[抗PD-1抗体の解析](../writing/fixed-vs-weight-dosing.html)での曝露のばらつきは、これらと体重から生じている。[mosunetuzumabの再実装](../writing/mosunetuzumab-public-pk.html)は、シミュレーションの前に、変量効果の共分散行列が正定値であることを確かめている。[母集団PKモデル](population-pk-nlme-ja.html)も参照。
+
+## 参照
+
+- [FDA. Population Pharmacokinetics. 2022.](https://www.fda.gov/media/128793/download)
+- [Mould & Upton. Basic Concepts in Population Modeling, Simulation, and Model-Based Drug Development—Part 2. CPT Pharmacometrics Syst Pharmacol. 2013.](https://doi.org/10.1038/psp.2013.14)

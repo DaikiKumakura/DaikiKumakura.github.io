@@ -12,3 +12,7 @@ A question fixed after seeing the results can be tuned to whatever the data happ
 ## How the site uses them
 
 Every analysis on this site states its QOI and COU near the top. For example, the [early tumor change and survival analysis](../writing/tumor-dynamics-survival.html) has research prioritization as its context of use, and says that treatment switching, dosing and surrogate qualification are not assessed. The [mosunetuzumab reimplementation](../writing/mosunetuzumab-public-pk-en.html) limits itself to model reimplementation and regimen comparison for research and learning.
+
+## References
+
+- [ICH. M15 General Principles for Model-Informed Drug Development. 2026.](https://www.fda.gov/media/184747/download)

@@ -15,3 +15,7 @@ Checking structural identifiability before fitting tells whether a flat likeliho
 ## Software
 
 The R package [pkident](../software/pkident.html) checks structural identifiability of PK/PD ODE models built on rxode2, and compares two independent structural methods. Practical identifiability, the case with real noisy data, is a separate question: see [practical identifiability](practical-identifiability.html).
+
+## References
+
+- [Raue et al. Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics. 2009.](https://doi.org/10.1093/bioinformatics/btp358)

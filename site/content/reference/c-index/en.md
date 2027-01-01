@@ -11,3 +11,7 @@ The **C-index (concordance index)** measures how well a model orders patients by
 ## On this site
 
 The [early tumor change and survival analysis](../writing/tumor-dynamics-survival.html) fixes a [landmark](landmark-analysis.html) at week 16. In 128 patients, the C-index on held-out data rose from 0.532 to 0.581 when early tumor change was added, but the interval for the improvement included zero and calibration remained weak. The analysis concludes that this is a candidate for further study, not a surrogate or a decision rule.
+
+## References
+
+- [Harrell, Lee & Mark. Multivariable prognostic models. Stat Med. 1996.](https://doi.org/10.1002/%28SICI%291097-0258%2819960229%2915:4%3C361::AID-SIM168%3E3.0.CO;2-4)

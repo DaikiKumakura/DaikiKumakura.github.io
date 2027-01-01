@@ -1,6 +1,6 @@
 {
   "kind": "term",
-  "updated": "2026-11-22",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
     "tarlatamab-summary-pk",
@@ -11,9 +11,9 @@
   "locales": {
     "en": {
       "title": "Dosing interval notation: Q2W, Q3W, Q4W and QD",
-      "summary": "Q2W means every 2 weeks, Q3W every 3 weeks and Q4W every 4 weeks; QD means once daily. The Q comes from the Latin quaque, \"every\".",
+      "summary": "Q2W means every 2 weeks, Q3W every 3 weeks and Q4W every 4 weeks; QW means once a week and QD once daily. The Q comes from the Latin quaque, \"every\".",
       "seo_title": "Q2W, Q3W, Q4W: what the dosing notation means",
-      "seo_description": "What Q2W, Q3W, Q4W, Q6W, QD and BID mean in dosing regimens such as 200 mg Q3W or 480 mg Q4W, with examples from antibody dosing.",
+      "seo_description": "Q2W means every 2 weeks, Q3W every 3 weeks, Q4W every 4 weeks, QW weekly and QD daily. A table of dosing abbreviations with antibody examples.",
       "faq": [
         {
           "q": "Does Q2W mean twice a week?",
@@ -30,12 +30,24 @@
         {
           "q": "What does Q2D or QOD mean?",
           "a": "Q2D and QOD both mean every 2 days, that is, every other day. QD is once daily and Q12H is every 12 hours."
+        },
+        {
+          "q": "What does QW mean in dosing?",
+          "a": "QW (also Q1W) means once a week, that is, every week. Q2W is every 2 weeks, Q3W every 3 weeks and Q4W every 4 weeks."
+        },
+        {
+          "q": "Is 2QW the same as Q2W?",
+          "a": "No. Q2W means every 2 weeks. 2QW is a nonstandard form that is sometimes used for twice a week, which is normally written BIW. The full words avoid the confusion."
+        },
+        {
+          "q": "Are these abbreviations safe to use in medication orders?",
+          "a": "Not all of them. QD and QOD are on the Joint Commission \"Do Not Use\" list because one can be read as the other; \"daily\" and \"every other day\" should be written out."
         }
       ]
     },
     "ja": {
       "title": "投与間隔の表記：Q2W、Q3W、Q4W、QD",
-      "summary": "Q2Wは2週ごと、Q3Wは3週ごと、Q4Wは4週ごと、QDは1日1回の意味である。Qはラテン語のquaque（毎）に由来する。",
+      "summary": "Q2Wは2週ごと、Q3Wは3週ごと、Q4Wは4週ごと、QWは週1回、QDは1日1回の意味である。Qはラテン語のquaque（毎）に由来する。",
       "seo_title": "Q2W・Q3W・Q4Wとは：投与間隔の表記の意味",
       "seo_description": "200 mg Q3Wや480 mg Q4Wのような投与方式の、Q2W、Q3W、Q4W、Q6W、QD、BIDの意味を、抗体医薬の投与方式の例で説明する。",
       "faq": [
@@ -54,6 +66,18 @@
         {
           "q": "Q2DやQODは何を意味しますか。",
           "a": "Q2DとQODはどちらも2日ごと、つまり隔日の意味です。QDは1日1回、Q12Hは12時間ごとです。"
+        },
+        {
+          "q": "投与間隔のQWとは、どういう意味ですか。",
+          "a": "QW（Q1W）は週1回、つまり毎週の投与です。Q2Wは2週ごと、Q3Wは3週ごと、Q4Wは4週ごとです。"
+        },
+        {
+          "q": "2QWはQ2Wと同じですか。",
+          "a": "違います。Q2Wは2週ごとです。2QWは標準的でない書き方で、週2回（通常はBIW）の意味で使われることがあります。「週2回」と言葉で書けば取り違えを防げます。"
+        },
+        {
+          "q": "処方や指示にこれらの略語を使ってもよいですか。",
+          "a": "すべてが安全なわけではありません。QDとQODは互いに読み違えられるため、米国のJoint Commissionの使用禁止略語に入っており、dailyやevery other dayと書くよう求められています。"
         }
       ]
     }

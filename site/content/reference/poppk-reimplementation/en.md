@@ -15,3 +15,7 @@ A reimplemented model can answer questions the paper did not: how exposure chang
 ## What it does not show
 
 Agreement with published values shows that the model was rebuilt correctly. It does not validate the model for predicting a new patient population or a new regimen. The [mosunetuzumab reimplementation](../writing/mosunetuzumab-public-pk-en.html) separates these two points, and the [anti-PD-1 dosing analysis](../writing/fixed-vs-weight-dosing-en.html) reimplements two models and checks them against an independent calculation.
+
+## References
+
+- [FDA. Population Pharmacokinetics. 2022.](https://www.fda.gov/media/128793/download)

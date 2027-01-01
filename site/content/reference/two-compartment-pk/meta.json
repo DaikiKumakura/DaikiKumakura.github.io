@@ -1,14 +1,14 @@
 {
   "kind": "term",
-  "updated": "2026-11-12",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [],
   "locales": {
     "en": {
       "title": "Two-compartment PK model",
-      "summary": "This model exchanges drug between central and peripheral compartments.",
-      "seo_title": "Two-compartment PK model",
-      "seo_description": "This model exchanges drug between central and peripheral compartments.",
+      "summary": "A two-compartment PK model exchanges drug between a central and a peripheral compartment, which gives a fast distribution phase and a slower terminal phase.",
+      "seo_title": "Two-compartment PK model: CL, V1, Q and V2",
+      "seo_description": "What CL, V1, Q and V2 mean in a two-compartment PK model, why the curve is bi-exponential, and when the data support two compartments.",
       "faq": [
         {
           "q": "Does the peripheral compartment represent one organ?",

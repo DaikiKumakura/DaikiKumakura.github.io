@@ -10,7 +10,7 @@
       "title": "Virtual patients and virtual populations",
       "summary": "Virtual patients are sets of model inputs used to simulate plausible individual trajectories under specified scenarios.",
       "seo_title": "Virtual patients and virtual populations",
-      "seo_description": "Virtual patients are sets of model inputs used to simulate plausible individual trajectories under specified scenarios.",
+      "seo_description": "How virtual patients are sampled in population PK and systems models, and why matching a mean does not validate the tails of a virtual population.",
       "faq": [
         {
           "q": "Does simulating more virtual patients reduce parameter uncertainty?",

@@ -1,6 +1,6 @@
 {
   "kind": "term",
-  "updated": "2026-11-11",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [],
   "locales": {
@@ -8,13 +8,25 @@
       "title": "Confounding in exposure–response analysis",
       "summary": "An exposure–response association can reflect factors that influence both exposure and the clinical outcome.",
       "seo_title": "Confounding in exposure–response analysis",
-      "seo_description": "An exposure–response association can reflect factors that influence both exposure and the clinical outcome."
+      "seo_description": "Why lower antibody exposure can appear to cause worse outcomes when disease severity drives both, and which checks separate the two.",
+      "faq": [
+        {
+          "q": "Why is exposure–response confounded for antibodies?",
+          "a": "Patients with more advanced disease often clear antibodies faster and also have worse outcomes. Lower exposure and worse outcome then appear together even if raising the dose would not help."
+        }
+      ]
     },
     "ja": {
       "title": "曝露–反応解析における交絡",
       "summary": "曝露と反応の関連には、曝露と臨床アウトカムの双方に影響する要因が反映され得る。",
       "seo_title": "曝露–反応解析における交絡",
-      "seo_description": "曝露反応解析の交絡とは何か。曝露と臨床アウトカムの双方に影響する要因（病態の重さなど）が、見かけの関連を作る仕組みと、確かめ方を説明する。"
+      "seo_description": "曝露反応解析の交絡とは何か。曝露と臨床アウトカムの双方に影響する要因（病態の重さなど）が、見かけの関連を作る仕組みと、確かめ方を説明する。",
+      "faq": [
+        {
+          "q": "抗体の曝露–反応は、なぜ交絡しやすいのですか。",
+          "a": "病状が進んだ患者では、抗体のクリアランスが高く、転帰も悪いことが多いためです。用量を増やしても改善しない場合でも、低い曝露と悪い転帰が同時に現れます。"
+        }
+      ]
     }
   }
 }

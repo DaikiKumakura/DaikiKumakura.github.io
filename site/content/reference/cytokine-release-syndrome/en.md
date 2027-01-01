@@ -13,3 +13,7 @@ A population PK model can show how the first dose, the step size and the interva
 ## On this site
 
 The [mosunetuzumab reimplementation](../writing/mosunetuzumab-public-pk-en.html) computes how changed regimens alter the first peak and the exposure, and examines the published occupancy–CRS regression as an exploratory output rather than a validated clinical prediction. See also [receptor occupancy](receptor-occupancy.html). Management is described in each product's labeling and is outside the scope of this site.
+
+## References
+
+- [Lee et al. ASTCT Consensus Grading for Cytokine Release Syndrome and Neurologic Toxicity Associated with Immune Effector Cells. Biol Blood Marrow Transplant. 2019.](https://doi.org/10.1016/j.bbmt.2018.12.758)

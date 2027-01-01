@@ -9,3 +9,7 @@
 ## このサイトでは
 
 [sotorasibの解析](../writing/sotorasib-dose-comparison.html)は、960 mgと240 mgの無作為化比較の群別データを使い、ベネフィットと害にかける重みで選択が変わることを示している。[ifinatamab deruxtecanの解析](../writing/b7h3-adc-dose-information-ja.html)は、もう1つの用量比較が情報になるかを問い、[借用の解析](../writing/borrowing-prior-dose-selection.html)は、既存薬の用量比較を、新薬がどこまで借りてよいかを問う。どれも、用量を勧めるものではない。
+
+## 参照
+
+- [FDA Oncology Center of Excellence. Project Optimus.](https://www.fda.gov/about-fda/oncology-center-excellence/project-optimus)

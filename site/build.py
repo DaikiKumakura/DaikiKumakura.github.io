@@ -572,7 +572,7 @@ def build(project=BASE, preview=False, strict_translations=False):
         for language in ('en','ja'):
             loc=m['locales'][language]
             body,toc=render_body(dict(folder=e['folder'],meta=m),language)
-            page=env.get_template('reference.html').render(site=site,lang=language,ui=ui,preview=preview,active='reference',root='../',alternatives=alternatives,title=loc['title'],description=loc['summary'],math=m.get('math',False),body=body,faq=loc.get('faq',[]),related=reference_links(m.get('related_articles',[]),language),kind=REFERENCE_HEADINGS[e['kind']],updated=m['updated'])
+            page=env.get_template('reference.html').render(site=site,lang=language,ui=ui,preview=preview,active='reference',root='../',alternatives=alternatives,title=loc['title'],description=loc['summary'],math=m.get('math',False),body=body,faq=loc.get('faq',[]),related=reference_links(m.get('related_articles',[]),language),kind=REFERENCE_HEADINGS[e['kind']],updated=m['updated'],cite_title=m['locales']['en']['title'],cite_url=SITE_URL+reference_file(e,'en'))
             output(reference_file(e,language),page,language,m)
     groups=[dict(heading=REFERENCE_HEADINGS[kind],items=[dict(en=e['meta']['locales']['en'],ja=e['meta']['locales']['ja'],en_href=reference_file(e,'en'),ja_href=reference_file(e,'ja')) for e in reference if e['kind']==kind]) for kind in REFERENCE_KINDS]
     groups=[g for g in groups if g['items']]

@@ -16,3 +16,8 @@
 
 - [曝露指標の選び方](exposure-metric-selection-ja.html)
 - [濃度–QTc解析](concentration-qt-ja.html)
+
+## 参照
+
+- [FDA. Exposure–Response Relationships: Study Design, Data Analysis, and Regulatory Applications. 2003.](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/exposure-response-relationships-study-design-data-analysis-and-regulatory-applications)
+- [Overgaard et al. Establishing Good Practices for Exposure–Response Analysis of Clinical Endpoints in Drug Development. CPT Pharmacometrics Syst Pharmacol. 2015.](https://doi.org/10.1002/psp4.12015)

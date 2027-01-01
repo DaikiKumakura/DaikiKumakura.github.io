@@ -9,8 +9,8 @@
     "en": {
       "title": "Same AUC with different dosing intervals",
       "summary": "Equal exposure over the same time window can coexist with different peak and trough concentrations.",
-      "seo_title": "Same AUC with different dosing intervals",
-      "seo_description": "Equal exposure over the same time window can coexist with different peak and trough concentrations.",
+      "seo_title": "Same AUC, different dosing interval: peak and trough",
+      "seo_description": "A worked example: 12 mg every 12 h and 24 mg every 24 h give the same AUC, but peaks of 1.72 and 2.64 mg/L and troughs of 0.52 and 0.24 mg/L.",
       "faq": [
         {
           "q": "Does equal AUC establish regimen equivalence?",

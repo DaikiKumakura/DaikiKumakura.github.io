@@ -7,8 +7,8 @@
     "en": {
       "title": "Fraction metabolized (fm)",
       "summary": "The fraction metabolized describes how much of overall elimination is attributable to a specified metabolic pathway under defined conditions.",
-      "seo_title": "Fraction metabolized (fm)",
-      "seo_description": "The fraction metabolized describes how much of overall elimination is attributable to a specified metabolic pathway under defined conditions.",
+      "seo_title": "Fraction metabolized (fm) and the DDI limit 1/(1 − fm)",
+      "seo_description": "What fm means, how it is estimated, and why complete inhibition of a pathway raises AUC by at most 1/(1 − fm), for example fourfold at fm 0.75.",
       "faq": [
         {
           "q": "Why does fm matter for inhibition?",

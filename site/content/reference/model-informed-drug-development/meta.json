@@ -1,6 +1,6 @@
 {
   "kind": "term",
-  "updated": "2026-12-05",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [],
   "locales": {
@@ -17,6 +17,14 @@
         {
           "q": "What makes a simulation useful for a decision?",
           "a": "State the alternatives, the outcome used to compare them and what would change the choice. Assess model performance and propagate important uncertainty for that context."
+        },
+        {
+          "q": "Which models are used in MIDD?",
+          "a": "Population PK, exposure–response, PBPK, QSP, disease-progression and clinical trial simulation models. The question of interest decides which one is suitable."
+        },
+        {
+          "q": "What is ICH M15?",
+          "a": "ICH M15 is the international guideline on general principles for model-informed drug development. It covers stating the question of interest and context of use, assessing the risk of a model-supported decision, and documenting model evaluation."
         }
       ]
     },
@@ -33,6 +41,14 @@
         {
           "q": "判断に使えるシミュレーションの条件は？",
           "a": "比較する選択肢、比較に用いる指標、どの結果なら判断が変わるかを明示する。その用途に照らしてモデルの性能を評価し、重要な不確実性を結果に反映する。"
+        },
+        {
+          "q": "MIDDでは、どのモデルを使いますか。",
+          "a": "母集団PK、曝露反応、PBPK、QSP、疾患進行、臨床試験シミュレーションのモデルです。どれが適するかは、関心のある問いで決まります。"
+        },
+        {
+          "q": "ICH M15とは何ですか。",
+          "a": "MIDDの一般原則を定めた国際的なガイドラインです。関心のある問いと使用の文脈の記述、モデルが支える判断のリスク評価、モデル評価の文書化を扱います。"
         }
       ]
     }

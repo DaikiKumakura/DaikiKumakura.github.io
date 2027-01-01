@@ -9,3 +9,7 @@ If the dose is multiplied by the same factor as the dosing interval (for example
 ## On this site
 
 The [tarlatamab analysis](../writing/tcell-engager-regimen-design-en.html) compares regimens at constant dose intensity and shows that the direction is the same across the range of the published fixed effects: the average is preserved, the peak rises and the trough falls. It asks how far matching the average alone can set an interval. The [summary-value analysis](../writing/tarlatamab-summary-pk-en.html) asks what the published values determine.
+
+## References
+
+- [Hryniuk & Bush. The importance of dose intensity in chemotherapy of metastatic breast cancer. J Clin Oncol. 1984.](https://doi.org/10.1200/JCO.1984.2.11.1281)

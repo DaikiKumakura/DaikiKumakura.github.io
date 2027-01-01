@@ -13,3 +13,8 @@ IIV describes differences between patients in the parameters. **Residual error**
 ## On this site
 
 The reimplemented pembrolizumab model has an IIV of 38% CV on clearance and 21% CV on volume, and the simulated spread of exposure in the [anti-PD-1 analysis](../writing/fixed-vs-weight-dosing-en.html) comes from these values together with body weight. The [mosunetuzumab reimplementation](../writing/mosunetuzumab-public-pk-en.html) checks that the covariance matrix of the random effects is positive definite before simulating. See also [population PK models](population-pk-nlme.html).
+
+## References
+
+- [FDA. Population Pharmacokinetics. 2022.](https://www.fda.gov/media/128793/download)
+- [Mould & Upton. Basic Concepts in Population Modeling, Simulation, and Model-Based Drug Development—Part 2. CPT Pharmacometrics Syst Pharmacol. 2013.](https://doi.org/10.1038/psp.2013.14)

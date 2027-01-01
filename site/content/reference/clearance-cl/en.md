@@ -13,3 +13,7 @@ Monoclonal antibodies are eliminated mainly by catabolism, and clearance can als
 ## On this site
 
 The reimplemented pembrolizumab model has a typical clearance of 0.22 L/day with a body-weight exponent of 0.595, and the nivolumab model a clearance that decreases over time by up to about 26%; see the [anti-PD-1 analysis](../writing/fixed-vs-weight-dosing-en.html). The [mosunetuzumab reimplementation](../writing/mosunetuzumab-public-pk-en.html) uses a time-varying clearance as an empirical description. See also [body weight as a covariate](allometric-scaling-covariates.html).
+
+## References
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

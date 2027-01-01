@@ -13,3 +13,7 @@ These functions give the shape of the concentration–effect relationship in [in
 ## On this site
 
 In the [warfarin PK/PD analysis](../writing/warfarin-pkpd.html) the maximum inhibition is fixed to one and the Hill exponent is a typical-value parameter without between-subject variability. The [RAS inhibitor analysis](../writing/ras-inhibitor-target-coverage.html) links drug concentration to a target-coverage response.
+
+## References
+
+- [Goutelle et al. The Hill equation: a review of its capabilities in pharmacological modelling. Fundam Clin Pharmacol. 2008.](https://doi.org/10.1111/j.1472-8206.2008.00633.x)

@@ -7,8 +7,8 @@
     "en": {
       "title": "Dose proportionality",
       "summary": "An exposure metric is dose proportional when it increases by the same factor as dose across a specified range.",
-      "seo_title": "Dose proportionality",
-      "seo_description": "An exposure metric is dose proportional when it increases by the same factor as dose across a specified range.",
+      "seo_title": "Dose proportionality and the power model",
+      "seo_description": "What dose proportionality means, how the power model tests it with the confidence interval of the slope, and why it holds only in the tested range.",
       "faq": [
         {
           "q": "How is it tested with a power model?",

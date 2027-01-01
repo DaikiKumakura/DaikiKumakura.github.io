@@ -7,8 +7,8 @@
     "en": {
       "title": "Pharmacokinetic drug interactions (DDI)",
       "summary": "A drug interaction can alter exposure through changes in enzymes, transporters or absorption.",
-      "seo_title": "Pharmacokinetic drug interactions (DDI)",
-      "seo_description": "A drug interaction can alter exposure through changes in enzymes, transporters or absorption.",
+      "seo_title": "Pharmacokinetic drug–drug interactions (DDI)",
+      "seo_description": "How inhibitors and inducers change drug exposure, what weak, moderate and strong inhibition mean as AUC ratios, and when a ratio matters clinically.",
       "faq": [
         {
           "q": "How is a PK interaction reported?",

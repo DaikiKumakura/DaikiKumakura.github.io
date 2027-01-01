@@ -13,3 +13,7 @@
 ## このサイトでは
 
 [warfarinのPK/PD解析](../writing/warfarin-pkpd-ja.html)では、最大の抑制を1に固定し、Hill指数は、個体間変動のない典型値のパラメータである。[RAS阻害薬の解析](../writing/ras-inhibitor-target-coverage-ja.html)は、薬物濃度を標的の占有の反応と結びつけている。
+
+## 参照
+
+- [Goutelle et al. The Hill equation: a review of its capabilities in pharmacological modelling. Fundam Clin Pharmacol. 2008.](https://doi.org/10.1111/j.1472-8206.2008.00633.x)

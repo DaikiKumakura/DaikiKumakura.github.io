@@ -7,8 +7,8 @@
     "en": {
       "title": "Quantitative systems pharmacology (QSP)",
       "summary": "QSP models connect drug action to interacting biological processes and their dynamics.",
-      "seo_title": "Quantitative systems pharmacology (QSP)",
-      "seo_description": "QSP models connect drug action to interacting biological processes and their dynamics.",
+      "seo_title": "What is quantitative systems pharmacology (QSP)?",
+      "seo_description": "What QSP models are, how they link drug action to interacting biological processes, and how they differ from empirical PK/PD models.",
       "faq": [
         {
           "q": "Do more biological mechanisms improve predictions?",

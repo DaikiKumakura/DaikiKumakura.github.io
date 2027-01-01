@@ -13,3 +13,7 @@ If clearance scales with weight^0.6, then a dose proportional to weight (mg/kg) 
 ## On this site
 
 The reimplemented pembrolizumab model has weight exponents of 0.595 on clearance and 0.489 on volume, and the nivolumab model 0.566 and 0.597. The [anti-PD-1 analysis](../writing/fixed-vs-weight-dosing-en.html) shows the consequence: with fixed doses the troughs fall in heavy patients, and with weight-based doses the first-interval troughs fall in light patients. The sensitivity analysis moves the exponent to the ends of its 95% interval. See also [fixed versus weight-based dosing](fixed-vs-weight-based-dosing.html) and [clearance](clearance-cl.html).
+
+## References
+
+- [Anderson & Holford. Mechanism-Based Concepts of Size and Maturity in Pharmacokinetics. Annu Rev Pharmacol Toxicol. 2008.](https://doi.org/10.1146/annurev.pharmtox.48.113006.094708)

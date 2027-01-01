@@ -13,3 +13,7 @@
 ## 半減期との関係
 
 1-compartmentモデルでは、半減期はln 2 × V / CLになる（[半減期](half-life-ja.html)）。[tarlatamabの解析](../writing/tarlatamab-summary-pk.html)は、分布容積を含む4つのパラメータを、公表された要約値からどこまで識別できるかを問う。
+
+## 参照
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

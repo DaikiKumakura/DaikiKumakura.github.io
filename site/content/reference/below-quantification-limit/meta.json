@@ -7,8 +7,8 @@
     "en": {
       "title": "Below the limit of quantification (BLQ)",
       "summary": "A BLQ record indicates that a concentration falls below the assay's quantifiable range.",
-      "seo_title": "Below the limit of quantification (BLQ)",
-      "seo_description": "A BLQ record indicates that a concentration falls below the assay's quantifiable range.",
+      "seo_title": "BLQ meaning: below the limit of quantification",
+      "seo_description": "What BLQ means for a drug concentration, why it is censored and not zero, and how the M3 method and simpler rules change PK estimates.",
       "faq": [
         {
           "q": "Can BLQ concentrations be set to zero?",

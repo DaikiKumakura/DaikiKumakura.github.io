@@ -15,3 +15,7 @@
 ## ソフトウェア
 
 Rパッケージ[pkident](../software/pkident.html)は、rxode2で書いたPK/PDのODEモデルの構造的識別可能性を確かめ、独立な2つの構造的な方法を比べる。ノイズのある実データでの識別可能性は別の問いで、[実用的識別可能性](practical-identifiability-ja.html)で扱う。
+
+## 参照
+
+- [Raue et al. Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics. 2009.](https://doi.org/10.1093/bioinformatics/btp358)

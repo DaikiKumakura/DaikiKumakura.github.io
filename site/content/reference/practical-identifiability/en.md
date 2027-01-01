@@ -14,3 +14,7 @@ First check whether the model is structurally identifiable. If it is, the cause 
 ## Software
 
 [pkident](../software/pkident.html) calculates expected standard errors for a sampling design, suggests which added measurement would help, and classifies likelihood profiles of nlmixr2 fits as bounded or flat. Decisions are local to the assumed parameter values, and population designs are not covered. See also [structural identifiability](structural-identifiability.html).
+
+## References
+
+- [Raue et al. Structural and practical identifiability analysis of partially observed dynamical models by exploiting the profile likelihood. Bioinformatics. 2009.](https://doi.org/10.1093/bioinformatics/btp358)

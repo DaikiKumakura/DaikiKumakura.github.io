@@ -7,8 +7,8 @@
     "en": {
       "title": "No observed adverse effect level (NOAEL)",
       "summary": "The NOAEL is the highest tested dose without an observed adverse effect under the study conditions.",
-      "seo_title": "No observed adverse effect level (NOAEL)",
-      "seo_description": "The NOAEL is the highest tested dose without an observed adverse effect under the study conditions.",
+      "seo_title": "NOAEL: definition, LOAEL and first-in-human dose",
+      "seo_description": "What the no observed adverse effect level (NOAEL) means, how it is converted to a human equivalent dose, and why it is not a human threshold.",
       "faq": [
         {
           "q": "Does a NOAEL establish the threshold in humans?",

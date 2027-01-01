@@ -15,3 +15,7 @@
 ## このサイトでは
 
 [抗PD-1抗体の解析](../writing/fixed-vs-weight-dosing.html)は、定常状態にあるよう、364日以降で最初の投与間隔を評価している。[tarlatamabの解析](../writing/tcell-engager-regimen-design.html)は、定常状態の平均、ピーク、トラフで投与方式を比べている。
+
+## 参照
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

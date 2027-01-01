@@ -9,3 +9,7 @@
 ## このサイトでは
 
 [warfarinのPK/PD解析](../writing/warfarin-pkpd-ja.html)は、経口の1-compartmentモデルを使い、この経口のデータでは、バイオアベイラビリティをクリアランスや分布容積から分けられないと明記して、見かけのCL/FとV/Fを報告している。
+
+## 参照
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

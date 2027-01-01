@@ -1,20 +1,32 @@
 {
   "kind": "term",
-  "updated": "2026-11-11",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [],
   "locales": {
     "en": {
       "title": "PBPK vs population PK",
       "summary": "PBPK describes physiology and drug movement. Population PK estimates typical kinetics and variability from pooled observations.",
-      "seo_title": "PBPK vs population PK",
-      "seo_description": "PBPK describes physiology and drug movement. Population PK estimates typical kinetics and variability from pooled observations."
+      "seo_title": "PBPK vs population PK: which model for which question",
+      "seo_description": "PBPK predicts from physiology and drug properties; population PK estimates variability from patient data. When each is used and how they combine.",
+      "faq": [
+        {
+          "q": "When is PBPK preferred over population PK?",
+          "a": "PBPK suits questions that need physiology or enzyme information without clinical data for the scenario, such as an untested drug interaction. Population PK suits estimating variability and covariate effects from observed patient data."
+        }
+      ]
     },
     "ja": {
       "title": "PBPKと母集団PKの違い",
       "summary": "PBPKは生理と薬物移動を記述する。母集団PKは観測を集約して典型的な動態とばらつきを推定する。",
       "seo_title": "PBPKと母集団PKの違い",
-      "seo_description": "PBPKは生理と薬物移動を記述する。母集団PKは観測を集約して典型的な動態とばらつきを推定する。"
+      "seo_description": "PBPKは生理と薬物移動を記述する。母集団PKは観測を集約して典型的な動態とばらつきを推定する。",
+      "faq": [
+        {
+          "q": "母集団PKよりPBPKが向くのは、どんなときですか。",
+          "a": "臨床データのない条件を、生理や酵素の情報から予測したいときです。たとえば未試験の薬物相互作用です。観測した患者データからばらつきや共変量の影響を推定するには、母集団PKが向きます。"
+        }
+      ]
     }
   }
 }

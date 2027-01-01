@@ -14,7 +14,7 @@
     "en": {
       "title": "Should RNA-seq counts be added when rows share an Ensembl ID?",
       "summary": "Synthetic counting examples separate identifier harmonization from molecule aggregation. They show when addition is valid, when duplication survives normalization, and why scVI input and length correction depend on the measurement protocol.",
-      "seo_title": "Ensembl ID merging and RNA-seq count aggregation",
+      "seo_title": "Should RNA-seq counts sharing an Ensembl ID be summed?",
       "seo_description": "When can RNA-seq counts sharing an Ensembl ID be summed? Examples separate molecule overlap, gene and transcript levels, and UMI versus Smart-seq2 input."
     }
   },

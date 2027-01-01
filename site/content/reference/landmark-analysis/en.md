@@ -13,3 +13,7 @@ The [analysis of early tumor change and survival](../writing/tumor-dynamics-surv
 ## Related
 
 The [tumor-kinetic model analysis](../writing/tumor-kinetics-landmark.html) asks whether a model adds anything beyond a single early tumor change at a landmark, and the [dropout analysis](../writing/tumor-dropout-sensitivity.html) asks how patients who stop being measured affect the estimate.
+
+## References
+
+- [Anderson, Cain & Gelber. Analysis of survival by tumor response. J Clin Oncol. 1983.](https://doi.org/10.1200/JCO.1983.1.11.710)

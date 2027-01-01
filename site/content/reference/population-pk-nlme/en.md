@@ -17,3 +17,8 @@ Commonly used tools are NONMEM, Monolix and nlmixr2 (R). On this site, nlmixr2 a
 - [Sparse PK sampling](sparse-pk-sampling.html)
 - [Eta shrinkage in PopPK](eta-shrinkage.html)
 - [Below the limit of quantification (BLQ)](below-quantification-limit.html)
+
+## References
+
+- [FDA. Population Pharmacokinetics. 2022.](https://www.fda.gov/media/128793/download)
+- [Mould & Upton. Basic Concepts in Population Modeling, Simulation, and Model-Based Drug Development—Part 2. CPT Pharmacometrics Syst Pharmacol. 2013.](https://doi.org/10.1038/psp.2013.14)

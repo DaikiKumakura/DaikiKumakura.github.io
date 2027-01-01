@@ -12,3 +12,7 @@
 ## このサイトでの使い方
 
 このサイトの解析は、すべて冒頭にQOIとCOUを書いている。たとえば[早期の腫瘍変化と生存の解析](../writing/tumor-dynamics-survival.html)は、使いみちを研究の優先順位づけとし、治療の切り替え、用量、代替評価項目の確立は評価しないと明記している。[mosunetuzumabのモデル再実装](../writing/mosunetuzumab-public-pk.html)は、研究と学習のためのモデルの再実装と投与方式の比較に使いみちを限っている。
+
+## 参照
+
+- [ICH. M15 General Principles for Model-Informed Drug Development. 2026.](https://www.fda.gov/media/184747/download)

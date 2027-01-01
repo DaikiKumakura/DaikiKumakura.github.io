@@ -9,8 +9,8 @@
     "en": {
       "title": "Visual predictive check (VPC)",
       "summary": "A VPC compares observed summaries with their distribution under repeated simulation of the study design.",
-      "seo_title": "Visual predictive check (VPC)",
-      "seo_description": "A VPC compares observed summaries with their distribution under repeated simulation of the study design.",
+      "seo_title": "Visual predictive check (VPC): how to read one",
+      "seo_description": "How a visual predictive check compares observed percentiles with simulated ones, what a mismatch means, and what a VPC cannot show.",
       "faq": [
         {
           "q": "Is a VPC prediction band a confidence interval for the mean?",

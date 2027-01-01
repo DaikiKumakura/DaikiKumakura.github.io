@@ -13,3 +13,7 @@
 ## このサイトでは
 
 [warfarinのPK/PD解析](../writing/warfarin-pkpd-ja.html)は、血漿中濃度がすぐ変わっても、ターンオーバーの速さが反応を遅らせる、ターンオーバー型の反応を使っている。[分解誘導薬の解析](../writing/er-protac-pkpd.html)は、薬物のPKを、ターンオーバーを通じて標的タンパク質の量への効果と結び、最大の分解だけで投与間隔を決められるかを問う。
+
+## 参照
+
+- [Dayneka, Garg & Jusko. Comparison of four basic models of indirect pharmacodynamic responses. J Pharmacokinet Biopharm. 1993.](https://doi.org/10.1007/BF01061691)

@@ -13,3 +13,7 @@
 ## 関連
 
 [腫瘍動態モデルの解析](../writing/tumor-kinetics-landmark.html)は、ランドマークの時点で、単一の早期の腫瘍変化にモデルが何か加えるかを問う。[測定の脱落の解析](../writing/tumor-dropout-sensitivity.html)は、測定されなくなった患者が推定にどう影響するかを問う。
+
+## 参照
+
+- [Anderson, Cain & Gelber. Analysis of survival by tumor response. J Clin Oncol. 1983.](https://doi.org/10.1200/JCO.1983.1.11.710)

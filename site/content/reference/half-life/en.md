@@ -11,3 +11,7 @@ The **half-life (t½)** is the time it takes for the concentration to fall by ha
 ## On this site
 
 Antibodies have half-lives of weeks, so exposure in the [anti-PD-1 analysis](../writing/fixed-vs-weight-dosing-en.html) was evaluated from week 52 on, to be at steady state. The [tarlatamab analysis](../writing/tcell-engager-regimen-design-en.html) compares intervals at constant dose intensity, where the interval relative to the half-life decides how much the peak and trough move. See also [steady state](steady-state.html).
+
+## References
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

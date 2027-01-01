@@ -1,6 +1,6 @@
 {
   "kind": "term",
-  "updated": "2026-11-11",
+  "updated": "2027-01-01",
   "math": false,
   "related_articles": [
     "warfarin-pkpd"
@@ -9,14 +9,42 @@
     "en": {
       "title": "PK/PD models",
       "summary": "A PK/PD model connects the concentration over time to a pharmacological response.",
-      "seo_title": "PK/PD models",
-      "seo_description": "A PK/PD model connects the concentration over time to a pharmacological response."
+      "seo_title": "PK/PD models: types, examples and how to choose",
+      "seo_description": "What a PK/PD model is and the main types: direct Emax, effect compartment, indirect response, target-mediated and tumor models, with a guide to choosing.",
+      "faq": [
+        {
+          "q": "What is the difference between PK and PD?",
+          "a": "Pharmacokinetics (PK) describes how the drug concentration changes over time in the body. Pharmacodynamics (PD) describes the effect at a given concentration. A PK/PD model joins the two to describe the effect over time."
+        },
+        {
+          "q": "What are the main types of PK/PD model?",
+          "a": "Direct-effect models such as Emax, effect compartment models, indirect response models, target-mediated drug disposition models and disease models such as tumor growth inhibition. They differ mainly in where the delay or nonlinearity comes from."
+        },
+        {
+          "q": "How do I choose between an effect compartment and an indirect response model?",
+          "a": "Start from the mechanism. An effect compartment describes slow drug distribution to the site of action; an indirect response model describes a drug that changes the production or loss of a measured response. Data at several dose levels help separate them."
+        }
+      ]
     },
     "ja": {
       "title": "PK/PDモデル",
       "summary": "PK/PDモデルは、濃度の時間推移と薬理反応をつなぐ。",
       "seo_title": "PK/PDモデル",
-      "seo_description": "PK/PDモデルとは何か。薬物濃度の時間推移（PK）と薬理反応（PD）をつなぐモデルの考え方と、Emaxモデルや効果コンパートメントなどの代表例を説明する。"
+      "seo_description": "PK/PDモデルとは何か。薬物濃度の時間推移（PK）と薬理反応（PD）をつなぐモデルの考え方と、Emaxモデルや効果コンパートメントなどの代表例を説明する。",
+      "faq": [
+        {
+          "q": "PKとPDはどう違いますか。",
+          "a": "PK（薬物動態）は体内の薬物濃度の時間変化を、PD（薬力学）はその濃度での効果を表します。PK/PDモデルは両者をつなぎ、効果の時間変化を表します。"
+        },
+        {
+          "q": "PK/PDモデルには、どのような種類がありますか。",
+          "a": "Emaxモデルなどの直接効果モデル、効果コンパートメントモデル、間接反応モデル、標的介在性薬物動態（TMDD）モデル、腫瘍増殖抑制などの疾患モデルがあります。主な違いは、遅れや非線形性がどこから生じるかです。"
+        },
+        {
+          "q": "効果コンパートメントモデルと間接反応モデルは、どう選びますか。",
+          "a": "機序から選びます。効果コンパートメントは作用部位への薬物移行の遅れを、間接反応モデルは薬が反応の産生や消失を変える場合を表します。複数の用量のデータがあると区別しやすくなります。"
+        }
+      ]
     }
   }
 }

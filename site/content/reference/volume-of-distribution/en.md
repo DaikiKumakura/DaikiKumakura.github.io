@@ -13,3 +13,7 @@ Monoclonal antibodies have small volumes, of the order of a few liters for V1. I
 ## Relation to half-life
 
 For a one-compartment model, the half-life is ln 2 × V / CL; see [half-life](half-life.html). The [tarlatamab analysis](../writing/tarlatamab-summary-pk-en.html) asks how well four parameters, including the volumes, can be identified from published summary values.
+
+## References
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

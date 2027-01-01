@@ -9,3 +9,7 @@ If only oral data are available, F cannot be separated from the clearance and th
 ## On this site
 
 The [warfarin PK/PD analysis](../writing/warfarin-pkpd.html) uses an oral one-compartment model and states that bioavailability cannot be separated from clearance or volume with these oral data, so apparent CL/F and V/F are reported.
+
+## References
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

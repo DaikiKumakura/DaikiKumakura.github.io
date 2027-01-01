@@ -13,3 +13,7 @@
 ## このサイトでは
 
 再実装したpembrolizumabのモデルは、典型値が0.22 L/day、体重の指数が0.595で、nivolumabのモデルは、クリアランスが時間とともに最大で約26%下がる（[抗PD-1抗体の解析](../writing/fixed-vs-weight-dosing.html)）。[mosunetuzumabの再実装](../writing/mosunetuzumab-public-pk.html)は、時間変化するクリアランスを経験的な記述として使っている。[共変量としての体重](allometric-scaling-covariates-ja.html)も参照。
+
+## 参照
+
+- [Pharmacokinetics. StatPearls. NCBI Bookshelf.](https://www.ncbi.nlm.nih.gov/books/NBK557744/)

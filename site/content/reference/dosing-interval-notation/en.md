@@ -16,6 +16,11 @@ In dosing regimens, **Q** stands for the Latin *quaque*, "every". A number and a
 | Q4W | every 4 weeks |
 | Q6W | every 6 weeks |
 
+## Notation that is easy to misread
+
+- **Q2W and BIW:** Q2W is every 2 weeks; BIW is twice a week. "Biweekly" is used for both, so write the interval in words.
+- **QD and QOD:** both are on the [Joint Commission "Do Not Use" list](https://www.jointcommission.org/facts_about_do_not_use_list/) for medication orders, because one can be read as the other. Write "daily" and "every other day".
+
 ## Examples from antibody dosing
 
 - Pembrolizumab: 200 mg Q3W, or 400 mg Q6W.

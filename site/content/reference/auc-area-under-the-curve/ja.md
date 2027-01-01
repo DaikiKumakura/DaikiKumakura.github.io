@@ -9,3 +9,7 @@
 ## このサイトでは
 
 [抗PD-1抗体の用量方式の解析](../writing/fixed-vs-weight-dosing.html)では、平均濃度をAUCから計算した。投与速度が同じ2つの方式（pembrolizumab 200 mg 3週ごとと400 mg 6週ごと）は、平均濃度が同じで、トラフが違った。[Ctrough](ctrough-trough-concentration-ja.html)、[Cmax](cmax-peak-concentration-ja.html)も参照。
+
+## 参照
+
+- [FDA. Exposure–Response Relationships: Study Design, Data Analysis, and Regulatory Applications. 2003.](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/exposure-response-relationships-study-design-data-analysis-and-regulatory-applications)

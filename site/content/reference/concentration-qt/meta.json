@@ -7,8 +7,8 @@
     "en": {
       "title": "Concentration–QTc analysis",
       "summary": "A concentration–QTc analysis assesses the association between exposure and heart-rate-corrected QT interval.",
-      "seo_title": "Concentration–QTc analysis",
-      "seo_description": "A concentration–QTc analysis assesses the association between exposure and heart-rate-corrected QT interval.",
+      "seo_title": "Concentration–QTc analysis: ΔΔQTc and the 10 ms rule",
+      "seo_description": "How concentration–QTc analysis relates drug concentration to ΔΔQTc, the 10 ms criterion under ICH E14, and the effect of hysteresis.",
       "faq": [
         {
           "q": "Why align PK and ECG times?",

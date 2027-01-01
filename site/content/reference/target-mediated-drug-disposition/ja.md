@@ -13,3 +13,7 @@
 ## このサイトでは
 
 [nimotuzumabの母集団PK解析](../writing/nimotuzumab-poppk.html)は、線形の1-compartment、線形の2-compartment、非線形消失のある2-compartmentを比べ、投与条件をまたいだ曝露の比較にどの構造が必要かを問うている。非線形の候補は、元のTMDDモデルの再現とは説明していない。[母集団PKモデル](population-pk-nlme-ja.html)も参照。
+
+## 参照
+
+- [Mager & Jusko. General Pharmacokinetic Model for Drugs Exhibiting Target-Mediated Drug Disposition. J Pharmacokinet Pharmacodyn. 2001.](https://doi.org/10.1023/A:1014414520282)
