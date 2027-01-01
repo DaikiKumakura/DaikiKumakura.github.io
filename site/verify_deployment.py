@@ -33,7 +33,7 @@ def check(dist, base_url):
         raise RuntimeError('Unexpected URLs in live sitemap: ' + ', '.join(sorted(unexpected)))
 
     priority_paths = {
-        '/', '/profile.html', '/writing.html', '/writing-ja.html', '/reference.html',
+        '/', '/cv/', '/research/', '/blog/', '/blog/archive/', '/publications/', '/packages/', '/talks/', '/writing-ja.html', '/reference.html',
         '/glossary/fixed-vs-weight-based-dosing-ja.html', '/glossary/exposure-response-ja.html',
     }
     for url in sorted(expected):
@@ -46,7 +46,7 @@ def check(dist, base_url):
         canonicals = re.findall(rb'<link rel="canonical" href="([^"]+)">', body)
         if canonicals != [url.encode('utf-8')]:
             raise RuntimeError('Unexpected canonical URL: ' + url)
-        built = (dist / (path.lstrip('/') or 'index.html')).read_bytes()
+        built = (dist / (path.lstrip('/') + ('index.html' if path.endswith('/') else ''))).read_bytes()
         alternates = rb'<link rel="alternate" hreflang="[^"]+" href="[^"]+">'
         if set(re.findall(alternates, built)) != set(re.findall(alternates, body)):
             raise RuntimeError('Language alternates differ from build: ' + url)

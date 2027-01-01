@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro'; import Attractor from './Attractor.astro'; import Pub from '../../components/Pub.astro'; import Posts from '../../components/Posts.astro';
+import pubs from '../publications/_publications.json'; import packages from '../packages/_packages.json'; import posts from '../../data/posts.json';
+import { RESEARCH } from '../research/_research'; import { positions, education } from '../cv/_cv'; import { NAME, LINKS, full } from '../../data/site';
+// 先頭に置く代表論文。残りは新しい順
+const TOP = 'growth-2023', chosen = [...pubs.filter((p) => p.id === TOP), ...pubs.filter((p) => p.id !== TOP)].slice(0, 4);
+---
+<Base description={`${NAME}, mathematical biologist and bioinformatics researcher in the pharmaceutical industry. Research, publications and open-source software.`}>
+  <section class="intro">
+    <div>
+      <h1>{NAME}</h1>
+      <p class="role">Mathematical biologist and bioinformatics researcher in the pharmaceutical industry</p>
+      <p class="degree">Ph.D. in Life Science, Hokkaido University</p>
+      <ul class="links">{LINKS.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
+    </div>
+    <Attractor />
+  </section>
+  <section class="part"><header><h2>Position and education</h2><a href="/cv/">Full CV</a></header>
+    <ul>{[...positions, education[0]].map(([w, a, b]) => <li class="row"><span class="when">{w}</span><div><span class="ti">{a}</span><p>{b}</p></div></li>)}</ul></section>
+  <section class="part"><header><h2>Research</h2><a href="/research/">More on research</a></header>
+    <ul>{RESEARCH.map((r) => <li class="row wide"><a class="ti" href={`/research/#${r.id}`}>{r.name}</a><p>{r.question}</p></li>)}</ul></section>
+  {posts.length > 0 && <section class="part"><header><h2>Latest from the blog</h2><a href="/blog/">All posts</a></header>
+    <Posts list={posts.slice(0, 3)} /></section>}
+  <section class="part"><header><h2>Selected publications</h2><a href="/publications/">All publications</a></header>
+    <ul>{chosen.map((p) => <Pub p={p} short />)}</ul></section>
+  <section class="part"><header><h2>Packages</h2><a href="/packages/">All packages</a></header>
+    <ul>{packages.slice(0, 4).map((x) => <li class="row wide"><a class="ti" href={full(x.url)}>{x.name}</a><p>{x.summary}</p></li>)}</ul></section>
+</Base>

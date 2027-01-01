@@ -1,0 +1,18 @@
+---
+import Page from '../../layouts/Page.astro'; import { LINKS } from '../../data/site'; import { positions, education, awards } from './_cv';
+const toc = [['summary', 'Summary'], ['positions', 'Positions'], ['education', 'Education'], ['expertise', 'Expertise'], ['award', 'Award'], ['profiles', 'Profiles']].map(([id, name]) => ({ id, name }));
+const expertise = [
+  ['Mathematical modeling', 'Differential equations and dynamical systems. I use models that keep only the structure a problem needs to connect mechanisms with observations.'],
+  ['Mathematical biology', 'Microbial growth and ecosystems. I also modeled how antibiotics kill bacteria and when repeated dosing removes drug-resistance plasmids.'],
+  ['Bioinformatics', 'Analysis of gene expression, microbiome and genome data, and software for it.'],
+  ['Drug exposure and effect', 'Population PK, PK/PD, exposure–response and tumor-dynamics models, which I test as personal research with public data and published models.'],
+  ['Inference and causality', 'Parameter estimation, time-series analysis and convergent cross mapping, with a focus on what the data can support. I keep prediction and causation apart.'],
+];
+---
+<Page n={1} title="CV" lead="Positions, education and areas of expertise." toc={toc}>
+  <section class="topic" id="summary"><h2>Summary</h2><p class="ask">I work as a bioinformatics researcher in the pharmaceutical industry. I earned a Ph.D. in Life Science at Hokkaido University, modeling how microbes grow. As personal research, I study pharmacokinetic and quantitative systems pharmacology (QSP) models with public data.</p><p class="ask">Name in Japanese: <span lang="ja">熊倉 大騎</span></p></section>
+  {[['positions', 'Positions', positions], ['education', 'Education', education]].map(([id, h, xs]) => <section class="topic" id={id as string}><h2>{h}</h2><ul>{(xs as string[][]).map(([w, a, b]) => <li class="row"><span class="when">{w}</span><div><span class="ti">{a}</span><p>{b}</p></div></li>)}</ul></section>)}
+  <section class="topic" id="expertise"><h2>Expertise</h2><dl class="ex2">{expertise.map(([h, p]) => <><dt>{h}</dt><dd>{p}</dd></>)}</dl></section>
+  <section class="topic" id="award"><h2>Award</h2><ul>{awards.map(([w, a, b]) => <li class="row"><span class="when">{w}</span><div><span class="ti">{a}</span><p>{b}</p></div></li>)}</ul></section>
+  <section class="topic" id="profiles"><h2>Profiles</h2><ul class="links">{LINKS.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul></section>
+</Page>

@@ -4,9 +4,13 @@ This repository self-hosts the following downloaded artwork. The file is used as
 
 The page illustrations (ManyPixels and Isometric Lab) were removed on 2026-10-28 and are no longer part of the site; they remain in the Git history.
 
-## Tabler icon
+## Chivo
 
-The favicon is the Tabler Icons `chart-arcs-3` outline icon, downloaded from commit [`0239805680a36bab4e1070529b6744924402d804`](https://github.com/tabler/tabler-icons/commit/0239805680a36bab4e1070529b6744924402d804). It is adapted with white strokes on a navy rounded-square background. The SVG and its PNG/ICO raster adaptations are self-hosted at `assets/favicon.svg`, `favicon.png`, and `favicon.ico`.
+The site font is a static instance of [Chivo](https://github.com/Omnibus-Type/Chivo), self-hosted as WOFF files. Copyright 2019 The Chivo Project Authors. It is licensed under the SIL Open Font License 1.1; the full text is in `web/src/fonts/OFL.txt`.
+
+## Legacy Tabler icon
+
+The legacy favicon is the Tabler Icons `chart-arcs-3` outline icon, downloaded from commit [`0239805680a36bab4e1070529b6744924402d804`](https://github.com/tabler/tabler-icons/commit/0239805680a36bab4e1070529b6744924402d804). It is adapted with white strokes on a navy rounded-square background. The SVG and its PNG/ICO raster adaptations remain in the Python source tree at `site/assets/favicon.svg`, `site/static/favicon.png`, and `site/static/favicon.ico`. The Astro build replaces these with an original drawing.
 
 Source: <https://github.com/tabler/tabler-icons/blob/0239805680a36bab4e1070529b6744924402d804/icons/outline/chart-arcs-3.svg>
 

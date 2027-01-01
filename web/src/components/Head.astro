@@ -1,0 +1,7 @@
+---
+// 各ページの題。右の帯は、同じアトラクターの周期の中の別の瞬間（n = 1〜6）
+import Fold from './Fold.astro';
+interface Props { title: string; lead: string; n: number; date?: string; move?: string }
+const { title, lead, n, date, move } = Astro.props;
+---
+<div class="head"><div class="band" aria-hidden="true"><Fold n={n} /></div><div class="txt">{date && <p class="when">{date}</p>}<h1 transition:name={move}>{title}</h1><p>{lead}</p></div></div>

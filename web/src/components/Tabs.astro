@@ -1,0 +1,5 @@
+---
+// Blog の2項目。Posts＝これから書く記事、Archive＝これまでの記事
+interface Props { on: 'Posts' | 'Archive' }
+---
+<nav class="tabs" aria-label="Blog">{([['Posts', '/blog/'], ['Archive', '/blog/archive/']] as const).map(([t, u]) => <a href={u} aria-current={t === Astro.props.on ? 'page' : undefined}>{t}</a>)}</nav>

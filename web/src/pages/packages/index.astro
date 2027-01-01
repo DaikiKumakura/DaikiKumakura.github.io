@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro'; import Head from '../../components/Head.astro'; import packages from './_packages.json'; import { full } from '../../data/site';
+const lead = 'Open-source software I wrote. Each name opens its description and how to install it.';
+---
+<Base title="Packages" description={lead}>
+  <Head title="Packages" lead={lead} n={5} />
+  <ul class="list">{packages.map((x) => <li class="row pk"><a class="ti" href={full(x.url)}>{x.name}</a><p>{x.summary}{'note' in x && <span class="note">{x.note}</span>}<span class="start">{x.links.map(([t, u]) => <a href={u} aria-label={`${t}: ${x.name}`}>{t}</a>)}</span></p><p class="tag">{x.language}, {x.version}</p></li>)}</ul>
+  <p class="more"><a lang="ja" href={full('software-ja.html')}>日本語の一覧</a></p>
+</Base>

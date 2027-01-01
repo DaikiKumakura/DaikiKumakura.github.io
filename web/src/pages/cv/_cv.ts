@@ -1,0 +1,3 @@
+export const positions = [['2025–present', 'Bioinformatics researcher', 'Pharmaceutical industry'], ['2022–2025', 'Junior Research Associate', 'RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS)']];
+export const education = [['2025', 'Ph.D. in Life Science', 'Graduate School of Life Science, Hokkaido University'], ['2022', 'Master’s degree', 'Graduate School of Life Science, Hokkaido University'], ['2020', 'Bachelor’s degree in Fisheries Science', 'Department of Aquaculture Life Science, Hokkaido University']];
+export const awards = [['2023', 'Best Award', '52nd Akai Ito Meeting']];

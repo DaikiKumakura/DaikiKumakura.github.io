@@ -1,0 +1,16 @@
+---
+// 下層ページの型：題、目次、本文
+import Base from './Base.astro'; import Head from '../components/Head.astro';
+interface Props { title: string; lead: string; n: number; date?: string; move?: string; toc: { id: string; name: string; group?: string }[] }
+const { title, lead, n, date, move, toc } = Astro.props;
+---
+<Base title={title} description={lead}>
+  <Head {title} {lead} {n} {date} {move} />
+  <div class="cols">
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>{toc.map((x) => <>{x.group && <li class="g">{x.group}</li>}<li><a href={`#${x.id}`}>{x.name}</a></li></>)}</ul>
+    </nav>
+    <div class="body"><slot /></div>
+  </div>
+</Base>

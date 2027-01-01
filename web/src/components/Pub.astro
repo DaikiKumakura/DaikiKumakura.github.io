@@ -1,0 +1,16 @@
+---
+import { KIND, NAME, when } from '../data/site';
+interface Props { p: { id: string; kind: string; date: string; title: string; authors: string; venue: string; url: string }; short?: boolean }
+const { p, short } = Astro.props, parts = p.authors.split(NAME);
+// 単著は論文だけ（博士論文は著者が1人で当たり前なので書かない）
+const part = p.authors === NAME ? p.kind !== 't' && 'sole author' : p.authors.startsWith(NAME + ',') && 'first author';
+---
+<li class="row" id={short ? undefined : p.id}>
+  <span class="when">{when(p.date)}</span>
+  <div>
+    <a class="ti" href={p.url}>{p.title}</a>
+    {!short && <p>{parts.map((s, i) => <>{i > 0 && <b>{NAME}</b>}{s}</>)}</p>}
+    <p>{p.venue}</p>
+    <p class="tag">{KIND[p.kind]}{part && <>, <em>{part}</em></>}</p>
+  </div>
+</li>

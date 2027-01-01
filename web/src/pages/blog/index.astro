@@ -1,0 +1,14 @@
+---
+// これから書く記事（Posts）。これまでの記事は Archive に分ける
+import Base from '../../layouts/Base.astro'; import Head from '../../components/Head.astro'; import Tabs from '../../components/Tabs.astro'; import Posts from '../../components/Posts.astro'; import posts from '../../data/posts.json'; import { count, subjects } from './_archive';
+const lead = 'Models that connect a drug, its target and the response.';
+---
+<Base title="Blog" description={lead}>
+  <Head title="Blog" lead={lead} n={3} />
+  <Tabs on="Posts" />
+  {posts.length > 0 ? <Posts list={posts} class="posts" /> : <div class="empty">
+    <p>New posts will appear here.</p>
+    <a class="ti" href="/blog/archive/">Browse {count} earlier articles in the Archive</a>
+    <p>They cover {subjects}, in English and Japanese.</p>
+  </div>}
+</Base>

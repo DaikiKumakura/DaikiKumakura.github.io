@@ -1,0 +1,27 @@
+/* site/ が作るページ（記事、ソフト、用語集、ツール）の見た目。global.css の後に続けて assets/style.css になる（tools/overlay.py） */
+main{padding-top:44px}main>.page-heading,main>:not(.prose){max-width:860px}
+.prose{max-width:760px;margin:0 auto;overflow-wrap:anywhere;--gap:24px}
+main h1{font-size:36px;letter-spacing:-.015em;margin-bottom:16px}main h2{font-size:26px;margin:50px 0 14px}main h3{font-size:20px;margin:32px 0 10px}main h4{margin:24px 0 8px}
+main p,main ul,main ol,main dl,main blockquote,main .table-scroll{margin-bottom:1.15em}main ul,main ol{padding-left:1.35em}main ul{list-style:disc}main ol{list-style:decimal}main li{margin:.35em 0}main li::marker{color:var(--sub)}
+[lang=ja] .prose,.prose[lang=ja]{line-height:1.85;text-wrap:wrap}[lang=ja] h1,.prose[lang=ja] h1{font-size:32px;line-height:1.4}
+.meta{color:var(--sub);font-size:16px}.meta a{color:inherit}.lead{font-size:20px;line-height:1.55;color:var(--sub)}[lang=ja] .lead{font-size:18px;line-height:1.8}
+.crumbs{margin-bottom:22px}.languages{display:flex;gap:22px;margin-bottom:8px}.languages a{padding:8px 0;color:var(--sub)}.languages [aria-current]{color:var(--ink);text-decoration-color:var(--accent)}
+.notice{color:var(--sub);font-size:16px;border-left:3px solid var(--second);padding-left:14px}.abstract{border-left:3px solid var(--line);padding-left:18px;margin:24px 0}.abstract h2{font-size:19px;margin:0 0 6px}
+.key-findings{background:var(--up);border-radius:10px;padding:22px 26px 10px;margin:26px 0 34px}.key-findings h2{font-size:20px;margin:0 0 8px;color:var(--accent)}
+blockquote{border-left:3px solid var(--line);padding-left:18px;color:var(--sub)}.prose hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+/* 図は明るい地で作ってあるので、白い台に載せる */
+.prose img{height:auto;background:#fff;border-radius:8px;padding:10px;margin:10px 0}.tool-chart{width:100%;height:auto;max-width:680px;background:#fff;border-radius:8px;padding:10px;color:#1b2025}
+/* 記事の中に作り付けの操作盤は、元の明るい配色のまま使う */
+[style*="background:#f4f8fa"]{border-radius:10px;border-block:0!important}[style*="background:#f4f8fa"] button:hover{color:var(--bar)}
+table{border-collapse:collapse;font-size:16px;line-height:1.5;font-variant-numeric:tabular-nums;overflow-wrap:normal}.prose>table{display:block;overflow-x:auto}.table-scroll{overflow-x:auto}td,th{padding:10px 14px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;min-width:6.5em}th{border-bottom-color:var(--edge)}
+main mjx-container mjx-assistive-mml{width:1px!important;overflow:hidden!important}mjx-container.long{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}mjx-container[display="true"]{min-width:0!important;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:6px 0}
+/* コード */
+.code{position:relative;margin:0 0 30px;border:1px solid var(--line);border-radius:10px;overflow:hidden}.code>p{display:flex;justify-content:space-between;align-items:center;margin:0;padding:0 8px 0 var(--gap);height:44px;border-bottom:1px solid var(--line);color:var(--sub);font-size:15px}.code button{color:var(--sub);border:0;min-height:0;height:34px;padding:0 14px}.code button:hover{color:var(--ink);background:var(--up)}
+pre{margin:0;padding:20px var(--gap,24px) 22px;overflow-x:auto;overflow-wrap:normal;tab-size:2;font:15.5px/1.65 "Cascadia Mono","SF Mono",Menlo,Consolas,ui-monospace,monospace;font-variant-ligatures:none}pre code{font:inherit}.out{display:inline-block;min-width:calc(100% + 2*var(--gap));margin:0 calc(-1*var(--gap));padding:0 var(--gap);background:color-mix(in srgb,var(--accent) 9%,transparent);box-shadow:inset 3px 0 var(--accent)}
+:not(pre)>code{padding:.12em .38em;background:var(--up);border-radius:5px;font:.9em "Cascadia Mono","SF Mono",Menlo,Consolas,ui-monospace,monospace;font-variant-ligatures:none}
+.toc{position:static;padding:0;box-shadow:none}.toc a{padding:5px 0}.toc ul{columns:1;list-style:none;margin:0;padding-left:0}.toc ul ul{padding-left:20px}details{margin:18px 0 26px}main details>summary{font-size:18px;color:var(--ink)}
+.related,.terms,.cite{margin-top:44px;border-top:1px solid var(--line);padding-top:26px}.related h2,.terms h2{font-size:21px;margin:0 0 10px}.cite{font-size:16px;color:var(--sub)}.cite p{margin-bottom:6px}#cite-this{color:var(--ink);font-weight:700}
+.record{padding:20px 0;border-top:1px solid var(--line)}.record p{margin:4px 0}.record h2,.record h3,.record-title{font-size:18px;line-height:1.45;margin:0}.record>p:not(.meta){color:var(--sub);font-size:16.5px}.software-links,.section-links,.profile-links{display:flex;flex-wrap:wrap;gap:4px 22px}
+.reference-link:target,:target{scroll-margin-top:calc(var(--h) + 20px)}.reference-link:target{background:color-mix(in srgb,var(--accent) 22%,transparent)}
+.tool-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 18px;margin:20px 0}.tool-field{display:flex;flex-direction:column;gap:6px;font-size:16px}.tool-field input,.tool-field select{font:inherit;min-height:44px;padding:6px 12px;border:1px solid var(--edge);border-radius:6px;background:var(--up);color:inherit}.tool-ok{color:var(--second);font-weight:700}.tool-out{color:var(--accent);font-weight:700}.tool-swatch{display:inline-block;width:11px;height:11px;margin-right:5px}.tool-legend span{margin-right:14px}
+@media(max-width:760px){main{padding-top:22px}main h1{font-size:29px}[lang=ja] h1,.prose[lang=ja] h1{font-size:26px}main h2{font-size:23px;margin-top:40px}.prose{--gap:16px}pre{font-size:14.5px}.prose img{padding:6px}.key-findings{padding:18px 18px 6px}}

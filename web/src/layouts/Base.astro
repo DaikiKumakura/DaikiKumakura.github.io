@@ -1,0 +1,43 @@
+---
+import '../styles/global.css';
+import { ClientRouter } from 'astro:transitions';
+import regular from '../fonts/cv-regular.woff?url'; import medium from '../fonts/cv-medium.woff?url';
+import site from '../../../site/content/site.json'; import { NAV, NAME, LINKS, PREVIEW, full } from '../data/site';
+interface Props { title?: string; description?: string }
+const { title, description = `Research, publications, talks, packages and blog of ${NAME}, Ph.D. in Life Science.` } = Astro.props;
+const path = Astro.url.pathname.replace(/\.html$/, '/').replace(/\/?$/, '/'), here = (u: string) => path.startsWith(u);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title ? `${title} | ${NAME}` : NAME}</title>
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    {PREVIEW ? <meta name="robots" content="noindex" /> : <><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" /><meta name="msvalidate.01" content="A42DD6F42D7C8A9C0421BB6EB7F4D09E" />
+    <link rel="alternate" type="application/atom+xml" title={`Writing | ${NAME}`} href="/feed.xml" /><link rel="alternate" type="application/atom+xml" title={`Writing (English) | ${NAME}`} href="/feed-en.xml" /><link rel="alternate" type="application/atom+xml" title={`記事（日本語） | ${NAME}`} href="/feed-ja.xml" />
+    <script is:inline defer src="/assets/analytics.js" data-measurement-id={site.analytics_measurement_id}></script></>}
+    <link rel="preload" href={regular} as="font" type="font/woff" crossorigin />
+    <link rel="preload" href={medium} as="font" type="font/woff" crossorigin />
+    <link rel="icon" type="image/png" sizes="96x96" href={full('favicon.png')} /><link rel="icon" type="image/svg+xml" sizes="any" href={full('assets/favicon.svg')} />
+    <ClientRouter fallback="swap" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    {!PREVIEW && <section id="analytics-notice" class="analytics-notice" aria-label="Analytics preferences" hidden transition:persist="notice"><p>I use Google Analytics to understand site visits. Allow optional analytics cookies? <a href="/privacy.html">Privacy</a></p><div class="analytics-actions"><button type="button" id="analytics-allow">Allow</button><button type="button" id="analytics-decline">Decline</button></div></section>}
+    <header class="bar">
+      <a class="name" href="/" aria-current={path === '/' ? 'page' : undefined}>{NAME}{path === '/' && <i class="on"></i>}</a>
+      {/* せまい画面では折りたたむ。開閉は HTML の popover だけで行うので、記事のページでも JS なしでも動く */}
+      <button class="menu" type="button" popovertarget="menu">Menu</button>
+      <nav aria-label="Main" id="menu" popover>
+        {NAV.map(([n, u]) => <a href={u} aria-current={here(u) ? 'page' : undefined}>{n}{here(u) && <i class="on"></i>}</a>)}
+      </nav>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer transition:persist="foot">
+      <p>Articles and packages are personal research that uses only public data, published literature and simulations. The views are my own. <a href={full('about/about-these-analyses.html')}>Analysis and correction policy</a>. <a href={full('privacy.html')}>Privacy</a>. {!PREVIEW && <button type="button" id="analytics-settings" class="text-button">Analytics settings</button>}</p>
+      <ul class="links">{LINKS.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
+    </footer>
+    <script>import '../scripts/smooth';</script>
+  </body>
+</html>

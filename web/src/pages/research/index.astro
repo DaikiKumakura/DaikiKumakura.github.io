@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro'; import Head from '../../components/Head.astro'; import { RESEARCH } from './_research'; import { full } from '../../data/site';
+const figs = import.meta.glob('./_figures/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const lead = 'I use mathematical models and data analysis to study living systems, and check what the data can and cannot tell us.';
+---
+<Base title="Research" description={lead}>
+  <Head title="Research" lead={lead} n={2} />
+  {RESEARCH.map((r) => <section class="study" id={r.id}>
+    <div><h2>{r.name}</h2><p class="ask">{r.question}</p><p class="how">{r.approach}</p></div>
+    <div class="fig" set:html={figs[`./_figures/${r.fig}.html`]} />
+    <ul>{r.links.map(([t, u, k]) => <li><a class="ti" href={full(u)}>{t}</a><p class="tag">{k}</p></li>)}</ul>
+  </section>)}
+  <p class="more">All papers are in <a href="/publications/">Publications</a>, and shorter analyses are in the <a href="/blog/">Blog</a>.</p>
+</Base>

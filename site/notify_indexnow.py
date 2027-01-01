@@ -75,7 +75,7 @@ def snapshots(dist: Path, previous: dict) -> dict:
     main = {}
     for url in ready(dist):
         path = urlsplit(url).path.lstrip('/')
-        main[url] = {'sha256': signature((dist / (path or 'index.html')).read_bytes())}
+        main[url] = {'sha256': signature((dist / (path + 'index.html' if path.endswith('/') or not path else path)).read_bytes())}
     current = {SITEMAP_URL: main}
     with ThreadPoolExecutor(max_workers=8) as pool:
         for sitemap in EXTRA_SITEMAPS:

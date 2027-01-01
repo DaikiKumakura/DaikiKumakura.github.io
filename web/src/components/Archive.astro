@@ -1,0 +1,8 @@
+---
+// これまでの記事。大分類の下に小分類を並べ、押すと記事が開く（tools/data.py と pages/blog/_topics.txt が作る）
+import topics from '../data/archive.json'; import { full, long } from '../data/site';
+type V = { title: string; url: string }; type A = { slug: string; date: string; en?: V; ja?: V };
+---
+  <div class="arc">{topics.map((t) => <section><h2>{t.name}</h2>
+    <div>{t.parts.map((p) => <details><summary>{p.name}</summary><ul>{(p.list as A[]).map((a) => { const v = (a.en ?? a.ja)!; return <li class="row"><time class="when" datetime={a.date}>{long(a.date)}</time><div><a class="ti" href={full(v.url)} lang={a.en ? undefined : 'ja'}>{v.title}</a>{a.en && a.ja && <p><a lang="ja" href={full(a.ja.url)}>日本語で読む</a></p>}</div></li>; })}</ul></details>)}</div></section>)}</div>
+  <p class="more">See also the <a href={full('reference.html')}>interactive tools and glossary</a> and the <a href={full('writing-ja.html')}>list of articles in Japanese</a>.</p>

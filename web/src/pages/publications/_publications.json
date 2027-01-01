@@ -1,0 +1,110 @@
+[
+ {
+  "id": "ecoloss-2026",
+  "kind": "p",
+  "date": "2026-12-10",
+  "title": "What community composition identifies about the first loss of coexistence",
+  "authors": "Daiki Kumakura",
+  "venue": "Zenodo",
+  "url": "https://doi.org/10.5281/zenodo.24734364"
+ },
+ {
+  "id": "sde-fix-2026",
+  "kind": "p",
+  "date": "2026-12-03",
+  "title": "Fixation conditioning hides the sign of semidominant selection: Wright–Fisher path symmetry, dominance, and the linked-neutral site-frequency spectrum",
+  "authors": "Daiki Kumakura",
+  "venue": "Zenodo",
+  "url": "https://doi.org/10.5281/zenodo.24715879"
+ },
+ {
+  "id": "bloom-2026",
+  "kind": "j",
+  "date": "2026-03",
+  "title": "A prototype coupled modeling approach for predicting harmful algal blooms: A case study in Chile",
+  "authors": "Ishara Uhanie Perera, So Fujiyoshi, Daiki Kumakura, Carolina Medel, Kyoko Yarimizu, Osvaldo Artal, Pablo Reche, Oscar Espinoza-González, Leonardo Guzman, Felipe Tucca, Alexander Jaramillo-Torres, Jacquelinne J. Acuña, Milko A. Jorquera, Shinji Nakaoka, Satoshi Nagai, Fumito Maruyama",
+  "venue": "Ecological Informatics, 94, 103615",
+  "url": "https://doi.org/10.1016/j.ecoinf.2026.103615"
+ },
+ {
+  "id": "thesis-2025",
+  "kind": "t",
+  "date": "2025-03-25",
+  "title": "Functional Specialization and Phenotypic Plasticity: A Mathematical Modeling Approach to Microbial Growth Dynamics",
+  "authors": "Daiki Kumakura",
+  "venue": "Hokkaido University",
+  "url": "https://doi.org/10.14943/doctoral.k16276"
+ },
+ {
+  "id": "causal-2025",
+  "kind": "j",
+  "date": "2025-02",
+  "title": "Causal interactions among phytoplankton and Pseudo-nitzschia species revealed by empirical dynamic modelling",
+  "authors": "Ishara Uhanie Perera, So Fujiyoshi, Daiki Kumakura, Carolina Medel, Kyoko Yarimizu, Oscar Espinoza-González, Leonardo Guzmán, Shinji Nakaoka, Felipe Tucca, Alexander Jaramillo-Torres, Yukako Tohsato, Jacquelinne J. Acuña, Milko A. Jorquera, Hansoo Lee, Fumito Maruyama",
+  "venue": "Marine Pollution Bulletin, 211, 117432",
+  "url": "https://doi.org/10.1016/j.marpolbul.2024.117432"
+ },
+ {
+  "id": "growth-2023",
+  "kind": "j",
+  "date": "2023-09",
+  "title": "Disentangling the growth curve of microbial culture",
+  "authors": "Daiki Kumakura, Ryo Yamaguchi, Akane Hara, Shinji Nakaoka",
+  "venue": "Journal of Theoretical Biology, 573, 111597",
+  "url": "https://doi.org/10.1016/j.jtbi.2023.111597"
+ },
+ {
+  "id": "interactions-2022",
+  "kind": "j",
+  "date": "2022-01-22",
+  "title": "Chemical-Mediated Microbial Interactions Can Reduce the Effectiveness of Time-Series-Based Inference of Ecological Interaction Networks",
+  "authors": "Kenta Suzuki, Masato S. Abe, Daiki Kumakura, Shinji Nakaoka, Fuki Fujiwara, Hirokuni Miyamoto, Teruno Nakaguma, Mashiro Okada, Kengo Sakurai, Shohei Shimizu, Hiroyoshi Iwata, Hiroshi Masuya, Naoto Nihei, Yasunori Ichihashi",
+  "venue": "International Journal of Environmental Research and Public Health, 19(3), 1228",
+  "url": "https://doi.org/10.3390/ijerph19031228"
+ },
+ {
+  "id": "milk-2022",
+  "kind": "j",
+  "date": "2022-01-07",
+  "title": "Dynamic Associations of Milk Components With the Infant Gut Microbiome and Fecal Metabolites in a Mother–Infant Model by Microbiome, NMR Metabolomic, and Time-Series Clustering Analyses",
+  "authors": "Yosuke Komatsu, Daiki Kumakura, Namiko Seto, Hirohisa Izumi, Yasuhiro Takeda, Yuki Ohnishi, Shinji Nakaoka, Tomoyasu Aizawa",
+  "venue": "Frontiers in Nutrition, 8, 813690",
+  "url": "https://doi.org/10.3389/fnut.2021.813690"
+ },
+ {
+  "id": "embedding-2021",
+  "kind": "c",
+  "date": "2021-08-22",
+  "title": "Exploring Similarity Between Embedding Dimension of Time-Series Data and Flows of an Ecological Population Model",
+  "authors": "Daiki Kumakura, Shinji Nakaoka",
+  "venue": "Methods of Mathematical Oncology. Springer Proceedings in Mathematics & Statistics, 370, 69–80",
+  "url": "https://doi.org/10.1007/978-981-16-4866-3_4"
+ },
+ {
+  "id": "rlr-2021",
+  "kind": "p",
+  "date": "2021-01-26",
+  "title": "Extended applicability of causal inference to compositional data by reciprocal logarithmic ratio transformation",
+  "authors": "Daiki Kumakura, Ryo Yamaguchi, Shinji Nakaoka",
+  "venue": "bioRxiv",
+  "url": "https://doi.org/10.1101/2021.01.25.428037"
+ },
+ {
+  "id": "gut-review-2020",
+  "kind": "r",
+  "date": "2020-11",
+  "title": "A mathematical science perspective toward maintenance of intestinal environment",
+  "authors": "Shinji Nakaoka, Daiki Kumakura",
+  "venue": "実験医学 / Experimental Medicine, 38(18), 3078–3084",
+  "url": "https://doi.org/10.18958/6685-00001-0001000-00"
+ },
+ {
+  "id": "rumoiensis-2020",
+  "kind": "j",
+  "date": "2020-05-22",
+  "title": "Genomic characterization of closely related species in the Rumoiensis clade infers ecogenomic signatures to non-marine environments",
+  "authors": "Mami Tanaka, Daiki Kumakura, Sayaka Mino, Hidetaka Doi, Yoshitoshi Ogura, Tetsuya Hayashi, Isao Yumoto, Man Cai, Yu-Guang Zhou, Bruno Gomez-Gil, Toshiyoshi Araki, Tomoo Sawabe",
+  "venue": "Environmental Microbiology, 22(8), 3205–3217",
+  "url": "https://doi.org/10.1111/1462-2920.15062"
+ }
+]

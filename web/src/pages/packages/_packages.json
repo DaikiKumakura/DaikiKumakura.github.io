@@ -1,0 +1,282 @@
+[
+ {
+  "name": "pkident",
+  "language": "R",
+  "version": "0.1.0",
+  "summary": "Which parameters can this sampling design estimate?",
+  "url": "software/pkident.html",
+  "note": "Reproduces ten reference models with known answers.",
+  "example": [
+   "Try a reference model",
+   "https://daikikumakura.github.io/pkident/articles/reference-models.html"
+  ],
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/pkident/"
+   ],
+   [
+    "Try a reference model",
+    "https://daikikumakura.github.io/pkident/articles/reference-models.html"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/pkident"
+   ]
+  ]
+ },
+ {
+  "name": "bayespk",
+  "language": "R",
+  "version": "0.2.0",
+  "summary": "Bayesian population PK from NONMEM-style data",
+  "url": "software/bayespk.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/bayespk/"
+   ],
+   [
+    "Get started",
+    "https://daikikumakura.github.io/bayespk/articles/bayespk.html"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/bayespk"
+   ]
+  ]
+ },
+ {
+  "name": "pkpdspace",
+  "language": "R",
+  "version": "0.1.0",
+  "summary": "Compare dosing across families of virtual PK/PD models",
+  "url": "software/pkpdspace.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/pkpdspace/"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/pkpdspace"
+   ]
+  ]
+ },
+ {
+  "name": "bulkdeconv",
+  "language": "R",
+  "version": "0.5.0",
+  "summary": "Cell-type composition from tumor bulk RNA-seq",
+  "url": "software/bulkdeconv.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/bulkdeconv/"
+   ],
+   [
+    "Get started",
+    "https://github.com/DaikiKumakura/bulkdeconv#quick-start"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/bulkdeconv"
+   ]
+  ]
+ },
+ {
+  "name": "rsemverse",
+  "language": "R",
+  "version": "0.8.0",
+  "summary": "Analysis-ready gene tables from RSEM output",
+  "url": "software/rsemverse.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/rsemverse/"
+   ],
+   [
+    "Get started",
+    "https://github.com/DaikiKumakura/rsemverse#quick-start"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/rsemverse"
+   ]
+  ]
+ },
+ {
+  "name": "rsemflow",
+  "language": "R",
+  "version": "0.1.1",
+  "summary": "Run bulk RNA-seq analyses from RSEM output",
+  "url": "software/rsemflow.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/rsemflow/"
+   ],
+   [
+    "Get started",
+    "https://daikikumakura.github.io/rsemflow/articles/rsemflow.html"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/rsemflow"
+   ]
+  ]
+ },
+ {
+  "name": "superslim",
+  "language": "Python",
+  "version": "0.8.0",
+  "summary": "Predict responses to gene perturbation with a compact model",
+  "url": "software/superslim.html",
+  "links": [
+   [
+    "Get started",
+    "https://github.com/DaikiKumakura/superslim#readme"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/superslim"
+   ]
+  ]
+ },
+ {
+  "name": "geneticPoS",
+  "language": "R",
+  "version": "0.7.0",
+  "summary": "Relate genetic evidence to historical launch proportions",
+  "url": "software/geneticpos.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/geneticPoS/"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/geneticPoS"
+   ]
+  ]
+ },
+ {
+  "name": "geneticValidity",
+  "language": "R",
+  "version": "0.1.1",
+  "summary": "Genetic target validity scores side by side",
+  "url": "software/geneticvalidity.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/geneticValidity/"
+   ],
+   [
+    "Tutorial",
+    "https://daikikumakura.github.io/geneticValidity/articles/two-axes.html"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/geneticValidity"
+   ]
+  ]
+ },
+ {
+  "name": "CRiSM",
+  "language": "Python",
+  "version": "prototype",
+  "summary": "Marker-gene phylogenetic trees from genome FASTA",
+  "url": "software/crism.html",
+  "links": [
+   [
+    "Get started",
+    "https://github.com/DaikiKumakura/CRiSM#readme"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/CRiSM"
+   ]
+  ]
+ },
+ {
+  "name": "retiaudit",
+  "language": "R",
+  "version": "0.1.0",
+  "summary": "See which Python reticulate will pick, before it starts",
+  "url": "software/retiaudit.html",
+  "links": [
+   [
+    "Docs",
+    "https://daikikumakura.github.io/retiaudit/"
+   ],
+   [
+    "Get started",
+    "https://github.com/DaikiKumakura/retiaudit#quick-start"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/retiaudit"
+   ]
+  ]
+ },
+ {
+  "name": "Tumor Footprints Validator",
+  "language": "Python",
+  "version": "0.1.1",
+  "summary": "Check the group contrast of a fixed gene-expression score",
+  "url": "software/tumor-footprints.html",
+  "links": [
+   [
+    "Get started",
+    "https://github.com/DaikiKumakura/tumor-footprints/blob/v0.1.1/README.md"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/tumor-footprints"
+   ]
+  ]
+ },
+ {
+  "name": "RLR_transform",
+  "language": "R",
+  "version": "research code",
+  "summary": "Analyze relative time series with the relative log-ratio transform",
+  "url": "software/rlr-transform.html",
+  "links": [
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/RLR_transform"
+   ]
+  ]
+ },
+ {
+  "name": "ShotgunMetagenomics",
+  "language": "Shell",
+  "version": "tutorial in Japanese",
+  "summary": "Work through a shotgun metagenomics analysis",
+  "url": "software/shotgunmetagenomics.html",
+  "links": [
+   [
+    "Tutorial (Japanese)",
+    "https://github.com/DaikiKumakura/ShotgunMetagenomics#readme"
+   ],
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/ShotgunMetagenomics"
+   ]
+  ]
+ },
+ {
+  "name": "Dockerfiles",
+  "language": "Docker",
+  "version": "54 environments",
+  "summary": "Build environments for bioinformatics and data analysis",
+  "url": "software/dockerfiles.html",
+  "links": [
+   [
+    "Source",
+    "https://github.com/DaikiKumakura/Dockerfiles"
+   ]
+  ]
+ }
+]

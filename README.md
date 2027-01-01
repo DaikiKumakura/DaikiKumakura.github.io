@@ -2,6 +2,8 @@
 
 [Website](https://daikikumakura.github.io/) · One site with full Japanese and English versions of each article, linked to each other.
 
+The home page, CV, Research, Blog, Publications, Packages and Talks are built with Astro in `web/` and laid over the pages that `site/` generates; see [web/README.md](web/README.md) (in Japanese). Build everything with `bash web/build.sh --strict-translations`. The former `profile.html`, `publication.html`, `activity.html`, `software.html` and `writing.html` redirect to the new pages.
+
 ## Where to edit
 
 ```text
@@ -19,7 +21,7 @@ site/
 
 Edit `site/content/site.json` for existing records. Push to `main`; GitHub Actions tests the source and deploys the generated site. **Do not maintain or commit generated HTML.** Build output is ignored at `site/dist/`. Pages settings use **GitHub Actions**, not branch publishing.
 
-Navigation includes Home, Profile, Writing, Software, Publication, Activity, and Tools & glossary. The home page introduces the author and links to research resources and recent writing. The canonical home URL is `/`; `/home.html` redirects there.
+The navigation is CV, Research, Blog, Publications, Packages and Talks. The canonical home URL is `/`; `/home.html` redirects there.
 
 ## Add an article
 

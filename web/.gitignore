@@ -1,0 +1,8 @@
+node_modules/
+dist/
+flat/
+.astro/
+
+# 毎回のビルドで作る
+src/data/archive.json
+src/data/posts.json

@@ -1,0 +1,7 @@
+---
+// 折り重なる絵。型紙（透明度だけの絵）に色を塗るので、色は global.css だけで変わる
+// a ベース、b サブ、c アクセント、top は最も密なところ
+const f = import.meta.glob('../assets/fold-*.webp', { query: '?url', import: 'default', eager: true }) as Record<string, string>;
+const { n } = Astro.props as { n: number }, m = (k: string) => { const u = `url(${f[`../assets/fold-${n}-${k}.webp`]})`; return `-webkit-mask-image:${u};mask-image:${u}`; };
+---
+{['a', 'b', 'c', 'top'].map((k) => <i class={`ink ${k}`} style={m(k)}></i>)}
