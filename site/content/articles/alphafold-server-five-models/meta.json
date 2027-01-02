@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "AlphaFold Serverの5つの予測はどれを見ればよいか",
+      "summary": "モデル0と、注目する2本の鎖の配置に最も自信があるモデルが違うとき、pLDDTとPAEのどこを読むか。",
+      "seo_title": "AlphaFold Serverの結果の見方と5モデルの順位・pLDDT・PAE",
+      "seo_description": "AlphaFold 3の結果ファイルを対応させ、pLDDT、PAE、ipTMをどう使い分けるか。3本の鎖のうち特定の界面を比較する例で解説する。"
+    },
+    "en": {
+      "title": "Which of the five AlphaFold Server models should you read?",
+      "summary": "The top-ranked complex and the best-supported interface can differ. A three-chain example shows which scores to compare across five predictions.",
+      "seo_title": "Reading AlphaFold Server results with pLDDT, PAE and ipTM",
+      "seo_description": "Match the five AlphaFold 3 structures to their confidence files and interpret a disagreement between the overall ranking and a particular interface."
+    }
+  },
+  "publish_at": "2027-01-02T11:40:28+09:00",
+  "reviewed": {
+    "en": "4c886894cda2eb899c252da4f6b607cd727045ac402621ca920e1346fbeceb61"
+  }
+}

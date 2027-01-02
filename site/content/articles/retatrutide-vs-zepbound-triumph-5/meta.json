@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "レタトルチドとゼップバウンドの直接比較で分かった80週後の体重減少率の差",
+      "summary": "TRIUMPH-5で報告された28.9%は誰の平均か。2型糖尿病の有無別に体重減少率を比べ、治療中止の扱いから結果を読み解く。",
+      "seo_title": "レタトルチドとゼップバウンドの違いとTRIUMPH-5の結果",
+      "seo_description": "レタトルチドとチルゼパチドの直接比較で80週時点の差は5.4ポイント。2型糖尿病別の平均、治療の継続を仮定した解析、有害事象による中止を整理する。"
+    },
+    "en": {
+      "title": "Retatrutide vs. Zepbound at 80 weeks in TRIUMPH-5",
+      "summary": "Why the headline says 28.9% when the overall estimate is 25.7%, and how treatment discontinuation affects the comparison.",
+      "seo_title": "Retatrutide vs. Zepbound weight loss in TRIUMPH-5",
+      "seo_description": "Compare 80-week weight loss with and without type 2 diabetes and see what the estimated 5.4-point difference assumes about stopping treatment."
+    }
+  },
+  "publish_at": "2027-01-02T11:40:29+09:00",
+  "reviewed": {
+    "en": "4e5d9014fded3dfb5d96f648a321e46c6fc37c9125ed9b56c7b0a22e7373a986"
+  }
+}

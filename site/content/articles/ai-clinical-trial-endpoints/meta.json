@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "研究用AIを治験の効果判定に使えるか　正解率90%でも群間差が消える例",
+      "summary": "誤判定が両群で10人ずつでも反応率の差が消えるのはなぜか。画像を使った仮想試験で、探索と患者選定と主要評価項目の違いを考える。",
+      "seo_title": "治験のAI判定で正解率90%でも反応率の差が消える理由",
+      "seo_description": "FDA・EMAのAI利用原則と仮想試験から、偽陽性と偽陰性の偏りが群間差に及ぼす影響と、判定方法を固定する理由を解説する。"
+    },
+    "en": {
+      "title": "Can 90% accurate AI erase a difference in trial response rates?",
+      "summary": "Two trial arms have equally accurate image classifications, but their response rates tell different stories depending on which errors the model makes.",
+      "seo_title": "How AI can mask a response rate gap at 90% accuracy",
+      "seo_description": "A hypothetical trial shows how false positives and missed responses affect endpoints, with context from FDA and EMA guidance on AI in drug development."
+    }
+  },
+  "publish_at": "2027-01-02T11:40:24+09:00",
+  "reviewed": {
+    "en": "3b976f3190cab642d82cfc047a314b63384927277a02d9a92f40b75958d17412"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "Glemwayとは？CagriSemaの2成分とセマグルチド単独との差",
+      "summary": "平均22.7%と20.4%が同じ試験から得られた理由をたどり、4群の比較から上乗せ効果と相乗効果を区別する。",
+      "seo_title": "Glemwayとは？CagriSemaとセマグルチド単独の体重減少の差",
+      "seo_description": "Glemwayの2成分はどう作用するか。米国添付文書とREDEFINE 1の発表から、68週後の体重減少率と治療中止の扱いを読み解く。"
+    },
+    "en": {
+      "title": "What is Glemway and how does it compare with semaglutide alone?",
+      "summary": "Two estimates of weight loss arose from one trial. The four randomized arms show why an advantage over each component does not establish synergy.",
+      "seo_title": "Glemway vs. semaglutide in the CagriSema trial",
+      "seo_description": "How semaglutide and cagrilintide work, why REDEFINE 1 reported both 22.7% and 20.4% weight loss and what the four treatment arms show."
+    }
+  },
+  "publish_at": "2027-01-02T11:40:27+09:00",
+  "reviewed": {
+    "en": "f687f03646a485ca4a706e95f626d950b76f7202fed1e431c1d71c911b22687d"
+  }
+}

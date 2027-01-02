@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "フォンデイオとマンジャロの違いは飲み薬と注射だけか",
+      "summary": "国内承認されたフォンデイオとマンジャロを成分、適応、国内試験で比較する。チルゼパチドに二つの商品名があると何を取り違えやすいのか。",
+      "seo_title": "フォンデイオとマンジャロの違いと日本での適応条件",
+      "seo_description": "オルホルグリプロンとチルゼパチドの作用点、国内の肥満症の適用条件、ゼップバウンドとの関係を2026年12月の電子添文で確認する。"
+    },
+    "en": {
+      "title": "How Foundayo and Mounjaro differ in Japan",
+      "summary": "How Zepbound fits into a comparison of active ingredients, Japanese indications and trial endpoints for Foundayo and Mounjaro.",
+      "seo_title": "Foundayo vs. Mounjaro in Japan and where Zepbound fits",
+      "seo_description": "Compare orforglipron and tirzepatide in Japan, including approved uses, the obesity criteria for Foundayo and what the Japanese trials measured."
+    }
+  },
+  "publish_at": "2027-01-02T11:40:26+09:00",
+  "reviewed": {
+    "en": "d92d10bc9c1d4cba8fa9a529afd78962cdfe86af5df502fd208717ec6e224664"
+  }
+}

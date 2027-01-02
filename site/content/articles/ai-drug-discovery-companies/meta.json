@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "AI創薬企業は何を提供するのか　ソフト導入と共同研究を含む4例",
+      "summary": "同じ企業がソフトを提供することも、創薬プログラムを新会社に渡すこともある。契約相手が受け取るものを手掛かりに、研究成果と資金の流れを見分ける。",
+      "seo_title": "AI創薬企業のビジネスモデルと製薬会社との提携4例",
+      "seo_description": "SchrödingerとIsomorphic Labsの2026年の発表を比較。ソフト導入、共同研究、創薬プログラムの提供では何を成果として数えられるか。"
+    },
+    "en": {
+      "title": "What do AI drug discovery companies sell?",
+      "summary": "Four deals involving Schrödinger and Isomorphic Labs show how to distinguish software deployment, joint research and the transfer of discovery programs.",
+      "seo_title": "What AI drug discovery companies sell in four deals",
+      "seo_description": "Compare four 2026 deals involving BMS, Johnson & Johnson, MSD and Tectora. Who gets software, who brings data and who receives the funding?"
+    }
+  },
+  "publish_at": "2027-01-02T11:40:25+09:00",
+  "reviewed": {
+    "en": "8fb4cb90e0772bd1666d89bea972fb5154972e1e63b70235ffeffff0782f86cd"
+  }
+}
