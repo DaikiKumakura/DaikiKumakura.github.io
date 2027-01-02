@@ -1331,7 +1331,7 @@
         "status": "研究用コード",
         "description": "組成時系列データの変換と、CCM（Convergent Cross Mapping）による動的な相互作用の推定を調べるRスクリプト。シミュレーションと図の作成コードを含む。",
         "note": "2026年10月3日に、図の作成スクリプト6本すべてが構文解析を通り、元の関数を使った小さなCCMの例が旧版のrEDM 0.7.3で動いた。再現用のREADMEと自動の簡易チェックがある。図の解析全体は再実行していない。",
-        "list_description": "相対対数比変換を用いた相対量時系列の解析を再現する。"
+        "list_description": "逆数対数比変換を用いた相対量時系列の解析を再現する。"
       },
       "slug": "rlr-transform",
       "headline": "RLR_transform: compositional CCM scripts",
@@ -1342,7 +1342,7 @@
       "related_articles": [
         "hidden-mediator-networks"
       ],
-      "list_description": "Reproduce analyses of relative time series based on the relative log-ratio transform."
+      "list_description": "Reproduce analyses of relative time series based on the reciprocal log-ratio transform."
     },
     {
       "id": "ShotgunMetagenomics",
