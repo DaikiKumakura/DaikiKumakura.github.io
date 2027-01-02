@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "AlphaFold Kinomeとは？1億5000万件を超える予測で創薬の何が変わるか",
+      "summary": "リン酸を付けた酵素を探すとき、AlphaFold Kinomeの上位10位をどう読むか。ヒト617部位で報告された47%の意味を、複数の酵素が関わる例で考える。",
+      "seo_title": "AlphaFold Kinomeとは？創薬で「上位10位に47%」をどう読むか",
+      "seo_description": "AlphaFold KinomeとAlphaFold 3の違い、1億5000万件を超えるキナーゼ予測の内訳、ヒトのリン酸化部位で報告された47%の意味を創薬の視点から解説する。"
+    },
+    "en": {
+      "title": "What does AlphaFold Kinome predict for drug discovery?",
+      "summary": "AlphaFold Kinome ranks enzymes for each phosphorylation site. A three-site example explains the reported 47% top-ten result and what it means for drug target discovery.",
+      "seo_title": "What does AlphaFold Kinome’s 47% mean for drug discovery?",
+      "seo_description": "How AlphaFold Kinome differs from AlphaFold 3, what its 154.7 million predictions count and how to read the 47% top-ten result for human kinases."
+    }
+  },
+  "publish_at": "2027-01-02T11:12:00+09:00",
+  "reviewed": {
+    "en": "9adead133fd9a3e74804d166425dc242ca62cfefd1c6292a08c655a6208bed84"
+  }
+}

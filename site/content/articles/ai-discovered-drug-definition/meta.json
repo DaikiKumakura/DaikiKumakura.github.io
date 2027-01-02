@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-02-16",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "AI創薬で何を「発見」したのか？新薬の設計と既存薬の転用を分けて読む",
+      "summary": "生成AIを使って研究者が分子を設計したrentosertib、既存薬を転用したバリシチニブ、Claudeを研究の調整に使ったMithril Medicine。AIの役割と検証の段階を分けると、臨床試験に進んだ薬をどう数えるかが見えてくる。",
+      "seo_title": "AI創薬とは何を発見することか？新薬設計と既存薬の転用",
+      "seo_description": "生成AIによる新薬設計と既存薬の転用はどう違うのか。Rentosertib、バリシチニブ、Mithril Medicineを例に、臨床試験から分かる薬の効果とAIの貢献の測り方を分けて考える。"
+    },
+    "en": {
+      "title": "What counts as an AI-discovered drug?",
+      "summary": "Rentosertib, baricitinib and Mithril Medicine illustrate how the count changes when drug design, repurposing and research coordination all qualify as AI drug discovery.",
+      "seo_title": "What counts as an AI-discovered drug?",
+      "seo_description": "Compare rentosertib, baricitinib and Mithril Medicine to see how AI drug design, drug repurposing and research coordination differ."
+    }
+  },
+  "reviewed": {
+    "en": "7bdcaeddde2e36d1a40fa4a1c991612c3c3ec52871958a053df5dd84f8ab4fbc"
+  },
+  "publish_at": "2027-02-16T13:00:00+09:00"
+}
