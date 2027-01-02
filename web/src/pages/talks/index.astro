@@ -1,14 +1,11 @@
 ---
 import Page from '../../layouts/Page.astro'; import talks from './_talks.json'; import organized from './_organized.json'; import outreach from './_outreach.json'; import { month } from '../../data/site';
 const form = (f: string) => { const s = (f.includes('i') ? 'invited ' : '') + (f.includes('p') ? 'poster' : 'talk'); return (f.includes('c') ? 'co-authored ' : '') + s; };
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
-// 分野の並び。中は新しい順。分野は _talks.json の field
-const fields = ['Drug treatment', 'Disease', 'Mathematical biology', 'Microbiology'].map((name) => ({ name, id: name.toLowerCase().replace(' ', '-'), list: talks.filter((t) => t.field === name) }));
-if (fields.reduce((n, f) => n + f.list.length, 0) !== talks.length) throw new Error('talks: unknown field in _talks.json');
-const toc = [...fields.map(({ id, name }, i) => ({ id, name, group: i ? undefined : 'Talks and posters' })), { id: 'organized', name: 'Seminars organized', group: 'Other activities' }, { id: 'outreach', name: 'Public outreach' }];
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1), years = [...new Set(talks.map((t) => t.date.slice(0, 4)))];
+const toc = [...years.map((y, i) => ({ id: `y${y}`, name: y, group: i ? undefined : 'Talks and posters' })), { id: 'organized', name: 'Seminars organized', group: 'Other activities' }, { id: 'outreach', name: 'Public outreach' }];
 ---
-<Page n={6} title="Talks" lead="Talks and posters by subject, newest first, then seminars I organized and activities for the public." toc={toc}>
-  {fields.map((f) => <section class="topic tight" id={f.id}><h2>{f.name}</h2><ul>{f.list.map((t) => <li class="row"><span class="when">{month(t.date)}</span><div>{t.url ? <a class="ti" href={t.url}>{t.title}</a> : <span class="ti">{t.title}</span>}<p>{t.venue}</p><p class="tag">{cap(form(t.form))}</p></div></li>)}</ul></section>)}
+<Page n={6} title="Talks" lead="Conference and seminar talks, seminars I organized, and activities for the public." toc={toc}>
+  {years.map((y) => <section class="topic tight" id={`y${y}`}><h2>{y}</h2><ul>{talks.filter((t) => t.date.startsWith(y)).map((t) => <li class="row"><span class="when">{month(t.date)}</span><div>{t.url ? <a class="ti" href={t.url}>{t.title}</a> : <span class="ti">{t.title}</span>}<p>{t.venue}</p><p class="tag">{cap(form(t.form))}</p></div></li>)}</ul></section>)}
   <section class="topic" id="organized"><h2>Seminars and workshops organized</h2><ul>{organized.map((t) => <li class="row"><span class="when">{month(t.date)}</span><div><a class="ti" href={t.url}>{t.title}</a>{t.venue && <p>{t.venue}</p>}<p class="tag">{cap(t.role)}</p></div></li>)}</ul></section>
   <section class="topic" id="outreach"><h2>Public outreach</h2><ul>{outreach.map((t) => <li class="row"><span class="when">{month(t.date)}</span><div>{t.url ? <a class="ti" href={t.url}>{t.title}</a> : <span class="ti">{t.title}</span>}<p>{t.venue}</p></div></li>)}</ul></section>
 </Page>

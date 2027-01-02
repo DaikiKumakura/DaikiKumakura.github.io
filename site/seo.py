@@ -13,7 +13,7 @@ DESCRIPTIONS = {
  'blog/': 'Blog of Daiki Kumakura on mathematical models that connect a drug, its target and the response, with worked analyses of public data and reproducible code.',
  'software': 'Research software by Daiki Kumakura for Bayesian population PK, PK/PD identifiability, RNA-seq analysis and deconvolution. Documentation and citations.',
  'publication': 'Papers, preprints and doctoral thesis by Daiki Kumakura on mathematical models of growth and selection, time-series inference and omics, with DOI links.',
- 'activity': 'Talks and posters by Daiki Kumakura on drug treatment, disease, mathematical biology and microbiology, with seminars organized and public outreach.'}
+ 'activity': 'Conference and seminar presentations, posters, workshops and seminars organized by Daiki Kumakura, and public outreach activities.'}
 
 HOME_TITLE='Daiki Kumakura / 熊倉大騎 — PK/PD and Mathematical Biology'  # 58 cells: not cut in search results
 

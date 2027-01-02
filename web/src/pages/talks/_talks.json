@@ -1,6 +1,5 @@
 [
  {
-  "field": "Microbiology",
   "date": "2025-08",
   "title": "Exploring the effects of communal bathing through gut microbial communities of hot-spring-bathing Japanese macaques",
   "venue": "2025 Annual Meeting of the Mammal Society of Japan, P037",
@@ -8,7 +7,6 @@
   "url": "https://www.mammalogy.jp/conf/2025/common/doc/poster_presentation.pdf"
  },
  {
-  "field": "Disease",
   "date": "2024-11",
   "title": "Elucidating the Process of Bacterial Vaginosis Development Using Pseudotime and State Transitions",
   "venue": "The 47th Annual Meeting of the Molecular Biology Society of Japan",
@@ -16,7 +14,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2024-10",
   "title": "Investigation of compositional changes of microbial mats in Jigokudani hot springs, Nagano Prefecture, caused by geographical isolation and environmental conditions",
   "venue": "JSME2024",
@@ -24,7 +21,6 @@
   "url": "https://2024.jsme-conference.net/wp-content/uploads/2024/10/506ca42f89a00a459eaa4d678b710da5.pdf"
  },
  {
-  "field": "Disease",
   "date": "2024-09",
   "title": "Understanding and discussing the pathogenesis process and conditions of bacterial vaginosis",
   "venue": "5th medical and mathematical workshop",
@@ -32,7 +28,6 @@
   "url": "https://indico2.riken.jp/event/4936/attachments/12955/19293/P9_Kumakura.pdf"
  },
  {
-  "field": "Disease",
   "date": "2024-09",
   "title": "Analysis of progression patterns of bacterial vaginosis using energy landscape analysis",
   "venue": "JSMB 2024",
@@ -40,7 +35,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2024-08",
   "title": "Dry research in microbiology is bioinformatics and mathematical biology",
   "venue": "SOKENDAI Seminar",
@@ -48,7 +42,6 @@
   "url": ""
  },
  {
-  "field": "Drug treatment",
   "date": "2024-07",
   "title": "Theoretical analysis of extinction conditions of drug-resistant plasmids under repeated administration",
   "venue": "iTHEMS NOW & NEXT 2024",
@@ -56,7 +49,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2024-03",
   "title": "The research progress of shotgun metagenomics for either the snow monkey entering bath or not",
   "venue": "2023 Jigokudani research meeting",
@@ -64,7 +56,6 @@
   "url": ""
  },
  {
-  "field": "Disease",
   "date": "2024-03",
   "title": "Investigation of biomarker bacteria for very early diagnosis of bacterial vaginosis",
   "venue": "Mathematical microbiome research meeting",
@@ -72,7 +63,6 @@
   "url": ""
  },
  {
-  "field": "Drug treatment",
   "date": "2024-03",
   "title": "Theoretical analysis of plasmid establishment on repeated treatments",
   "venue": "JSMB research meeting",
@@ -80,7 +70,6 @@
   "url": ""
  },
  {
-  "field": "Drug treatment",
   "date": "2024-03",
   "title": "Construction of a mathematical foundation for the application of phage therapy to bacterial infections",
   "venue": "The 1st Chowaka Research Exchange Seminar",
@@ -88,7 +77,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2023-11",
   "title": "Coexistence system and invasion conditions of hot spring microbial ecosystems: a fusion of mathematics x experiment",
   "venue": "JSME2023",
@@ -96,7 +84,6 @@
   "url": "https://2023.jsme-conference.net/wp-content/uploads/2023/11/a9ae724cbb71988c4b213fa96aed635f.pdf"
  },
  {
-  "field": "Disease",
   "date": "2023-11",
   "title": "Supervised Machine Learning Classification of Bacterial Vaginosis and Microbial Biomarker Search",
   "venue": "The 3rd Society for Gut Design",
@@ -104,7 +91,6 @@
   "url": ""
  },
  {
-  "field": "Drug treatment",
   "date": "2023-09",
   "title": "The theoretical condition of antibiotic resistance plasmid with antibiotic",
   "venue": "4th medical and mathematical workshop",
@@ -112,7 +98,6 @@
   "url": "https://indico2.riken.jp/event/4573/"
  },
  {
-  "field": "Drug treatment",
   "date": "2023-07",
   "title": "Proposing the best treatment for your pathogenic microorganisms",
   "venue": "50th Seminar on Protists, Parasites, and Evolution (PPE seminar)",
@@ -120,7 +105,6 @@
   "url": ""
  },
  {
-  "field": "Drug treatment",
   "date": "2023-06",
   "title": "Quantitative analysis of antibiotic bactericidal effect and susceptibility",
   "venue": "The 8th CIJK International Conference on Mathematical and Theoretical Biology. Korea",
@@ -128,7 +112,6 @@
   "url": ""
  },
  {
-  "field": "Drug treatment",
   "date": "2023-03",
   "title": "Theoretical analysis of plasmid fixation condition under antibiotic addition",
   "venue": "The 96th Annual Meeting of Japanese Society for Bacteriology",
@@ -136,7 +119,6 @@
   "url": "https://www.jstage.jst.go.jp/article/jsb/78/1/78_11/_pdf"
  },
  {
-  "field": "Microbiology",
   "date": "2023-03",
   "title": "Investigation of hot spring microbiome at Jigokudani onsen and the microbial vector of Japanese monkey's behavior",
   "venue": "Animal behavior joint seminar",
@@ -144,7 +126,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2023-03",
   "title": "Microbial diversity with the Japanese monkey entering Jigokudani onsen hotspring",
   "venue": "2022 Jigokudani research meeting",
@@ -152,7 +133,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2023-01",
   "title": "Basic of microbial ecology and applicability of your life and research",
   "venue": "iTHEMS biology seminar",
@@ -160,7 +140,6 @@
   "url": "https://ithems.riken.jp/en/news/ithems-biology-seminar-by-mr-daiki-kumakura-on-january-12-2023"
  },
  {
-  "field": "Mathematical biology",
   "date": "2022-10",
   "title": "An approach to forecast harmful algal blooms in Chile using emprical dynamic modeling",
   "venue": "JSME2022",
@@ -168,7 +147,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2022-10",
   "title": "Studying the microbiome heterogenity between several hotspring source in the Jigokudani onsen at Nagano prefecture",
   "venue": "JSME2022",
@@ -176,7 +154,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2022-10",
   "title": "Hotspring microbiome diversity with Macaca fuscata entering",
   "venue": "JSME2022",
@@ -184,7 +161,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2022-09",
   "title": "Theoretical analysis of microbial co-culture system depending on limiting substrate",
   "venue": "JSMB2022",
@@ -192,7 +168,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2022-08",
   "title": "Theoretical analysis of the extinction condition for the plasmid-carrying bacteria",
   "venue": "WAKATE COLOSSEUM FOR BACTERIOLOGY 16th",
@@ -200,7 +175,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2022-08",
   "title": "Theoretical analysis of the extinction condition for the plasmid-carrying bacteria",
   "venue": "WAKATE COLOSSEUM FOR BACTERIOLOGY 16th",
@@ -208,7 +182,6 @@
   "url": ""
  },
  {
-  "field": "Microbiology",
   "date": "2022-07",
   "title": "The relationship between the behavior of Macaca fuscata and microbes in the Jigokudani-onsen",
   "venue": "Japanese Macaque Research Seminar 2022",
@@ -216,7 +189,6 @@
   "url": "https://sites.google.com/view/fuscata2022/abst"
  },
  {
-  "field": "Microbiology",
   "date": "2022-04",
   "title": "Diversity of Asgardarchaota and Theoretical verification of endosymbiotic theory",
   "venue": "iTHEMS biology seminar",
@@ -224,7 +196,6 @@
   "url": "https://ithems.riken.jp/en/events/diversity-of-asgardarchaota-and-theoretical-verification-of-the-endosymbiotic-theory"
  },
  {
-  "field": "Microbiology",
   "date": "2022-04",
   "title": "The relationship between host and virus in the natural environments",
   "venue": "EVE seminar",
@@ -232,7 +203,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2022-03",
   "title": "Theoretical analysis of microbial dynamics considering functional labor",
   "venue": "The 95th Annual Meeting of Japanese Society for Bacteriology",
@@ -240,7 +210,6 @@
   "url": "https://www.jstage.jst.go.jp/article/jsb/77/1/77_9/_pdf/-char/ja"
  },
  {
-  "field": "Mathematical biology",
   "date": "2022-03",
   "title": "Growth dynamics of microbes in consideration of environmental suitability",
   "venue": "ESJ 69",
@@ -248,7 +217,6 @@
   "url": "https://esj.ne.jp/meeting/abst/69/F03-01.html"
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-12",
   "title": "Bacterial growth with subpopulation",
   "venue": "Mathematical analysis research for life science workshop 1st",
@@ -256,7 +224,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-12",
   "title": "Microbial dark matter estimation on time series causality method",
   "venue": "NetworkScienceResearch2021",
@@ -264,7 +231,6 @@
   "url": "https://www.jaist.ac.jp/~mizutaka/seminar2021/nss2021.html"
  },
  {
-  "field": "Microbiology",
   "date": "2021-11",
   "title": "Multi-omics analysis of honey bees for searching diseases",
   "venue": "JSME2021",
@@ -272,7 +238,6 @@
   "url": "https://www2.aeplan.co.jp/jsme2021/document/general_poster_presentation_1029.pdf"
  },
  {
-  "field": "Microbiology",
   "date": "2021-11",
   "title": "Virome analysis to explore virus ubiquity in honeybees",
   "venue": "JSME2021",
@@ -280,7 +245,6 @@
   "url": "https://www2.aeplan.co.jp/jsme2021/document/general_poster_presentation_1029.pdf"
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-09",
   "title": "Analysis and validation of microbial growth dynamics with the environment suitability",
   "venue": "JSMB 2021",
@@ -288,7 +252,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-08",
   "title": "Analysis and validation of microbial growth dynamics with the environment suitability",
   "venue": "WAKATE COLOSSEUM FOR BACTERIOLOGY 15th",
@@ -296,7 +259,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-08",
   "title": "Analysis and validation of microbial growth dynamics with the environment suitability",
   "venue": "WAKATE COLOSSEUM FOR BACTERIOLOGY 15th",
@@ -304,7 +266,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-03",
   "title": "Compositional data applicability of causal estimation methods using CCM",
   "venue": "ESJ 68",
@@ -312,7 +273,6 @@
   "url": "https://www.esj.ne.jp/meeting/abst/68/B01-05.html"
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-01",
   "title": "Prediction and availability of ecosystem phenomena at the macro level by optimality of embedding dimension",
   "venue": "Soil Microbe × Nutrient Cycling Workshop",
@@ -320,7 +280,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2021-01",
   "title": "Application of mathematical science methods for community function analysis and design of soil microbial ecosystems",
   "venue": "Soil Microbe × Nutrient Cycling Workshop",
@@ -328,7 +287,6 @@
   "url": ""
  },
  {
-  "field": "Mathematical biology",
   "date": "2020-12",
   "title": "Reconstruction of a vector field using a time-series causal approach",
   "venue": "Applied Mathematics Joint Research Conference",
@@ -336,7 +294,6 @@
   "url": "https://www.mathsoc.jp/section/appliedmath/CAM/2020/timetable.pdf"
  },
  {
-  "field": "Mathematical biology",
   "date": "2020-09",
   "title": "Verification of inference of causality method using relative abundance in the Lotka-Volterra equation",
   "venue": "JSMB 2020",
