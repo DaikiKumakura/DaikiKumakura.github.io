@@ -3,11 +3,11 @@ import { full } from '../../data/site';
 
 export const RESEARCH = [
   { id: 'mathematical-biology', name: 'Mathematical biology',
-    question: 'Which biological mechanisms could produce the patterns we observe?',
-    approach: 'I use differential equations and stochastic models to connect cell growth, genetic variation and drug exposure to measurable changes over time.' },
+    question: 'Which mechanisms could produce the curve we observe, and can the data tell them apart?',
+    approach: 'I write differential equations and stochastic models for drug exposure, cell growth and genetic variation, then ask which of their parameters the available measurements can identify.' },
   { id: 'bioinformatics', name: 'Bioinformatics',
-    question: 'What can genomes and gene expression tell us about the cells in a sample?',
-    approach: 'I compare genomes, analyze microbial communities and develop software to estimate cell composition from gene expression data.' },
+    question: 'What can genomes and gene expression tell us about the cells behind a measurement?',
+    approach: 'I build software that estimates cell composition from bulk gene expression, and I compare genomes and microbial communities, so that a measured signal can be traced to the cells behind it.' },
 ] as const;
 
 function paper(id: string, label: string) {
