@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "note",
+  "date": "2027-01-02",
+  "publish_at": "2027-01-02T11:20:00+09:00",
+  "draft": false,
+  "math": true,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "動物実験の代わりに使う肝毒性予測は非毒性薬何剤で確かめたのか",
+      "summary": "感度87%・特異度100%として引かれる肝臓チップの性能を公表された集計から計算し直すと、特異度の分母は3剤から5剤だった。見出しの閾値も偽陽性が出ないように選ばれている。",
+      "seo_title": "動物実験の代替法の特異度は何剤で確かめたのか",
+      "seo_description": "FDAが動物実験を減らす中で、AIや臓器チップによる肝毒性予測の特異度は何剤で確かめられたのか。公表された2×2の集計から区間と陽性的中率を計算する。"
+    },
+    "en": {
+      "title": "How many non-toxic drugs support the specificity of an animal-test alternative?",
+      "summary": "Recomputing the widely quoted 87% sensitivity and 100% specificity of a human Liver-Chip from the published counts gives a specificity denominator of three to five drugs. The threshold behind the headline was also chosen so that no false positive would occur.",
+      "seo_title": "Specificity of animal-test alternatives: how many drugs?",
+      "seo_description": "As the FDA reduces animal testing, how many non-toxic drugs support the specificity of AI and organ-chip liver toxicity prediction? Exact intervals and predictive values from the published counts."
+    }
+  },
+  "reviewed": {
+    "en": "6dbe2080e5874c3f2fbeee3df6c07412368f4e0ba0bae4ef4e277c30d8f43ce6"
+  }
+}
