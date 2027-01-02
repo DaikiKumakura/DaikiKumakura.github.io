@@ -1,7 +1,10 @@
 ---
-import Page from '../../layouts/Page.astro'; import Pub from '../../components/Pub.astro'; import pubs from './_publications.json';
-const parts = [['journal', 'Journal articles', 'j'], ['preprints', 'Preprints (not peer reviewed)', 'p'], ['proceedings', 'Proceedings and review', 'cr'], ['thesis', 'Doctoral thesis', 't']].map(([id, name, k]) => ({ id, name, list: pubs.filter((p) => k.includes(p.kind)) }));
+import Page from '../../layouts/Page.astro'; import Pub from '../../components/Pub.astro'; import pubs from './_publications.json'; import { NAME } from '../../data/site';
+// 種別の中では筆頭・単著を先に、それぞれ新しい順に置く
+const lead = (p) => p.authors.startsWith(NAME), own = (xs) => [...xs.filter(lead), ...xs.filter((p) => !lead(p))];
+const parts = [['journal', 'Journal articles', 'j'], ['preprints', 'Preprints (not peer reviewed)', 'p'], ['proceedings', 'Proceedings and review', 'cr'], ['thesis', 'Doctoral thesis', 't']].map(([id, name, k]) => ({ id, name, list: own(pubs.filter((p) => k.includes(p.kind))) }));
 ---
-<Page n={4} title="Publications" lead="Papers by type, newest first. Each title opens the publisher’s page or the DOI record." toc={parts}>
+<Page n={4} title="Publications" lead="Papers by type, with those I led first. Each title opens the publisher’s page or the DOI record." toc={parts}>
   {parts.map((s) => <section class="topic" id={s.id}><h2>{s.name}</h2><ul>{s.list.map((p) => <Pub p={p} />)}</ul></section>)}
+  <p>My pharmacometrics work is published as <a href="/packages/">software</a> and <a href="/blog/archive/">articles</a>.</p>
 </Page>
