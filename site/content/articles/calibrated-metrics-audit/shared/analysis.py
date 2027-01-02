@@ -151,7 +151,7 @@ with open(OUT / "mse_criterion.csv", "w", encoding="utf-8", newline="") as fh:
     w.writerow(["pert", "n_cells", "shift2_corrected", "noise_half", "criterion_true", "observed_majority_win"])
     for i, p in enumerate(perts):
         w.writerow([p, int(NFULL[i]), round(float(shift2[i]), 3), round(float(VSUM[i] / NHALF[i]), 3), int(crit[i]), int(obs_win[i])])
-# Added after review: perturbation-level bootstrap for the win rates (the 10 splits of one perturbation are not independent) and the base rate of the MSE criterion
+# Post hoc addition: perturbation-level bootstrap for the win rates (the 10 splits of one perturbation are not independent) and the base rate of the MSE criterion
 brng = np.random.default_rng(SEED + 1)
 winmat = {m: np.array([np.mean([by[(s, p)]["dup"][m] > by[(s, p)]["mean"][m] for s in range(NSPLIT)]) for p in perts]) for m in METRICS}
 out["bootstrap_win_ci_perturbation_level"] = {}

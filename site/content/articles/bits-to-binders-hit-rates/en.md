@@ -4,7 +4,7 @@ Each reports a "hit rate", but the definitions differ. This article counts, from
 
 **Reference date:** The facts and numbers here reflect public information as of October 30, 2026. Preprints may have been revised and data updated before publication.
 
-**Disclosure:** The AI I use (Claude) is a model from Anthropic, the source of one of the compared reports. The Pythia Labs preprint states that the work was conducted by employees of Pythia Labs ([2](#ref-2)).
+**Disclosure:** One report in this comparison comes from Anthropic, the developer of the model it evaluated, Claude. The Pythia Labs preprint states that the work was conducted by employees of Pythia Labs ([2](#ref-2)).
 
 ## Abstract
 

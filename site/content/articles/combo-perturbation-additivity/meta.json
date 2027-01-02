@@ -26,6 +26,6 @@
     "summary": "In 131 double CRISPRa perturbations, the noise-corrected share of the expression change not explained by the sum of single effects had a median of 9%. Most pairs that departed strongly from additivity differed mainly in overall magnitude, which a single scale factor captured, so in these data the room for models to beat the additive baseline is small for most pairs."
   },
   "reviewed": {
-    "en": "dcc03aa2234ee2a1e6018f4be96d58db008d99600aab5aaccccc2b298a4f570e"
+    "en": "299cee976b538074fd29145ad2fa48cec4c579891d5f0f07e88d4fa7671bfc2a"
   }
 }

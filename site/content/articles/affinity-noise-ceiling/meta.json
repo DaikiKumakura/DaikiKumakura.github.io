@@ -24,7 +24,7 @@
     "summary": "ChEMBL cross-document IC50 differences yield conditional R² ceiling scenarios, with duplicate handling, assay heterogeneity and calibration limitations."
   },
   "reviewed": {
-    "en": "dbdbb4ad2833497b8b540133ce662992e5b203b3e95e6c800e30ea1577059543"
+    "en": "23d60532c1ddd07bb2e3b22cae383e646af12af50ebdfa35f8c0dd0b29cf00b9"
   },
   "tex": {
     "IC50": "\\mathrm{IC}_{50}",

@@ -32,8 +32,8 @@ Also recorded: wall time, tokens, tool calls, which skill parts were used.
 The reference is one analyst's analysis, not ground truth; differences are described, not scored as wrong,
 unless they are errors (wrong units, leakage, numbers not matching the agent's own output).
 
-## Addendum after review (2026-10-19)
+## Post hoc additions (2026-10-19)
 - Reference values in the figure changed to the allometric reference model (agents all used allometry).
 - e4 (re-running agent scripts) was not done; instead report numbers were matched to output files and key code checked.
-- Added after review: S2 lag misspecification check (check_lincmt_tlag.R); CV refit-movement check; subgroup of 13 subjects with early PK.
+- Post hoc addition: S2 lag misspecification check (check_lincmt_tlag.R); CV refit-movement check; subgroup of 13 subjects with early PK.
 - Scoring was not blinded. The project-level CLAUDE.md (general analysis rules) was likely loaded in all four runs.

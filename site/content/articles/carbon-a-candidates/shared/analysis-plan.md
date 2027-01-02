@@ -28,7 +28,7 @@ Reported as counts and proportions with binomial or bootstrap (by assembly) 95% 
 ## Not done
 No new wet-lab or homology search; "real" means agreement with an existing annotation or a complete open reading frame, not proof of a protein.
 
-## Addendum after review (2026-10-18)
+## Post hoc additions (2026-10-18)
 - RefSeq comparison: the first selection (GFF size <= division median, 3 per division) over-selected low-yield assemblies; replaced by
   3 random distinct species per division without a size filter. First results kept as *_v1_sizefiltered.csv.
 - One assembly per species: latest accession (as planned) is primary; two other rules reported as a range.

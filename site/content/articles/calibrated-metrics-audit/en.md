@@ -137,7 +137,7 @@ The datasets use specific cell lines and interventions: THP-1 Cas13 combinatoria
 
 Splitting cells increases the variance of the duplicate mean and can disadvantage it under MSE. That is a property of this technical-duplicate construction, also defined in Miller and colleagues' paper, rather than evidence that the reference is noise-free. Top-50-gene selection and differential-expression weights use all cells and are not independent of the reference. Pearson correlation is undefined for the control prediction's zero-change vector; I assigned it 0.
 
-The main cell splits and metric calculations were unchanged. The DRF column, exploratory expected-error criterion and bootstrap intervals were added during examination and review after the main results were available; the original values remained unchanged. An independent implementation using seed 777 and 20 splits produced MSE and all-gene Pearson win rates of 0.801 and 0.910. This independent recalculation checks implementation on the same underlying cells, rather than providing new experimental replication.
+The main cell splits and metric calculations were unchanged. The DRF column, exploratory expected-error criterion and bootstrap intervals were added after the main results were available; the original values remained unchanged. An independent implementation using seed 777 and 20 splits produced MSE and all-gene Pearson win rates of 0.801 and 0.910. This independent recalculation checks implementation on the same underlying cells, rather than providing new experimental replication.
 
 ## Data and code availability {#9}
 

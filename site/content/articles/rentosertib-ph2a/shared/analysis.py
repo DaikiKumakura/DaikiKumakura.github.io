@@ -41,7 +41,7 @@ def diff(m1, s1, m0, s0):
 # E1, E2, E7
 out["E1_observed_vs_placebo"] = {a: diff(A[a]["mo"], A[a]["se_obs_norm"], A["placebo"]["mo"], A["placebo"]["se_obs_norm"]) for a in ARMS[1:]}
 out["E2_mar_mi_vs_placebo"] = {a: diff(A[a]["mmi"], A[a]["se_mi"], A["placebo"]["mmi"], A["placebo"]["se_mi"]) for a in ARMS[1:]}
-# E1 with Welch t (added after review; the plan used the normal approximation)
+# E1 with Welch t (added post hoc; the plan used the normal approximation)
 def welch(a1, a0):
     s1, s0 = A[a1]["sd_obs"] ** 2 / A[a1]["no"], A[a0]["sd_obs"] ** 2 / A[a0]["no"]
     d, se = A[a1]["mo"] - A[a0]["mo"], math.sqrt(s1 + s0)

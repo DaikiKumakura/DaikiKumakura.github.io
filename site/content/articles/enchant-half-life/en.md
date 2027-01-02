@@ -16,7 +16,7 @@ The 2024 announcement and white paper state the following ([2](#ref-2), [3](#ref
 
 Some evaluation details are missing from the white-paper body: split procedure, test-set size, random seeds, and numerical five-molecule performance. They may appear in figure images, but I could not read them from the text. A table of other Obach PK parameters was also an image whose contents I did not verify. This examination concerns the 2024 materials; I did not establish whether later versions updated them.
 
-The comparison benchmark uses a scaffold split, grouping structurally similar molecular frameworks together, with 20% held out for testing. TDC explains using Spearman because properties also depend on factors beyond chemical structure ([5](#ref-5)). The fixed test set contains 135 of 667 drugs. Random seeds change only training/validation allocation, according to TDC source-code inspection during review; I did not use PyTDC. The reported leaderboard standard deviation, approximately 0.025 for the top result according to the third-party aggregation, therefore does not include changes in test-set membership.
+The comparison benchmark uses a scaffold split, grouping structurally similar molecular frameworks together, with 20% held out for testing. TDC explains using Spearman because properties also depend on factors beyond chemical structure ([5](#ref-5)). The fixed test set contains 135 of 667 drugs. Random seeds change only training/validation allocation, according to an inspection of the TDC source code; I did not use PyTDC. The reported leaderboard standard deviation, approximately 0.025 for the top result according to the third-party aggregation, therefore does not include changes in test-set membership.
 
 ## Data {#2}
 
@@ -149,7 +149,7 @@ python half_life_analysis.py
 ```
 
 - Enchant predictions were unavailable, so this does not measure its performance. Baselines are simple untuned implementations without pretraining.
-- The custom scaffold procedure follows a reviewer-provided description of TDC group-size thresholds and filling order rather than directly using TDC code. Random-number generation differs, and I did not compare validation/test allocation conditions against PyTDC source. Test sizes were 132–133. Murcko scaffolds were generated from the largest salt-stripped fragment, differing from TDC preprocessing.
+- The custom scaffold procedure follows a description of TDC group-size thresholds and filling order rather than directly using TDC code. Random-number generation differs, and I did not compare validation/test allocation conditions against PyTDC source. Test sizes were 132–133. Murcko scaffolds were generated from the largest salt-stripped fragment, differing from TDC preprocessing.
 - Thirty repartitions repeatedly use the same 658 compounds; they are not independent experiments. Intervals describe repartition variability, not population inferential intervals.
 - The leaderboard best of 0.576 comes from third-party aggregation. I did not verify the official leaderboard.
 - Derived CL assumes \(V_z\) is close to \(V_{\mathrm{ss}}\), although \(V_z\) is generally somewhat larger, and incorporates half-life measurement error. Measured clearance is available in the Obach and Lombardo supplements but was not used here.

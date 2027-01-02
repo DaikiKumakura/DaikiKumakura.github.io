@@ -16,11 +16,11 @@ It does not itself implement population nonlinear mixed-effects estimation. Inst
 
 ## Experimental design
 
-- **Agent:** fresh Claude Code general-purpose subagents using `claude-opus-5-5`. This is the same model family as the assistant used to prepare this article.
+- **Agent:** fresh Claude Code general-purpose subagents using `claude-opus-5-5`.
 - **Conditions:** skill present, S1 and S2; absent, N1 and N2. In skill runs I placed its directory in the workspace and instructed the agent to read `SKILL.md` first. I did not use the skill's normal activation mechanism.
 - **Workspace:** a fresh directory per run containing only the 515-row `warfarin` dataset from nlmixr2data ([3](#ref-3)). Because my analysis existed elsewhere on the same computer and online, agents were instructed not to read outside the workspace, search the web or install packages. These were instructions, not technically enforced restrictions. R 4.5.3, nlmixr2est 7.1.0, rxode2 5.1.8 and Python 3.12 were available.
 - **Task:** inspect data; construct population PK and PK/PD models; report estimates, uncertainty, diagnostics, comparisons and limits; answer whether a person's concentrations up to 24 hours improve prediction of prothrombin complex activity (PCA) after 24 hours relative to a population prediction. The common prompt is distributed.
-- **Scoring:** criteria were set before the experiment using my analysis as a reference. I assessed the outputs with help from my assistant. We knew which runs used the skill. One analyst's analysis is a comparator, not ground truth.
+- **Scoring:** criteria were set before the experiment using my analysis as a reference. I scored the outputs with help from a model in the same family as the agents. I knew which runs used the skill. One analyst's analysis is a comparator, not ground truth.
 
 Two runs per condition support description, not estimation of the skill's effect.
 
@@ -98,7 +98,7 @@ Regulatory analyses additionally require a prespecified plan, versioning and aud
 
 ## Limitations {#article-limitations}
 
-The experiment has substantial limits. Two runs per condition do not estimate skill effects. Only one model family, shared with my assistant, was tested. Workspace restrictions were instructional, and the familiar teaching dataset may have appeared in training. Scoring was unblinded. Planned reruns of all agent scripts, taking several hours overall, were not performed; I instead checked report numbers against outputs, the 24-hour cutoff and major model specifications. The inspection can miss errors. Runs were concurrent on one computer; N1 reported seeing other R process names while saying it did not inspect their contents.
+The experiment has substantial limits. Two runs per condition do not estimate skill effects. The experiment and scoring assistance involved the same single model family. Workspace restrictions were instructional, and the familiar teaching dataset may have appeared in training. Scoring was unblinded. Planned reruns of all agent scripts, taking several hours overall, were not performed; I instead checked report numbers against outputs, the 24-hour cutoff and major model specifications. The inspection can miss errors. Runs were concurrent on one computer; N1 reported seeing other R process names while saying it did not inspect their contents.
 
 My version 1.0 reference itself had optimization warnings, and agents sometimes selected better-fitting structures. Revised version 1.2 estimates without weight adjustment were \(\mathrm{CL}/F\) 0.134 L/h, \(V/F\) 8.03 L, \(\mathrm{IC}_{50}\) 1.46 mg/L, Hill slope 1.28 and \(k_{\mathrm{out}}\) 0.0495 /h; Figure 1 does not use them as its reference. One public single-dose dataset does not measure general PK/PD competence.
 

@@ -22,7 +22,7 @@ Second, I randomly sampled 20 assemblies from each of six divisions: fungi, inve
 
 Third, where an identical-sequence RefSeq assembly existed, I randomly selected three distinct species per division, 18 assemblies total. For each prediction, I checked same-strand overlap with a RefSeq CDS and exact exon-boundary agreement with any RefSeq transcript, allowing a three-base stop-codon convention difference. RefSeq may contain multiple transcripts per gene; Carbon-A emits one. I also counted RefSeq genes recovered by overlap.
 
-An initial comparison restricted selection to assemblies with prediction-file sizes at or below the median. Review identified preferential selection of low-yield assemblies, so I resampled without that restriction and retained the initial results as a record.
+An initial comparison restricted selection to assemblies with prediction-file sizes at or below the median. This favored low-yield assemblies, so I resampled without that restriction and retained the initial results as a record.
 
 ## What the total contains {#3}
 

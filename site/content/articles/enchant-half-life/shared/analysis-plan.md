@@ -31,10 +31,10 @@ drugs, and (d) whether the half-life ranking is driven by volume of distribution
 No Enchant predictions are available, so nothing here measures Enchant. Baselines are plain scikit-learn models, not state-of-the-art. No wet-lab
 or clinical data. The Obach set is itself a literature compilation with heterogeneous studies.
 
-## Addendum after review (2026-10-20)
+## Post hoc additions (2026-10-20)
 - The first scaffold split did not follow TDC's big-group rule (largest group could enter the test set); replaced, and the re-split study raised from 5 to 30 seeds.
   First version archived in v0-flawed-split/.
-- Added after review: evaluation on TDC's fixed test set (admet_group.zip, train_val.csv and test.csv for Half_Life_Obach, downloaded with permission);
+- Post hoc addition: evaluation on TDC's fixed test set (admet_group.zip, train_val.csv and test.csv for Half_Life_Obach, downloaded with permission);
   Zou intervals; a prior-sign non-negative regression as a 5-drug baseline; rule values on the fixed test set; variance/covariance of the identity.
 - Dropped: the Gaussian-copula simulation (a power calculation) and the combined V+CL half-life prediction (circular).
 - Eight single-descriptor rules were tried; all are reported.

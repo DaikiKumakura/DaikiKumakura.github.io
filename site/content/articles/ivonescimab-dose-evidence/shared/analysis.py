@@ -263,7 +263,7 @@ out["e3_expected_power_grid"] = grid
 out["e3_asymptote"] = {"p_true_diff_lt_10pts": round(float(np.mean(post["d_new"] < 10)), 3), "p_true_diff_gt_0": round(float(np.mean(post["d_new"] > 0)), 3)}
 
 np.savez(R / "posterior_draws.npz", mu=post["mu"], tau=post["tau"], d_new=post["d_new"])
-# (e) added after review: mu_b prior sensitivity (N(0,0.5^2) and N(0,2^2)); runs after all other results so earlier random streams are unchanged
+# (e) added post hoc: mu_b prior sensitivity (N(0,0.5^2) and N(0,2^2)); runs after all other results so earlier random streams are unchanged
 for sd_mu, tag in ((0.5, "e_mu_prior_sd0.5"), (2.0, "e_mu_prior_sd2")):
     def logpost_mu(theta, s, x, n, y, sd_mu=sd_mu):
         return _orig(theta, s, x, n, y) + 0.5 * theta[2 * S] ** 2 - 0.5 * (theta[2 * S] / sd_mu) ** 2
