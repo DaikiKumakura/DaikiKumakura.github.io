@@ -101,12 +101,12 @@ After deployment, the workflow compares live article URLs and the sitemap with t
 | `/about.html`, `/cv.html`, `/profile.html` | `/cv/` |
 | `/research.html` | `/research/` |
 | `/publications.html`, `/publication_jpn.html`, `/publication.html` | `/publications/` |
-| `/activities.html`, `/activity.html` | `/talks/` |
+| `/activities.html`, `/activity.html`, `/education.html` | `/talks/` |
 | `/gallery.html`, `/link.html`, `/writing.html` | `/blog/archive/` |
 | `/software.html` | `/packages/` |
 | `/japanese.html` | `/index.html` |
 
-Legacy `/ja/` and `/en/` section pages also redirect. `/education.html` points to `/talks/#teaching`, but the current Talks page has no matching anchor. `/article/article_00.html` remains retired.
+Legacy `/ja/` and `/en/` section pages also redirect. `/article/article_00.html` remains retired.
 
 To roll back, revert the relevant commit, rebuild and verify the deployment and live URLs. Preserve shared Git history.
 

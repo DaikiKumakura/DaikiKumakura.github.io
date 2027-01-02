@@ -30,8 +30,9 @@ def go(source, url):
     s = read(D / url / 'index.html'); write(D / source, env.get_template('redirect.html').render(target=U + url, source=source, title=html.unescape(re.search(r'<title>(.*?)</title>', s)[1]), description=html.unescape(re.search(r'<meta name="description" content="([^"]*)"', s)[1])))
 
 # 2 転送
-for source, url in {**MOVED, 'research.html': 'research/', 'home.html': '', 'index.html': None}.items():
-    if url is not None: go(source, url)
+# 旧 education.html は授業の記録。Python 版の activity.html#teaching に対応する節は Talks にない。
+for source, url in {**MOVED, 'education.html': MOVED['activity.html'], 'research.html': 'research/', 'home.html': ''}.items():
+    go(source, url)
 
 # 3 記事など
 css = max((W / 'assets').glob('*.css'), key=lambda p: p.stat().st_size); write(D / 'assets/style.css', read(css) + '\n' + read(web / 'src/styles/articles.css'))

@@ -4,15 +4,22 @@ import html, json, pathlib, re, sys, urllib.parse, urllib.request
 web = pathlib.Path(__file__).resolve().parents[1]; site = web.parent / 'site'; D = site / 'dist'; U = 'https://daikikumakura.github.io/'; bad = []
 text = {f.relative_to(D).as_posix(): f.read_text(encoding='utf-8') for f in D.rglob('*.html')}
 files = {f.relative_to(D).as_posix() for f in D.rglob('*') if f.is_file()}
-have = lambda p: p in files or (p.rstrip('/') + '/index.html').lstrip('/') in files
+def target_file(path):
+    return path if path in files else (path.rstrip('/') + '/index.html').lstrip('/')
+have = lambda p: target_file(p) in files
 ids = {n: set(re.findall(r'\sid="([^"]+)"', s)) for n, s in text.items()}; other = tuple(p.split('/')[0] + '/' for p in __import__('ast').literal_eval(re.search(r'EXTRA_SITEMAPS = (\(.*?\))', (site / 'build.py').read_text(encoding='utf-8'))[1])) # ほかのリポジトリが出しているページ
 links = 0
 for n, s in text.items():
     if 'id="analytics-settings"' in s and not re.search(r'<script\b[^>]*src="[^"]*assets/analytics\.js"', s):
         bad.append(f'Analytics settings button has no script in {n}')
     if 'http-equiv="refresh"' in s:
-        t = re.search(r'url=([^"]+)"', s)[1]; p = t.removeprefix(U).split('#')[0]
-        if not have(p) or 'http-equiv="refresh"' in text.get(p, ''): bad.append(f'転送先がない、または転送が続く: {n} → {t}')
+        t = html.unescape(re.search(r'url=([^"]+)"', s)[1])
+        path, _, anchor = t.removeprefix(U).partition('#')
+        p = target_file(urllib.parse.unquote(path.split('?')[0]))
+        if p not in files or 'http-equiv="refresh"' in text.get(p, ''):
+            bad.append(f'転送先がない、または転送が続く: {n} → {t}')
+        elif anchor and urllib.parse.unquote(anchor) not in ids.get(p, set()):
+            bad.append(f'転送先の見出しがない: {n} → {t}')
         continue
     if n.startswith('etc_files') or 'google' in n: continue
     c = re.findall(r'<link rel="canonical" href="([^"]+)"', s); me = U + (n[:-10] if n == 'index.html' or n.endswith('/index.html') else n)
@@ -29,7 +36,7 @@ for n, s in text.items():
         p, _, a = h.partition('#'); q = urllib.parse.unquote(urllib.parse.urljoin('/' + n, p.split('?')[0] or '/' + n)).lstrip('/') if p else n; links += 1
         if q.startswith(other): continue
         if not have(q): bad.append(f'行き先がない: {n} → {h}'); continue
-        t = q if q in text else (q.rstrip('/') + '/index.html').lstrip('/')
+        t = target_file(q)
         if a and t in ids and urllib.parse.unquote(a) not in ids[t]: bad.append(f'見出しがない: {n} → {h}')
 sm = (D / 'sitemap.xml').read_text(encoding='utf-8'); locs = re.findall(r'<url><loc>([^<]+)', sm)
 for u in locs:
