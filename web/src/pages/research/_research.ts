@@ -1,15 +1,43 @@
-// 研究は分野の単位で3つ。1つにつき、問い1文（ホームにも出る）、進め方1文、図1枚、読む先。個別の薬や細胞の話は読む先に任せる
+import publications from '../publications/_publications.json';
+import { full } from '../../data/site';
+
 export const RESEARCH = [
-  { id: 'mathematical-modeling', name: 'Mathematical modeling', fig: 'same',
-    question: 'When several mechanisms explain the same data, which measurement would tell them apart?',
-    approach: 'I write each explanation as equations, check which of its parameters the data can determine, and compare what each one predicts for a new condition.',
-    links: [['When oral PK cannot tell absorption from elimination', 'writing/oral-pk-flip-flop-formulation-en.html', 'Article'], ['pkident', 'software/pkident.html', 'R package']] },
-  { id: 'mathematical-biology', name: 'Mathematical biology', fig: 'grow',
-    question: 'What are individual cells doing when only the whole population can be measured?',
-    approach: 'I turn assumptions about how cells grow, share roles and affect one another into equations, and work out what a measured total can and cannot reveal.',
-    links: [['Disentangling the growth curve of microbial culture', 'https://doi.org/10.1016/j.jtbi.2023.111597', 'Journal article, first author']] },
-  { id: 'bioinformatics', name: 'Bioinformatics', fig: 'signal',
-    question: 'Does a stronger signal mean more cells, or more activity in each cell?',
-    approach: 'I analyze gene expression and microbiome data, write software for it, and check what each score measures and which samples it can compare.',
-    links: [['bulkdeconv', 'software/bulkdeconv.html', 'R package'], ['Dynamic Associations of Milk Components With the Infant Gut Microbiome and Fecal Metabolites in a Mother–Infant Model by Microbiome, NMR Metabolomic, and Time-Series Clustering Analyses', 'https://doi.org/10.3389/fnut.2021.813690', 'Journal article, co-author']] },
+  { id: 'mathematical-biology', name: 'Mathematical biology',
+    question: 'Which biological mechanisms could produce the patterns we observe?',
+    approach: 'I use differential equations and stochastic models to connect cell growth, genetic variation and drug exposure to measurable changes over time.' },
+  { id: 'bioinformatics', name: 'Bioinformatics',
+    question: 'What can genomes and gene expression tell us about the cells in a sample?',
+    approach: 'I compare genomes, analyze microbial communities and develop software to estimate cell composition from gene expression data.' },
 ] as const;
+
+function paper(id: string, label: string) {
+  const pub = publications.find(p => p.id === id);
+  if (!pub) throw new Error(`Missing publication: ${id}`);
+  return { label, url: pub.url, type: pub.kind === 'p' ? 'Preprint' : 'Paper' };
+}
+function software(name: string) {
+  return { label: name, url: full(`software/${name}.html`), type: 'R package' };
+}
+
+export const fields = [
+  { name: 'Microbial ecology', methods: RESEARCH,
+    question: 'How do differences among microbes shape growth in culture and adaptation to new environments?',
+    work: [paper('growth-2023', 'Microbial growth curves'), paper('rumoiensis-2020', 'Comparative genomics')],
+    example: 'grow' },
+  { name: 'Marine ecology', methods: [RESEARCH[0]],
+    question: 'Can models of plankton dynamics help predict harmful algal blooms?',
+    work: [paper('bloom-2026', 'Bloom forecasts in Chile'), paper('causal-2025', 'Plankton interactions')] },
+  { name: 'Gut microbial ecology', methods: [RESEARCH[1]],
+    question: 'How do milk components, gut microbes and metabolites vary together in early life?',
+    work: [paper('milk-2022', 'The infant gut microbiome')] },
+  { name: 'Population genetics', methods: [RESEARCH[0]],
+    question: 'If we only observe variants that reach fixation, can we tell whether selection favored them?',
+    work: [paper('sde-fix-2026', 'Wright–Fisher models')] },
+  { name: 'Cancer genomics', methods: [RESEARCH[1]],
+    question: 'Does a stronger RNA signal in a tumor mean more cells of one type or more activity per cell?',
+    work: [software('bulkdeconv')], example: 'signal' },
+  { name: 'Pharmacometrics', methods: [RESEARCH[0]],
+    question: 'When can a drug concentration curve distinguish slow absorption from slow elimination?',
+    work: [software('pkident'), { label: 'Oral drug absorption', type: 'Analysis', url: full('writing/oral-pk-flip-flop-formulation-en.html') }],
+    example: 'same' },
+];

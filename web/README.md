@@ -21,8 +21,8 @@
 |---|---|
 | Home | `_home/index.astro` の肩書きと代表論文 `TOP`、`_home/Attractor.astro` の図の解説。ルートの `index.astro` が読み込みます。 |
 | CV | `cv/_cv.ts` に職歴、学歴、受賞。専門と要約は `cv/index.astro`。 |
-| Research | `research/_research.ts` に問い、方法、成果へのリンク。図は `research/_figures/`。ホームも同じデータを使います。 |
-| Blog | `blog/index.astro` が Posts、`blog/archive.astro` が Archive。分類は `blog/_topics.txt`、公開件数の計算は `blog/_archive.ts`。 |
+| Research | `research/_research.ts` に2つの手法、研究分野、成果へのリンク。図は `research/_figures/`。ホームも同じデータを使います。 |
+| Blog | `blog/index.astro` が Posts、`blog/archive.astro` が Archive。分類は `blog/_topics.txt`。 |
 | Publications | `publications/_publications.json` に表示用の書誌情報と日付。 |
 | Packages | `packages/_packages.json` に並び、要約、補足 `note`、使用例 `example`。 |
 | Talks | `talks/` の `_talks.json`、`_organized.json`、`_outreach.json`。 |

@@ -1,0 +1,27 @@
+{
+  "source_language": "ja",
+  "category": "essay",
+  "date": "2027-01-02",
+  "draft": false,
+  "math": false,
+  "version": "1.0",
+  "author": "Daiki Kumakura",
+  "locales": {
+    "ja": {
+      "title": "AI創薬のヒット率はどう読むか？未測定の分子と順位が逆転する条件",
+      "summary": "年末に公開された抗がん剤候補72分子と444件のシミュレーションを手がかりに、計算と実験を区別する。架空の2モデルを比べ、測れなかった40個のうち何個が陽性なら順位が変わるかを考える。",
+      "seo_title": "AI創薬のヒット率とは？未測定の分子で変わる順位",
+      "seo_description": "AI創薬のヒット率は何を分母にするか。抗がん剤候補72分子の公開資料と実験研究を読み、選定後に測れなかった分子があるとモデルの順位が逆転する理由を具体例で示す。"
+    },
+    "en": {
+      "title": "What is a hit rate in AI drug discovery? How untested molecules can reverse a ranking",
+      "summary": "A year-end release of 72 proposed cancer drug candidates and 444 simulations raises a counting question. In a hypothetical comparison of two models, how many hits among 40 untested molecules would change the ranking?",
+      "seo_title": "AI drug discovery hit rates and untested molecules",
+      "seo_description": "What do 72 proposed cancer drug candidates and 444 simulations tell us? See how changing the denominator can reverse the ranking of two AI models."
+    }
+  },
+  "publish_at": "2027-01-02T10:26:00+09:00",
+  "reviewed": {
+    "en": "c8e8a115ef9359854059cd4157f3d723ac531158b07b61e9a366de5cca393dfd"
+  }
+}

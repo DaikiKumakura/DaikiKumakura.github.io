@@ -1,14 +1,82 @@
 ---
-import Base from '../../layouts/Base.astro'; import Head from '../../components/Head.astro'; import { RESEARCH } from './_research'; import { full } from '../../data/site';
+import Base from '../../layouts/Base.astro';
+import Head from '../../components/Head.astro';
+import { RESEARCH, fields } from './_research';
 const figs = import.meta.glob('./_figures/*.html', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
-const lead = 'I use mathematical models and data analysis to study living systems, and check what the data can and cannot tell us.';
+const lead = 'I use mathematical biology and bioinformatics to study how cells, populations and patients respond to change.';
 ---
 <Base title="Research" description={lead}>
   <Head title="Research" lead={lead} n={2} />
-  {RESEARCH.map((r) => <section class="study" id={r.id}>
-    <div><h2>{r.name}</h2><p class="ask">{r.question}</p><p class="how">{r.approach}</p></div>
-    <div class="fig" set:html={figs[`./_figures/${r.fig}.html`]} />
-    <ul>{r.links.map(([t, u, k]) => <li><a class="ti" href={full(u)}>{t}</a><p class="tag">{k}</p></li>)}</ul>
-  </section>)}
-  <p class="more">All papers are in <a href="/publications/">Publications</a>, and shorter analyses are in the <a href="/blog/">Blog</a>.</p>
+  <section class="methods" id="mathematical-modeling">
+    <h2>Methods</h2>
+    {RESEARCH.map(method => (
+      <div id={method.id}>
+        <h3 class={method.id}><i aria-hidden="true"></i>{method.name}</h3>
+        <p>{method.approach}</p>
+      </div>
+    ))}
+  </section>
+  <section class="fields" id="fields">
+    <h2>Research fields</h2>
+    {fields.map(field => (
+      <article>
+        <div>
+          <h3>{field.name}</h3>
+          {field.methods.map(method => (
+            <a class={method.id} href={`#${method.id}`}><i aria-hidden="true"></i>{method.name}</a>
+          ))}
+        </div>
+        <div>
+          <p>{field.question}</p>
+          {field.example && <details>
+            <summary>Illustrated example</summary>
+            <div class="fig" set:html={figs[`./_figures/${field.example}.html`]} />
+          </details>}
+        </div>
+        <ul>{field.work.map(({ label, type, url }) => (
+          <li><a href={url}>{label}</a> <span>{type}</span></li>
+        ))}</ul>
+      </article>
+    ))}
+  </section>
+  <p class="more">Browse <a href="/publications/">publications</a>, <a href="/packages/">software</a> and <a href="/blog/archive/">articles</a>.</p>
 </Base>
+
+<style>
+  .methods, article { display:grid; gap:clamp(24px,4vw,64px); grid-template-columns:1fr 1.35fr 1fr }
+  .methods { grid-template-columns:.7fr 1.4fr 1.4fr; padding:46px 0 56px }
+  h2 { font-size:19px; color:var(--sub); line-height:1.5 }
+  h3 { font-size:24px; letter-spacing:-.015em; margin-bottom:10px }
+  .mathematical-biology, .bioinformatics { display:flex; align-items:center; gap:.58em; color:var(--second) }
+  .bioinformatics { color:var(--accent) }
+  i { width:.58em; height:.58em; flex:none; background:currentColor; border-radius:50% }
+  .bioinformatics i { border-radius:0; transform:rotate(45deg) scale(.87) }
+  .methods p { font-size:17px; line-height:1.55 }
+  .fields h2 { margin-bottom:12px }
+  article { padding:30px 0; border-top:1px solid var(--line) }
+  article:last-child { border-bottom:1px solid var(--line) }
+  article a[class] { font-size:15px; text-decoration:none; width:fit-content; min-height:26px }
+  article a[class]:hover { text-decoration:underline; text-decoration-color:currentColor }
+  article p { line-height:1.5 }
+  details { margin:10px 0 0 }
+  summary { color:var(--sub); font-size:16px; width:fit-content; padding:4px 0 }
+  .fig { padding-top:12px }
+  li { font-size:17px; line-height:1.5 }
+  li+li { margin-top:12px }
+  li span { display:block; color:var(--sub); font-size:15px }
+  @media(max-width:960px) {
+    .methods { grid-template-columns:1fr 1fr; row-gap:20px }
+    .methods h2 { grid-column:1/-1 }
+    article { grid-template-columns:.85fr 1.15fr; row-gap:15px }
+    ul { grid-column:2 }
+  }
+  @media(max-width:680px) {
+    .methods, article { grid-template-columns:1fr }
+    .methods { padding:28px 0 38px }
+    h3 { font-size:22px; margin-bottom:6px }
+    article { padding:24px 0 }
+    ul { grid-column:auto }
+    li span { display:inline-block; margin-left:.45em }
+    summary { padding:7px 0 }
+  }
+</style>
