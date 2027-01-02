@@ -5,11 +5,11 @@ import { RESEARCH } from '../research/_research'; import { positions, education 
 // 先頭に置く代表論文。残りは新しい順
 const TOP = 'growth-2023', chosen = [...pubs.filter((p) => p.id === TOP), ...pubs.filter((p) => p.id !== TOP)].slice(0, 4);
 ---
-<Base description={`${NAME}, mathematical biologist and bioinformatics researcher in the pharmaceutical industry. Research, publications and open-source software.`}>
+<Base description={`${NAME}, mathematical biologist and bioinformatics researcher in the pharmaceutical industry. Models of drug exposure and response, publications and open-source software.`}>
   <section class="intro">
     <div>
       <h1>{NAME}</h1>
-      <p class="role">Mathematical biologist and bioinformatics researcher in the pharmaceutical industry</p>
+      <p class="role">Mathematical biologist and bioinformatics researcher in the pharmaceutical industry. I model drug exposure and response, and ask what the measurements can identify.</p>
       <p class="degree">Ph.D. in Life Science, Hokkaido University</p>
       <ul class="links">{LINKS.map(([n, u]) => <li><a href={u}>{n}</a></li>)}</ul>
     </div>
