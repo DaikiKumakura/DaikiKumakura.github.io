@@ -9,7 +9,7 @@ DESCRIPTIONS = {
  'home': 'Daiki Kumakura (熊倉大騎), mathematical biologist and bioinformatics researcher. PK/PD and dosing analyses of public data, research software and publications.',
  'profile': 'Profile of Daiki Kumakura: mathematical modeling and statistical inference, with public-data analyses of population PK, PK/PD, exposure–response and dosing.',
  'writing': 'Articles by Daiki Kumakura on pharmacokinetics and dosing, T-cell engagers, clinical trials, omics, mathematical biology and AI, in English and Japanese.',
- 'research/': 'Daiki Kumakura uses mathematical biology and bioinformatics in microbial and marine ecology, population genetics, cancer genomics and pharmacometrics.',
+ 'research/': 'Daiki Kumakura uses mathematical biology and bioinformatics in pharmacometrics, oncology, genetics, microbiology and ecology, with a worked example in each.',
  'blog/': 'Blog of Daiki Kumakura on mathematical models that connect a drug, its target and the response, with worked analyses of public data and reproducible code.',
  'software': 'Research software by Daiki Kumakura for Bayesian population PK, PK/PD identifiability, RNA-seq analysis and deconvolution. Documentation and citations.',
  'publication': 'Papers, preprints and doctoral thesis by Daiki Kumakura on population genetics, microbial dynamics and ecological time series, with DOI and code links.',
